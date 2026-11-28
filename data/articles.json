@@ -662101,6 +662101,77 @@
       "priority": "batch",
       "fetchedAt": "2026-11-28T11:23:59.383Z",
       "created_at": "2026-11-28T11:23:59.383Z"
+    },
+    {
+      "id": 30513,
+      "source": "New Atlas",
+      "title_en": "Nissan's corrosion chamber mimics 15 years of car rust in four months",
+      "description_en": "Automakers are spending billions perfecting solid-state batteries, autonomous sensors and over-the-air software updates – yet simple iron oxide still sends millions of American vehicles to the scrapyard every year.\nContinue Reading\nCategory: Automotive, Transport\nTags: Corrosion, Testing, Nissan, Simulations, Rugged",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/automotive/nissan-corrosion-chamber-arizona-test-facility/",
+      "image_url": null,
+      "pub_date": "Sat, 28 Nov 2026 12:03:00 GMT",
+      "author": "Simon Heptinstall",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-28T12:13:37.741Z",
+      "created_at": "2026-11-28T12:13:37.741Z"
+    },
+    {
+      "id": 30514,
+      "source": "Tom's Hardware",
+      "title_en": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
+      "description_en": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Hq9boHAew6Tq3qR8Vsnd6c-1920-80.jpg",
+      "pub_date": "Sat, 28 Nov 2026 12:00:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-28T12:13:40.242Z",
+      "created_at": "2026-11-28T12:13:40.242Z"
+    },
+    {
+      "id": 30515,
+      "source": "AI Post (TG)",
+      "title_en": "🤔 Ray Dalio thinks AI will split people in two. A large share will \"almost stop thinking\"\"I think it depends on the person,\" the Bridgewater founder said when Molly O'Shea asked on her Sourcery podca",
+      "description_en": "🤔 Ray Dalio thinks AI will split people in two. A large share will \"almost stop thinking\"\"I think it depends on the person,\" the Bridgewater founder said when Molly O'Shea asked on her Sourcery podcast, posted November 23, whether AI will harm critical thinking.\"I think that there's a large percentage of the population that will almost stop thinking.\"Those people, he says, stop asking why and how things work and \"are going to just say, 'Tell me what to do.'\" For the others, who use it to unders",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8921",
+      "image_url": null,
+      "pub_date": "2026-11-28T11:40:28+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-28T12:13:42.583Z",
+      "created_at": "2026-11-28T12:13:42.583Z"
+    },
+    {
+      "id": 30516,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔐 Rumor says AI labs found a polynomial-time attack on public-key cryptoNature reports that several computer scientists are hinting OpenAI and Anthropic hold algorithms aimed at RSA and newer schemes",
+      "description_en": "🔐 Rumor says AI labs found a polynomial-time attack on public-key cryptoNature reports that several computer scientists are hinting OpenAI and Anthropic hold algorithms aimed at RSA and newer schemes. Scott Aaronson says he's \"virtually certain\" the labs are sitting on bombshells, but he doesn't know what they are.Nothing is confirmed. A polynomial-time algorithm could still be useless in practice (think n^10000 steps), though history says that kind of result usually gets sharpened.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1151",
+      "image_url": null,
+      "pub_date": "2026-11-28T11:29:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-28T12:13:42.890Z",
+      "created_at": "2026-11-28T12:13:42.890Z"
     }
   ]
 }
