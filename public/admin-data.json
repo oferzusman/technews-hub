@@ -1,26 +1,26 @@
 {
   "total": 30541,
-  "translated": 30507,
-  "untranslated": 34,
+  "translated": 30532,
+  "untranslated": 9,
   "today": 63,
   "week": 816,
   "sources": [
     {
       "name": "Tom's Hardware",
       "total": 2868,
-      "translated": 2864,
+      "translated": 2868,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
       "total": 2721,
-      "translated": 2719,
+      "translated": 2721,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
       "name": "CNBC Tech",
       "total": 1991,
-      "translated": 1990,
+      "translated": 1991,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
@@ -32,13 +32,13 @@
     {
       "name": "AI Post (TG)",
       "total": 1840,
-      "translated": 1836,
+      "translated": 1838,
       "lastDate": "2026-11-28T17:12:01+00:00"
     },
     {
       "name": "The Decoder",
       "total": 1682,
-      "translated": 1679,
+      "translated": 1682,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
@@ -56,7 +56,7 @@
     {
       "name": "New Atlas",
       "total": 1356,
-      "translated": 1353,
+      "translated": 1356,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
@@ -68,19 +68,19 @@
     {
       "name": "XOR Journal (TG)",
       "total": 1219,
-      "translated": 1211,
+      "translated": 1217,
       "lastDate": "2026-11-28T16:30:00+00:00"
     },
     {
       "name": "The Verge AI",
       "total": 1146,
-      "translated": 1145,
+      "translated": 1146,
       "lastDate": "2026-11-28T18:54:58.000Z"
     },
     {
       "name": "Prompt AI News (TG)",
       "total": 1013,
-      "translated": 1011,
+      "translated": 1013,
       "lastDate": "2026-11-28T17:31:29+00:00"
     },
     {
@@ -92,7 +92,7 @@
     {
       "name": "Backdoor (TG)",
       "total": 820,
-      "translated": 817,
+      "translated": 818,
       "lastDate": "2026-11-28T16:23:50+00:00"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-11-28T19:05:19.896Z"
+  "generatedAt": "2026-11-28T19:06:06.936Z"
 }
