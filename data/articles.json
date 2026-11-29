@@ -662792,6 +662792,367 @@
       "priority": "hot",
       "fetchedAt": "2026-11-29T01:21:42.536Z",
       "created_at": "2026-11-29T01:21:42.536Z"
+    },
+    {
+      "id": 30551,
+      "source": "MarkTechPost",
+      "title_en": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "description_en": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page.\nThe post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 05:22:39 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Language Model",
+        "New Releases",
+        "OCR",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:43.651Z",
+      "created_at": "2026-11-29T08:19:43.651Z"
+    },
+    {
+      "id": 30552,
+      "source": "New Atlas",
+      "title_en": "Featherlight ebike tackles asphalt and gravel for $10,000",
+      "description_en": "Litespeed has been in the performance bicycle business for several years now, but is only just getting into ebikes at long last. It's got four new titanium pedal-assist models for discerning riders to choose from this year, which all promise lighter weight and a stronger build than the average ebike – especially if you plan to go off-road.\nContinue Reading\nCategory: Bicycles, Transport\nTags: ebikes, Titanium, Mahle, Pedal-assisted, Off-road, Lightweight",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/bicycles/titanium-ebike-litespeed-distortion-gravel/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 07:03:00 GMT",
+      "author": "Abhimanyu Ghoshal",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T08:19:44.177Z",
+      "created_at": "2026-11-29T08:19:44.177Z"
+    },
+    {
+      "id": 30553,
+      "source": "New Atlas",
+      "title_en": "AI lip-reading tech cuts ambiguity and misinterpretation",
+      "description_en": "You hardly realize how difficult lip-reading can be until you try communicating with someone across a noisy bar. Without audible speech, \"olive juice\" can very easily be mistaken for \"I love you,\" leaving you unwittingly professing love to the bartender. Similarly, the word \"vacuum\" produces lip movements remarkably similar to \"f*** you.\" Try it. Yet this skill, which involves a lot of guessing, is crucial for people with hearing impairments and for understanding videos without clear audio.\nCont",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/ai-humanoids/ai-lip-reading-filling-in-the-blanks/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 03:03:00 GMT",
+      "author": "Etiido Uko",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:44.177Z",
+      "created_at": "2026-11-29T08:19:44.177Z"
+    },
+    {
+      "id": 30554,
+      "source": "The Guardian AI",
+      "title_en": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "description_en": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problems\nThe mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to discuss the whirlwind impact of artificial intelligence on mathematics. It came after a flurry of announcements of AI-assisted solutions to problems that had stood for decades or more.\nIt didn’t help people’",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "image_url": "https://i.guim.co.uk/img/media/0c22ffcb4fedc6fcc9a3c1433860db22fbadd1be/600_0_6046_4835/master/6046.jpg?width=140&quality=85&auto=format&fit=max&s=4af1db37adb9ddcb27f9915a00ae3e8b",
+      "pub_date": "Sun, 29 Nov 2026 06:00:03 GMT",
+      "author": "Ian Sample Science editor",
+      "categories": [
+        {
+          "_": "Mathematics",
+          "$": {
+            "domain": "https://www.theguardian.com/science/mathematics"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Science",
+          "$": {
+            "domain": "https://www.theguardian.com/science/science"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Research",
+          "$": {
+            "domain": "https://www.theguardian.com/education/research"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:44.345Z",
+      "created_at": "2026-11-29T08:19:44.345Z"
+    },
+    {
+      "id": 30555,
+      "source": "Interesting Engineering",
+      "title_en": "Inside physical AI in 2026: How machines learned to reason and act in the real world",
+      "description_en": "For the past several years, artificial intelligence lived primarily inside chat windows and data centers,...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/physical-ai-gave-machines-eyes-touch",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 03:12:15 +0000",
+      "author": "Kaif Shaikh",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:44.833Z",
+      "created_at": "2026-11-29T08:19:44.833Z"
+    },
+    {
+      "id": 30556,
+      "source": "Interesting Engineering",
+      "title_en": "China puts stealth fighter, regional airliner on display; showcases effort to build aircraft industry",
+      "description_en": "China is using its 16th China International Aviation and Aerospace Exhibition in Zhuhai to showcase...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/china-stealth-fighter-airliner-display",
+      "image_url": "https://www.youtube.com/embed/XGC5zh6gMco",
+      "pub_date": "Sun, 29 Nov 2026 02:10:21 +0000",
+      "author": "Bojan Stojkovski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:44.833Z",
+      "created_at": "2026-11-29T08:19:44.833Z"
+    },
+    {
+      "id": 30557,
+      "source": "CNBC Tech",
+      "title_en": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "description_en": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 06:00:02 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:45.625Z",
+      "created_at": "2026-11-29T08:19:45.625Z"
+    },
+    {
+      "id": 30558,
+      "source": "Tom's Hardware",
+      "title_en": "Best Cyber Monday Gaming PC Deals live — the best RTX 5090, 5070, and 5060 gaming PCs, and more",
+      "description_en": "The best Cyber Monday gaming PC deals already available.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/live/news/cyber-monday-gaming-pc-deals-2026",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/bhaUGbuRSDRWSi8m9qQw6-1920-80.jpg",
+      "pub_date": "Sun, 29 Nov 2026 08:03:19 +0000",
+      "author": " The Editors of Tom&#039;s Hardware ",
+      "categories": [
+        "Gift Guides and Seasonal Sales"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T08:19:45.736Z",
+      "created_at": "2026-11-29T08:19:45.736Z"
+    },
+    {
+      "id": 30559,
+      "source": "Tom's Hardware",
+      "title_en": "Best Cyber Monday 2026 tech and PC hardware deals live",
+      "description_en": "The best Cyber Monday deals available on tech and PC gaming hardware.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/live/news/cyber-monday-deals-2026",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/8GsmxX67wjmKCexC2yBUwP-1920-80.jpg",
+      "pub_date": "Sun, 29 Nov 2026 07:18:03 +0000",
+      "author": " The Editors of Tom&#039;s Hardware ",
+      "categories": [
+        "Gift Guides and Seasonal Sales"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T08:19:45.737Z",
+      "created_at": "2026-11-29T08:19:45.737Z"
+    },
+    {
+      "id": 30560,
+      "source": "Product Hunt",
+      "title_en": "Aide",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/aide-4",
+      "image_url": null,
+      "pub_date": "2026-11-24T07:56:31.000Z",
+      "author": "Kirill Bush",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:48.044Z",
+      "created_at": "2026-11-29T08:19:48.044Z"
+    },
+    {
+      "id": 30561,
+      "source": "Product Hunt",
+      "title_en": "ContentIn for Agents",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/contentin",
+      "image_url": null,
+      "pub_date": "2026-11-14T10:37:22.000Z",
+      "author": "Sebastian Kinz|inger",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:48.044Z",
+      "created_at": "2026-11-29T08:19:48.044Z"
+    },
+    {
+      "id": 30562,
+      "source": "Product Hunt",
+      "title_en": "Munito AI",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/munito-ai",
+      "image_url": null,
+      "pub_date": "2026-11-27T22:38:15.000Z",
+      "author": "Nico Lumma",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:48.044Z",
+      "created_at": "2026-11-29T08:19:48.044Z"
+    },
+    {
+      "id": 30563,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 A YouTuber says AI now does all his team's video editing. His tool for it is freeRiley Brown has released v2, an open-source tool for making videos with coding agents such as Claude Code or Codex. ",
+      "description_en": "🤖 A YouTuber says AI now does all his team's video editing. His tool for it is freeRiley Brown has released v2, an open-source tool for making videos with coding agents such as Claude Code or Codex. He says his team has used it internally for a month.It works like version history for a video project. After each edit, the agent saves a version along with the prompt that asked for it. You can watch one version, compare two in the browser and leave timed comments for the agent to fix. Any old vers",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8926",
+      "image_url": null,
+      "pub_date": "2026-11-29T02:35:10+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:49.356Z",
+      "created_at": "2026-11-29T08:19:49.356Z"
+    },
+    {
+      "id": 30564,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 Terence Tao on AI labs' math wins: \"That could be a coincidence. It could not be\"Some mathematicians upload their work to ChatGPT or another model for help. About a month later, an AI company puts ",
+      "description_en": "🗣 Terence Tao on AI labs' math wins: \"That could be a coincidence. It could not be\"Some mathematicians upload their work to ChatGPT or another model for help. About a month later, an AI company puts out a big press release saying it solved a problem, and it's the same one they were working on.Tao, a Fields Medal winner, described these \"weird coincidences\" on the New York Times' Hard Fork podcast this week. Nothing has been proven, he said.In his view, the labs mainly want better models, and ma",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8927",
+      "image_url": null,
+      "pub_date": "2026-11-29T04:42:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:49.356Z",
+      "created_at": "2026-11-29T08:19:49.356Z"
+    },
+    {
+      "id": 30565,
+      "source": "AI Post (TG)",
+      "title_en": "💻 Some Lenovo work PCs now ship with ChatGPT, plus a $100-a-seat offer from OpenAIChatGPT is now preinstalled on select new Lenovo business PCs running Windows 11, next to Microsoft's own Copilot. Wi",
+      "description_en": "💻 Some Lenovo work PCs now ship with ChatGPT, plus a $100-a-seat offer from OpenAIChatGPT is now preinstalled on select new Lenovo business PCs running Windows 11, next to Microsoft's own Copilot. Windows Latest, which spotted it first, calls it AI bloatware.OpenAI's support page lays out the deal. A company that sets up a new ChatGPT Business workspace from that preinstalled app gets $100 in credit for each seat it buys in the first 90 days. An existing workspace gets $100 in total for signing",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8928",
+      "image_url": "https://cdn4.telesco.pe/file/k1wjZMknLuLson0vw91eJiThFYcMUJhg9z5ycoo2jRVBsVeLfcMl65a6s5ZZ4dvGnWhhSodOr-8GIcvbnp2dyhYilPEkWgAzIiFzTscxfrmjZrO3Zjrc_rG0tZLPOhjAsfBt9RvB_TiWtjQgS0d2Lz3ZMUu70_AUgdqAVbWp-rhKI2xkympPzGNv3_ne_S_npsZvTDSJlfWLi95D1MfeTokzd8iAkzbKNVsrCQO3YY9P74R1PPIEvSUr20NWmJ6KH0qyLl8T9epC1jWgHRIdHedl0Evj0lPc67SIjLp-W9fp6G3xlJ9aGUNUyjTlESNQHc9LohanZK10gexfx_OHJg.jpg",
+      "pub_date": "2026-11-29T07:17:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T08:19:49.356Z",
+      "created_at": "2026-11-29T08:19:49.356Z"
+    },
+    {
+      "id": 30566,
+      "source": "Prompt AI News (TG)",
+      "title_en": "📉 Aschenbrenner's Situational Awareness fund lost 65% in Q3, per the WSJThe AI-thesis hedge fund told investors about the drop. It still reports being up 88.5% after fees for the year through Septemb",
+      "description_en": "📉 Aschenbrenner's Situational Awareness fund lost 65% in Q3, per the WSJThe AI-thesis hedge fund told investors about the drop. It still reports being up 88.5% after fees for the year through September.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1157",
+      "image_url": null,
+      "pub_date": "2026-11-29T04:11:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T08:19:49.710Z",
+      "created_at": "2026-11-29T08:19:49.710Z"
+    },
+    {
+      "id": 30567,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧠 DeepMind's new chief says the recent jump in model capability comes from self-improvementKoray Kavukcuoglu told the FT the gains trace back to recursive self-improvement techniques. No benchmark or",
+      "description_en": "🧠 DeepMind's new chief says the recent jump in model capability comes from self-improvementKoray Kavukcuoglu told the FT the gains trace back to recursive self-improvement techniques. No benchmark or system was named in the coverage I could see.He also says Google won't fully remove human supervision, to keep AI from running out of control.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1158",
+      "image_url": null,
+      "pub_date": "2026-11-29T07:12:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T08:19:49.710Z",
+      "created_at": "2026-11-29T08:19:49.710Z"
     }
   ]
 }
