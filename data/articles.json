@@ -663170,6 +663170,923 @@
       "priority": "hot",
       "fetchedAt": "2026-11-29T09:03:42.389Z",
       "created_at": "2026-11-29T09:03:42.389Z"
+    },
+    {
+      "id": 30569,
+      "source": "The Decoder",
+      "title_en": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "description_en": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger.\nThe article A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier appeared ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 15:40:31 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic",
+        "cryptography",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T17:04:50.767Z",
+      "created_at": "2026-11-29T17:04:50.767Z"
+    },
+    {
+      "id": 30570,
+      "source": "The Decoder",
+      "title_en": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "description_en": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues.\nThe article Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 14:00:22 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude",
+        "Consciousness",
+        "Philosophy"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:50.768Z",
+      "created_at": "2026-11-29T17:04:50.768Z"
+    },
+    {
+      "id": 30571,
+      "source": "The Decoder",
+      "title_en": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "description_en": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious.\nThe article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 12:37:38 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI research",
+        "Anthropic",
+        "Claude",
+        "Research"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:50.768Z",
+      "created_at": "2026-11-29T17:04:50.768Z"
+    },
+    {
+      "id": 30572,
+      "source": "The Decoder",
+      "title_en": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "description_en": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time.\nThe article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 11:12:57 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Agentic Commerce",
+        "Agents",
+        "AI agents",
+        "Stripe"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:50.768Z",
+      "created_at": "2026-11-29T17:04:50.768Z"
+    },
+    {
+      "id": 30573,
+      "source": "The Decoder",
+      "title_en": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "description_en": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math.\nThe article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 10:14:12 +0000",
+      "author": "Tomislav Bezmalinović",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:50.768Z",
+      "created_at": "2026-11-29T17:04:50.768Z"
+    },
+    {
+      "id": 30574,
+      "source": "The Decoder",
+      "title_en": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "description_en": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there.\nThe article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 09:35:23 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI research",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:50.768Z",
+      "created_at": "2026-11-29T17:04:50.768Z"
+    },
+    {
+      "id": 30575,
+      "source": "New Atlas",
+      "title_en": "Compact tiny house squeezes in a stand-up bedroom and even a balcony",
+      "description_en": "This tiny house is fairly modest in size but packs in some interesting features that help it punch above its weight, including a loft bedroom with space to stand, an open living area, and even a small balcony.\nContinue Reading\nCategory: Tiny Houses, Outdoors\nTags: Building and Construction, Tiny Footprint, Micro-House, House, Home",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/tiny-houses/hemlock-backcountry-tiny-homes/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 16:03:00 GMT",
+      "author": "Adam Williams",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T17:04:51.219Z",
+      "created_at": "2026-11-29T17:04:51.219Z"
+    },
+    {
+      "id": 30576,
+      "source": "New Atlas",
+      "title_en": "How Army rations simplify emergency food stockpiling",
+      "description_en": "While having the resources to fend for yourself for three days after a disaster is cheap insurance, the question of what to stock up on can be confusing. Some basics can be straightforward, but what about food? New Atlas finds a simple Army hack.\nContinue Reading\nCategory: Good Thinking, Technology\nTags: US Army, Emergency, Food, Features",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/good-thinking/how-army-rations-simplify-emergency-food-stockpiling/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 13:03:00 GMT",
+      "author": "David Szondy",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:51.219Z",
+      "created_at": "2026-11-29T17:04:51.219Z"
+    },
+    {
+      "id": 30577,
+      "source": "New Atlas",
+      "title_en": "A new pocket pal is born, but it might die if you ignore it",
+      "description_en": "Your phone already demands plenty of your attention. Beambox’s Polly Pet wants in on the action now, too: a modern Tamagotchi-style creature that can snap onto the back of your phone using MagSafe.\nContinue Reading\nCategory: Consumer Tech, Technology\nTags: Toys, Kids, Artificial Intelligence, Portable, Interactive, Pets",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/consumer-tech/beambox-polly-digital-pet/",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 10:03:00 GMT",
+      "author": "Monica J. White",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:51.219Z",
+      "created_at": "2026-11-29T17:04:51.219Z"
+    },
+    {
+      "id": 30578,
+      "source": "The Guardian AI",
+      "title_en": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+      "description_en": "It seems inevitable that AI will force companies like Gund’s in St Louis to cut staff. But tech replaces jobs, not people\nThe Gund Company, a St Louis manufacturer that has gone more than 75 years without laying off an employee, according to a recent Wall Street Journal story. It’s a heartwarming tale about how management’s commitment to their people and their dedication to doing what’s right by their employees can create a sustainable, profitable organization. The company’s success in retaining",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+      "image_url": "https://i.guim.co.uk/img/media/80dd11e28337673104bc5481f8e526230637eb44/53_179_1294_1035/master/1294.jpg?width=140&quality=85&auto=format&fit=max&s=10dc995dc276f577bba3ba25d741881c",
+      "pub_date": "Sun, 29 Nov 2026 15:00:11 GMT",
+      "author": "Gene Marks",
+      "categories": [
+        {
+          "_": "US small business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/us-small-business"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:51.353Z",
+      "created_at": "2026-11-29T17:04:51.353Z"
+    },
+    {
+      "id": 30579,
+      "source": "The Guardian AI",
+      "title_en": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+      "description_en": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created\nI am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse, sent me an alert that the Guardian opinion desk had been in touch to ask me to write about Muse, Meta’s Hail Mary pass into the agentic AI endzone.\nWithout the staggeringly wasteful surveillance work of an AI agent constantly sorting through my unnavigable emails, I ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+      "image_url": "https://i.guim.co.uk/img/media/2db042e2d6173eb91cf36ec356a8098aa7d6359b/404_0_2156_1724/master/2156.jpg?width=140&quality=85&auto=format&fit=max&s=34cab5c5f5f067afc8505fa0b5c211d5",
+      "pub_date": "Sun, 29 Nov 2026 13:00:11 GMT",
+      "author": "Emily Bell",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Meta",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/meta"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:51.354Z",
+      "created_at": "2026-11-29T17:04:51.354Z"
+    },
+    {
+      "id": 30580,
+      "source": "The Guardian AI",
+      "title_en": "Who will reap the riches of the AI Gilded Age?",
+      "description_en": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains\nArtificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each.\nBy Bloomberg’s count, there are more than 100 billionaires richer than Amodei – people such as Elon Musk, Jeff Bezos and Bill G",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+      "image_url": "https://i.guim.co.uk/img/media/54b95db96a7e335fb27a599e69442a5c7588a445/467_0_4679_3742/master/4679.jpg?width=140&quality=85&auto=format&fit=max&s=31f1c0198818522221791103493857de",
+      "pub_date": "Sun, 29 Nov 2026 11:00:07 GMT",
+      "author": "Eduardo Porter",
+      "categories": [
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "The super-rich",
+          "$": {
+            "domain": "https://www.theguardian.com/news/the-super-rich"
+          }
+        },
+        {
+          "_": "US income inequality",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-income-inequality"
+          }
+        },
+        {
+          "_": "IPOs",
+          "$": {
+            "domain": "https://www.theguardian.com/business/ipos"
+          }
+        },
+        {
+          "_": "Dario Amodei",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/dario-amodei"
+          }
+        },
+        {
+          "_": "Technology sector",
+          "$": {
+            "domain": "https://www.theguardian.com/business/technology"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Economics",
+          "$": {
+            "domain": "https://www.theguardian.com/business/economics"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Stock markets",
+          "$": {
+            "domain": "https://www.theguardian.com/business/stock-markets"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:51.354Z",
+      "created_at": "2026-11-29T17:04:51.354Z"
+    },
+    {
+      "id": 30581,
+      "source": "Interesting Engineering",
+      "title_en": "New test on almost 3,000-year-old hair hints at key ‘drug use’ by ancient Siberians",
+      "description_en": "People may have been consuming cannabis as early as 2,800 years ago, according to a...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/siberian-tomb-reveals-possible-cannabis-use",
+      "image_url": "https://www.youtube.com/embed/q-hr-Qc4Dz0",
+      "pub_date": "Sun, 29 Nov 2026 16:22:26 +0000",
+      "author": "Maria Mocerino",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T17:04:53.089Z",
+      "created_at": "2026-11-29T17:04:53.089Z"
+    },
+    {
+      "id": 30582,
+      "source": "Interesting Engineering",
+      "title_en": "Scientists use crystal symmetry to uncover magnetic patterns hidden in materials",
+      "description_en": "A crystal can contain an intricate arrangement of tiny magnetic arrows even when the material...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/symmetry-shortcuts-for-hidden-magnetic-arrangements",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 15:06:55 +0000",
+      "author": "Rupendra Brahambhatt",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T17:04:53.089Z",
+      "created_at": "2026-11-29T17:04:53.089Z"
+    },
+    {
+      "id": 30583,
+      "source": "Interesting Engineering",
+      "title_en": "39 to 9 minutes: AI-monitored plant adhesive trims tiny blood vessel repair time by 78%",
+      "description_en": "A new plant-inspired adhesive could offer an alternative to stitching tiny blood vessels together during...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/plant-adhesive-trims-blood-vessel-repair",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 14:52:54 +0000",
+      "author": "Maria Mocerino",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.089Z",
+      "created_at": "2026-11-29T17:04:53.089Z"
+    },
+    {
+      "id": 30584,
+      "source": "Interesting Engineering",
+      "title_en": "Autonomous crane system reaches 60 port machines, handles 26 container moves an hour",
+      "description_en": "Cranes are used in ports and must often place large containers into tight slots while...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/autane-autonomous-control-port-cranes",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 12:00:00 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.089Z",
+      "created_at": "2026-11-29T17:04:53.089Z"
+    },
+    {
+      "id": 30585,
+      "source": "Interesting Engineering",
+      "title_en": "Mystery white AIM-9X Sidewinder missiles on US F-35s hint at secret stealth upgrade",
+      "description_en": "U.S. Air Force F-35A “Lightning II” Joint Strike Fighters in the Middle East have reportedly...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/mystery-white-sidewinder-missiles-f35",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 11:23:57 +0000",
+      "author": "Christopher McFadden",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.089Z",
+      "created_at": "2026-11-29T17:04:53.089Z"
+    },
+    {
+      "id": 30586,
+      "source": "Interesting Engineering",
+      "title_en": "AI tracks electron charge shifts missed by simulations, could aid new material design",
+      "description_en": "An electron can change how an atom behaves without moving the atom itself. In materials...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/ai-simulates-electron-movment",
+      "image_url": null,
+      "pub_date": "Sun, 29 Nov 2026 10:35:02 +0000",
+      "author": "Rupendra Brahambhatt",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.089Z",
+      "created_at": "2026-11-29T17:04:53.089Z"
+    },
+    {
+      "id": 30587,
+      "source": "Interesting Engineering",
+      "title_en": "US ally’s 1,300-mile show of naval power forces Russia to rethink its overseas defenses",
+      "description_en": "Russia is reportedly on the hunt for the Ukrainian drone mothership used to strike some...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/us-allys-forces-russia-rethink-overseas-defense",
+      "image_url": "https://www.youtube.com/embed/hCDDpOT9YoY",
+      "pub_date": "Sun, 29 Nov 2026 10:08:10 +0000",
+      "author": "Christopher McFadden",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.089Z",
+      "created_at": "2026-11-29T17:04:53.089Z"
+    },
+    {
+      "id": 30588,
+      "source": "Tom's Hardware",
+      "title_en": "North Korea shows off 'Fountain of Wisdom' AI chatbot",
+      "description_en": "The Hermit Kingdom calls it a \"development of our style generative AI model.\"",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/G9RvirncniLuZPEdsRLkD8-1920-80.png",
+      "pub_date": "Sun, 29 Nov 2026 16:22:19 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T17:04:53.414Z",
+      "created_at": "2026-11-29T17:04:53.414Z"
+    },
+    {
+      "id": 30589,
+      "source": "Tom's Hardware",
+      "title_en": "Best Cyber Monday gaming monitor deals 2026",
+      "description_en": "Save big with one of these great Cyber Monday monitor deals. We’re hard at work updating this list with the best deals across all your favorite big tech retailers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/best-gaming-monitor-deals-oled-discount",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/UGubQ8jZqsMkCwzw5BeNKb-1920-80.jpg",
+      "pub_date": "Sun, 29 Nov 2026 16:04:14 +0000",
+      "author": " Stewart Bendle ",
+      "categories": [
+        "Gaming Monitors",
+        "Monitors"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T17:04:53.414Z",
+      "created_at": "2026-11-29T17:04:53.414Z"
+    },
+    {
+      "id": 30590,
+      "source": "Tom's Hardware",
+      "title_en": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
+      "description_en": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/dDrdvtYERCwGLyjzB3bmh6-1920-80.jpg",
+      "pub_date": "Sun, 29 Nov 2026 14:18:57 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.414Z",
+      "created_at": "2026-11-29T17:04:53.414Z"
+    },
+    {
+      "id": 30591,
+      "source": "Tom's Hardware",
+      "title_en": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
+      "description_en": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/dcfgLXiDgsWsardgeFPfhC-1920-80.png",
+      "pub_date": "Sun, 29 Nov 2026 13:40:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Network Providers",
+        "Service Providers"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.414Z",
+      "created_at": "2026-11-29T17:04:53.414Z"
+    },
+    {
+      "id": 30592,
+      "source": "Tom's Hardware",
+      "title_en": "The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs",
+      "description_en": "If you're trying to buy PC parts on Cyber Monday, these are all the cheapest deals that we've found on SSDs, RAM, GPUs, and CPUs.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/the-cheapest-cyber-monday-deals-on-ram-ssds-cpus-and-gpus-the-lowest-price-on-chips-storage-and-ddr4-and-ddr5-memory-weve-found",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/qTAyEM4FbrATuzChqFHh7o-1920-80.jpg",
+      "pub_date": "Sun, 29 Nov 2026 13:33:01 +0000",
+      "author": " Stephen Warwick ",
+      "categories": [
+        "Gift Guides and Seasonal Sales"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.414Z",
+      "created_at": "2026-11-29T17:04:53.414Z"
+    },
+    {
+      "id": 30593,
+      "source": "Tom's Hardware",
+      "title_en": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
+      "description_en": "An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/K5tKpca9KC6A7pq9PQ7SzX-1920-80.jpg",
+      "pub_date": "Sun, 29 Nov 2026 13:00:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "GPU Drivers",
+        "PC Components",
+        "GPUs"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.414Z",
+      "created_at": "2026-11-29T17:04:53.414Z"
+    },
+    {
+      "id": 30594,
+      "source": "Tom's Hardware",
+      "title_en": "AI data centers are moving into downtown skyscrapers",
+      "description_en": "Putting data centers in skyscrapers looks like a good idea, but they come with more challenges and constraints compared to what sprawling sites face.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/DLqouNfT3sqv8FR8bGU8CE-1920-80.png",
+      "pub_date": "Sun, 29 Nov 2026 12:50:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.414Z",
+      "created_at": "2026-11-29T17:04:53.414Z"
+    },
+    {
+      "id": 30595,
+      "source": "Tom's Hardware",
+      "title_en": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests",
+      "description_en": "Chinese robotics engineers have developed a fireproof robotic dog.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/NQvRJeM7kwYqLBLUq3u7gF-1920-80.png",
+      "pub_date": "Sun, 29 Nov 2026 12:30:44 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Robotics",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.414Z",
+      "created_at": "2026-11-29T17:04:53.414Z"
+    },
+    {
+      "id": 30596,
+      "source": "Tom's Hardware",
+      "title_en": "Flood of AI-coded games cancels this year’s Atari Homebrew Awards",
+      "description_en": "ZeroPage Homebrew has canceled the ninth Atari Homebrew Awards, citing a flood of AI-made games and no fair way to judge AI use.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/NAY7RcgAPARmxyLDSaGNDR-1920-80.jpg",
+      "pub_date": "Sun, 29 Nov 2026 12:30:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "Retro Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.415Z",
+      "created_at": "2026-11-29T17:04:53.415Z"
+    },
+    {
+      "id": 30597,
+      "source": "Tom's Hardware",
+      "title_en": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
+      "description_en": "Low-level hardware enthusiast creates the tiniest USB GPU with 20 cents of components — \"high-res\" text and low-rest graphics with little more than a microcontroller",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/bitluni-builds-a-20-cent-usb-gpu-from-a-single-microcontroller-uses-pwm-tricks-and-sram-caching-for-a-24x-speed-boost-outputs-rick-astley-animations-to-a-crt-tv",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/HCTgyVR3L6S9JjtwmnsPLB-1920-80.png",
+      "pub_date": "Sun, 29 Nov 2026 11:30:00 +0000",
+      "author": " Bruno Ferreira ",
+      "categories": [
+        "Retro Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.415Z",
+      "created_at": "2026-11-29T17:04:53.415Z"
+    },
+    {
+      "id": 30598,
+      "source": "Tom's Hardware",
+      "title_en": "3D-printed molar clip turns silent mouth movements into AI prompts",
+      "description_en": "The InvisiSpeech is a silent speech recognition device that allows you to execute voice commands without anyone hearing them.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/peripherals/wearable-tech/this-tooth-mounted-device-recognizes-silent-speech-and-could-be-a-discreet-way-to-use-voice-commands-or-talk-to-ai-early-invisispeech-tests-finds-the-device-correctly-recognizes-speech-over-90-percent-of-the-time",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/r7pkrzYzPxYCn5vHvuE2fF-1920-80.png",
+      "pub_date": "Sun, 29 Nov 2026 11:00:00 +0000",
+      "author": " Jhet Borja ",
+      "categories": [
+        "Wearable Tech",
+        "Peripherals"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:53.415Z",
+      "created_at": "2026-11-29T17:04:53.415Z"
+    },
+    {
+      "id": 30599,
+      "source": "XOR Journal (TG)",
+      "title_en": "Воруем оперативку, пока все спят — вышел симулятор Сэма Альтмана, в котором нужно добывать память для ИИ самыми грязными методами.В RAM Altman предстоит пробираться в чужие дома, вытаскивать оперативк",
+      "description_en": "Воруем оперативку, пока все спят — вышел симулятор Сэма Альтмана, в котором нужно добывать память для ИИ самыми грязными методами.В RAM Altman предстоит пробираться в чужие дома, вытаскивать оперативку из компьютеров и даже умных холодильников. Разумеется, вам будут мешать это сделать все: от дронов до садовых гномов. Главная цель — выполнить квартальный план, пока вас  не уволил совет директоров.Играем бесплатно прямо в браузере. Сэм Альтман такое одобряет 😆@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10627",
+      "image_url": null,
+      "pub_date": "2026-11-29T13:19:47+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:56.457Z",
+      "created_at": "2026-11-29T17:04:56.457Z"
+    },
+    {
+      "id": 30600,
+      "source": "Backdoor (TG)",
+      "title_en": "Монтируем видосы прямо в ChatGPT — OpenAI завезли официальный коннектор бота с CapCut через MCP. Можно просто закинуть видео и словами объяснить задачу.Нейронка соберет клипы, добавит музыку, переходы",
+      "description_en": "Монтируем видосы прямо в ChatGPT — OpenAI завезли официальный коннектор бота с CapCut через MCP. Можно просто закинуть видео и словами объяснить задачу.Нейронка соберет клипы, добавит музыку, переходы, эффекты и наложит субтитры. Готовый проект можно залить в любые соцсети, просто открыть в CapCut или отредачить вручную. Шедевры клепаем — тут.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33442",
+      "image_url": null,
+      "pub_date": "2026-11-29T11:31:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:56.493Z",
+      "created_at": "2026-11-29T17:04:56.493Z"
+    },
+    {
+      "id": 30601,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🎓 70% молодых математиков задумались об уходе из науки из-за ИИТакие данные получили исследователи MIT, опросив 268 молодых математиков. Из них более 75% считают, что из-за развития нейросетей им буд",
+      "description_en": "🎓 70% молодых математиков задумались об уходе из науки из-за ИИТакие данные получили исследователи MIT, опросив 268 молодых математиков. Из них более 75% считают, что из-за развития нейросетей им будет сложнее получить должность с перспективой стать постоянным профессором, и лишь 7% ожидают обратного.При этом большинство респондентов уже пользуются ИИ для поиска научной литературы и проверки рукописей, а 13% поручали нейросетям доказательства целиком. Однако более половины пользователей признал",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3899",
+      "image_url": "https://cdn4.telesco.pe/file/b24hDiZIrHyLx91vQqYF5lCbKvcanR17BSrRaq08aF_ZmtcJ6--53A--h12ZSGSr9W3uex74rwpskj5_aR4qeYfzMZ5AA43D3b0m00smd8nRAWI3K5kpD-gA16DcQEUPSOZGQ24Ph35jfGy-pe07jZxs4DVaGthBn4ixU2xhNfBhCCPLVgVY76gOzwRTVsR2b8IS-fBvnfEvo3e61XdPmNhkN4mpvMmrmFtST3RR1slS7HqOzxxsb3a-ibslWTzITyOjYhvWOKJRA8H0tviTkNkOaGvf_JUKRChgthB7s0GoBMaLyf2HILovNkRVx57qDKI-uIjVV3TKOj-AkzJFcg.jpg",
+      "pub_date": "2026-11-29T09:21:33+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:56.845Z",
+      "created_at": "2026-11-29T17:04:56.845Z"
+    },
+    {
+      "id": 30602,
+      "source": "Hi, AI English (TG)",
+      "title_en": "🎓 70% of Young Mathematicians Are Considering Leaving Academia Because of AIResearchers at MIT arrived at this figure after surveying 268 young mathematicians. More than 75% believe that advances in ",
+      "description_en": "🎓 70% of Young Mathematicians Are Considering Leaving Academia Because of AIResearchers at MIT arrived at this figure after surveying 268 young mathematicians. More than 75% believe that advances in AI will make it harder for them to secure a tenure-track position, while only 7% expect the opposite.Meanwhile, most respondents already use AI to search for academic literature and check manuscripts, and 13% have entrusted AI with writing entire mathematical proofs. Yet more than half of those who ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/2970",
+      "image_url": "https://cdn4.telesco.pe/file/Dao5eylaAebzDRDnWbCuykAheSZfY5y2ZLpHcW7t9dHh_6wTaPQO6Ipga2T15Hp7ZGeACQL7ppEJXfE-p801hRLOjuLSi0JExwSA0RiwlQOFrkD3STctNZx_ltf7bLmxr3IGTzI7kOh2y0V0lJjLXa0AETIHh6hV7wtnCVHZy5-pr1MtDRTtL8c-vMFQvzz1kKB5v3jC1FkwGovcqD2YHUUyAhqVBtxBlNMItoEy_N62NRywA54ubFiwahxWGARfQTEF5BQN0d7jEENWEDWAF6KzU0wQCYGqJJkLYcY_1NgRRuDmjd8DRZSBhFkK1LE9bm2Opaenq6UDO_ihT8nx7g.jpg",
+      "pub_date": "2026-11-29T11:05:11+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:56.873Z",
+      "created_at": "2026-11-29T17:04:56.873Z"
+    },
+    {
+      "id": 30603,
+      "source": "AI Post (TG)",
+      "title_en": "🧐 Anthropic had a working chatbot months before ChatGPT. It chose not to release itThat was in the summer of 2022, former employees told Fortune. Back then, one former engineer says, leadership did n",
+      "description_en": "🧐 Anthropic had a working chatbot months before ChatGPT. It chose not to release itThat was in the summer of 2022, former employees told Fortune. Back then, one former engineer says, leadership did not want to start an AI arms race and described the lab's aim as being \"a close second.\"That changed. Claude 3 beat GPT-4 on some measures in March 2024, and Claude Code's success in 2025 set off a race in AI coding. One former employee points to Google DeepMind spending more on coding to keep pace, ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8929",
+      "image_url": "https://cdn4.telesco.pe/file/uak6qooiHG6Dxxm_H1BW8GwWoS4eu_K2b2kfcMzrnkyflytH2E8x--8iCitcxThCmtm82MefkRSevQy_v4mmIzbW3zSrr7TFtOFdyWMO_GVD8XiAeHUCFDkkjLSJfEl_GJIZanvG-rsli8cn5Bl2POI6O1wKlzzVqZt_bc8qNEf86md9puCpk4c1VltnBwjUMWATmshzv4eBND3uVmz_fT39KsxOIDwcksJDhsUU2AsGBqDQTUtni7-sJXUFkWDgemiXmwLlRvN0X34E3fFrElWU5Mg1cP9k8GfDqjqC62SmaLnN25ATjtL70o1OldcHaNr-Z8AQmLpnj9dacPuMXQ.jpg",
+      "pub_date": "2026-11-29T09:50:24+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:57.242Z",
+      "created_at": "2026-11-29T17:04:57.242Z"
+    },
+    {
+      "id": 30604,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 Tencent's AI designed drug molecules from scratch. One left tumours in mice 94% smallerThe molecule is a short protein chain (a peptide) that blocks two brakes on the immune system at once, PD-1 an",
+      "description_en": "🤖 Tencent's AI designed drug molecules from scratch. One left tumours in mice 94% smallerThe molecule is a short protein chain (a peptide) that blocks two brakes on the immune system at once, PD-1 and CTLA-4, the same targets some existing cancer drugs hit one at a time. In mice carrying the human versions of both, its tumours ended up 94.2% smaller than in the control group.Tencent's AI lab designed 15 such candidates without lab trial and error. Eight blocked both targets, and three slowed tu",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8931",
+      "image_url": "https://cdn4.telesco.pe/file/LIWawf4Iy_2dy6a00G7OanykdAP6I69y90-uPbg1ziTjAwNt76LcnSP79CN9BGdqi30T3IgMcpa5OZO1c1j7haUTUNhFpwqFO0vc3dRIQSMsZPFuSkz_KJCXraLrNdaVS-31aWpCwI-YOn269PnzfVZEV1YXm4n16RMPbE0imnH8IcP4u0IHPMSDJ1cQ0Nmww1gG98rDWeagx7dQVdU0NteAxoxr86Abv1XkZqHAEx6JMh_iT1iMZ9uOz973BirBGRPjFaOyam3DWPm0lfy5iZKGIVMTb0rVe06DfS6n3Aruq9VU776Gzkg3au3cnXD7iv4XYlwuMpNChv5XDwH7kA.jpg",
+      "pub_date": "2026-11-29T12:28:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:57.242Z",
+      "created_at": "2026-11-29T17:04:57.242Z"
+    },
+    {
+      "id": 30605,
+      "source": "AI Post (TG)",
+      "title_en": "🔍 Google wants to rent more computing capacity from SpaceX.Anthropic pays $1.25B a month for more than 220K GPUs, so the 2 customers together pay SpaceX $2.17B a month.Google currently pays $920M a m",
+      "description_en": "🔍 Google wants to rent more computing capacity from SpaceX.Anthropic pays $1.25B a month for more than 220K GPUs, so the 2 customers together pay SpaceX $2.17B a month.Google currently pays $920M a month for about 110K Nvidia GPUs from October 2026 through June 2029, and Elon Musk says it has shown interest in renting more.Musk says GPU rental prices now depend on cluster size: large coherent blocks built for high-bandwidth training are getting more expensive, sometimes sharply, while blocks un",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8932",
+      "image_url": "https://cdn4.telesco.pe/file/RlGO_UUn1JWJztD8tveSQu5EBJnWvg7i__DRh8SvalyRgfJC5MharKKnbzdRbqUa_Nj6g1js7cd-3zZmSyQusGbbZ8weO2chmaKE9k06fC3SG-h_Cj9I2FUmFUV7Vgqn6gv6rV2hi-5tAn8dbB29xZrpOkUEaPzfdvtseAGTmTSI6FG9_fLf5BSnRRhaRLINcez8P4SbssBGmgjhPFwYbYhc5ofmBywKPmeImmmhr7KtW5k1JHXb-kgvHZ24kIJzW5zttVTvCRzSuQm1wC5LpPDQ7yaeO6NmDgnhmlNMJnhQYbSzLoall05ZENIGMQMJuCq1xWkphJK9Gf4K0lvsLg.jpg",
+      "pub_date": "2026-11-29T15:06:47+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T17:04:57.242Z",
+      "created_at": "2026-11-29T17:04:57.242Z"
+    },
+    {
+      "id": 30606,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "Всем привет! Встречайте новый выпуск подкаста \"Капитанский мостик\". Ведущие Валентин Малых и Дмитрий Колодезев обсуждают новости прошедшей недели: возвращение Женсюня в NVIDIA, санкции и дефицит мощно",
+      "description_en": "Всем привет! Встречайте новый выпуск подкаста \"Капитанский мостик\". Ведущие Валентин Малых и Дмитрий Колодезев обсуждают новости прошедшей недели: возвращение Женсюня в NVIDIA, санкции и дефицит мощностей, продажа Grok Маском и литограф Canon.Смотрите видео на каналах ⤵️ODS VK VideoODS YouTube📩 Присылайте новости для обсуждения в канал \"Дата-капитаны\" в mattermost (авторизуйтесь через ODS.ai).",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3468",
+      "image_url": "https://cdn4.telesco.pe/file/XiSjFGhApog5pQqUnTGt3iPCHwAH_o5y2yt_NnobPat1Bn31amhcuJxPmdYmtGToTN0Or73H-Frh4l8A2NJhG6CDrT1IpM9GWlU_18L6jyY9yEczvCjqlwyWKu-SDhBHy3E6-L4kERPwB0OyUhHxQZMgP0cS1CpjRThNe5YI9t_GsXTQMhgOfAkJW6GE2MowGgt70oqMU_Swyq6dNVw1iAKyopBRLmZFx7cxaAjLvbFzRB3PElZqJbjidJbkSavJoCEOUJLowByd_ODTBO6sM3_XEF1QY-RCS49T3V59Wb9g22VW9s_j93bq2I1KkYoCU-5YRYvWbZyaJHsHwbKr7A.jpg",
+      "pub_date": "2026-11-29T11:41:21+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:57.335Z",
+      "created_at": "2026-11-29T17:04:57.335Z"
+    },
+    {
+      "id": 30607,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "Мы рады представить вам несколько новых инициатив проекта CayleyPy:  семинар,  Polymath проект, где AI-агенты и люди вместе решают математические задачи, и новый Kaggle-челлендж.Также мы рады сообщить",
+      "description_en": "Мы рады представить вам несколько новых инициатив проекта CayleyPy:  семинар,  Polymath проект, где AI-агенты и люди вместе решают математические задачи, и новый Kaggle-челлендж.Также мы рады сообщить, что ряд известных математиков, включая двух лауреатов Филдсовской премии, вошли в состав Научного консультативного совета CayleyPy.Если вам интересно принять участие в нашем проекте на стыке математики и AI, пишите (Александр Червов @alexander_v_c). Не стесняйтесь: мы рады всем, у кого есть  свобо",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3469",
+      "image_url": "https://cdn4.telesco.pe/file/n7dRdBejJisfpEHCRPRdTfwzoUQ3pKaTCYHhLHLa-BW_51Tu7v2pZG1M1ecBw0ZGbDBnBdodKLw0wEa3HIecB3LyNEzQ4GeCtBl19IE6NtBq1BFIou5cmZn4e-IF21TuFqNv1HCixnoCHwxWuBcQu8molbzTLDIUPK3xQ0cS30mutQMcOImytNCxOQuslbL6Pkl98ksWK-eH_0MPkmvNBNb5t6rdu99BpZ3LzxWXGk-XwY3EVjoLtj2hdwWB5DaIg_di7xYJYVTOAmvsUny4PmwIoUCDqFMlDNIUaBtF0g9jM8DkWyTjMsSi3dIark-2YLc8ZOJziOIhUxybgU2fQw.jpg",
+      "pub_date": "2026-11-29T16:59:39+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T17:04:57.335Z",
+      "created_at": "2026-11-29T17:04:57.335Z"
+    },
+    {
+      "id": 30608,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🎙️ AI interview scorers rank Chinese and Nigerian accents lowest, even with identical contentUW researchers tested two Google models and one OpenAI model, and American and British speakers scored hig",
+      "description_en": "🎙️ AI interview scorers rank Chinese and Nigerian accents lowest, even with identical contentUW researchers tested two Google models and one OpenAI model, and American and British speakers scored highest.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1159",
+      "image_url": null,
+      "pub_date": "2026-11-29T10:38:44+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-29T17:04:57.613Z",
+      "created_at": "2026-11-29T17:04:57.613Z"
+    },
+    {
+      "id": 30609,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 Amazon pays $7.5B for Decart's chip-optimization tech after Anthropic and Nvidia both walked  Amazon signed for the Optimization Stack behind the Israeli startup, plus its three co-founders and res",
+      "description_en": "🚨 Amazon pays $7.5B for Decart's chip-optimization tech after Anthropic and Nvidia both walked  Amazon signed for the Optimization Stack behind the Israeli startup, plus its three co-founders and research team.  • Decart already tuned Amazon's Trainium chips…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1160",
+      "image_url": null,
+      "pub_date": "2026-11-29T16:29:06+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-29T17:04:57.613Z",
+      "created_at": "2026-11-29T17:04:57.613Z"
     }
   ]
 }
