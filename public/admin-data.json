@@ -1,13 +1,13 @@
 {
-  "total": 30610,
+  "total": 30628,
   "translated": 30601,
-  "untranslated": 9,
-  "today": 67,
-  "week": 806,
+  "untranslated": 27,
+  "today": 85,
+  "week": 824,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 2883,
+      "total": 2890,
       "translated": 2883,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
@@ -19,7 +19,7 @@
     },
     {
       "name": "CNBC Tech",
-      "total": 1992,
+      "total": 1993,
       "translated": 1992,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
@@ -31,9 +31,9 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 1848,
+      "total": 1850,
       "translated": 1846,
-      "lastDate": "2026-11-29T15:06:47+00:00"
+      "lastDate": "2026-11-29T21:47:56+00:00"
     },
     {
       "name": "The Decoder",
@@ -49,13 +49,13 @@
     },
     {
       "name": "The Guardian AI",
-      "total": 1557,
+      "total": 1558,
       "translated": 1557,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
       "name": "New Atlas",
-      "total": 1362,
+      "total": 1363,
       "translated": 1362,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
@@ -67,21 +67,21 @@
     },
     {
       "name": "XOR Journal (TG)",
-      "total": 1221,
+      "total": 1222,
       "translated": 1219,
-      "lastDate": "2026-11-29T13:19:47+00:00"
+      "lastDate": "2026-11-29T21:40:03+00:00"
     },
     {
       "name": "The Verge AI",
-      "total": 1146,
+      "total": 1147,
       "translated": 1146,
-      "lastDate": "2026-11-28T18:54:58.000Z"
+      "lastDate": "2026-11-29T21:43:48.000Z"
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1020,
+      "total": 1022,
       "translated": 1020,
-      "lastDate": "2026-11-29T16:29:06+00:00"
+      "lastDate": "2026-11-29T20:28:44+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -91,9 +91,9 @@
     },
     {
       "name": "Backdoor (TG)",
-      "total": 822,
+      "total": 824,
       "translated": 820,
-      "lastDate": "2026-11-29T17:28:49+00:00"
+      "lastDate": "2026-11-29T22:21:10+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-11-29T23:07:22.737Z"
+  "generatedAt": "2026-11-29T23:18:38.063Z"
 }
