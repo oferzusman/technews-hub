@@ -1,20 +1,20 @@
 {
   "total": 30609,
-  "translated": 30559,
-  "untranslated": 50,
+  "translated": 30600,
+  "untranslated": 9,
   "today": 66,
   "week": 805,
   "sources": [
     {
       "name": "Tom's Hardware",
       "total": 2883,
-      "translated": 2872,
+      "translated": 2883,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
       "total": 2730,
-      "translated": 2723,
+      "translated": 2730,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -32,13 +32,13 @@
     {
       "name": "AI Post (TG)",
       "total": 1848,
-      "translated": 1843,
+      "translated": 1846,
       "lastDate": "2026-11-29T15:06:47+00:00"
     },
     {
       "name": "The Decoder",
       "total": 1688,
-      "translated": 1682,
+      "translated": 1688,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
@@ -50,13 +50,13 @@
     {
       "name": "The Guardian AI",
       "total": 1557,
-      "translated": 1554,
+      "translated": 1557,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
       "name": "New Atlas",
       "total": 1362,
-      "translated": 1359,
+      "translated": 1362,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "XOR Journal (TG)",
       "total": 1221,
-      "translated": 1218,
+      "translated": 1219,
       "lastDate": "2026-11-29T13:19:47+00:00"
     },
     {
@@ -80,7 +80,7 @@
     {
       "name": "Prompt AI News (TG)",
       "total": 1020,
-      "translated": 1018,
+      "translated": 1020,
       "lastDate": "2026-11-29T16:29:06+00:00"
     },
     {
@@ -92,7 +92,7 @@
     {
       "name": "Backdoor (TG)",
       "total": 821,
-      "translated": 818,
+      "translated": 819,
       "lastDate": "2026-11-29T11:31:29+00:00"
     },
     {
@@ -104,7 +104,7 @@
     {
       "name": "Hi, AI Russian (TG)",
       "total": 590,
-      "translated": 587,
+      "translated": 588,
       "lastDate": "2026-11-29T09:21:33+00:00"
     },
     {
@@ -122,7 +122,7 @@
     {
       "name": "Hi, AI English (TG)",
       "total": 415,
-      "translated": 414,
+      "translated": 415,
       "lastDate": "2026-11-29T11:05:11+00:00"
     },
     {
@@ -164,7 +164,7 @@
     {
       "name": "Data Science ODS.ai (TG)",
       "total": 167,
-      "translated": 165,
+      "translated": 167,
       "lastDate": "2026-11-29T16:59:39+00:00"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-11-29T17:06:52.451Z"
+  "generatedAt": "2026-11-29T17:08:49.906Z"
 }
