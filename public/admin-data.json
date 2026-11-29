@@ -1,19 +1,19 @@
 {
-  "total": 30568,
+  "total": 30609,
   "translated": 30559,
-  "untranslated": 9,
-  "today": 25,
-  "week": 764,
+  "untranslated": 50,
+  "today": 66,
+  "week": 805,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 2872,
+      "total": 2883,
       "translated": 2872,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 2723,
+      "total": 2730,
       "translated": 2723,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
@@ -31,13 +31,13 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 1845,
+      "total": 1848,
       "translated": 1843,
-      "lastDate": "2026-11-29T07:17:01+00:00"
+      "lastDate": "2026-11-29T15:06:47+00:00"
     },
     {
       "name": "The Decoder",
-      "total": 1682,
+      "total": 1688,
       "translated": 1682,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
@@ -49,13 +49,13 @@
     },
     {
       "name": "The Guardian AI",
-      "total": 1554,
+      "total": 1557,
       "translated": 1554,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
       "name": "New Atlas",
-      "total": 1359,
+      "total": 1362,
       "translated": 1359,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
@@ -67,9 +67,9 @@
     },
     {
       "name": "XOR Journal (TG)",
-      "total": 1220,
+      "total": 1221,
       "translated": 1218,
-      "lastDate": "2026-11-28T21:45:01+00:00"
+      "lastDate": "2026-11-29T13:19:47+00:00"
     },
     {
       "name": "The Verge AI",
@@ -79,9 +79,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1018,
+      "total": 1020,
       "translated": 1018,
-      "lastDate": "2026-11-29T07:12:29+00:00"
+      "lastDate": "2026-11-29T16:29:06+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -91,9 +91,9 @@
     },
     {
       "name": "Backdoor (TG)",
-      "total": 820,
+      "total": 821,
       "translated": 818,
-      "lastDate": "2026-11-28T16:23:50+00:00"
+      "lastDate": "2026-11-29T11:31:29+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -103,9 +103,9 @@
     },
     {
       "name": "Hi, AI Russian (TG)",
-      "total": 589,
+      "total": 590,
       "translated": 587,
-      "lastDate": "2026-11-28T05:28:23+00:00"
+      "lastDate": "2026-11-29T09:21:33+00:00"
     },
     {
       "name": "MIT Technology Review",
@@ -121,9 +121,9 @@
     },
     {
       "name": "Hi, AI English (TG)",
-      "total": 414,
+      "total": 415,
       "translated": 414,
-      "lastDate": "2026-11-28T07:32:45+00:00"
+      "lastDate": "2026-11-29T11:05:11+00:00"
     },
     {
       "name": "Wylsacom Red (TG)",
@@ -163,9 +163,9 @@
     },
     {
       "name": "Data Science ODS.ai (TG)",
-      "total": 165,
+      "total": 167,
       "translated": 165,
-      "lastDate": "2026-11-25T16:00:28+00:00"
+      "lastDate": "2026-11-29T16:59:39+00:00"
     },
     {
       "name": "Google AI Blog",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-11-29T09:04:44.735Z"
+  "generatedAt": "2026-11-29T17:06:52.451Z"
 }
