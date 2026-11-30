@@ -664916,6 +664916,1135 @@
       "priority": "batch",
       "fetchedAt": "2026-11-30T08:04:36.804Z",
       "created_at": "2026-11-30T08:04:36.804Z"
+    },
+    {
+      "id": 30648,
+      "source": "The Verge AI",
+      "title_en": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "description_en": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\"\nThrough these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Condé Nast",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "image_url": null,
+      "pub_date": "2026-11-30T15:15:41.000Z",
+      "author": "Andrew Liszewski",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:04.596Z",
+      "created_at": "2026-11-30T15:57:04.596Z"
+    },
+    {
+      "id": 30649,
+      "source": "The Verge AI",
+      "title_en": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "description_en": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models.\nAmodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models \"all withou",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "image_url": null,
+      "pub_date": "2026-11-30T15:10:04.000Z",
+      "author": "Emma Roth",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:04.596Z",
+      "created_at": "2026-11-30T15:57:04.596Z"
+    },
+    {
+      "id": 30650,
+      "source": "The Verge AI",
+      "title_en": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "description_en": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. \nNvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still ha",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "image_url": null,
+      "pub_date": "2026-11-30T15:03:11.000Z",
+      "author": "Richard Lawler",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:04.596Z",
+      "created_at": "2026-11-30T15:57:04.596Z"
+    },
+    {
+      "id": 30651,
+      "source": "The Verge AI",
+      "title_en": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "description_en": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in contrast to what Amazon describes as \"bolted-on experiences\" in legacy apps like Microsoft Word and PowerPoint.\nThe new tools are being added to A",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "image_url": null,
+      "pub_date": "2026-11-30T13:14:30.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:04.596Z",
+      "created_at": "2026-11-30T15:57:04.596Z"
+    },
+    {
+      "id": 30652,
+      "source": "Ars Technica",
+      "title_en": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "description_en": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
+      "pub_date": "Mon, 30 Nov 2026 14:40:03 +0000",
+      "author": "\n                    Tim Bradshaw, Financial Times\n                ",
+      "categories": [
+        "AI",
+        "Policy",
+        "apple",
+        "ChatGPT",
+        "ip",
+        "openai",
+        "syndication",
+        "trade secrets"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:04.658Z",
+      "created_at": "2026-11-30T15:57:04.658Z"
+    },
+    {
+      "id": 30653,
+      "source": "The Decoder",
+      "title_en": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+      "description_en": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement.\nThe article Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislati",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 14:55:18 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Alignment",
+        "Anthropic"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:05.357Z",
+      "created_at": "2026-11-30T15:57:05.357Z"
+    },
+    {
+      "id": 30654,
+      "source": "The Decoder",
+      "title_en": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+      "description_en": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel examined metadata, timestamps from early drafts, and email correspondence to verify that the writing was his own. Kundizeza has spoken out about the experience, saying the process effectively reversed the burden of proof and forced him to dem",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 14:23:14 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "AI and art"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:05.357Z",
+      "created_at": "2026-11-30T15:57:05.357Z"
+    },
+    {
+      "id": 30655,
+      "source": "The Decoder",
+      "title_en": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+      "description_en": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations.\nThe article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 13:57:13 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Amazon",
+        "AWS"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:05.357Z",
+      "created_at": "2026-11-30T15:57:05.357Z"
+    },
+    {
+      "id": 30656,
+      "source": "The Decoder",
+      "title_en": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+      "description_en": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google.\nThe article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 13:56:35 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AWS"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:05.357Z",
+      "created_at": "2026-11-30T15:57:05.357Z"
+    },
+    {
+      "id": 30657,
+      "source": "MIT Technology Review",
+      "title_en": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "description_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 13:10:00 +0000",
+      "author": "Thomas Macaulay",
+      "categories": [
+        "The Download"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:05.488Z",
+      "created_at": "2026-11-30T15:57:05.488Z"
+    },
+    {
+      "id": 30658,
+      "source": "MIT Technology Review",
+      "title_en": "Greater Zurich: A frontier lab for physical AI",
+      "description_en": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 13:00:00 +0000",
+      "author": "Greater Zurich Area",
+      "categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:05.488Z",
+      "created_at": "2026-11-30T15:57:05.488Z"
+    },
+    {
+      "id": 30659,
+      "source": "MIT Technology Review",
+      "title_en": "AI learns from us. How can we learn from AI?",
+      "description_en": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "author": "Grace Huckins",
+      "categories": [
+        "Artificial intelligence",
+        "App"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:05.488Z",
+      "created_at": "2026-11-30T15:57:05.488Z"
+    },
+    {
+      "id": 30660,
+      "source": "Hugging Face Blog",
+      "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 15:10:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:05.523Z",
+      "created_at": "2026-11-30T15:57:05.523Z"
+    },
+    {
+      "id": 30661,
+      "source": "Hugging Face Blog",
+      "title_en": "AutoFA: Towards Targeted AI Improvement",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/nvidia/autofa",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 13:56:10 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:05.523Z",
+      "created_at": "2026-11-30T15:57:05.523Z"
+    },
+    {
+      "id": 30662,
+      "source": "Hugging Face Blog",
+      "title_en": "Edge AI in wonderland",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 11:16:32 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:05.523Z",
+      "created_at": "2026-11-30T15:57:05.523Z"
+    },
+    {
+      "id": 30663,
+      "source": "Google AI Blog",
+      "title_en": "We're rolling out a new model training control for Search Services History.",
+      "description_en": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+      "pub_date": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "author": null,
+      "categories": [
+        "Search",
+        "AI"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:05.759Z",
+      "created_at": "2026-11-30T15:57:05.759Z"
+    },
+    {
+      "id": 30664,
+      "source": "The Guardian AI",
+      "title_en": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+      "description_en": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant amid a risk of fraud\n\nUK politics live – latest updates\n\nA hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the prime minister has revealed, as he said it was time to draw a line in the sand to ensure humans stay in control of the fast-advancing technology.\nAndy Burnham told MPs that last week’s attack on the benefits system, which has left universal c",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+      "image_url": "https://i.guim.co.uk/img/media/2da8dd3b85b4530d4fe33ac139083b997b372cb5/283_0_1621_1297/master/1621.jpg?width=140&quality=85&auto=format&fit=max&s=d93d3d6c0956d411da2923e6cd3c6746",
+      "pub_date": "Mon, 30 Nov 2026 15:45:27 GMT",
+      "author": "Robert Booth and Rachel Hall",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Benefits",
+          "$": {
+            "domain": "https://www.theguardian.com/society/benefits"
+          }
+        },
+        {
+          "_": "Universal credit",
+          "$": {
+            "domain": "https://www.theguardian.com/society/universal-credit"
+          }
+        },
+        {
+          "_": "Society",
+          "$": {
+            "domain": "https://www.theguardian.com/society/society"
+          }
+        },
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Welfare",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/welfare"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "Data and computer security",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/data-computer-security"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:06.235Z",
+      "created_at": "2026-11-30T15:57:06.235Z"
+    },
+    {
+      "id": 30665,
+      "source": "The Guardian AI",
+      "title_en": "In the west, people think AI will destroy the world. In China, they see it very differently | Lavender Au",
+      "description_en": "In a country used to economic disruption, people are enthusiastically adapting to the technology – not to opt out, but to increase their productivity\nThe mainstream debate over AI in the English-speaking world tends towards the philosophical: whether we should use it, the morality of it, whether it will kill us all. In Beijing, where I’ve lived for eight years, AI is generally not perceived as heralding a doomsday. I’m more often asked prosaic questions such as which China-based chatbot I’m usin",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting",
+      "image_url": "https://i.guim.co.uk/img/media/78734255cb4a26f1e362fe9fea8ce4e323cacbb4/256_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=ebc0bb5149cf1e8031d6c6a280ae5bed",
+      "pub_date": "Mon, 30 Nov 2026 12:23:38 GMT",
+      "author": "Lavender Au",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "China",
+          "$": {
+            "domain": "https://www.theguardian.com/world/china"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:06.236Z",
+      "created_at": "2026-11-30T15:57:06.236Z"
+    },
+    {
+      "id": 30666,
+      "source": "The Guardian AI",
+      "title_en": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+      "description_en": "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department\nAndy Burnham’s government “risks falling behind” on AI with major consequences for jobs and safety, the former technology secretary Liz Kendall has said.\nKendall, who led the Department for Science, Innovation and Technology, which was abolished when Burnham replaced Keir Starmer, said the government needed an AI minister in every department and criticised what ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+      "image_url": "https://i.guim.co.uk/img/media/985dd45175eefac2804ab6e950346532cfc34986/214_126_3781_3025/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=896baec2f4c3ea826dd0bccf279bc009",
+      "pub_date": "Mon, 30 Nov 2026 12:00:52 GMT",
+      "author": "Jessica Elgot Deputy political editor",
+      "categories": [
+        {
+          "_": "Technology policy",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/technology-policy"
+          }
+        },
+        {
+          "_": "Liz Kendall",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/liz-kendall"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Labour",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/labour"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:06.236Z",
+      "created_at": "2026-11-30T15:57:06.236Z"
+    },
+    {
+      "id": 30667,
+      "source": "Interesting Engineering",
+      "title_en": "Titanium-doped catalyst survives 150,000 cycles without losing peak fuel cell power",
+      "description_en": "Researchers at Wuhan University, Luoqing New Materials Company, and the Air Force Logistics Academy in...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/china-fuel-cell-cathodes-titanium-nanoalloys",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 15:19:37 +0000",
+      "author": "Ameya Paleja",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:07.782Z",
+      "created_at": "2026-11-30T15:57:07.782Z"
+    },
+    {
+      "id": 30668,
+      "source": "Interesting Engineering",
+      "title_en": "Solar-powered 80-disk device pulls three tablespoons of water from dry desert air",
+      "description_en": "A research team tested an off-grid water harvester in the Saudi desert, where it collected...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/water-desert-air-off-grid-harvester",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 14:11:26 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:07.782Z",
+      "created_at": "2026-11-30T15:57:07.782Z"
+    },
+    {
+      "id": 30669,
+      "source": "Interesting Engineering",
+      "title_en": "621-mile range, 10-minute refueling: Mercedes-Benz pushes liquid hydrogen trucks",
+      "description_en": "Germany-based Daimler Truck is moving forward with liquid hydrogen fuel cell trucks for long-haul freight,...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/mercedes-benz-pushes-liquid-hydrogen-trucks",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 14:04:21 +0000",
+      "author": "Mrigakshi Dixit",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:07.782Z",
+      "created_at": "2026-11-30T15:57:07.782Z"
+    },
+    {
+      "id": 30670,
+      "source": "CNBC Tech",
+      "title_en": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+      "description_en": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 15:32:44 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:08.147Z",
+      "created_at": "2026-11-30T15:57:08.147Z"
+    },
+    {
+      "id": 30671,
+      "source": "CNBC Tech",
+      "title_en": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+      "description_en": "Jensen Huang prepares to face a series of congressional hearings.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 11:54:51 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:08.147Z",
+      "created_at": "2026-11-30T15:57:08.147Z"
+    },
+    {
+      "id": 30672,
+      "source": "CNBC Tech",
+      "title_en": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+      "description_en": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 15:00:21 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:08.147Z",
+      "created_at": "2026-11-30T15:57:08.147Z"
+    },
+    {
+      "id": 30673,
+      "source": "CNBC Tech",
+      "title_en": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "description_en": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "image_url": null,
+      "pub_date": "Mon, 30 Nov 2026 08:01:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:08.147Z",
+      "created_at": "2026-11-30T15:57:08.147Z"
+    },
+    {
+      "id": 30674,
+      "source": "Tom's Hardware",
+      "title_en": "Best Cyber Monday Wi-Fi router deals 2026",
+      "description_en": "Save big with one of these excellent Wi-Fi router Cyber Monday deals. We're constantly updating this list with the best deals across all retailers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals-2026-wifi-7-6-6e-mesh",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/GV8bmGpZRgDJEqEFEAHMJ4-1920-80.jpg",
+      "pub_date": "Mon, 30 Nov 2026 15:18:35 +0000",
+      "author": " Brandon Hill ",
+      "categories": [
+        "Wi-Fi Routers",
+        "Networking"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30675,
+      "source": "Tom's Hardware",
+      "title_en": "Best Cyber Monday gaming laptop PC deals 2026",
+      "description_en": "Here are the best Cyber Monday gaming laptop deals. We're constantly updating this list with the best deals still available across all of the major retailers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/oCQwx4Kn3RzQcv9bMvU56Q-1920-80.jpg",
+      "pub_date": "Mon, 30 Nov 2026 14:58:05 +0000",
+      "author": " Stewart Bendle ",
+      "categories": [
+        "Gaming Laptops",
+        "Laptops"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30676,
+      "source": "Tom's Hardware",
+      "title_en": "Get a powerful gaming laptop, as MSI Stealth 16 AI+ drops 15%",
+      "description_en": "The MSI Stealth 16 AI+ is down 15% for Cyber Monday.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/get-a-powerful-gaming-laptop-as-msi-stealth-16-ai-drops-15-percent-sleek-system-has-an-intel-core-ultra-9-and-nvidia-rtx-5070-ti",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/fmSZdRqL3WCQk8qQHxkQeU-1920-80.jpg",
+      "pub_date": "Mon, 30 Nov 2026 14:57:39 +0000",
+      "author": " Andrew E. Freedman ",
+      "categories": [
+        "Gaming Laptops",
+        "Laptops"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30677,
+      "source": "Tom's Hardware",
+      "title_en": "Best Cyber Monday Gaming PC Deals 2026",
+      "description_en": "We've gathered the top Cyber Monday pre-built gaming desktop deals. We're constantly updating this list with the best discounts across all retailers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/hEtvzzh97bGsLeuV2VmBHd-1920-80.jpg",
+      "pub_date": "Mon, 30 Nov 2026 14:23:25 +0000",
+      "author": " Stewart Bendle ",
+      "categories": [
+        "Gaming PCs",
+        "Desktops"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30678,
+      "source": "Tom's Hardware",
+      "title_en": "The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off",
+      "description_en": "Featuring Nvidia's flagship RTX 5090, AMD's Ryzen 9 9950X3D, 32GB of DDR5 memory, and a massive 4TB SSD, this liquid-cooled gaming desktop just received a substantial Cyber Monday discount.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/H6QvZ3pzaQTVfFnEMniLGS-1920-80.jpg",
+      "pub_date": "Mon, 30 Nov 2026 14:20:05 +0000",
+      "author": " Kunal Khullar ",
+      "categories": [
+        "Gaming PCs",
+        "Desktops"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30679,
+      "source": "Tom's Hardware",
+      "title_en": "Google continues Belgium AI data center construction without a permit; authorities order halt",
+      "description_en": "Google's permit to construct was revoked after protests, yet it has continued construction.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/google-continues-belgium-data-center-construction-without-permit-strike-two-from-googles-earlier-illegal-tree-cutting-in-finland",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LRwmwu7XEdDMQkb8uQgofm-1920-80.jpg",
+      "pub_date": "Mon, 30 Nov 2026 13:25:33 +0000",
+      "author": " Jhet Borja ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30680,
+      "source": "Tom's Hardware",
+      "title_en": "Grab this CyberPowerPC 9800X3D gaming rig at a nearly pre-AI shortage price",
+      "description_en": "With 32GB of fast DDR5, a 2TB SSD, and one of the fastest gaming CPUs on the planet, this machine is an absolute steal at $1,599.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/grab-this-cyberpowerpc-9800x3d-gaming-rig-at-a-nearly-pre-ai-shortage-price-radeon-rx-9070-gre-powered-gaming-pc-is-just-usd1599",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/UbAeVLRvqF88S3PukVyE5W-1920-80.jpg",
+      "pub_date": "Mon, 30 Nov 2026 11:51:51 +0000",
+      "author": " Zak Killian ",
+      "categories": [
+        "Gaming PCs",
+        "Desktops"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30681,
+      "source": "Tom's Hardware",
+      "title_en": "Best Cyber Monday 2026 3D Printer deals live",
+      "description_en": "The best Cyber Monday 3D printer deals still available.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/live/news/best-cyber-monday-2026-3d-printer-deals",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/SX8xnVyrVuPJPvZuA2tvbS-1920-80.jpg",
+      "pub_date": "Mon, 30 Nov 2026 10:07:23 +0000",
+      "author": " The Editors of Tom&#039;s Hardware ",
+      "categories": [
+        "Gift Guides and Seasonal Sales"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30682,
+      "source": "Tom's Hardware",
+      "title_en": "Russian firm deploys brain-implanted pigeons as remote-controlled biodrones with cameras",
+      "description_en": "The biodrone pigeon is controlled via electrical stimulation to its brain, while a camera strapped to its chest takes photos.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/drones/russian-firm-deploys-brain-implanted-pigeons-as-remote-controlled-biodrones-with-cameras-pigeons-offer-hours-long-aerial-photography-services-without-drone-permits",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/TNG7twUTTHHEVhS2cdQVpk-1920-80.png",
+      "pub_date": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Drones",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30683,
+      "source": "Tom's Hardware",
+      "title_en": "This RTX 5050 Alienware gaming laptop is just $899, an astonishing price in the current market",
+      "description_en": "This $899 Alienware gaming laptop is one of the cheapest laptops with current-gen Nvidia RTX GPUs on the market, with an RTX 5050 and 16GB DDR.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/this-rtx-5050-alienware-gaming-laptop-is-just-usd899-an-astonishing-price-in-the-current-market-usd800-off-this-1200p-15-inch-gaming-machine-with-16gb-ddr5",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/B7paosoDYqMTGbXyC7nNSN-1920-80.png",
+      "pub_date": "Mon, 30 Nov 2026 08:14:55 +0000",
+      "author": " Ben Stockton ",
+      "categories": [
+        "Gaming Laptops",
+        "Laptops"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:08.189Z",
+      "created_at": "2026-11-30T15:57:08.189Z"
+    },
+    {
+      "id": 30684,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Anthropic остановила обучение Claude — Дарио Амодеи испугался самообучающихся моделей и потребовал законодательно их ограничить.Что происходит:• Амодеи написал огромное эссе — ровно сутки спустя, к",
+      "description_en": "⚡️ Anthropic остановила обучение Claude — Дарио Амодеи испугался самообучающихся моделей и потребовал законодательно их ограничить.Что происходит:• Амодеи написал огромное эссе — ровно сутки спустя, как глава DeepMind Google признался, что Gemini занимается самообучением. • Обучение следующего поколения Claude перенесли на январь. Если проблемы с безопасностью не решат, сроки снова сдвинут.• Более 100 сотрудников переводят с прокачки интеллекта нейросетей на обеспечение их безопасности.• Каждой ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33472",
+      "image_url": "https://cdn4.telesco.pe/file/NbHrmKtK6E43LvUwj0oL1_vxxd0tviUzB4wiTct5gNdi8fvEn17z4tkKfFGBCfQthEt-SSgY7rZecfKYbzCtGaXQpN1g8Y8bQYdNK6a7z6N_OnsyArup2_dBh7P_WNt_JR3hKG03c80c01m8JocXXQay3g0KeqMk42PcvTAP9s1svUVoWkS1lRSIvEQSKIcRtJ3thtpmDXSdiGxnin-JgzcxU-FCKiHmjDCprUHtb-yQ7GxXXSjuw1prlxEIfNjvs9ShuvQSDLTRVLyp7IghSL8uSotk6P5WE-Zp2AQRCC6qOVzrlni8r1v21QuZ-h9yuW_xJMglKu9CKqavnIF3_A.jpg",
+      "pub_date": "2026-11-30T14:12:17+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:09.204Z",
+      "created_at": "2026-11-30T15:57:09.204Z"
+    },
+    {
+      "id": 30685,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Anthropic избавилась почти от 90 % ру-пользователей ClaudeНовая региональная политика Anthropic привела к блокировке или приостановке работы большинства российских пользователей в чат-боте Claude. По ",
+      "description_en": "Anthropic избавилась почти от 90 % ру-пользователей ClaudeНовая региональная политика Anthropic привела к блокировке или приостановке работы большинства российских пользователей в чат-боте Claude. По некоторым данным, нововведение затронуло «девять из десяти» юзеров, — сообщает ТАСС.Те аккаунты, которые не были заблокированы сразу, получили возможность подтвердить личность. Из этого в момент вырос небольшой рынок услуг, когда для этого владельцы аккаунтов использовали данные граждан из других ст",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37386",
+      "image_url": "https://cdn4.telesco.pe/file/Ps2D_Ve7CqKC4mxG_4Ndhl_uMqCD7rOH4Std4KCQsT4lYj0T6oPZhmbBai9tLrXQmBMRxfUboKjtg6rqlj8isDhfnvd019JrxKkoOfWvDDOQzhDk03f8wR6VDLiaBL9hs3e1zNwoCWKoHPMD42-fPpVUdiizY66arCzoLqcRJUNGRFw8l3_FIg8NoYinJxtl5hSX7ogYicVuNL5-iNxNNRnRvAKJeEMNK_tKwZQzCRWH0ET1VmWxvVH9uBC7J8FmfJKKDqg4XAZJIvxVOpSywQzIoBP_1pg49fEaafx6UWHzYT5wQytKJqdIdiTGrzy3Ovee5LNBrhDOErKm78v8yw.jpg",
+      "pub_date": "2026-11-30T10:30:07+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.244Z",
+      "created_at": "2026-11-30T15:57:09.244Z"
+    },
+    {
+      "id": 30686,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Как и ожидалось, Apple выпустила красные версии  PRODUCT(RED) своих продуктов:• HomePod mini 2,• AirPods Max 2 c красным Digital Crown,• Красный ремешок для Apple Watch,• Красный ремешок на руку для A",
+      "description_en": "Как и ожидалось, Apple выпустила красные версии  PRODUCT(RED) своих продуктов:• HomePod mini 2,• AirPods Max 2 c красным Digital Crown,• Красный ремешок для Apple Watch,• Красный ремешок на руку для AirPods,• Красный чехол для AirTag.Цены в сравнении с обычными версиями не изменились.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37391",
+      "image_url": "https://cdn4.telesco.pe/file/POVaMdurk7X2WkxG8UtS42B_MiBnu4AfFD3V4SKbxTAcARHUPkyILtP2utekIAyH1pfHxnjq0yjd2e9RkSiAeHRr60JA2Hb0jh6wTg8PDSPNaEO8J65IMGDsEDt2jWG28CCFV1EJkYcgi4LSDeMMZIGD7asjmPCvyo-PVOEzG7GHo0pG9oFM5aLSTm6uwVxe7_YkbPoAMomENxVQTq4rtJjh8KLb4eTa_D9nA_mcLwkmwgaNvcNAjNdAOfIMODrWiCJcmSPO7VxDJ7_N1joVfdixo1Pr9C2ojX8D1f7nRo5sdxHu9ChTyivvQ8Tsl7X0QLwEC6_dtkStk9FFIxWkEw.jpg",
+      "pub_date": "2026-11-30T13:13:53+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.245Z",
+      "created_at": "2026-11-30T15:57:09.245Z"
+    },
+    {
+      "id": 30687,
+      "source": "XOR Journal (TG)",
+      "title_en": "Искать уязвимости в коде теперь станет проще — OpenAI выпустила Daybreak в виде плагина для Codex.Напомню, что раньше для проверки репозиториев через Daybreak требовалось получать специальный доступ к",
+      "description_en": "Искать уязвимости в коде теперь станет проще — OpenAI выпустила Daybreak в виде плагина для Codex.Напомню, что раньше для проверки репозиториев через Daybreak требовалось получать специальный доступ к Blue или Red. Теперь для стандартного поиска уязвимостей достаточно установить плагин.Понедельник начался с подарков 🍆",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10629",
+      "image_url": "https://cdn4.telesco.pe/file/jumRSwPe-HPFDLAX1CEZQeV5xDR2xNlSG-REemWALHj4I3_F-aFiX17-UD2hGga1fKuqv_ljiaY8XXgwQF15RKfr3iJkRW717m8KYtqmi9SfCyfMrMGtBrHsRAhDVfzAz1KplA7dhd33T9f3BepqoLcHnKIzRsbRP1o4sS8mGdTYYhQe_HCvhM4uHab4QfwkpUyNk9EKldpE3V9GonisxWAlDdCpszU4LjpwIhUMLRBeMw4vIOM3UkcgPpXns2MLUi-PiY4G6QAwQGdwM2DFqqcXjLeK1b_YQsOZGwPFF28lcjx5NI8eVEDeRzfbMfLjFcCOluBAItzrsq8oRbBPYw.jpg",
+      "pub_date": "2026-11-30T09:40:07+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.267Z",
+      "created_at": "2026-11-30T15:57:09.267Z"
+    },
+    {
+      "id": 30688,
+      "source": "XOR Journal (TG)",
+      "title_en": "Вундеркинда Леопольда Ашенбреннера два месяца назад уволили из OpenAi за предполагаемую утечку информации. А сегодня он опубликовал документ на целых 165 страниц с инсайтами о будущем ИИ на ближайшие ",
+      "description_en": "Вундеркинда Леопольда Ашенбреннера два месяца назад уволили из OpenAi за предполагаемую утечку информации. А сегодня он опубликовал документ на целых 165 страниц с инсайтами о будущем ИИ на ближайшие 10 лет.  Ключевые моменты:  🟢По его прогнозам, доходы от…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10630",
+      "image_url": "https://cdn4.telesco.pe/file/A91dAsx-TcBvEnlxs_fnRv_eB9X49ryQ6ANJkjyBfpW7J0VkP__scPXByjaILQVaPCyGJZXJik-YcvVvFERgbMr3nfWVkm0WbN0Ooexpx0I3iWDVHVhZrEccwWohuJ9y7Qx30qYM1a7oEtj0EGPhf7MO0nKhIqjCZ2My7vdomAQ9ljvUnqWe0OgqiCN0did63jcr-dHg8U0fzRPNLdqGVBGPCbiqS0gI3IoS3-DyLy77CPhDv42Kg6mOoyFZG7ZMUKGT1TA7QULiHOWTVXKk08wvuX1fw6dZG5cSXp1hdfjuPC4zW4KIv5twJ-LhoB9wmeVT_krLtoLcf3pi9bIyEQ.jpg",
+      "pub_date": "2026-11-30T11:18:43+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.267Z",
+      "created_at": "2026-11-30T15:57:09.267Z"
+    },
+    {
+      "id": 30689,
+      "source": "Habr (TG)",
+      "title_en": "⚡ Новости к этому часубустануть канал 👉🌱 НАСА отправит на МКС космический мини‑огород с многоразовыми корневыми модулями и автоматическим поливом [IMG]👾 За 2026 год журналисты выявили не менее 25 с",
+      "description_en": "⚡ Новости к этому часубустануть канал 👉🌱 НАСА отправит на МКС космический мини‑огород с многоразовыми корневыми модулями и автоматическим поливом [IMG]👾 За 2026 год журналисты выявили не менее 25 судебных дел в Англии и Уэльсе, связанных со злоупотреблениями ИИ📱 Смартфоны, подключённые к российским сетям, внесут в базу IMEI автоматически🤔 В дата‑центре Шанхая обнаружили стойку Nvidia GB300 NVL72, подпадающую под экспортные ограничения США🤦‍♂️ ИИ‑агенты в виртуальных IT‑компаниях провалили ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70158",
+      "image_url": "https://cdn4.telesco.pe/file/cZUFn3iXcsRFAXwInj2VbaSX2FkRmjev2nFeWX3zgz9VFPDPuAkLVyqjj4EbcdJRsRQwCyYc1-QqxnkNe2BcjNRR3VdmtdTOc8YWIjDptAyPMsB5rcVHtjxJwnbBWOfmMVROJ4HrukVTOIf4Su2xNCrOLtIdM8BEyHcWGDSjzAmxo6-hRDioVbrXHyEzhjYM7BlvmQGz2m1fB6pIi3-24A8rfvNP5tQjwrmVHbRsMVjPi0YR4bOsexzWHRxM9AbZXIADT0HKZJq_ydasl6JHMJOARXjlz2WYphKuYkpGrd4S3vyrU_UqTN5xAjD07sanxgDv3RToYpiktlI2AAwuBw.jpg",
+      "pub_date": "2026-11-30T10:31:51+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.528Z",
+      "created_at": "2026-11-30T15:57:09.528Z"
+    },
+    {
+      "id": 30690,
+      "source": "Habr (TG)",
+      "title_en": "На itch.io появилась пиксельная браузерная игра RAM Altman, в которой гендиректор OpenAI Сэм Альтман крадёт оперативку из частных домов для своих дата-центров. В ход идут даже умные холодильники. Если",
+      "description_en": "На itch.io появилась пиксельная браузерная игра RAM Altman, в которой гендиректор OpenAI Сэм Альтман крадёт оперативку из частных домов для своих дата-центров. В ход идут даже умные холодильники. Если не выполнить квартальный план по добыче памяти, Альтман рискует попасть под сокращение по решению совета директоров.Альтману мешают полицейские дроны и садовые гномы с вилами из местного профсоюза. Сонных жильцов можно уговорить отдать оперативку через пользовательское соглашение. Если Альтман попа",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70159",
+      "image_url": null,
+      "pub_date": "2026-11-30T12:04:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.528Z",
+      "created_at": "2026-11-30T15:57:09.528Z"
+    },
+    {
+      "id": 30691,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🤖 Зависимые от ИИ борются с проблемой по программе анонимных алкоголиковЛюди, которые не могут контролировать использование чат-ботов, теперь обращаются в сообщество анонимных интернет- и технологиче",
+      "description_en": "🤖 Зависимые от ИИ борются с проблемой по программе анонимных алкоголиковЛюди, которые не могут контролировать использование чат-ботов, теперь обращаются в сообщество анонимных интернет- и технологических зависимых (ITAA). Оно существует с 2017 года и изначально помогало людям справляться с зависимостью от видеоигр, соцсетей и других технологий. Сейчас организация проводит около 130 собраний еженедельно.Одна из участниц сообщества восемь часов в день работает с Claude, а по вечерам еще несколько",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3901",
+      "image_url": "https://cdn4.telesco.pe/file/iOSa2O85pqq46xPtsrsYGbjpc6R3uCi5p5qb2p4sYOX84xQPgDCDvho9-xxtfvoLTEsn7k601o1o6_aTNM6OjY-xF5vq4gBYLVK6TxAYWUzVYA7a0rJrPkb3JcVf9zfFDjMSYDclV0Vy8ey-U2b8Nk0nZE1iBnG-dCxW1-OEtlUiWXkHGR2-lm15Rc03IoEommtlckl7BrnAmEXYZpJEe5vdYwcOHwYiGTd9RLca1JoMxHWeo83M_JxwTUTs0-QXUQWKXyCLFQZgawJUk_yRE0AWEb51EgMVTRc-DtGVDGj7zkUe7XeHty41TS6v-TiaavANrCmTnuH9VlFi5-oVVg.jpg",
+      "pub_date": "2026-11-30T13:38:54+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.556Z",
+      "created_at": "2026-11-30T15:57:09.556Z"
+    },
+    {
+      "id": 30692,
+      "source": "Hi, AI English (TG)",
+      "title_en": "🤖 People addicted to AI are turning to the Alcoholics Anonymous programPeople who struggle to control their chatbot use are now turning to Internet and Technology Addicts Anonymous (ITAA). Founded in",
+      "description_en": "🤖 People addicted to AI are turning to the Alcoholics Anonymous programPeople who struggle to control their chatbot use are now turning to Internet and Technology Addicts Anonymous (ITAA). Founded in 2017, the community initially helped people cope with addiction to video games, social media, and other technologies. Today, the organization holds around 130 meetings a week.One member spends eight hours a day working with Claude and several more hours chatting with ChatGPT in the evenings. As a r",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/2972",
+      "image_url": "https://cdn4.telesco.pe/file/hzwELOq8gkAX8W5TX3WQ9Dwg7VniQ4w5o3OFReXyWa3GMHtKfk0JqEWJNrI66JaYzxPPdf8C8UfGzMY5gYjsJHi_bBKxmxC5V7OcXHMdkor7Hv-Sjzhj0H3AFPZBdbhvBDpp4EKuo4eyiiPGKPcYVqIdCVfRHFB50ICdXZu5Qf2uOTqoX7B_epoN-nVZmXf5WOiNQ_FF5uhJ2VXXeYE78NH8FcxMyRdk1EIHgRLql7Fwf9bJUWGoAra-C4tvG6-_w_RlzTgfdmAfZ9L9uGTvmB9XUoN0E1ST2gPcG3HBUkGQRWrgLDQaucZmka0hTbX4YoXvxGxCTt9goPUhh2WH_A.jpg",
+      "pub_date": "2026-11-30T13:39:59+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.582Z",
+      "created_at": "2026-11-30T15:57:09.582Z"
+    },
+    {
+      "id": 30693,
+      "source": "AI Post (TG)",
+      "title_en": "🌍 America wins the superintelligence race. Then what? A Google DeepMind researcher asksEge Erdil, a researcher at Google DeepMind, raised it on Dwarkesh Patel's podcast, released November 27. He borr",
+      "description_en": "🌍 America wins the superintelligence race. Then what? A Google DeepMind researcher asksEge Erdil, a researcher at Google DeepMind, raised it on Dwarkesh Patel's podcast, released November 27. He borrowed the question from the AI writer Gwern:\"Let's say the US wins. We get our superintelligence. Then what? What do we do? Do we do some crazy operation to try to overthrow the Chinese government or something like that?\"If China thinks that is the plan, he says, it will be \"extremely suspicious\" of ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8938",
+      "image_url": null,
+      "pub_date": "2026-11-30T08:15:22+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.854Z",
+      "created_at": "2026-11-30T15:57:09.854Z"
+    },
+    {
+      "id": 30694,
+      "source": "AI Post (TG)",
+      "title_en": "⚠️ Top cryptographers just formed a group for when encryption breaks. Rumours point at Anthropic21 cryptographers from Stanford, MIT, IBM and others launched the Cryptography Incident Review Group thi",
+      "description_en": "⚠️ Top cryptographers just formed a group for when encryption breaks. Rumours point at Anthropic21 cryptographers from Stanford, MIT, IBM and others launched the Cryptography Incident Review Group this weekend. It will advise on how to disclose a break and warn those affected. Its only statement reads \"Forthcoming statement.\"Anthropic engineer Steve Weis was among the first to share it. Under a post about rumours that an AI lab cracked 2048-bit RSA, widely used encryption, Elon Musk wrote: \"I’ve",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8939",
+      "image_url": "https://cdn4.telesco.pe/file/OaXimFQfV6IdkxuIwchipKs0AA-OR6mAHjx0JG0m8Uj_wRjZpYO0MfFY--zwK7GGjfVgzIVuIZWLddVsaN7zVrNgbkCvkaKtm6mhumOtRANf1RS2TUvTTESJnNXwQWQdG4BNZ8zafbpTufczVT6BjCf9o3U107pV_PmFGM1ROLgIxafTeYlEQWVcGStN9rWn3E1nNJH6RoUVXf7rWReg4xD9c3Xf4cDgYaesJHdYsrI-ZxIIGXDNAHmQJTY-9OJqBn7wuC66pDk9oQY8m94Qz8VJtuuhgDZTSsXe_3xLAEyAWK5aKPJkSstisLNvUf-_bPgjrH5WO7R49z_rOhJMkQ.jpg",
+      "pub_date": "2026-11-30T11:04:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.854Z",
+      "created_at": "2026-11-30T15:57:09.854Z"
+    },
+    {
+      "id": 30695,
+      "source": "AI Post (TG)",
+      "title_en": "🙃 ELON MUSK: “There’s an old joke in artificial intelligence where the researchers keep trying to make smarter and smarter AI and they keep asking it the same question, is there a god?Eventually the ",
+      "description_en": "🙃 ELON MUSK: “There’s an old joke in artificial intelligence where the researchers keep trying to make smarter and smarter AI and they keep asking it the same question, is there a god?Eventually the AI says, there is now b*tches.” 🤣@aipost 🏴",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8940",
+      "image_url": null,
+      "pub_date": "2026-11-30T11:32:44+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:09.854Z",
+      "created_at": "2026-11-30T15:57:09.854Z"
+    },
+    {
+      "id": 30696,
+      "source": "AI Post (TG)",
+      "title_en": "✨ Telegram adds AI image generation to StoriesTelegram’s latest stable iOS update (version 13.4.0) introduces a new feature that lets users generate AI images directly inside the Stories editor.The fe",
+      "description_en": "✨ Telegram adds AI image generation to StoriesTelegram’s latest stable iOS update (version 13.4.0) introduces a new feature that lets users generate AI images directly inside the Stories editor.The feature is powered by Apple Intelligence and is currently limited to compatible Apple devices, including the iPhone 15 Pro and newer supported models.No need to switch between apps, users can now create AI-generated visuals while putting together their Stories.@aipost 🏴",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8941",
+      "image_url": null,
+      "pub_date": "2026-11-30T15:50:41+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:09.854Z",
+      "created_at": "2026-11-30T15:57:09.854Z"
+    },
+    {
+      "id": 30697,
+      "source": "Prompt AI News (TG)",
+      "title_en": "📞 AI booking bots are spamming UK restaurants, and they ignore \"never call me again\"The Guardian reports that agents, Meta's Muse among them, are flooding venues with calls and no-shows. Nobody on th",
+      "description_en": "📞 AI booking bots are spamming UK restaurants, and they ignore \"never call me again\"The Guardian reports that agents, Meta's Muse among them, are flooding venues with calls and no-shows. Nobody on the restaurant side opted in.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1166",
+      "image_url": null,
+      "pub_date": "2026-11-30T08:32:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:10.211Z",
+      "created_at": "2026-11-30T15:57:10.211Z"
+    },
+    {
+      "id": 30698,
+      "source": "Prompt AI News (TG)",
+      "title_en": "📄 AWS Quick now writes your docs, sheets and slides, and it wants Microsoft's lunchAWS launched Quick Docs, Sheets and Slides, plus a seven-industry agent catalog and an HP AI PC tie-up.",
+      "description_en": "📄 AWS Quick now writes your docs, sheets and slides, and it wants Microsoft's lunchAWS launched Quick Docs, Sheets and Slides, plus a seven-industry agent catalog and an HP AI PC tie-up.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1167",
+      "image_url": null,
+      "pub_date": "2026-11-30T11:33:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:10.212Z",
+      "created_at": "2026-11-30T15:57:10.212Z"
+    },
+    {
+      "id": 30699,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🇨🇳 China Mobile trained a 285B open-weight model on Huawei chips only, no NvidiaIts Xingchen unit released Xing4.1 Preview, a 285B MoE with 17B active and a 1M-token context. It was trained with Hua",
+      "description_en": "🇨🇳 China Mobile trained a 285B open-weight model on Huawei chips only, no NvidiaIts Xingchen unit released Xing4.1 Preview, a 285B MoE with 17B active and a 1M-token context. It was trained with Huawei's MindSpore on 8,192 Ascend 910C chips, and it's pitched at coding, deep research and office agents. It's not frontier-scale, but it's the most capable open model built entirely on Chinese tech.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1168",
+      "image_url": null,
+      "pub_date": "2026-11-30T12:58:46+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-11-30T15:57:10.212Z",
+      "created_at": "2026-11-30T15:57:10.212Z"
+    },
+    {
+      "id": 30700,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 UK's DWP breach looks AI-enabled, and the PM just said so to ParliamentAndy Burnham told MPs the Friday attack on the Department for Work and Pensions appears to have used \"AI tools\". He called it ",
+      "description_en": "🚨 UK's DWP breach looks AI-enabled, and the PM just said so to ParliamentAndy Burnham told MPs the Friday attack on the Department for Work and Pensions appears to have used \"AI tools\". He called it a \"serious, serious incident.\" Some pension and benefits services went offline as a precaution.There's no evidence personal data was taken, and the AI link isn't confirmed. He still laid out four principles for keeping humans in control of AI.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1169",
+      "image_url": null,
+      "pub_date": "2026-11-30T15:13:48+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-11-30T15:57:10.212Z",
+      "created_at": "2026-11-30T15:57:10.212Z"
     }
   ]
 }
