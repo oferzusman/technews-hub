@@ -1,9 +1,9 @@
 {
   "total": 30747,
-  "translated": 30737,
-  "untranslated": 10,
-  "today": 119,
-  "week": 801,
+  "translated": 30738,
+  "untranslated": 9,
+  "today": 0,
+  "week": 644,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -98,7 +98,7 @@
     {
       "name": "OpenAI Blog",
       "total": 753,
-      "translated": 752,
+      "translated": 753,
       "lastDate": "Wed, 30 Sep 2026 10:30:00 GMT"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-11-30T21:28:37.917Z"
+  "generatedAt": "2026-12-01T04:02:26.837Z"
 }
