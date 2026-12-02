@@ -670840,6 +670840,392 @@
       "priority": "batch",
       "fetchedAt": "2026-12-02T03:59:51.264Z",
       "created_at": "2026-12-02T03:59:51.264Z"
+    },
+    {
+      "id": 30908,
+      "source": "MarkTechPost",
+      "title_en": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+      "description_en": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits.\nThe post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+      "image_url": null,
+      "pub_date": "Wed, 02 Dec 2026 06:54:35 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-02T07:37:33.176Z",
+      "created_at": "2026-12-02T07:37:33.176Z"
+    },
+    {
+      "id": 30909,
+      "source": "MarkTechPost",
+      "title_en": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+      "description_en": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74.2% on DeepSWE and runs on Bedrock or self-hosted vLLM and SGLang.\nThe post Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+      "image_url": null,
+      "pub_date": "Wed, 02 Dec 2026 06:25:46 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Agents",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-02T07:37:33.176Z",
+      "created_at": "2026-12-02T07:37:33.176Z"
+    },
+    {
+      "id": 30910,
+      "source": "MarkTechPost",
+      "title_en": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked",
+      "description_en": "Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment.\nThe post 10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
+      "image_url": null,
+      "pub_date": "Wed, 02 Dec 2026 04:34:56 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "Applications",
+        "Artificial Intelligence",
+        "Comparison",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology",
+        "Top"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-02T07:37:33.176Z",
+      "created_at": "2026-12-02T07:37:33.176Z"
+    },
+    {
+      "id": 30911,
+      "source": "New Atlas",
+      "title_en": "This 326-hp 2WD electric superbike wants to rewrite motorcycle physics",
+      "description_en": "There are a few ways to make a motorcycle stand out. You could give it outrageous styling, stuff a ridiculously powerful engine into its frame, or throw in enough technology to make a fighter jet look dated. French motorcycle maker Furion, however, has a rather different idea. Its latest creation, the Taran, is an electric superbike that drives both wheels, uses a counter-rotating front motor to improve agility, and packs a claimed 326 hp.\nContinue Reading\nCategory: Motorcycles, Transport\nTags: ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/motorcycles/furion-taran/",
+      "image_url": null,
+      "pub_date": "Wed, 02 Dec 2026 06:07:37 GMT",
+      "author": "Utkarsh Sood",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-02T07:37:33.628Z",
+      "created_at": "2026-12-02T07:37:33.628Z"
+    },
+    {
+      "id": 30912,
+      "source": "The Guardian AI",
+      "title_en": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards",
+      "description_en": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls\nAndy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks.\nThe AI-enabled hack that brought down the Department for Work and Pensions’ IT systems over the weekend seemed to have rattled the British prime ministerand he was talking with urgency about preventing “potentially significant consequences for harm”.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+      "image_url": "https://i.guim.co.uk/img/media/339023ccd736ae93d75d062d80c2ab751c4c2814/659_314_4188_3351/master/4188.jpg?width=140&quality=85&auto=format&fit=max&s=80b3e6f626111ee0548d7c3113581c57",
+      "pub_date": "Wed, 02 Dec 2026 07:00:26 GMT",
+      "author": "Robert Booth UK technology editor",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "Technology policy",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/technology-policy"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Data and computer security",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/data-computer-security"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-02T07:37:33.765Z",
+      "created_at": "2026-12-02T07:37:33.765Z"
+    },
+    {
+      "id": 30913,
+      "source": "The Guardian AI",
+      "title_en": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+      "description_en": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths\nThousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance.\nGuidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool, CaRi-Heart, for everyone who undergoes a cardiac CT scan after experiencing chest pain.\n Continue reading..",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+      "image_url": "https://i.guim.co.uk/img/media/c06b060516c0fdcc85726fec881e0dedec4c66f8/907_0_6139_4912/master/6139.jpg?width=140&quality=85&auto=format&fit=max&s=a75fefb4e9151d75ffd72fc74529a216",
+      "pub_date": "Wed, 02 Dec 2026 06:00:25 GMT",
+      "author": "Andrew Gregory Health editor",
+      "categories": [
+        {
+          "_": "Heart attack",
+          "$": {
+            "domain": "https://www.theguardian.com/society/heart-attack"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Medical research",
+          "$": {
+            "domain": "https://www.theguardian.com/science/medical-research"
+          }
+        },
+        {
+          "_": "Science",
+          "$": {
+            "domain": "https://www.theguardian.com/science/science"
+          }
+        },
+        {
+          "_": "Heart disease",
+          "$": {
+            "domain": "https://www.theguardian.com/society/heart-disease"
+          }
+        },
+        {
+          "_": "Society",
+          "$": {
+            "domain": "https://www.theguardian.com/society/society"
+          }
+        },
+        {
+          "_": "University of Oxford",
+          "$": {
+            "domain": "https://www.theguardian.com/education/oxforduniversity"
+          }
+        },
+        {
+          "_": "Education",
+          "$": {
+            "domain": "https://www.theguardian.com/education/education"
+          }
+        },
+        {
+          "_": "Higher education",
+          "$": {
+            "domain": "https://www.theguardian.com/education/higher-education"
+          }
+        },
+        {
+          "_": "NHS",
+          "$": {
+            "domain": "https://www.theguardian.com/society/nhs"
+          }
+        },
+        {
+          "_": "England",
+          "$": {
+            "domain": "https://www.theguardian.com/uk-news/england"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Health",
+          "$": {
+            "domain": "https://www.theguardian.com/society/health"
+          }
+        },
+        {
+          "_": "Health policy",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/health"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-02T07:37:33.765Z",
+      "created_at": "2026-12-02T07:37:33.765Z"
+    },
+    {
+      "id": 30914,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Google начал банить россиян за VPN вслед за Claude — за использование VPN в Antigravity у вас могут отнять Gmail, Google Drive и вообще все связанные аккаунты.Блокировка ждёт тех, кто перешёл с Cla",
+      "description_en": "⚡️ Google начал банить россиян за VPN вслед за Claude — за использование VPN в Antigravity у вас могут отнять Gmail, Google Drive и вообще все связанные аккаунты.Блокировка ждёт тех, кто перешёл с Claude, ChatGPT и других ИИ на Antigravity от Google — юзеров тут ровно так же могут забанить за частую смену IP-адресов.Что ещё хуже: вы теряете доступ ко всем (!) сервисам от Google, включая почту, диск, Gemini и так далее. Восстановить всё это невозможно, потому что Google требует СМС-код, а на номе",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33515",
+      "image_url": "https://cdn4.telesco.pe/file/fFd4mAGK7Mywp-8byUEQB6RdjS6GPVLfliSEwLVa12xSIEgGwmN51Sdlf4E_XUsw57xeQWMXIf31gArZhMjkBfeZHicIPSPdt0c49sqQsPilw2N7V2GAm8guUZsWhdk8WD8cjmvaGLlWJcV-2llP308-MsTz_8B0MGFjnRRrqlFT2rx9steoGzKOH06k_1nvEKvUIV1tWZYy0T5mnZAQtFuV_MyaRBw4YCu7SckRc73aGfsn-oaBibhzDFMQk8ADW1otsJKD889xsbHL8RG9mn5DhBxf8TWcLx0y559Y6f-h_5D_Sf-afRJbZcObnhU_1j_U0mBIHQu-cYDNeNLTug.jpg",
+      "pub_date": "2026-12-02T06:48:27+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-02T07:37:42.288Z",
+      "created_at": "2026-12-02T07:37:42.288Z"
+    },
+    {
+      "id": 30915,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👨 В Южной Корее начали показывать ИИ-мультики по ТВС 1 декабря общественный образовательный телеканал EBS начал показывать мультсериалы, созданные с помощью ИИ. Из 429 заявок телеканал отобрал пять п",
+      "description_en": "👨 В Южной Корее начали показывать ИИ-мультики по ТВС 1 декабря общественный образовательный телеканал EBS начал показывать мультсериалы, созданные с помощью ИИ. Из 429 заявок телеканал отобрал пять проектов и выделил для них постоянный слот в сетке — по полчаса трижды в неделю. Среди героев — кот, владеющий книжным магазином, и одинокий мальчик, которому ИИ помогает путешествовать по сказочным мирам.🔍 EBS и раньше показывал ИИ-мультики, но скорее в качестве эксперимента. При этом сами южнокоре",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3906",
+      "image_url": "https://cdn4.telesco.pe/file/hpu1Ea0AR8CvreHblJ4uaz7FY9iOAG-AMbjg7K4aPzobz8ZsUh09GLj7HqpJO_mfP8APOsbENRiONADaxhvimY6m2kC7nr15uNdZlRZhCvKs9jcWXzayBtgAevaS3ezZzNz-oQsV0HbNtNi7KwfWPW1e0ymmvmvoYwswOcjvlUPgSRl1WqUceImK_39L8VFnyvsluvZPBHkMD2cydKFtAhCH9s11WwpZFGEtR41eVJMlT-fTJqPvD0Vn0xeqi4j3W4q9iwcTj6GKUufHlxj1mnyhpDu28jdcpLgc3sMSunnq24wE70zSp043ax_LAQEmjER4bEdZERBIdTHjHWXlZg.jpg",
+      "pub_date": "2026-12-02T06:26:24+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-02T07:37:42.696Z",
+      "created_at": "2026-12-02T07:37:42.696Z"
+    },
+    {
+      "id": 30916,
+      "source": "AI Post (TG)",
+      "title_en": "🔬 These cancer cells resisted an immune therapy until Google's AI picked a drug to pair with itGoogle DeepMind's new open model, CellGemma, predicts how human cells react to medicines. It's free to d",
+      "description_en": "🔬 These cancer cells resisted an immune therapy until Google's AI picked a drug to pair with itGoogle DeepMind's new open model, CellGemma, predicts how human cells react to medicines. It's free to download and runs on a single workstation graphics card.In this test it ran over a million virtual simulations across nearly 20,000 human genes and 15,000 drugs. The goal was to make tumor cells show more of the target that engineered immune cells (CAR T therapy) hunt for.Researchers then tried its t",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8958",
+      "image_url": null,
+      "pub_date": "2026-12-02T04:20:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-02T07:37:42.855Z",
+      "created_at": "2026-12-02T07:37:42.855Z"
+    },
+    {
+      "id": 30917,
+      "source": "AI Post (TG)",
+      "title_en": "🤫 These headphones read words you only mouth, so you can talk to AI in silenceYou lip-sync a message, and the earcups turn it into text, a prompt for your AI or a command. Nobody around you hears a t",
+      "description_en": "🤫 These headphones read words you only mouth, so you can talk to AI in silenceYou lip-sync a message, and the earcups turn it into text, a prompt for your AI or a command. Nobody around you hears a thing.Low-power radio sensors track how your tongue, lips and jaw move as you form words. Tacit's models turn that into language in real time. The startup says it collected over 80,000 hours of speech data from thousands of people, so the headphones work the first time you put them on.Its founders ar",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8959",
+      "image_url": "https://cdn4.telesco.pe/file/EpTY7qDH0Z1vByfMmllQ_NDZ7aDL64cEBhHiyh3lvxQ5GhvndlBL8w1AWx3D2kpbp1p9trriK5GOF70GDP78AhRDTwgHe-NikKiGZtvVSFUBO9UBaqIuSoKtkaAuUEp_50I-h69ZwIXTDQstsP6UX5HPYEVIg134B0Io6Ge8ws8w7a_yIZdE_-ef8QntQ85NYgMFzvk034McK4xG0NItGHpuObIwN4hqNokap3NApWuET3rXyHMU-GjF-3oEK-cN8E2YJXj5b6-6uVDA8WwNhouoK2NdGjW9KoY8YWAwJRILLL73Ntgoxei4qjCeLtwfYq2nPyBzNEMIdIr-6trtbw.jpg",
+      "pub_date": "2026-12-02T07:04:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-02T07:37:42.855Z",
+      "created_at": "2026-12-02T07:37:42.855Z"
+    },
+    {
+      "id": 30918,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧬 Google's CellGemma predicts how cells react to drugs, and one hit held up in the labDeepMind released an open model built on Gemma 4 E4B that screens thousands of drugs and gene targets virtually. ",
+      "description_en": "🧬 Google's CellGemma predicts how cells react to drugs, and one hit held up in the labDeepMind released an open model built on Gemma 4 E4B that screens thousands of drugs and gene targets virtually. With academic partners, it flagged candidates that made CAR T-resistant tumor cells sensitive again.Those predictions were checked at the bench. No word yet on clinical trials.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1188",
+      "image_url": null,
+      "pub_date": "2026-12-02T04:46:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-02T07:37:43.101Z",
+      "created_at": "2026-12-02T07:37:43.101Z"
     }
   ]
 }
