@@ -673830,7 +673830,7 @@
         "Military"
       ],
       "translated": false,
-      "priority": "hot",
+      "priority": "batch",
       "fetchedAt": "2026-12-03T03:39:16.144Z",
       "created_at": "2026-12-03T03:39:16.144Z"
     },
@@ -673869,6 +673869,709 @@
       "priority": "hot",
       "fetchedAt": "2026-12-03T03:39:16.862Z",
       "created_at": "2026-12-03T03:39:16.862Z"
+    },
+    {
+      "id": 31036,
+      "source": "MarkTechPost",
+      "title_en": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+      "description_en": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data.\nThe post NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+      "image_url": null,
+      "pub_date": "Thu, 03 Dec 2026 08:52:35 +0000",
+      "author": "Michal Sutter",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Harness",
+        "Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Python",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-03T09:25:31.969Z",
+      "created_at": "2026-12-03T09:25:31.969Z"
+    },
+    {
+      "id": 31037,
+      "source": "MarkTechPost",
+      "title_en": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+      "description_en": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's tests.\nThe post Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+      "image_url": null,
+      "pub_date": "Thu, 03 Dec 2026 06:50:44 +0000",
+      "author": "Michal Sutter",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Language Model",
+        "New Releases",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:31.970Z",
+      "created_at": "2026-12-03T09:25:31.970Z"
+    },
+    {
+      "id": 31038,
+      "source": "OpenAI Blog",
+      "title_en": "Joint statement on transition to post-quantum cryptography",
+      "description_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "image_url": null,
+      "pub_date": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Security"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:32.040Z",
+      "created_at": "2026-12-03T09:25:32.040Z"
+    },
+    {
+      "id": 31039,
+      "source": "Hugging Face Blog",
+      "title_en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "image_url": null,
+      "pub_date": "Thu, 03 Dec 2026 05:01:31 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:32.075Z",
+      "created_at": "2026-12-03T09:25:32.075Z"
+    },
+    {
+      "id": 31040,
+      "source": "New Atlas",
+      "title_en": "Metal-fueled jet engine bridges thrust gap toward hypersonic speeds",
+      "description_en": "When a fighter pilot shoves the throttle all the way forward, the jet sprays extra kerosene into its hot exhaust and ignites it. But kerosene isn't the only fuel that can do the job. A team at Nanchang Hangkong University in eastern China has replaced it with metal powder, which packs more than twice the energy into the same space. The researchers believe it could one day help jets reach hypersonic speeds.\nContinue Reading\nCategory: Aircraft, Transport\nTags: China, Metal Fuels, Fighter, Jets, En",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/aircraft/metal-powder-afterburner-turbojet-ground-test/",
+      "image_url": null,
+      "pub_date": "Thu, 03 Dec 2026 08:57:00 GMT",
+      "author": "Omar Kardoudi",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-03T09:25:32.358Z",
+      "created_at": "2026-12-03T09:25:32.358Z"
+    },
+    {
+      "id": 31041,
+      "source": "New Atlas",
+      "title_en": "Human-plant hybrid created after 2 billion years of species growing apart",
+      "description_en": "After an estimated two billion years of taking very different evolutionary paths, humans and hamsters appear to have little in common with red algae. But scientists have now successfully created hybrid plant and animal cells from these species – and the surprising results go against one of the \"rules\" of evolution.\nContinue Reading\nCategory: Biology, Science\nTags: University of Tokyo, generic, DNA, Animals, Plants, Cells",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/biology/half-animal-half-plant-cell/",
+      "image_url": null,
+      "pub_date": "Thu, 03 Dec 2026 06:40:09 GMT",
+      "author": "Bronwyn Thompson",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:32.358Z",
+      "created_at": "2026-12-03T09:25:32.358Z"
+    },
+    {
+      "id": 31042,
+      "source": "The Guardian AI",
+      "title_en": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+      "description_en": "Tech firms issue statement urging adoption of post-quantum cryptography amid AI threat, after warning from US agency\nA coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading cybersecurity figure warning “do not ignore this”.\nThe statement follows a notice from the US National Security Agency that unspecified discoveries by leading AI companies pose “a sig",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "image_url": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=140&quality=85&auto=format&fit=max&s=582bbb1304fe5a3d907514023dc0f8e6",
+      "pub_date": "Thu, 03 Dec 2026 08:21:15 GMT",
+      "author": "Dan Milmo, Robert Booth and Aisha Down",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "Microsoft",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/microsoft"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Cyberwar",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cyberwar"
+          }
+        },
+        {
+          "_": "Internet safety",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/internet-safety"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "Internet",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/internet"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-03T09:25:32.585Z",
+      "created_at": "2026-12-03T09:25:32.585Z"
+    },
+    {
+      "id": 31043,
+      "source": "The Guardian AI",
+      "title_en": "Here’s my problem with the AI apocalypse: how can the end of the world seem so boring? | Emma Brockes",
+      "description_en": "I get it: the threat posed by AI could not be more serious. Sadly it’s also significantly less interesting than whether Olivia Colman will be the next M in James Bond\nI thought I was doing well this week when I enabled Face ID on the banking apps on my phone. I’d been meaning to do it for a while, and although I couldn’t figure out the next step, which was to hide the apps in a secret folder, still, I thought, I’ve engaged with concerns around cybersecurity and done a responsible and also quite ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/03/ai-apocalypse-boring-serious-cyber-hacking",
+      "image_url": "https://i.guim.co.uk/img/media/54a6cfa02a75d907b2b8b3753dac591ce3be7777/413_0_4131_3305/master/4131.jpg?width=140&quality=85&auto=format&fit=max&s=24f17f09e9e14633794e0bb6cdaa8494",
+      "pub_date": "Thu, 03 Dec 2026 06:00:44 GMT",
+      "author": "Emma Brockes",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Cyberwar",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cyberwar"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:32.585Z",
+      "created_at": "2026-12-03T09:25:32.585Z"
+    },
+    {
+      "id": 31044,
+      "source": "The Guardian AI",
+      "title_en": "AI boom in Europe could create as much annual pollution as Belgium",
+      "description_en": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution a year\nEurope’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found.\nCarbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a first-of-its-kind analysis shows, with an increase in energy demand pumping out an extra 116m tonnes of",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+      "image_url": "https://i.guim.co.uk/img/media/56a04f1949f47c707b65244dfd378b036a7df02c/829_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=6c9bd18005fed5773370b956bc35f881",
+      "pub_date": "Thu, 03 Dec 2026 05:00:44 GMT",
+      "author": "Ajit Niranjan, Nico Schmidt and Ella Joyner",
+      "categories": [
+        {
+          "_": "Datacentres",
+          "$": {
+            "domain": "https://www.theguardian.com/world/datacentres"
+          }
+        },
+        {
+          "_": "Europe",
+          "$": {
+            "domain": "https://www.theguardian.com/world/europe-news"
+          }
+        },
+        {
+          "_": "Environment",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/environment"
+          }
+        },
+        {
+          "_": "Environmental activism",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/activism"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Pollution",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/pollution"
+          }
+        },
+        {
+          "_": "European Union",
+          "$": {
+            "domain": "https://www.theguardian.com/world/eu"
+          }
+        },
+        {
+          "_": "European Commission",
+          "$": {
+            "domain": "https://www.theguardian.com/world/european-commission"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Google",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/google"
+          }
+        },
+        {
+          "_": "Microsoft",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/microsoft"
+          }
+        },
+        {
+          "_": "Amazon",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/amazon"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:32.585Z",
+      "created_at": "2026-12-03T09:25:32.585Z"
+    },
+    {
+      "id": 31045,
+      "source": "Interesting Engineering",
+      "title_en": "First for Navy: USS John F. Kennedy sends nuclear power to base, enough for 20,000 homes",
+      "description_en": "The future USS John F. Kennedy (CVN-79) became the first U.S. nuclear-powered aircraft carrier to...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/kennedy-carrier-nuclear-power-norfolk",
+      "image_url": null,
+      "pub_date": "Thu, 03 Dec 2026 08:01:57 +0000",
+      "author": "Munis Raza",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-03T09:25:33.483Z",
+      "created_at": "2026-12-03T09:25:33.483Z"
+    },
+    {
+      "id": 31046,
+      "source": "Interesting Engineering",
+      "title_en": "Anthropic, OpenAI, Google and other tech giants back US’ quantum-safe encryption push",
+      "description_en": "Eight of the world’s largest technology firms have come together to back an urgent U.S....",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/tech-giants-back-quantum-resistant-encryption",
+      "image_url": null,
+      "pub_date": "Thu, 03 Dec 2026 05:10:32 +0000",
+      "author": "Mrigakshi Dixit",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:33.483Z",
+      "created_at": "2026-12-03T09:25:33.483Z"
+    },
+    {
+      "id": 31047,
+      "source": "Interesting Engineering",
+      "title_en": "Robot controller trained on one million designs works across unfamiliar robotic arms",
+      "description_en": "Researchers have developed a robotic control system that can adapt to different robot designs, allowing...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/omniact-robot-controller-million-designs",
+      "image_url": null,
+      "pub_date": "Thu, 03 Dec 2026 03:52:24 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:33.483Z",
+      "created_at": "2026-12-03T09:25:33.483Z"
+    },
+    {
+      "id": 31048,
+      "source": "CNBC Tech",
+      "title_en": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+      "description_en": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+      "image_url": null,
+      "pub_date": "Thu, 03 Dec 2026 03:51:36 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:33.972Z",
+      "created_at": "2026-12-03T09:25:33.972Z"
+    },
+    {
+      "id": 31049,
+      "source": "Product Hunt",
+      "title_en": "Rook for Agent Assurance",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/lambdatest",
+      "image_url": null,
+      "pub_date": "2026-11-26T12:56:24.000Z",
+      "author": "Rohan Chaubey",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:38.723Z",
+      "created_at": "2026-12-03T09:25:38.723Z"
+    },
+    {
+      "id": 31050,
+      "source": "Product Hunt",
+      "title_en": "Wiro AI",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/wiro-ai",
+      "image_url": null,
+      "pub_date": "2026-11-21T02:07:31.000Z",
+      "author": "Emin Budak",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:38.723Z",
+      "created_at": "2026-12-03T09:25:38.723Z"
+    },
+    {
+      "id": 31051,
+      "source": "Product Hunt",
+      "title_en": "Chui: AI Meeting Notes",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/chui-ai-meeting-notes",
+      "image_url": null,
+      "pub_date": "2026-12-02T19:32:49.000Z",
+      "author": "Emil Ivov",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:38.723Z",
+      "created_at": "2026-12-03T09:25:38.723Z"
+    },
+    {
+      "id": 31052,
+      "source": "Product Hunt",
+      "title_en": "Waku Agent",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/waku-one",
+      "image_url": null,
+      "pub_date": "2026-12-02T20:23:15.000Z",
+      "author": "Sean Chen",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:38.723Z",
+      "created_at": "2026-12-03T09:25:38.723Z"
+    },
+    {
+      "id": 31053,
+      "source": "Product Hunt",
+      "title_en": "Grok Build",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/grok-build",
+      "image_url": null,
+      "pub_date": "2026-12-02T04:19:42.000Z",
+      "author": "KP",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:38.723Z",
+      "created_at": "2026-12-03T09:25:38.723Z"
+    },
+    {
+      "id": 31054,
+      "source": "Product Hunt",
+      "title_en": "pagent",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/pagent",
+      "image_url": null,
+      "pub_date": "2026-10-13T12:16:19.000Z",
+      "author": "Christopher Helf",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:38.723Z",
+      "created_at": "2026-12-03T09:25:38.723Z"
+    },
+    {
+      "id": 31055,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Нейронки уничтожат весь интернет — прямо сейчас на нас надвигается реальная угроза из-за взлома всех популярных алгоритмов шифрования. На них держится 30% HTTPS-сертификатов, VPN, прокси, SSH-ключи",
+      "description_en": "⚡️ Нейронки уничтожат весь интернет — прямо сейчас на нас надвигается реальная угроза из-за взлома всех популярных алгоритмов шифрования. На них держится 30% HTTPS-сертификатов, VPN, прокси, SSH-ключи и цифровые подписи. Интернет не был готов к возможностям нейронок.Что происходит:• Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle уже опубликовали совместное заявление с призывом всем компаниям перейти на постквантовые алгоритмы шифрования.• Ранее с тем же заявлением высту",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33557",
+      "image_url": "https://cdn4.telesco.pe/file/dyd_2pGOFjfRaI86rB9z1c-TfZIM-lIZMswzWPoQW6mR_SwhEOvnI44eT7h5KL5rab-8y5ZIMFGMiew8QdvAaP-XT59bVSqHJfUC3viW-Cp-bhL43ct93o3-7TDcqanIkCJFIH8Jd8ns2O--OgDVj0i4y6d8HvITxbjjlegkFbzwbncMoqUYbCNPQzCWvcgO1NkWIeqaAds12s3o1wSI0W-NaD2f-yGH3uT51FbpC3uxPRhR-LUN4b-D5cb_OvTGbBgcO_YDgzPfGgxGhnu4D-J2NGNfASwdYGICgi6mPhmVNtNn8C5RjQY7YWroai1ID6EsIlNrTNf96-TXmw5Uvg.jpg",
+      "pub_date": "2026-12-03T08:12:08+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-03T09:25:39.374Z",
+      "created_at": "2026-12-03T09:25:39.374Z"
+    },
+    {
+      "id": 31056,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Игры на ПК и XBOX будут весить почти в два раза меньше, но есть нюансMicrosoft нашла способ снизить вес текстур до 50 %, прикрутив хайповый алгоритм сжатия zstd к своему протоколу DirectStorage.Он сна",
+      "description_en": "Игры на ПК и XBOX будут весить почти в два раза меньше, но есть нюансMicrosoft нашла способ снизить вес текстур до 50 %, прикрутив хайповый алгоритм сжатия zstd к своему протоколу DirectStorage.Он сначала ищет в файлах игры повторяющиеся блоки данных, заменяет все дубликаты короткими ссылками на первый попавшийся экземпляр, а уже затем разделяет оставшиеся уникальные текстуры на базовые цвета и индексы их оттенков, которые хранятся отдельно.Такой гибридный алгоритм компрессии должен позволить не",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37451",
+      "image_url": "https://cdn4.telesco.pe/file/q54Es4HBL0w2DMbz-MkaNQth6aqRPxOkSvdbpzdBYbY5sj_djYBVmi0xkFcjVfKGwTUUsibnrRnfuKfR8zzvZkR1Z_rkhCH2ixXOEWkbrM37ggMm09ek0uQ-PrRd268IegdVRgHCwrxSrK3rv0npv_7t26N8TJK1KFZy9HQ60ZS8Almn_tdV0b8CRwX711gg0L0e5B4aJ7-x9tpNPaObR2pv6z4x4xIuvbNpv2Oic_ovplnQPoRFl4bwvJBilq2ZsYKN38p9Xp-aoUqJCQp6Sl_Pm4Cftcfm74ydB_81hgMhmxAeH8Mnr_cYDMDDTDYmWti_cPDogcwLSz0ymblCjQ.jpg",
+      "pub_date": "2026-12-03T08:47:09+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-03T09:25:39.401Z",
+      "created_at": "2026-12-03T09:25:39.401Z"
+    },
+    {
+      "id": 31057,
+      "source": "XOR Journal (TG)",
+      "title_en": "Кажется, началось: АНБ США и сразу восемь IT-гигантов призвали как можно скорее перейти на постквантовую криптографию 👻Американские спецслужбы сообщили, что разработчики ИИ поделились с ними еще одни",
+      "description_en": "Кажется, началось: АНБ США и сразу восемь IT-гигантов призвали как можно скорее перейти на постквантовую криптографию 👻Американские спецслужбы сообщили, что разработчики ИИ поделились с ними еще одними открытиями, которые ставят под угрозу безопасность современных криптографических систем. Подробности при этом раскрывать не стали.Следом OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Cloudflare и Oracle совместно поддержали этот призыв ускорить переход на новые криптографические стандарты.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10652",
+      "image_url": "https://cdn4.telesco.pe/file/XCMYxAw1RZehvZD3yim_fFSEHBkapphlgNaT0qPHsiewZtFb7dPnCmwGnl7iml80nBbdG3njudHzvy4d3gYtraqAiiaeWivsLl_oRGazW8NxE9V0MM5jHOu6HZEUDSfF4-P3Irsv4H8bR-GrRwRyGHP9b1vP44a728t1Xa5tmavJOnuGGHupzmsb_Aoup5YRO3v7Lr3XrbTleqleFv8C3Wlu1oeCJf6KI8Y24OB_w5tRGqbfXqqwYepzNVM3gba6Sy_vdqx-kiHtcMtBq_qal5wMer0QKlO1Ze-tyvKAmuO4k3nvaCZeS1PrajHhKyMjJ9UQ27NoPyq52L5DDDB0Ow.jpg",
+      "pub_date": "2026-12-03T06:25:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:39.421Z",
+      "created_at": "2026-12-03T09:25:39.421Z"
+    },
+    {
+      "id": 31058,
+      "source": "Hi, AI English (TG)",
+      "title_en": "👍 Artificial \"Glue\" Rejuvenates Aging Egg CellsThe eggs are formed before birth and are not replenished throughout life. For decades, a protein called cohesin holds together the two identical copies ",
+      "description_en": "👍 Artificial \"Glue\" Rejuvenates Aging Egg CellsThe eggs are formed before birth and are not replenished throughout life. For decades, a protein called cohesin holds together the two identical copies of each chromosome: sister chromatids.Over time, the cohesin detaches from the chromatids, causing them to separate too early. This is a common cause of miscarriages and age-related fertility problems.🎓 German researchers developed a synthetic protein complex, TALhesin, that acts as a molecular glu",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/2979",
+      "image_url": "https://cdn4.telesco.pe/file/cXDp5PhY29W9N70ZVIB2aMmnAvKR8QX30AI9xdadp_uZfIRcaEIFC7fX0h8yo2iD8ME2BH_u0jxO5Ai474USWieL7GWc3BmaoKjd-acjpyttzdFGMf_4om_laRsQ-XEci-AwAsg2QpqKQSVtpYbyBfjY3LYae1fJgXJP9mz55Z9_g7bOvci5wpFJQaTW50OjQXDWNNUwRr4AzzB_itZime-DrIoEB_joSA0kw8_wJVlY3rFsYgxXGIHyTtKwP9XpFY4nJLcl9iQIJB5UqUbhY75F9KoW2Ajq3XT6BP954E1P-wSJb2G7O3DL3K-fCnMCHjWLqdiK15S4bRDwWuQiJA.jpg",
+      "pub_date": "2026-12-03T07:40:52+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-03T09:25:39.742Z",
+      "created_at": "2026-12-03T09:25:39.742Z"
+    },
+    {
+      "id": 31059,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👍 Искусственный «клей» омолодил старые яйцеклеткиЯйцеклетки начинают формироваться до рождения и не обновляются в течение жизни. Десятилетиями две идентичные половинки каждой хромосомы — сестринские ",
+      "description_en": "👍 Искусственный «клей» омолодил старые яйцеклеткиЯйцеклетки начинают формироваться до рождения и не обновляются в течение жизни. Десятилетиями две идентичные половинки каждой хромосомы — сестринские хроматиды — удерживает белок когезин.«Клей» постепенно разрушается, приводя к преждевременному разрыву связи. Это одна из частых причин выкидышей и возрастных проблем с зачатием.🎓 Немецкие ученые создали синтетический белковый комплекс TALhesin, который замещает когезин. Две молекулы прикрепляются ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3909",
+      "image_url": "https://cdn4.telesco.pe/file/v1WWhBy301L8EGLvALFUniCE6TeygV9DuVSWIN2v16_r_WiHq-bt_Y2zqljPbZYH39N20Lyg3KgLFesM1xpEEBKN8FvUdR8kn6UtbyBjXueSyVe0mKxNsNo3Q9iaxQcOzLyVN4bdygSBwJUIV-wYqpZ0D46SRlmlVAjHQk5VsuCFNOPq_HzvF5JA3rcXSWar0bkPkwfRDnDVUyxQ70XgtqQW7BevzPy8SlBxCsKDHIjDAuBoqNluUgbZYVpkeFc87R8dLP1vhz1GHp8Sw93QozxTB2YJZw8YZhPq-6XZoyjvtlYCGfrV7B1OZvs3d-9qL0_Ep4UDTxQQWqTqwSHUTA.jpg",
+      "pub_date": "2026-12-03T06:26:35+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:39.781Z",
+      "created_at": "2026-12-03T09:25:39.781Z"
+    },
+    {
+      "id": 31060,
+      "source": "AI Post (TG)",
+      "title_en": "⚡ Google's AI interpreter now starts translating your speech in under 2 secondsThe new Gemini 4 Live Translate cuts the wait before a translation begins from over three seconds to under two, Google sa",
+      "description_en": "⚡ Google's AI interpreter now starts translating your speech in under 2 secondsThe new Gemini 4 Live Translate cuts the wait before a translation begins from over three seconds to under two, Google says. It covers more than 70 languages and is rolling out in Google Translate and Google Meet.Its sibling, Gemini 4 Live, is already in the Gemini app. It starts answering in 0.39 seconds, more than 3x faster than the previous version, and can think harder when a task takes several steps. On a voice c",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8985",
+      "image_url": "https://cdn4.telesco.pe/file/JEN_GYGYuQ_ZKqSnDSY1pAJsypBvkbdfGqKAleLRjyeHDancl5E2rsxGoKm9aK0PiJBz5pMps8ii521ptoy518FhQVKuHiT7WWqTQMljrebpo9qygFMz7VYj4W-LssbVu2R9eN00TbWXJk7nPsk3tHu9xj87i3bdXeo1xhXUxEhr6X6p3MQaaqChCPxk0Cf-Q07iUQm5A4zSLfm5c7OM9inhqpkHr_FGjVIJp_PXVN1szCAhhbcLzBbh3Zj1-UCGMdL8LcfpG-FVI5xiyTWy-u992KZMhDwQW7qcqASlv3nzQMiv1Lo8xr08FqXeDVGdqZ37HwVAxFCVmLBKvMPwtA.jpg",
+      "pub_date": "2026-12-03T05:01:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:39.993Z",
+      "created_at": "2026-12-03T09:25:39.993Z"
+    },
+    {
+      "id": 31061,
+      "source": "AI Post (TG)",
+      "title_en": "🙃 OpenAI accused Musk's companies of breaking contracts. Now its models are back in his coding appOpenAI's models will stay in Grok Build, the AI coding app once called Cursor, under a new deal with ",
+      "description_en": "🙃 OpenAI accused Musk's companies of breaking contracts. Now its models are back in his coding appOpenAI's models will stay in Grok Build, the AI coding app once called Cursor, under a new deal with SpaceX reached on December 2.In August, after SpaceX bought Cursor, OpenAI moved to cut it off. It said it couldn't be confident SpaceX would follow its terms, \"based on our experience with Elon Musk's companies violating contracts.\" The shutoff was set for November 12, then extended.Now OpenAI says",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/8986",
+      "image_url": null,
+      "pub_date": "2026-12-03T07:17:49+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:39.993Z",
+      "created_at": "2026-12-03T09:25:39.993Z"
+    },
+    {
+      "id": 31062,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧮 DeepMind's Gemini agents cut fusion-simulation quantum costs 11.8x, and Lean checked every proofDeepMind used teams of Gemini 4 agents to rework known quantum algorithms, and each result is verifie",
+      "description_en": "🧮 DeepMind's Gemini agents cut fusion-simulation quantum costs 11.8x, and Lean checked every proofDeepMind used teams of Gemini 4 agents to rework known quantum algorithms, and each result is verified in Lean since nobody can run these circuits yet. The inertial confinement fusion circuit drops required memory from 5,650 to 4,338 error-corrected qubits, and the Lean library and verified solutions are open-sourced on GitHub.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1197",
+      "image_url": null,
+      "pub_date": "2026-12-03T05:01:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-03T09:25:40.437Z",
+      "created_at": "2026-12-03T09:25:40.437Z"
+    },
+    {
+      "id": 31063,
+      "source": "Prompt AI News (TG)",
+      "title_en": "💰 Jeff Dean's new startup just closed a $1.2B \"seed\" roundDiscovery Loop, founded in August with Sanjay Ghemawat, Oriol Vinyals and Quoc Le, raised the money from Radical and Khosla, plus Alphabet. M",
+      "description_en": "💰 Jeff Dean's new startup just closed a $1.2B \"seed\" roundDiscovery Loop, founded in August with Sanjay Ghemawat, Oriol Vinyals and Quoc Le, raised the money from Radical and Khosla, plus Alphabet. More than 200 angels also wrote checks, including Hinton, LeCun, Doudna and Fei-Fei Li.The pitch is automated experiment loops for ML, science and engineering, built on frontier models. The team is 43 people.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1198",
+      "image_url": null,
+      "pub_date": "2026-12-03T08:02:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-03T09:25:40.437Z",
+      "created_at": "2026-12-03T09:25:40.437Z"
     }
   ]
 }
