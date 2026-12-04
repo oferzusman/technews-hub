@@ -678380,6 +678380,59 @@
       "priority": "batch",
       "fetchedAt": "2026-12-04T13:52:15.112Z",
       "created_at": "2026-12-04T13:52:15.112Z"
+    },
+    {
+      "id": 31225,
+      "source": "The Verge AI",
+      "title_en": "DoorDash systems were hacked using ‘automated AI tools’",
+      "description_en": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted.\n\"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" Door",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "image_url": null,
+      "pub_date": "2026-12-04T13:57:34.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:59:59.331Z",
+      "created_at": "2026-12-04T13:59:59.331Z"
+    },
+    {
+      "id": 31226,
+      "source": "Interesting Engineering",
+      "title_en": "Video: 1X’s NEO humanoid pulls off backflip, shows off its dynamic movement capabilities",
+      "description_en": "1X Technologies’ NEO humanoid robot has performed a backflip, demonstrating a new level of dynamic...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/humanoid-lands-a-backflip",
+      "image_url": "https://www.youtube.com/embed/D9Br0hD6jUw",
+      "pub_date": "Fri, 04 Dec 2026 13:59:32 +0000",
+      "author": "Jijo Malayil",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T14:00:04.280Z",
+      "created_at": "2026-12-04T14:00:04.280Z"
+    },
+    {
+      "id": 31227,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 Bill Gates: We will see a huge number of cyberattacks now. I mean, a level that has never been seen in history.“Ultimately, all this code written by humans will be replaced by code written by artif",
+      "description_en": "🗣 Bill Gates: We will see a huge number of cyberattacks now. I mean, a level that has never been seen in history.“Ultimately, all this code written by humans will be replaced by code written by artificial intelligence, which will not have the vulnerabilities present in modern code.But there is always an imbalance between attack and defense. And right now, the attackers have the advantage”.@aipost 🏴",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9003",
+      "image_url": null,
+      "pub_date": "2026-12-04T13:58:22+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T14:00:10.558Z",
+      "created_at": "2026-12-04T14:00:10.558Z"
     }
   ]
 }
