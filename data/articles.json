@@ -678433,6 +678433,448 @@
       "priority": "hot",
       "fetchedAt": "2026-12-04T14:00:10.558Z",
       "created_at": "2026-12-04T14:00:10.558Z"
+    },
+    {
+      "id": 31228,
+      "source": "The Decoder",
+      "title_en": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+      "description_en": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem.\nThe article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 15:18:53 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Bill Gates"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:37.506Z",
+      "created_at": "2026-12-04T15:40:37.506Z"
+    },
+    {
+      "id": 31229,
+      "source": "Hugging Face Blog",
+      "title_en": "Ash: a leading Physical AI model built for the edge",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 15:30:06 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:37.686Z",
+      "created_at": "2026-12-04T15:40:37.686Z"
+    },
+    {
+      "id": 31230,
+      "source": "The Guardian AI",
+      "title_en": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+      "description_en": "As protests against the technology grow around the globe, here are some of the options for curbing its development\nProtesters will lead a “March Against the Machines” in London on Saturday as concerns mount over the impact of powerful AI systems. It follows the technology’s lightning rod status at the ballot box in the US midterms last month.\nAI is a contentious political issue and voters are reacting to it, including rising up against the datacentres that are the central nervous systems of the ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+      "image_url": "https://i.guim.co.uk/img/media/526c6b45bf7f68f5930e4bb0f153ca40f4291cd3/560_0_4822_3857/master/4822.jpg?width=140&quality=85&auto=format&fit=max&s=d6a0fe2a0e939af5507ecfedbcf072cc",
+      "pub_date": "Fri, 04 Dec 2026 14:47:55 GMT",
+      "author": "Dan Milmo and Aisha Down",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Protest",
+          "$": {
+            "domain": "https://www.theguardian.com/world/protest"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Datacentres - UK",
+          "$": {
+            "domain": "https://www.theguardian.com/uk-news/datacentres"
+          }
+        },
+        {
+          "_": "Datacentres",
+          "$": {
+            "domain": "https://www.theguardian.com/world/datacentres"
+          }
+        },
+        {
+          "_": "Technology policy",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/technology-policy"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:38.019Z",
+      "created_at": "2026-12-04T15:40:38.019Z"
+    },
+    {
+      "id": 31231,
+      "source": "The Guardian AI",
+      "title_en": "Martin Rowson on Trump and AI – cartoon",
+      "description_en": "Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
+      "image_url": "https://i.guim.co.uk/img/media/406fb99baaf802b1977c7d71b7bbec5d91f08492/0_6_4127_3301/master/4127.jpg?width=140&quality=85&auto=format&fit=max&s=fe471864e59c8050c08b2c0f7e97d687",
+      "pub_date": "Fri, 04 Dec 2026 15:35:37 GMT",
+      "author": "Martin Rowson",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "Jensen Huang",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/jensen-huang"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:38.020Z",
+      "created_at": "2026-12-04T15:40:38.020Z"
+    },
+    {
+      "id": 31232,
+      "source": "The Guardian AI",
+      "title_en": "King Charles warns ‘little time to lose’ to make AI safe at palace event",
+      "description_en": "King unveils 10 voluntary principles of responsible AI use at reception attended by Andy Burnham and tech leaders\nKing Charles has said “we have little time to lose” to make AI safe and called for a sense of “real, responsible urgency” as he encouraged industry leaders to take steps to ensure humans stay in control of the technology.\nSpeaking at a Buckingham Palace event attended by Andy Burnham and senior figures from the biggest AI and tech companies, Charles said that in recent weeks the need",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+      "image_url": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=140&quality=85&auto=format&fit=max&s=7f778f65270b6d667e6d0a4ede924ef9",
+      "pub_date": "Fri, 04 Dec 2026 14:40:51 GMT",
+      "author": "Robert Booth UK technology editor",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "King Charles III",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/prince-charles"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Google",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/google"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "George Osborne",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/georgeosborne"
+          }
+        },
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "Monarchy",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/monarchy"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:38.020Z",
+      "created_at": "2026-12-04T15:40:38.020Z"
+    },
+    {
+      "id": 31233,
+      "source": "The Guardian AI",
+      "title_en": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+      "description_en": "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking\n“Open different doors. You may find a ‘you’ there that you never knew was yours,” reads my latest job application rejection letter from yet another recruiter. “Anything can happen,” promises the slightly mangled Mary Poppins quote.\nAs a 36-year-old who once worked in communications, I’ve applied for jobs across three separate decades, which means I’ve seen ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+      "image_url": "https://i.guim.co.uk/img/media/5c7de513e1be451948472c903b15c05a692c855a/1250_0_5622_4500/master/5622.jpg?width=140&quality=85&auto=format&fit=max&s=6f787b598836f5421b79b60d873d150e",
+      "pub_date": "Fri, 04 Dec 2026 14:00:56 GMT",
+      "author": "Francisco Dominguez",
+      "categories": [
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/business-australia"
+          }
+        },
+        {
+          "_": "Australia news",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australia-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:38.020Z",
+      "created_at": "2026-12-04T15:40:38.020Z"
+    },
+    {
+      "id": 31234,
+      "source": "New Atlas",
+      "title_en": "Lip-reading headphones designed to replace your keyboard",
+      "description_en": "A San Francisco-based startup is racing to develop headphones that can read your lips and turn everything you silently say into dictated text and commands for your computer.\nContinue Reading\nCategory: Wearables, Consumer Tech, Technology\nTags: Speech, Artificial Intelligence, Headphones",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/wearables/tacit-lip-reading-headphones/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 14:27:00 GMT",
+      "author": "Abhimanyu Ghoshal",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:38.037Z",
+      "created_at": "2026-12-04T15:40:38.037Z"
+    },
+    {
+      "id": 31235,
+      "source": "Interesting Engineering",
+      "title_en": "Fossil spikes reveal complex beak that may have helped cool dinosaur’s brain",
+      "description_en": "Despite the shape of its fossilized skull, a duck-billed dinosaur may have possessed a more...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/fossil-scans-beak-duck-billed-dinosaur",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 14:40:00 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:39.662Z",
+      "created_at": "2026-12-04T15:40:39.662Z"
+    },
+    {
+      "id": 31236,
+      "source": "Nature Machine Intelligence",
+      "title_en": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.nature.com/articles/s42256-026-01338-1",
+      "image_url": null,
+      "pub_date": "2026-12-04T00:00:00.000Z",
+      "author": "Changde Du",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T15:40:39.803Z",
+      "created_at": "2026-12-04T15:40:39.803Z"
+    },
+    {
+      "id": 31237,
+      "source": "CNBC Tech",
+      "title_en": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "description_en": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 13:57:27 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:39.879Z",
+      "created_at": "2026-12-04T15:40:39.879Z"
+    },
+    {
+      "id": 31238,
+      "source": "Tom's Hardware",
+      "title_en": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+      "description_en": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/YZyzJanYmorEVRZ5yxqfwX-1920-80.jpg",
+      "pub_date": "Fri, 04 Dec 2026 14:45:00 +0000",
+      "author": " Joel Loynds ",
+      "categories": [
+        "Laptops"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:39.922Z",
+      "created_at": "2026-12-04T15:40:39.922Z"
+    },
+    {
+      "id": 31239,
+      "source": "XOR Journal (TG)",
+      "title_en": "Упрощаем рутину: Яндекс 360 выкатил ноябрьские обновления сразу для шести своих сервисов — от ИИ-конспектов до публичных API 😨Главное:🟢 ИИ-конспекты Телемоста перевели на новую языковую модель, кото",
+      "description_en": "Упрощаем рутину: Яндекс 360 выкатил ноябрьские обновления сразу для шести своих сервисов — от ИИ-конспектов до публичных API 😨Главное:🟢 ИИ-конспекты Телемоста перевели на новую языковую модель, которая работает точнее. После звонка теперь приходит письмо с кратким  содержанием встречи, договорённостями, открытыми вопросами и планами на следующую встречу.🟢 Плюс чаты в Телемосте теперь можно выделять пачкой: раскидывать по папкам, отмечать прочитанными или вырубать уведомления.🟢 В Документах п",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10661",
+      "image_url": "https://cdn4.telesco.pe/file/R_2kWNM6FlRx-SBez9i_caUMHtEzymQFcKn0YHP5pyobF6psDeP8L5O50DJdinLNEUqw_ykH2lJpX3zoUybrbI9AUZAMFv9Z2ak9Pey1lmYLp0ypc9iHlgRwb2JG2WuEFh-HP32GQuWmC8rCoZC_FcVaslUYh0AkWoIwfUi2Voj8w4kfSLXo584Hhp-uIPZfog9IG1i5fTeBGr_GjKIr2pQEfW-I-9MNi8_MImUCA9IXakoL7csz8M4ENcyQlRLYyWMvrTeb1jIxcnWie4SzyW9u4uk6tPsFQd7vBLbqFOeKDTEYkdbYjV_WT124szl5S4X2GE7aZjVeca2vHsedow.jpg",
+      "pub_date": "2026-12-04T14:05:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:45.199Z",
+      "created_at": "2026-12-04T15:40:45.199Z"
+    },
+    {
+      "id": 31240,
+      "source": "XOR Journal (TG)",
+      "title_en": "Каждый четвёртый зумер заметил ухудшение собственных навыков из-за ИИ — показало исследование Anthropic 😨Компания опросила более 2000 пользователей Claude и обнаружила, что 25% участников в возрасте ",
+      "description_en": "Каждый четвёртый зумер заметил ухудшение собственных навыков из-за ИИ — показало исследование Anthropic 😨Компания опросила более 2000 пользователей Claude и обнаружила, что 25% участников в возрасте 18–24 лет заметили ухудшение хотя бы одного навыка вроде программирования после начала использования ИИ. Если что, среди юзеров 45 и больше лет таких лишь 7%.Более того, 5% всех опрошенных пользователей столкнулись с проблемами в отношениях с окружающими из-за использования ИИ, а у 4% нейронка ВООБЩ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10662",
+      "image_url": "https://cdn4.telesco.pe/file/pPT3nPVw3JApc1W_GGu0VwpxGTO27pCQi8QgPkvS5xMEYKY_6oYyA80UOAlNtkfki-RkFa2fXoUdku4DL0lXH_CJCgiFZJMEeRK4OFGDZgH-NeY8BAIIsiEdDB0CmDQQDXkX7AHC_z_ArQ_DCGJnpctvbRzt84_egbNVW1NdbdbH_Xe5jvm55T2WVdFWSHoD47cmUCq3R5qEg8idNs3ZZfhv9d-P92vrKcU4weHOTVKKiqoN92PlGvux5eRBC54LYTBaTUXqr6KY3nU0dOm82U34oVBAHfZJ4BROHnQzu-kmJ9xhdWfYazZaE8HOf_k_fXInTV84ZEz5G2Qw36zaDg.jpg",
+      "pub_date": "2026-12-04T14:36:03+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:45.199Z",
+      "created_at": "2026-12-04T15:40:45.199Z"
+    },
+    {
+      "id": 31241,
+      "source": "Prompt AI News (TG)",
+      "title_en": "💰 Cognition raises $3B at a $78B valuation, and Devin is now past $1.4B run-rateFounders Fund, General Catalyst, Lightspeed, Khosla and Avenir led the round, Cognition says. Run-rate went from nearly",
+      "description_en": "💰 Cognition raises $3B at a $78B valuation, and Devin is now past $1.4B run-rateFounders Fund, General Catalyst, Lightspeed, Khosla and Avenir led the round, Cognition says. Run-rate went from nearly $900M in September to over $1.4B, and daily merged Devin PRs are up 95%. About 20% of Devin sessions now involve security work, and Citi has rolled it out to 14,000 engineers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1212",
+      "image_url": null,
+      "pub_date": "2026-12-04T14:37:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T15:40:46.051Z",
+      "created_at": "2026-12-04T15:40:46.051Z"
     }
   ]
 }
