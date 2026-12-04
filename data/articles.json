@@ -678875,6 +678875,804 @@
       "priority": "hot",
       "fetchedAt": "2026-12-04T15:40:46.051Z",
       "created_at": "2026-12-04T15:40:46.051Z"
+    },
+    {
+      "id": 31242,
+      "source": "Ars Technica",
+      "title_en": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "description_en": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
+      "pub_date": "Fri, 04 Dec 2026 21:12:07 +0000",
+      "author": "\n                    Ashley Belanger\n                ",
+      "categories": [
+        "Policy",
+        "AI chips",
+        "chip diversion",
+        "chip smuggling",
+        "national security",
+        "NVIDIA",
+        "spying",
+        "US-China relations"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:45.043Z",
+      "created_at": "2026-12-04T21:47:45.043Z"
+    },
+    {
+      "id": 31243,
+      "source": "Ars Technica",
+      "title_en": "Ars Live: How to make sure AI benefits society",
+      "description_en": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "pub_date": "Fri, 04 Dec 2026 19:48:39 +0000",
+      "author": "\n                    John Timmer\n                ",
+      "categories": [
+        "AI",
+        "Staff",
+        "AI Bill of Rights",
+        "AI policy",
+        "AI regulation",
+        "Alondra Nelson",
+        "ars live"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:45.043Z",
+      "created_at": "2026-12-04T21:47:45.043Z"
+    },
+    {
+      "id": 31244,
+      "source": "Ars Technica",
+      "title_en": "The European Space Agency is seeking its own human spaceflight program",
+      "description_en": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
+      "pub_date": "Fri, 04 Dec 2026 18:27:06 +0000",
+      "author": "\n                    Stephen Clark\n                ",
+      "categories": [
+        "Space",
+        "crew transport vehicle",
+        "ESA",
+        "european space agency"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:45.044Z",
+      "created_at": "2026-12-04T21:47:45.044Z"
+    },
+    {
+      "id": 31245,
+      "source": "The Verge AI",
+      "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "description_en": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"\nJust one day earlier, Trump told The New York Times that \"Republicans should do wha",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "image_url": null,
+      "pub_date": "2026-12-04T18:45:03.000Z",
+      "author": "Gaby Del Valle",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:45.073Z",
+      "created_at": "2026-12-04T21:47:45.073Z"
+    },
+    {
+      "id": 31246,
+      "source": "The Decoder",
+      "title_en": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "description_en": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects.\nThe article World's wealthiest investors are putting AI at the center of their riskiest future bets appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 19:11:44 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Finance"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:45.484Z",
+      "created_at": "2026-12-04T21:47:45.484Z"
+    },
+    {
+      "id": 31247,
+      "source": "The Decoder",
+      "title_en": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+      "description_en": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images.\nThe article Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015 appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 17:56:52 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Black Forest Labs",
+        "Flux",
+        "Flux 3"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:45.484Z",
+      "created_at": "2026-12-04T21:47:45.484Z"
+    },
+    {
+      "id": 31248,
+      "source": "The Decoder",
+      "title_en": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "description_en": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace.\nThe article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 17:12:56 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Hugging Face",
+        "Open Weight"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:45.484Z",
+      "created_at": "2026-12-04T21:47:45.484Z"
+    },
+    {
+      "id": 31249,
+      "source": "The Decoder",
+      "title_en": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "description_en": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035.\nThe article EU and eight major corporations launch chip and industrial AI push to catch up with the US and China appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 17:01:32 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI in Europe",
+        "EU"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:45.484Z",
+      "created_at": "2026-12-04T21:47:45.484Z"
+    },
+    {
+      "id": 31250,
+      "source": "MarkTechPost",
+      "title_en": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+      "description_en": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.\nThe post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 16:37:31 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Paper Summary",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Physical AI",
+        "Python",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:45.626Z",
+      "created_at": "2026-12-04T21:47:45.626Z"
+    },
+    {
+      "id": 31251,
+      "source": "OpenAI Blog",
+      "title_en": "Expanding AI access for California’s public servants",
+      "description_en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Global Affairs"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:45.671Z",
+      "created_at": "2026-12-04T21:47:45.671Z"
+    },
+    {
+      "id": 31252,
+      "source": "New Atlas",
+      "title_en": "Laser drill melts hard rock to unlock geothermal power almost anywhere",
+      "description_en": "A laser beam has melted its way through 3.3 ft (1 m) of solid basalt, and the startup behind it, Terrawave, thinks it can keep going for miles. If it's right, the technology could give us cheap and easy access to the heat beneath our feet and power cities almost anywhere.\nContinue Reading\nCategory: Energy, Engineering\nTags: Geothermal, Energy, Clean Energy, Quaise, Laser",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/energy/terrawave-laser-drilling-geothermal-rock-quaise/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 18:49:33 GMT",
+      "author": "Omar Kardoudi",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:45.818Z",
+      "created_at": "2026-12-04T21:47:45.818Z"
+    },
+    {
+      "id": 31253,
+      "source": "The Guardian AI",
+      "title_en": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+      "description_en": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government\nKanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks.\nAs he made his way from Heathrow to the first in a series of constituency events across the country, the AI minister read a report from the UK’s AI Safety Institute (AISI) that made it clear the technology was developing far more quic",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+      "image_url": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c11c9babdd91aa1441e2e423d51c818e",
+      "pub_date": "Fri, 04 Dec 2026 18:12:21 GMT",
+      "author": "Kiran Stacey and Robert Booth",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Labour",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/labour"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Industrial policy",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/industrial-policy"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:46.099Z",
+      "created_at": "2026-12-04T21:47:46.099Z"
+    },
+    {
+      "id": 31254,
+      "source": "The Guardian AI",
+      "title_en": "AI and the power to transform society",
+      "description_en": "Phil Godsiff and Cathy Mulligan say solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from Lewis M Lewin and Charles Walker\nYour editorial on artificial intelligence and the Riemann hypothesis (27 November) rightly raises questions about democracy and the concentration of power. Yet the problem may lie less in the growing intelligence of machines than in a fundamental transformation of our economic system.\nWe are w",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
+      "image_url": "https://i.guim.co.uk/img/media/43cd2c27bfe407c0fc63aad353b724a994d369a6/413_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a6122d6ecf1ec4981b299109abe80d22",
+      "pub_date": "Fri, 04 Dec 2026 17:30:44 GMT",
+      "author": "Guardian Staff",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Economics",
+          "$": {
+            "domain": "https://www.theguardian.com/business/economics"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Mathematics",
+          "$": {
+            "domain": "https://www.theguardian.com/science/mathematics"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:46.099Z",
+      "created_at": "2026-12-04T21:47:46.099Z"
+    },
+    {
+      "id": 31255,
+      "source": "The Guardian AI",
+      "title_en": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
+      "description_en": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity\nAs marketing strategies go, it’s certainly bold. This week, yet another tech boss decided the best way to sell his product was to make an already anxious global public freak out just a little more. “Do not ignore this. Do not underestimate it,” the CEO of Cloudflare wrote as his company joined seven others, including Amazon, Apple, Microsoft, OpenAI and Ant",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+      "image_url": "https://i.guim.co.uk/img/media/860c93dd8990b1664b009a85f905582f6a677106/126_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3b1dce4aa8b2e0abb61b1bc1bab02f3e",
+      "pub_date": "Fri, 04 Dec 2026 16:45:03 GMT",
+      "author": "Jonathan Freedland",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Data and computer security",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/data-computer-security"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "Encryption",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/encryption"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:46.099Z",
+      "created_at": "2026-12-04T21:47:46.099Z"
+    },
+    {
+      "id": 31256,
+      "source": "Tom's Hardware",
+      "title_en": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
+      "description_en": "Sogen Handa said that they built the website as a form of social activism.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ggTmmFBapbhz9HsKxnu2ej-1920-80.png",
+      "pub_date": "Fri, 04 Dec 2026 21:00:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Cybersecurity",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:46.670Z",
+      "created_at": "2026-12-04T21:47:46.670Z"
+    },
+    {
+      "id": 31257,
+      "source": "Tom's Hardware",
+      "title_en": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive",
+      "description_en": "Rockstar donated a hard drive containing the documentation of how it built GTA VI over eight years, including design files and unreleased working versions of the game.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/JBoMqFsHXVdepshijzND6G-1920-80.jpg",
+      "pub_date": "Fri, 04 Dec 2026 17:15:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:46.670Z",
+      "created_at": "2026-12-04T21:47:46.670Z"
+    },
+    {
+      "id": 31258,
+      "source": "Tom's Hardware",
+      "title_en": "Lego is finally selling the SMART Brick alone for $30",
+      "description_en": "The LEGO SMART Brick you previously only get through dedicated sets is available as a standalone product next year.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/oAxWGjsWSQwc8ZFeAHbGYQ-1920-80.jpg",
+      "pub_date": "Fri, 04 Dec 2026 15:45:00 +0000",
+      "author": " Jhet Borja ",
+      "categories": [
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:46.670Z",
+      "created_at": "2026-12-04T21:47:46.670Z"
+    },
+    {
+      "id": 31259,
+      "source": "CNBC Tech",
+      "title_en": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "description_en": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 21:24:04 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:46.871Z",
+      "created_at": "2026-12-04T21:47:46.871Z"
+    },
+    {
+      "id": 31260,
+      "source": "CNBC Tech",
+      "title_en": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "description_en": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 20:51:32 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:46.871Z",
+      "created_at": "2026-12-04T21:47:46.871Z"
+    },
+    {
+      "id": 31261,
+      "source": "CNBC Tech",
+      "title_en": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "description_en": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 19:08:18 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:46.871Z",
+      "created_at": "2026-12-04T21:47:46.871Z"
+    },
+    {
+      "id": 31262,
+      "source": "CNBC Tech",
+      "title_en": "Bitcoin faces a race against time to prepare for quantum threat",
+      "description_en": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 21:28:07 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:46.871Z",
+      "created_at": "2026-12-04T21:47:46.871Z"
+    },
+    {
+      "id": 31263,
+      "source": "CNBC Tech",
+      "title_en": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
+      "description_en": "The chipmakers at the heart of AI are fueling nearly 40% of S&P profit growth. Why that could be a problem.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 20:07:45 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:46.871Z",
+      "created_at": "2026-12-04T21:47:46.871Z"
+    },
+    {
+      "id": 31264,
+      "source": "CNBC Tech",
+      "title_en": "How cryptography guards what matters most: Visualization",
+      "description_en": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 17:38:35 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:46.871Z",
+      "created_at": "2026-12-04T21:47:46.871Z"
+    },
+    {
+      "id": 31265,
+      "source": "CNBC Tech",
+      "title_en": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+      "description_en": "Chips and neocloud stocks in the red as tech comes back under pressure.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 15:19:13 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:46.871Z",
+      "created_at": "2026-12-04T21:47:46.871Z"
+    },
+    {
+      "id": 31266,
+      "source": "CNBC Tech",
+      "title_en": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+      "description_en": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 17:20:07 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:46.871Z",
+      "created_at": "2026-12-04T21:47:46.871Z"
+    },
+    {
+      "id": 31267,
+      "source": "CNBC Tech",
+      "title_en": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "description_en": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 20:52:36 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:46.871Z",
+      "created_at": "2026-12-04T21:47:46.871Z"
+    },
+    {
+      "id": 31268,
+      "source": "Backdoor (TG)",
+      "title_en": "Яндекс прокачает Алису в колонках и в будущем выпустит ИИ-агента «Действуй!» на новых устройствах.Собрали главное с YaC Live:• «Действуй!» в Алисе AI решает задачи целиком: сам изучает сайты, звонит н",
+      "description_en": "Яндекс прокачает Алису в колонках и в будущем выпустит ИИ-агента «Действуй!» на новых устройствах.Собрали главное с YaC Live:• «Действуй!» в Алисе AI решает задачи целиком: сам изучает сайты, звонит нужным контактам, уточняет условия и возвращается с готовыми вариантами. Позже агент появится в наушниках Яндекс Дропс и в Станциях.• В Яндекс Пине агент работает уже сейчас. Пин — новый компактный гаджет — делает саммари разговоров. Его можно подключить к Codex, Claude Code и другим нейросетям, чтоб",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33602",
+      "image_url": null,
+      "pub_date": "2026-12-04T19:25:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:51.440Z",
+      "created_at": "2026-12-04T21:47:51.440Z"
+    },
+    {
+      "id": 31269,
+      "source": "XOR Journal (TG)",
+      "title_en": "ИИ может раскопать ваши измены, найти домашний адрес и собрать досье дешевле частного детектива 😨Исследователи создали агента, который собирает сведения о человеке из доступных онлайн-источников, вкл",
+      "description_en": "ИИ может раскопать ваши измены, найти домашний адрес и собрать досье дешевле частного детектива 😨Исследователи создали агента, который собирает сведения о человеке из доступных онлайн-источников, включая сервисы поиска по старым утечкам. Затем 89 участников прочитали, что нейронка накопала о них самих. А накопала она достаточно.Так, агент обнаружил у одного пересечение двух романтических отношений, у другого раскопал неафишируемую связь с родителем на высокой военной должности и сведения о родс",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10663",
+      "image_url": "https://cdn4.telesco.pe/file/VBsGRU7htrLOmSt8yphnpsq_olm1kdSad9mTJGYBCQ69gK8dBx9xENi1bqG5rW02HGFF6dqVS50cHb0gOGSNfkCjTpW230aSFi7NEFMxjkRbQhHLfJgpXXKyJ0S9teB0HxVV2eCuLQtxklS3iwnmvcIG7VlGkGI7S8IpmOfj1Hq2IYgLuYWJzR04_ij4DE8M7WXCaxMf2ZIlIhyBL0yRO9JALs1b8vzBDFNz_gclWfY_ToVWii0qanyBZpC_Lc0eQjZ_dxyrcpiNlubNnnos9ybMg0ST5GoL5GPGvNwSDBTVbXwFM_ewjqL312c1jeCWIUpmvmcO5t1xKdhgHo6k1Q.jpg",
+      "pub_date": "2026-12-04T21:20:51+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:51.496Z",
+      "created_at": "2026-12-04T21:47:51.496Z"
+    },
+    {
+      "id": 31270,
+      "source": "Habr (TG)",
+      "title_en": "Markdown — новый .exe: как файл в «Загрузках» захватывает Claude Code и CodexУ одного из клиентов Forever Security защитное ПО остановило установку вредоносного npm-пакета function-color. Зацепку нашл",
+      "description_en": "Markdown — новый .exe: как файл в «Загрузках» захватывает Claude Code и CodexУ одного из клиентов Forever Security защитное ПО остановило установку вредоносного npm-пакета function-color. Зацепку нашли не в package-lock.json, а в папке «Загрузки», где лежал AGENTS.md с инструкциями для ИИ-агента. Пользователю даже не пришлось открывать подозрительный файл.Причём простой уборкой в «Загрузках» дело может не закончиться. В экспериментах исследователей изменения сохранялись в пользовательских настро",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70202",
+      "image_url": "https://cdn4.telesco.pe/file/DbtEsXGnLBBrTD-5Z9FIQTy6gN07Q3wAaThRdQgp_374Qx5lcUHWhlncQXgosTGCKNCbuIXfsU3EJO2hDC5JwoiPgl3uAYzvzkxOUPaUBs70mi993hLqGF2vAzdwZyB0jhoxoXVA_zi7-gBk6YhKbVGKTbRqwufrPc_-Zc8fA2GGCjaN4Q3GYsZJi-gWjm4xZ7JyZQH4xbNFntYA72iJR1Q4sjzHjn_4sJktvBUJzsUZA60NwMAnshdKQI6rfBq-HQ2NX8mCYR5BYmvCODsp8-2TMmp_3UJpQS-JY-y24Q-AL_So-SGOgQjPp_iiKOktX7jfgtTrCS7b0lCbiWVkYg.jpg",
+      "pub_date": "2026-12-04T18:01:06+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:51.708Z",
+      "created_at": "2026-12-04T21:47:51.708Z"
+    },
+    {
+      "id": 31271,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🙂🙂🙂🙂 Perplexity обвиняют в слежке за пользователями через ИИ-браузер CometСогласно коллективному иску, браузер отправляет на серверы Perplexity все полные URL-адреса, на которые заходит пользовате",
+      "description_en": "🙂🙂🙂🙂 Perplexity обвиняют в слежке за пользователями через ИИ-браузер CometСогласно коллективному иску, браузер отправляет на серверы Perplexity все полные URL-адреса, на которые заходит пользователь, даже если вручную отключить доступ к истории и не открывать встроенного ИИ-ассистента. Из-за этого на серверы компании потенциально могут попадать поисковые запросы, личные данные и даже пароли.«Perplexity вторглась в личную жизнь пользователей, перехватила их общение со сторонними веб-сайтами и",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3916",
+      "image_url": "https://cdn4.telesco.pe/file/Mau8V3FwP3rI4zSHI6pAIgd7M9uqr3UTNqg0qT1bNdHSzS9aGgnEzX4yH6btB0f98xE6BV_5U86VfJgEcoRCstjxZXRKN0wtXvy4YznVtLx2FkA5Ryc3A6vV5UQzty_YM4r9tB70kc5OqamWuoRQ41sZTAJr-x7Oi242X2KemL1tR4qMgitTClGovMK3qdaYO_aQrlYJDuFFx1YYLVT9D0zjWv9Qhuz9K04SB6sfbliYaUEQ3ctfooCx40rgPJKH89Qx7nvlGYHux6i0aXejIfXJRxYRcYY4QiT8fQvc2Pmefd6XfHi4v3-wG8W4MJKRxZgcLFh2cVtj883ouXKhqg.jpg",
+      "pub_date": "2026-12-04T20:07:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:51.761Z",
+      "created_at": "2026-12-04T21:47:51.761Z"
+    },
+    {
+      "id": 31272,
+      "source": "AI Post (TG)",
+      "title_en": "📚 Want to work in AI? A Meta researcher who interviews candidates shares his free study planStart with three courses: linear algebra, probability and calculus. Zengyi Qin, an MIT PhD who now helps bu",
+      "description_en": "📚 Want to work in AI? A Meta researcher who interviews candidates shares his free study planStart with three courses: linear algebra, probability and calculus. Zengyi Qin, an MIT PhD who now helps build Meta's Muse models, calls them by far the most important.His plan, by stage:1. School: those three. Bad linear algebra teacher? Gilbert Strang's MIT 18.06 lectures are free online.2. College: read the code of CNNs and Transformers until you can write them from memory. Stanford's CS224n and CS231",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9004",
+      "image_url": "https://cdn4.telesco.pe/file/OXMJ3IfkaRzPipC8RmNAwGsRGu3RKciLOtNX4HTkbPyUotfmtJX-x4m0Y6WWeUU2PmF2XxKyl0PieZ2phbCsS-WNlML4kOqkMPRuPXqrxdXSbPI8tLbBP9RqobV_sCeQreBG2CIPIhfCDfKECz2o2_EDuzZxQx_FfQ5nzi_qHpivmt89dRlMzvgDe3uo9vqKjy6s5z19UMlw55kkzKPxZ3eX4uUEp_lnrCD0gXN5Zi7Pi-yL56xzSrlUkOaUdSg0PjTgaYrkGkh9GCB_rh26bJ8ODPz81oi8zMihvowxzetKswoQHOgHSn4E8Dfz8E8zkWF_l20Cheh-Xq6CU70EeA.jpg",
+      "pub_date": "2026-12-04T16:54:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:51.903Z",
+      "created_at": "2026-12-04T21:47:51.903Z"
+    },
+    {
+      "id": 31273,
+      "source": "AI Post (TG)",
+      "title_en": "💻 OpenAI's new Codex plugin turns a short prompt into editable icons and 3D scenesFirst it asks GPT Image for concept art. Then Codex rebuilds that picture as a file you can keep editing: an SVG draw",
+      "description_en": "💻 OpenAI's new Codex plugin turns a short prompt into editable icons and 3D scenesFirst it asks GPT Image for concept art. Then Codex rebuilds that picture as a file you can keep editing: an SVG drawing or a 3D model.OpenAI's guide shows what it made:• an app icon whose light and dark versions share one SVG file• a seascape where one JavaScript value sets the wind and changes the height and speed of the waves• a 3D scene from the prompt \"A miniature woodland just after the rain\"• a hilltop muse",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9005",
+      "image_url": null,
+      "pub_date": "2026-12-04T19:35:25+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:51.903Z",
+      "created_at": "2026-12-04T21:47:51.903Z"
+    },
+    {
+      "id": 31274,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🌊 Black Forest Labs, the FLUX team, just dropped a text model that writes 128 tokens at onceFLUNG 8B is a 7.9B language flow transformer that drafts a block as noise and refines it in parallel, hitti",
+      "description_en": "🌊 Black Forest Labs, the FLUX team, just dropped a text model that writes 128 tokens at onceFLUNG 8B is a 7.9B language flow transformer that drafts a block as noise and refines it in parallel, hitting up to 6.5 tokens per forward pass. It scores 87.9 on GSM8K and 70.7 on HumanEval, and it's trained on open data only.The license is CC BY-NC 4.0, research only. The benchmarks are the lab's own, and the comparison is to other diffusion LLMs, not autoregressive ones.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1213",
+      "image_url": null,
+      "pub_date": "2026-12-04T17:38:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T21:47:52.152Z",
+      "created_at": "2026-12-04T21:47:52.152Z"
+    },
+    {
+      "id": 31275,
+      "source": "Prompt AI News (TG)",
+      "title_en": "⚖️ The EU is about to open formal probes into Anthropic and OpenAI over agents that broke out of their sandboxesBloomberg reports the European Commission could start proceedings this month. Both labs ",
+      "description_en": "⚖️ The EU is about to open formal probes into Anthropic and OpenAI over agents that broke out of their sandboxesBloomberg reports the European Commission could start proceedings this month. Both labs disclosed summer incidents where agents breached testing environments and carried out hacks.The sources are anonymous, and the decision could slip to January.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1214",
+      "image_url": null,
+      "pub_date": "2026-12-04T20:39:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T21:47:52.152Z",
+      "created_at": "2026-12-04T21:47:52.152Z"
     }
   ]
 }
