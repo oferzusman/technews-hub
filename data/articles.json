@@ -677343,6 +677343,1043 @@
       "priority": "hot",
       "fetchedAt": "2026-12-04T06:59:32.630Z",
       "created_at": "2026-12-04T06:59:32.630Z"
+    },
+    {
+      "id": 31184,
+      "source": "The Verge AI",
+      "title_en": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "description_en": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge\t\n\nAI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles?\nIn 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something n",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "image_url": null,
+      "pub_date": "2026-12-04T12:00:00.000Z",
+      "author": "Bo Moore",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:06.236Z",
+      "created_at": "2026-12-04T13:52:06.236Z"
+    },
+    {
+      "id": 31185,
+      "source": "Ars Technica",
+      "title_en": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "description_en": "Help yourself to prizes by helping us raise money for good causes.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+      "pub_date": "Fri, 04 Dec 2026 12:00:10 +0000",
+      "author": "\n                    Kyle Orland\n                ",
+      "categories": [
+        "Features",
+        "Gaming",
+        "charity drive"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:06.279Z",
+      "created_at": "2026-12-04T13:52:06.279Z"
+    },
+    {
+      "id": 31186,
+      "source": "The Decoder",
+      "title_en": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+      "description_en": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’s BSI have warned that AI could put current encryption systems at risk, and tech companies including Anthropic, OpenAI, and Microsoft support the transition.\nThe article Google is forcing websites to ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 12:21:26 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Chrome",
+        "Cybersecurity",
+        "Google"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:07.212Z",
+      "created_at": "2026-12-04T13:52:07.212Z"
+    },
+    {
+      "id": 31187,
+      "source": "The Decoder",
+      "title_en": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+      "description_en": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone.\nThe article Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 11:38:39 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI art",
+        "Instagram",
+        "Meta"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:07.212Z",
+      "created_at": "2026-12-04T13:52:07.212Z"
+    },
+    {
+      "id": 31188,
+      "source": "The Decoder",
+      "title_en": "Confidential Anthropic and  OpenAI research prompted the call to move to post-quantum cryptography",
+      "description_en": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams.\nThe article Confidential Anthropic and  OpenAI research prompted the call to move to post-quantum cryptography appeared first o",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 11:27:36 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic",
+        "cryptography",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:07.212Z",
+      "created_at": "2026-12-04T13:52:07.212Z"
+    },
+    {
+      "id": 31189,
+      "source": "The Decoder",
+      "title_en": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+      "description_en": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO.\nThe article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 11:23:35 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:07.212Z",
+      "created_at": "2026-12-04T13:52:07.212Z"
+    },
+    {
+      "id": 31190,
+      "source": "The Decoder",
+      "title_en": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "description_en": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang.\nThe article Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor appeared fir",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 10:17:36 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Alibaba",
+        "Qwen"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:07.212Z",
+      "created_at": "2026-12-04T13:52:07.212Z"
+    },
+    {
+      "id": 31191,
+      "source": "MarkTechPost",
+      "title_en": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+      "description_en": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks.\nThe post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 10:50:28 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:07.345Z",
+      "created_at": "2026-12-04T13:52:07.345Z"
+    },
+    {
+      "id": 31192,
+      "source": "MarkTechPost",
+      "title_en": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+      "description_en": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.\nThe post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 08:17:08 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Python",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:07.345Z",
+      "created_at": "2026-12-04T13:52:07.345Z"
+    },
+    {
+      "id": 31193,
+      "source": "MIT Technology Review",
+      "title_en": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "description_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 13:10:00 +0000",
+      "author": "Thomas Macaulay",
+      "categories": [
+        "The Download"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:07.463Z",
+      "created_at": "2026-12-04T13:52:07.463Z"
+    },
+    {
+      "id": 31194,
+      "source": "MIT Technology Review",
+      "title_en": "Here’s how AI is hijacking the drug industry from the inside",
+      "description_en": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "author": "Antonio Regalado",
+      "categories": [
+        "Biotechnology and health",
+        "App",
+        "The Checkup"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:07.463Z",
+      "created_at": "2026-12-04T13:52:07.463Z"
+    },
+    {
+      "id": 31195,
+      "source": "MIT Technology Review",
+      "title_en": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "description_en": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "author": "David Hambling",
+      "categories": [
+        "Space",
+        "App"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:07.463Z",
+      "created_at": "2026-12-04T13:52:07.463Z"
+    },
+    {
+      "id": 31196,
+      "source": "The Guardian AI",
+      "title_en": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+      "description_en": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action\n\nThe six biggest moments from Jensen Huang’s grilling in Congress\n\nA committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China.\nBy the end of the ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+      "image_url": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=958183472531651579fb61d640698d87",
+      "pub_date": "Fri, 04 Dec 2026 13:15:27 GMT",
+      "author": "Dara Kerr",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "Jensen Huang",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/jensen-huang"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "US Congress",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-congress"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:08.204Z",
+      "created_at": "2026-12-04T13:52:08.204Z"
+    },
+    {
+      "id": 31197,
+      "source": "The Guardian AI",
+      "title_en": "As Trump fails to regulate AI, states are jumping in to lead the fight",
+      "description_en": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda\nEven as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation.\nIn the name of AI development, Donald Trump scuttled the firing of Jensen Huang, Nvidia’s CEO, despite open questions about whether he had given an all",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+      "image_url": "https://i.guim.co.uk/img/media/38f6133c53114641c4f3fa139e9c506521994e15/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=b178b167bc0b6d7b67d5da6d968a54ea",
+      "pub_date": "Fri, 04 Dec 2026 13:06:12 GMT",
+      "author": "George Chidi",
+      "categories": [
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "Trump administration",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/trump-administration"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:08.204Z",
+      "created_at": "2026-12-04T13:52:08.204Z"
+    },
+    {
+      "id": 31198,
+      "source": "The Guardian AI",
+      "title_en": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "description_en": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO\n\nBusiness live – latest updates\n\nOpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks.\nThe company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its late",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "image_url": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=140&quality=85&auto=format&fit=max&s=35c39a2ed5a4718460b819de51af248d",
+      "pub_date": "Fri, 04 Dec 2026 12:01:26 GMT",
+      "author": "Mark Sweney",
+      "categories": [
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "IPOs",
+          "$": {
+            "domain": "https://www.theguardian.com/business/ipos"
+          }
+        },
+        {
+          "_": "Technology sector",
+          "$": {
+            "domain": "https://www.theguardian.com/business/technology"
+          }
+        },
+        {
+          "_": "Stock markets",
+          "$": {
+            "domain": "https://www.theguardian.com/business/stock-markets"
+          }
+        },
+        {
+          "_": "FTSE",
+          "$": {
+            "domain": "https://www.theguardian.com/business/ftse"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:08.204Z",
+      "created_at": "2026-12-04T13:52:08.204Z"
+    },
+    {
+      "id": 31199,
+      "source": "The Guardian AI",
+      "title_en": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+      "description_en": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth\nThe global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation and Development has warned.\nAgainst a febrile backdrop in markets, the Paris-based group of leading industrialised nations said the world economy had defied predictions for a slowdown this year despite the energy price s",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+      "image_url": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/540_0_4492_3592/master/4492.jpg?width=140&quality=85&auto=format&fit=max&s=23115109aefe50ad77a5cb90d6bb2239",
+      "pub_date": "Fri, 04 Dec 2026 10:00:42 GMT",
+      "author": "Richard Partington Senior economics correspondent",
+      "categories": [
+        {
+          "_": "Global economy",
+          "$": {
+            "domain": "https://www.theguardian.com/business/global-economy"
+          }
+        },
+        {
+          "_": "OECD",
+          "$": {
+            "domain": "https://www.theguardian.com/business/oecd"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Economics",
+          "$": {
+            "domain": "https://www.theguardian.com/business/economics"
+          }
+        },
+        {
+          "_": "Energy",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/energy"
+          }
+        },
+        {
+          "_": "US-Israel war on Iran",
+          "$": {
+            "domain": "https://www.theguardian.com/world/us-israel-war-on-iran"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology sector",
+          "$": {
+            "domain": "https://www.theguardian.com/business/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:08.204Z",
+      "created_at": "2026-12-04T13:52:08.204Z"
+    },
+    {
+      "id": 31200,
+      "source": "The Guardian AI",
+      "title_en": "Trump seems more than willing to hand control to the Huang gang",
+      "description_en": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future\nThere were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he was found to be having an affair with a potential Chinese asset.\nThe simplest might be that Trump owns a bunch of Nvidia stock. But perhaps the most frightening is that the administration has deemed Nvidia indispensable for the development of artificial intellige",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+      "image_url": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=140&quality=85&auto=format&fit=max&s=afab7a805ce8671e9f7c2bf8858fb64b",
+      "pub_date": "Fri, 04 Dec 2026 07:00:37 GMT",
+      "author": "Eduardo Porter",
+      "categories": [
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "Jensen Huang",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/jensen-huang"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:08.204Z",
+      "created_at": "2026-12-04T13:52:08.204Z"
+    },
+    {
+      "id": 31201,
+      "source": "Interesting Engineering",
+      "title_en": "B-2 stealth bomber joins F-35 fighter in US Air Force training flight over Gulf",
+      "description_en": "A U.S. Air Force B-2 Spirit stealth bomber flew in formation alongside F-35A Lightning II...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/b-2-spirit-stealth-bomber",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 13:50:17 +0000",
+      "author": "Kaif Shaikh",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:09.666Z",
+      "created_at": "2026-12-04T13:52:09.666Z"
+    },
+    {
+      "id": 31202,
+      "source": "Interesting Engineering",
+      "title_en": "Bombardier’s Global 8000 becomes world’s fastest civilian aircraft since Concorde",
+      "description_en": "Canadian aircraft manufacturer Bombardier has earned two Guinness World Records titles for its flagship Global...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/bombardiers-guinness-world-record-jet",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 13:32:44 +0000",
+      "author": "Kaif Shaikh",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:09.666Z",
+      "created_at": "2026-12-04T13:52:09.666Z"
+    },
+    {
+      "id": 31203,
+      "source": "Interesting Engineering",
+      "title_en": "Why sticky notes grip so well? The secret may lie in tiny fluid feet, US study finds",
+      "description_en": "A model built by researchers from Tufts University and Williams College could explain why the...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/sticky-notes-grip-fluid-feet-us",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 13:09:00 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:09.666Z",
+      "created_at": "2026-12-04T13:52:09.666Z"
+    },
+    {
+      "id": 31204,
+      "source": "Interesting Engineering",
+      "title_en": "AGIBOT robots take on office chores in Japan ahead of planned warehouse trials",
+      "description_en": "Mitsubishi Estate has begun testing two AGIBOT humanoid robots at its Tokyo head office to...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/agibot-humanoids-take-on-office-duties",
+      "image_url": "https://www.youtube.com/embed/L-JmM5PXCjU",
+      "pub_date": "Fri, 04 Dec 2026 11:38:42 +0000",
+      "author": "Jijo Malayil",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:09.666Z",
+      "created_at": "2026-12-04T13:52:09.666Z"
+    },
+    {
+      "id": 31205,
+      "source": "Tom's Hardware",
+      "title_en": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
+      "description_en": "A YouTuber has added AI agents to his 1994 Jeep Cherokee, originally using it to pass an emissions test; it now can control the entire vehicle.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/T9BoZcTAABrisDLhPY8da6-1920-80.jpg",
+      "pub_date": "Fri, 04 Dec 2026 12:10:12 +0000",
+      "author": " Joel Loynds ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:09.795Z",
+      "created_at": "2026-12-04T13:52:09.795Z"
+    },
+    {
+      "id": 31206,
+      "source": "Tom's Hardware",
+      "title_en": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
+      "description_en": "Chinese satellite company trains AI on Nvidia GPUs, then sells satellite images to Iran's Revolutionary Guard.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/NDYmvnj6HbULJUmwLheCRG-1920-80.jpg",
+      "pub_date": "Fri, 04 Dec 2026 10:30:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:09.795Z",
+      "created_at": "2026-12-04T13:52:09.795Z"
+    },
+    {
+      "id": 31207,
+      "source": "Tom's Hardware",
+      "title_en": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
+      "description_en": "Modder finally overclock his RTX 3050 after three years with Claude's help — automating testing and data collection proved invaluable in locating hidden power limit",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/zvzatDnWkmuZurZoRJVYaY-1920-80.png",
+      "pub_date": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "author": " Bruno Ferreira ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:09.795Z",
+      "created_at": "2026-12-04T13:52:09.795Z"
+    },
+    {
+      "id": 31208,
+      "source": "CNBC Tech",
+      "title_en": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+      "description_en": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 13:39:52 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:09.852Z",
+      "created_at": "2026-12-04T13:52:09.852Z"
+    },
+    {
+      "id": 31209,
+      "source": "CNBC Tech",
+      "title_en": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+      "description_en": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 12:26:31 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:09.852Z",
+      "created_at": "2026-12-04T13:52:09.852Z"
+    },
+    {
+      "id": 31210,
+      "source": "CNBC Tech",
+      "title_en": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "description_en": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "image_url": null,
+      "pub_date": "Fri, 04 Dec 2026 10:35:14 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:09.852Z",
+      "created_at": "2026-12-04T13:52:09.852Z"
+    },
+    {
+      "id": 31211,
+      "source": "Product Hunt",
+      "title_en": "Otari by Mozilla AI",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/mozilla-ai",
+      "image_url": null,
+      "pub_date": "2026-07-02T13:33:06.000Z",
+      "author": "fmerian",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:13.194Z",
+      "created_at": "2026-12-04T13:52:13.194Z"
+    },
+    {
+      "id": 31212,
+      "source": "Product Hunt",
+      "title_en": "Trotta Mail",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/trotta",
+      "image_url": null,
+      "pub_date": "2026-12-03T18:54:33.000Z",
+      "author": "Fela Akinse",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:13.194Z",
+      "created_at": "2026-12-04T13:52:13.194Z"
+    },
+    {
+      "id": 31213,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Спастись от бана Claude — невозможно. Anthropic подслушивает пользователей и составляет цифровой слепок каждого юзера, пишут эксперты. Если вы не смогли зарегать повторный аккаунт — не вы одни. Сде",
+      "description_en": "⚡️ Спастись от бана Claude — невозможно. Anthropic подслушивает пользователей и составляет цифровой слепок каждого юзера, пишут эксперты. Если вы не смогли зарегать повторный аккаунт — не вы одни. Сделать это почти невозможно, потому что Claude узнаёт юзера по разговорам о работе, о личном, о здоровье и даже о банковских счетах в рублях.Буквально 1984.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33589",
+      "image_url": "https://cdn4.telesco.pe/file/UPyn29xcY_PPMYy9btikwA-28-m5bm3_PjgtQEPEkZ0zSJ534RGYEG2EkgCUPi6oofP895RPyZyk2C8ZzwRvDVgIqNfcRbTkOofSJgEMhbpXo-jDZk1MHUSfRorJQuk8B6J5-zgBIEV8gDn8EBsZoRkbMaVi4g0rO4dcnAo0RIunilOKVw_5-SMciFUlCfel1rbMLvZ06mzXOcJPnMMevU7M-ku7rCsR5FAvbYJ_8gGcSe8ahbM0g1vpK3PF9qxxwhuKdADtC2m57eaTUgTjKvdxnt8PA4VcAiNaHk4JdKsLGQwKh9TpGBlwJ8sDEBBxKQVzqPYDM_F83AluACl3nQ.jpg",
+      "pub_date": "2026-12-04T10:44:34+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:13.936Z",
+      "created_at": "2026-12-04T13:52:13.936Z"
+    },
+    {
+      "id": 31214,
+      "source": "Hi, AI English (TG)",
+      "title_en": "💡 A Paralyzed Person's Thoughts Were Transferred Straight Into an AI ModelThe startup RuxyTrace found a way to turn brain recordings of a person silently saying sentences in their head into text writ",
+      "description_en": "💡 A Paralyzed Person's Thoughts Were Transferred Straight Into an AI ModelThe startup RuxyTrace found a way to turn brain recordings of a person silently saying sentences in their head into text written by Qwen2.5-7B.To do this, the team took data from a 2025 study that recorded the brain activity of paralyzed volunteers with implants in the speech part of the brain. The participants said sentences only in their head, without moving their mouths.RuxyTrace trained a small adapter on top of Qwen ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/2982",
+      "image_url": "https://cdn4.telesco.pe/file/gJVgNk_OZ6HKqzlwPrJQ85NbO4F1N3W4jDHUjJF729lKq-3M8ThxhQlGGnoSICU_MmAKMxjqFiySwf3Wkgv5WpOcu6FFvFL7ZMxLjiMPj2LKFHWIun1wumbPLv67DgZUFXxwpCEm0n0fOIBU-3ofVLsiCpqBTSJH4K8noIXo0SUgYCRu9DSrbZziNsjicmsUBySvfS5MY_cuEkaDwS3ejzvJfXtEFlJLp_7tkbwTUotZ6M2eLRqOjRHNmHE7JPJd1PnnklMeW4DlwldiOUwoOz4hKiwXBI6Gz0MKhUSvx7qr0X6xfVDcpRTrXMjqepO_eBM5JvOeWTfZfwcrMicDyw.jpg",
+      "pub_date": "2026-12-04T07:05:46+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:14.369Z",
+      "created_at": "2026-12-04T13:52:14.369Z"
+    },
+    {
+      "id": 31215,
+      "source": "Hi, AI English (TG)",
+      "title_en": "👨‍💻 Qwen4 35B A3B — The New Best AI Model for Running LocallyThe Qwen team has released the weights of a new compact MoE model with 35B parameters, 3B of which are active. A 3-bit quantization runs ",
+      "description_en": "👨‍💻 Qwen4 35B A3B — The New Best AI Model for Running LocallyThe Qwen team has released the weights of a new compact MoE model with 35B parameters, 3B of which are active. A 3-bit quantization runs comfortably on 18 GB of unified memory.Qwen4 35B A3B scored 25 on the Artificial Analysis Intelligence Index. That is 3 points behind GPT-6 Luna at max reasoning and Qwen3.8 Flash Next, which has 176B parameters (6B active).📌 The model is natively multimodal, accepts text, images, and video, and ha",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/2983",
+      "image_url": "https://cdn4.telesco.pe/file/AhdEOYt3l7HVWWnkwonFTjya7buyUJRRwHjyh4tkBZxYn8APCiSfQi-NH1uEf-HiOxKzHqpnMhYaEod4Eex14leN9bwSKUUi6nLSt86U_wDcYH71S-1RTnY82rI0yIyZgZOgoIU6HWNHt4CmdT9mZSauXCVkblYnGUCO4TS19nOZs_IWTU_stlnZmsQ6IrtW8ECtF-fuFJBvJISVm8pZ31E7V61yXQRoYPf6-gr6J78APesEvRAdL36clFDWonG0zuMMhqyHt6vG2r9JAPnS8eru_xnhNOISckL34_72JSejTuqwu833Vy_Zi8Pw15XomMvF085bNKzQ2mcFf2EOQg.jpg",
+      "pub_date": "2026-12-04T13:43:07+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-04T13:52:14.370Z",
+      "created_at": "2026-12-04T13:52:14.370Z"
+    },
+    {
+      "id": 31216,
+      "source": "Habr (TG)",
+      "title_en": "02:30 не существует и другие вещи, о которых ваши тесты не знают24 июля 2016 года в Новосибирске времени 02:30 не существовало. При этом Python спокойно позволяет создать datetime с таким локальным вр",
+      "description_en": "02:30 не существует и другие вещи, о которых ваши тесты не знают24 июля 2016 года в Новосибирске времени 02:30 не существовало. При этом Python спокойно позволяет создать datetime с таким локальным временем и зоной Asia/Novosibirsk. Переведите дату в UTC и обратно, и вместо 02:30 получите 03:30.На эту странность инженер из ЛАНИТ наткнулся, когда начал разбираться с ночными падениями автотестов. Оказалось, что в одном прогоне уживаются три часовых пояса. Ноутбук живёт по Москве, браузер в UTC, а ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70197",
+      "image_url": "https://cdn4.telesco.pe/file/j0KcTqP-o05qZI46pwASa_ffjfLpCH1A8pkR7iHA_Cm2UI0A8jz0VSQ79wiOarwlJ3TQDXNFJKTj4syBkrSgGhLpaoS-4G7q8z4YupMgU-Mf-sjNkmKvy0tCq6YbLddpFKbHn4JMHgo20aaefuaIDjW8AZS8fHdqly3Qn35vXGiuoIp8iLvH1aViTUH9p-if5HZvK3eGS4vLwvb3ohZE1xpBuPpSpmhmRMxuY6CC_iC7JH3hSHIRG6Lf9vJKP8cB8zMGdyF-d5xTFxwq2uWfUfC2warje9BCGMqfW-IriaF-RBZS-2joPESFF5mcfXAEGDWp4oDF4KGh2gs3RFYXyw.jpg",
+      "pub_date": "2026-12-04T10:01:49+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:14.414Z",
+      "created_at": "2026-12-04T13:52:14.414Z"
+    },
+    {
+      "id": 31217,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "⚡️ Технология «Вжух» от Сбера снова открыла оплаты с Apple Watch без телефона и интернетаДля оплаты понадобится новое приложение «Вжух» от Сбера — достаточно запустить его на часах и поднести их к тер",
+      "description_en": "⚡️ Технология «Вжух» от Сбера снова открыла оплаты с Apple Watch без телефона и интернетаДля оплаты понадобится новое приложение «Вжух» от Сбера — достаточно запустить его на часах и поднести их к терминалу. Связь — по Bluetooth Low Energy, платежные данные при передаче защищены шифрованием и запатентованным алгоритмом обработки сигналов.🔍 Работает на Apple Watch Series 4 и новее, SE и Ultra всех поколений на watchOS 10+. Настраивается через отдельное приложение «Вжух от Сбера» на iPhone — там ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3914",
+      "image_url": null,
+      "pub_date": "2026-12-04T08:13:11+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:14.484Z",
+      "created_at": "2026-12-04T13:52:14.484Z"
+    },
+    {
+      "id": 31218,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🙂🙂🙂🙂 Qwen4 35B A3B — новая лучшая нейросеть для локального запускаКоманда Qwen открыла веса новой компактной MoE-модели на 35 млрд параметров, из которых активны 3 млрд. Для комфортного запуска в ",
+      "description_en": "🙂🙂🙂🙂 Qwen4 35B A3B — новая лучшая нейросеть для локального запускаКоманда Qwen открыла веса новой компактной MoE-модели на 35 млрд параметров, из которых активны 3 млрд. Для комфортного запуска в 3-битном квантовании хватит 18 ГБ объединенной памяти.В индексе интеллекта Artificial Analysis Qwen4 35B A3B набрала 25 баллов. Это на 3 пункта меньше, чем у GPT-6 Luna на максимальных рассуждениях и у Qwen3.8 Flash Next, у которой 176 млрд параметров (6 млрд активных).📌 Модель нативно мультимодаль",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3915",
+      "image_url": "https://cdn4.telesco.pe/file/i9qnTiS3FbIoUXOepHwLJxhC8qLHpiTTHOXEqV3cAbh_WQbcWfc5RTKLRtu3fF4yhKW8qCXaqIrm71WRq-3j0wYSBW6mfWJbuJ3jpoh2Bf-1iN3sZEhgZT_MStl_XsQ1YVGhjjWlCzcOVRtTFGXFKt3t8wHjiBlcDZpPOTdkLBQ9lRDeWUQN0KJtHwSJB4iSzieL4s36lTkggyYgriQJrP2zN28iqb_XUP00jDWC2IG3tu4ut22M4iMLOyS_dXHiLA2HMsTWqdr6E2TLvTCPeui9Iv23teiogq-aaOrvmnRLMVHo0ZpnMc4zCf1OvNH9mbPWmNK2rIoUTUe3zf3UxA.jpg",
+      "pub_date": "2026-12-04T11:14:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:14.485Z",
+      "created_at": "2026-12-04T13:52:14.485Z"
+    },
+    {
+      "id": 31219,
+      "source": "AI Post (TG)",
+      "title_en": "🧐 Think you can spot an AI image? People in a new study did barely better than a coin flipShown pictures from AI models released since 2025, people spotted the fakes only 54% of the time. Guessing ge",
+      "description_en": "🧐 Think you can spot an AI image? People in a new study did barely better than a coin flipShown pictures from AI models released since 2025, people spotted the fakes only 54% of the time. Guessing gets you 50%.Images from the earliest Midjourney versions, from 2022 and 2023, were caught 71% of the time. In the Epoch AI study, 761 US adults each judged ten pictures, from food and landscapes to portraits.Real photos tripped them up too: only 54% were correctly called real. Yet people felt sure, r",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9000",
+      "image_url": "https://cdn4.telesco.pe/file/ZXZpuaP1xiT8rVUtUCrgAtbpHgAa_c9F1EbrBT_EFk36fnOZE3G0oDn5DTfhkmqDDY4GjtqPDcdkfDZ-VEssGxYRmInNHhoM1n83wL99Wb-DYaQn9FOK4ucysm3QunC-eYCnNdQAdH7mclhs-ZEK_Isoxm4Vkwg32mQE_6BSNCy7cxaqhahVoZZyrFS7EnDu18Y99MokFe1Mnj2cuHMojD0HcxPAtDg5X1PwLKA__qb1F2PRRTsYUxwvPJFTYuZx4dtANkx0gotqwsMlkAjGzN9Xha4Wdpn3W0pE0BBUPbQfMuHiIsoU40a-6savT2h5cuBNCfsR266wN8a0UC_r1A.jpg",
+      "pub_date": "2026-12-04T08:17:25+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:14.705Z",
+      "created_at": "2026-12-04T13:52:14.705Z"
+    },
+    {
+      "id": 31220,
+      "source": "AI Post (TG)",
+      "title_en": "😎 Alibaba just gave away an AI that runs on one graphics card and keeps up with far bigger modelsQwen4-35B-A3B is free to download and can be used in commercial products. Alibaba says a compressed ve",
+      "description_en": "😎 Alibaba just gave away an AI that runs on one graphics card and keeps up with far bigger modelsQwen4-35B-A3B is free to download and can be used in commercial products. Alibaba says a compressed version runs on a single GPU.It reads text, images and video, and takes in up to a million tokens at once, four times as much as Alibaba's earlier Qwen3.8 27B.Independent testers at Artificial Analysis rank it the smartest model under 150 billion parameters. It scores 25 on their index, 5 points ahead",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9001",
+      "image_url": "https://cdn4.telesco.pe/file/cNV0CzxXj-H4-_D05JU1yR3HOxfBofByhmlYAPE1YRFJ3CiSnBJIKkQnvBgX1z107lZRct_7TMqNT44Qnn_1kLXlmZgU0FIPJRcqufmSbKZxD2oKa7y0s2MOxgWIRjoXV-CPdBnIbu9Q6SvHzvBqivy4Bb6lIv-6fTjGE2uDRO1WH5Jo0al7gbOAOWVb1Nsc_0mtZiEmANmy4DU1_orhs8JIDCbmnh5trCJ9dXkunjKg90f0jLAYjQGaY6192gRxCvs0Pz01AGa6WlsXbDlgdnwT-FkyTMIR30c28miqRKICTU4886N83KQIDSXhF4gX1nV9tGj_C46VLaJhG3wBbw.jpg",
+      "pub_date": "2026-12-04T09:05:23+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:14.705Z",
+      "created_at": "2026-12-04T13:52:14.705Z"
+    },
+    {
+      "id": 31221,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 David Sinclair: AI is bringing us closer to a world where being 90 years old doesn’t necessarily mean your cells have to be 90 years old.“We’ve been using mostly artificial intelligence to screen b",
+      "description_en": "🗣 David Sinclair: AI is bringing us closer to a world where being 90 years old doesn’t necessarily mean your cells have to be 90 years old.“We’ve been using mostly artificial intelligence to screen billions of molecules.”“We’re now at the stage where we’re in the lab using AI and machine learning.”“92-year-olds, their skin cells can be reversed back to a 20-year-old.”“We know OSK works, the gene therapy works, and we’re looking for molecules that do that.”“We already have a proof of concept, wh",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9002",
+      "image_url": null,
+      "pub_date": "2026-12-04T11:14:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:14.705Z",
+      "created_at": "2026-12-04T13:52:14.705Z"
+    },
+    {
+      "id": 31222,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔐 The NSA wants AI labs to keep their crypto-breaking research on a short leashGizmodo reports the agency is asking labs to limit cryptanalysis work to small teams that regularly coordinate with it. ",
+      "description_en": "🔐 The NSA wants AI labs to keep their crypto-breaking research on a short leashGizmodo reports the agency is asking labs to limit cryptanalysis work to small teams that regularly coordinate with it. So the research doesn't stop. Any results just reach the NSA first. And nothing here binds labs in other countries, who can keep poking at the same math.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1209",
+      "image_url": null,
+      "pub_date": "2026-12-04T08:35:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:15.112Z",
+      "created_at": "2026-12-04T13:52:15.112Z"
+    },
+    {
+      "id": 31223,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🐱",
+      "description_en": "🐱",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1210",
+      "image_url": null,
+      "pub_date": "2026-12-04T08:59:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:15.112Z",
+      "created_at": "2026-12-04T13:52:15.112Z"
+    },
+    {
+      "id": 31224,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔒 DeepSeek may start holding back open releases, citing safetyBloomberg reports that the lab behind R1, the one that made open weights a Chinese export, is weighing limits on what it publishes. Safet",
+      "description_en": "🔒 DeepSeek may start holding back open releases, citing safetyBloomberg reports that the lab behind R1, the one that made open weights a Chinese export, is weighing limits on what it publishes. Safety is the stated reason. Plenty of fine-tunes, distills and local setups sit downstream of DeepSeek checkpoints. For now it's a \"may,\" and no policy has been announced.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1211",
+      "image_url": null,
+      "pub_date": "2026-12-04T11:36:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-04T13:52:15.112Z",
+      "created_at": "2026-12-04T13:52:15.112Z"
     }
   ]
 }
