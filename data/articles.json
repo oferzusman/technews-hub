@@ -681182,8 +681182,8 @@
       "source": "Interesting Engineering",
       "title_en": "NASA’s LISA space observatory could scan 10,000 star pairs for hidden planets",
       "description_en": "NASA researchers say the Laser Interferometer Space Antenna (LISA) could find exoplanets with gravitational waves,...",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "תצפית החלל LISA של נאס\"א תוכל לסרוק 10,000 זוגות כוכבים בחיפוש אחר כוכבי לכת נסתרים",
+      "description_he": "חוקרי נאס\"א חושבים שהטלסקופ הגרביטציוני החדש LISA יכול להיות גיים-צ'ינג'ר בחיפוש אחר כוכבי לכת במרחקים קוסמיים - במקום לסתכל בטלסקופ רגיל, הוא יקלוט גלי כבידה ויוכל לגלות כוכבי לכת שחברים שלהם כמעט בלתי נראים. זה כמו שלבשנו משקפי X-ray קוסמיים כדי למפות את כל היקום ולגלות עולמות חדשים שעד עכשיו לא ראינו. מקור: Interesting Engineering",
       "link": "https://interestingengineering.com/space/exoplanets-gravitational-waves-lisa-nasa",
       "image_url": null,
       "pub_date": "Sat, 05 Dec 2026 16:37:00 +0000",
@@ -681191,7 +681191,7 @@
       "categories": [
         "Space"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "batch",
       "fetchedAt": "2026-12-05T19:51:17.579Z",
       "created_at": "2026-12-05T19:51:17.579Z"
@@ -681615,8 +681615,8 @@
       "source": "The Decoder",
       "title_en": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
       "description_en": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret.\nThe article OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade appeared first on The Decoder",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "OpenAI ו-Anthropic חשפו: מודלי AI שלהם מצאו חולשות בהצפנת האינטרנט - עדכון חובה עד אמצע 2027",
+      "description_he": "בהודעה משותפת היסטורית, OpenAI ו-Anthropic הודיעו לראשונה שמודלי AI שלהם לא שוחררו לעולם גילו פגיעויות ממשיות בהצפנה של האינטרנט. המשחק השתנה כשהן הודיעו על עדכון קונקרטי: שתי החברות מתחייבות לעבור לסטנדרטים post-quantum של NIST עד אמצע 2027. לצערנו, פרטי האלגוריתמים המושפעים עדיין סודיים, אבל הוודאות שזהו משהו מספיק חמור כדי לזרז את כל התעשייה.",
       "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
       "image_url": null,
       "pub_date": "Sat, 05 Dec 2026 20:04:56 +0000",
@@ -681630,7 +681630,7 @@
         "Cybersecurity",
         "OpenAI"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-05T20:48:08.843Z",
       "created_at": "2026-12-05T20:48:08.843Z"
@@ -681640,8 +681640,8 @@
       "source": "The Decoder",
       "title_en": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
       "description_en": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions.\nThe article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first on The Decoder.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "\"שיעור המרירות\" חל גם על התוכנה שמריצה AI agents",
+      "description_he": "Freehand נותן ל-language models גישה ל-Bash shell ומאפשר להם לנהל את הזיכרון שלהם בעצמם. בבדיקות מול המודלים המובילים של OpenAI, Anthropic וגוגל, הוא הביס את ה-harnesses של המפתחים בכל 11 ההשוואות בעלות של בערך חצי מהממוצע למשימה. מודלים קטנים יותר קיבלו ציונים גבוהים יותר עם הוראות קבועות. | המקור: The Decoder",
       "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
       "image_url": null,
       "pub_date": "Sat, 05 Dec 2026 20:00:14 +0000",
@@ -681653,7 +681653,7 @@
         "AI agents",
         "Harness"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-05T20:48:08.843Z",
       "created_at": "2026-12-05T20:48:08.843Z"
@@ -681663,14 +681663,14 @@
       "source": "AI Post (TG)",
       "title_en": "🇬🇧Britain's MI6 chief says recursive AI self-improvement is IMMINENT.Speaking in Doha today, Blaise Metreweli just warned that AI capabilities could surge beyond humanity's ability to oversee or con",
       "description_en": "🇬🇧Britain's MI6 chief says recursive AI self-improvement is IMMINENT.Speaking in Doha today, Blaise Metreweli just warned that AI capabilities could surge beyond humanity's ability to oversee or control them.She's calling on AI labs to:~ Allow independent testing BEFORE model upgrades are released.~ Prioritize cyber defenses.~ Keep humans in the decision-making chain.She's even calling for AI crisis hotlines with China. “The peril is real.”@aipost 🏴",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "🇬🇧ראש המודיעין הבריטי MI6: AI שיפור עצמי רקורסיבי קרוב מאוד",
+      "description_he": "ראש השירות המודיעין הבריטי MI6 התריעה היום בדוחה שיכולות ה-AI עלולות להתפוצץ מעבר ליכולתנו לשלוט בהן או אפילו להבין אותן. היא דורשת מלבורטוריות AI לאפשר בדיקות עצמאיות לפני שחרור מודלים חדשים, להחזיק בהגנות סייבר חזקות, ולשמור על בני אדם בחוג ההחלטות - ואפילו הציעה להקים קווי חירום משותפים עם סין כי 'הסכנה היא אמיתית'. מדובר בהתעוררות של ממש לגבי המרוץ ה-AI הגלובלי.",
       "link": "https://t.me/aipost/9013",
       "image_url": "https://cdn4.telesco.pe/file/Ng8hD5yPo2auvr2sDZZrabslTFdt1kSfLB5QtiFgjlI_dooZSvWuSz2sNUqO0Zz8Nyh-9wpEiXVt-FMpEziR6Ce7O5weVV0_pkXFvkWySEu89de74UmsY8vGwPhvMbSTAyygUVlmzDfP0Kd1mRDgbE4A4tAajcim1bihywPcJ-_KBkbbamLRp8o6Y5nMEEJUuSvcmDCdL5pvq04-2ylTejsS-QKZjylrv347OqYGxYhyCi4rEY_5IKz-_6y6ZSQsTJaq-B5mdLF2fO_lgJq3li4y1c7Gk-tkUwgxFq39siOsFOYXESQKahiRWGQRj4EElCS0OvI8B3mEGIAtTH_JLw.jpg",
       "pub_date": "2026-12-05T20:28:01+00:00",
       "author": null,
       "categories": [],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-05T20:48:16.992Z",
       "created_at": "2026-12-05T20:48:16.992Z"
