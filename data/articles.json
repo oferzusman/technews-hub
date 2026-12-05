@@ -681609,6 +681609,71 @@
       "priority": "hot",
       "fetchedAt": "2026-12-05T19:51:20.213Z",
       "created_at": "2026-12-05T19:51:20.213Z"
+    },
+    {
+      "id": 31362,
+      "source": "The Decoder",
+      "title_en": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "description_en": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret.\nThe article OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade appeared first on The Decoder",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 20:04:56 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic",
+        "cryptography",
+        "Cybersecurity",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T20:48:08.843Z",
+      "created_at": "2026-12-05T20:48:08.843Z"
+    },
+    {
+      "id": 31363,
+      "source": "The Decoder",
+      "title_en": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "description_en": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions.\nThe article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 20:00:14 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Agents",
+        "AI agents",
+        "Harness"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T20:48:08.843Z",
+      "created_at": "2026-12-05T20:48:08.843Z"
+    },
+    {
+      "id": 31364,
+      "source": "AI Post (TG)",
+      "title_en": "🇬🇧Britain's MI6 chief says recursive AI self-improvement is IMMINENT.Speaking in Doha today, Blaise Metreweli just warned that AI capabilities could surge beyond humanity's ability to oversee or con",
+      "description_en": "🇬🇧Britain's MI6 chief says recursive AI self-improvement is IMMINENT.Speaking in Doha today, Blaise Metreweli just warned that AI capabilities could surge beyond humanity's ability to oversee or control them.She's calling on AI labs to:~ Allow independent testing BEFORE model upgrades are released.~ Prioritize cyber defenses.~ Keep humans in the decision-making chain.She's even calling for AI crisis hotlines with China. “The peril is real.”@aipost 🏴",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9013",
+      "image_url": "https://cdn4.telesco.pe/file/Ng8hD5yPo2auvr2sDZZrabslTFdt1kSfLB5QtiFgjlI_dooZSvWuSz2sNUqO0Zz8Nyh-9wpEiXVt-FMpEziR6Ce7O5weVV0_pkXFvkWySEu89de74UmsY8vGwPhvMbSTAyygUVlmzDfP0Kd1mRDgbE4A4tAajcim1bihywPcJ-_KBkbbamLRp8o6Y5nMEEJUuSvcmDCdL5pvq04-2ylTejsS-QKZjylrv347OqYGxYhyCi4rEY_5IKz-_6y6ZSQsTJaq-B5mdLF2fO_lgJq3li4y1c7Gk-tkUwgxFq39siOsFOYXESQKahiRWGQRj4EElCS0OvI8B3mEGIAtTH_JLw.jpg",
+      "pub_date": "2026-12-05T20:28:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T20:48:16.992Z",
+      "created_at": "2026-12-05T20:48:16.992Z"
     }
   ]
 }
