@@ -680849,6 +680849,766 @@
       "priority": "hot",
       "fetchedAt": "2026-12-05T12:26:32.719Z",
       "created_at": "2026-12-05T12:26:32.719Z"
+    },
+    {
+      "id": 31326,
+      "source": "The Verge AI",
+      "title_en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "description_en": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standa",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "image_url": null,
+      "pub_date": "2026-12-05T19:49:32.000Z",
+      "author": "Terrence O’Brien",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T19:51:15.011Z",
+      "created_at": "2026-12-05T19:51:15.011Z"
+    },
+    {
+      "id": 31327,
+      "source": "The Verge AI",
+      "title_en": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "description_en": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.\nOliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video wo",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "image_url": null,
+      "pub_date": "2026-12-05T15:00:00.000Z",
+      "author": "Nilay Patel",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:15.011Z",
+      "created_at": "2026-12-05T19:51:15.011Z"
+    },
+    {
+      "id": 31328,
+      "source": "The Decoder",
+      "title_en": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "description_en": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.\nThe article Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 16:07:52 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and China",
+        "AI in China",
+        "Anthropic",
+        "China",
+        "Gemini",
+        "Google",
+        "OpenAI",
+        "USA; China"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:15.690Z",
+      "created_at": "2026-12-05T19:51:15.690Z"
+    },
+    {
+      "id": 31329,
+      "source": "The Decoder",
+      "title_en": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "description_en": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerability hunting in response.\nThe article Doordash confirms hackers used AI tools to breach customer data across four countries appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 15:36:48 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and safety",
+        "Hacks"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:15.690Z",
+      "created_at": "2026-12-05T19:51:15.690Z"
+    },
+    {
+      "id": 31330,
+      "source": "The Decoder",
+      "title_en": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "description_en": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for the artists, not for AI.\nThe article YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 14:01:59 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:15.690Z",
+      "created_at": "2026-12-05T19:51:15.690Z"
+    },
+    {
+      "id": 31331,
+      "source": "The Decoder",
+      "title_en": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "description_en": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress.\nThe article Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 13:32:45 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Cybersecurity",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:15.690Z",
+      "created_at": "2026-12-05T19:51:15.690Z"
+    },
+    {
+      "id": 31332,
+      "source": "The Decoder",
+      "title_en": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "description_en": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips.\nThe article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 13:10:04 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Huawei",
+        "MiniMax"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:15.690Z",
+      "created_at": "2026-12-05T19:51:15.690Z"
+    },
+    {
+      "id": 31333,
+      "source": "MarkTechPost",
+      "title_en": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "description_en": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.\nThe post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 15:18:20 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Paper Summary",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Deep Learning",
+        "Editors Pick",
+        "For Devs",
+        "Machine Learning",
+        "New Releases",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:15.868Z",
+      "created_at": "2026-12-05T19:51:15.868Z"
+    },
+    {
+      "id": 31334,
+      "source": "OpenAI Blog",
+      "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "description_en": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Security"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:15.980Z",
+      "created_at": "2026-12-05T19:51:15.980Z"
+    },
+    {
+      "id": 31335,
+      "source": "New Atlas",
+      "title_en": "'Wearable surfboard' lets anyone catch a wave",
+      "description_en": "Surfing is awesome, but it can be hard to get the hang of. Bodysurfing is an easier alternative, but lacks the speed and glide of true surfing. Well, that's where the wearable Kombiboard is designed to come in.\nContinue Reading\nCategory: Outdoors\nTags: Water Sports, Surfing, Swimming",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/outdoors/skue-kombiboard-surfing-bodysurfing/",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 16:03:00 GMT",
+      "author": "Ben Coxworth",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:16.435Z",
+      "created_at": "2026-12-05T19:51:16.435Z"
+    },
+    {
+      "id": 31336,
+      "source": "The Guardian AI",
+      "title_en": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "description_en": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres\nA rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to pressure the government to act on AI.\nRather than darts or raffles, pubs and community centres",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "image_url": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=140&quality=85&auto=format&fit=max&s=508a37ae6f2271f6e93fa7e2585ff614",
+      "pub_date": "Sat, 05 Dec 2026 15:20:27 GMT",
+      "author": "George Francis Lee",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "London",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/london"
+          }
+        },
+        {
+          "_": "Protest",
+          "$": {
+            "domain": "https://www.theguardian.com/world/protest"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:16.651Z",
+      "created_at": "2026-12-05T19:51:16.651Z"
+    },
+    {
+      "id": 31337,
+      "source": "The Guardian AI",
+      "title_en": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "description_en": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure\nAnthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet.\nThe move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "image_url": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=86ddf7ebef75ef97f599beb2b73f8c7a",
+      "pub_date": "Sat, 05 Dec 2026 19:15:21 GMT",
+      "author": "Reuters",
+      "categories": [
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T19:51:16.651Z",
+      "created_at": "2026-12-05T19:51:16.651Z"
+    },
+    {
+      "id": 31338,
+      "source": "Interesting Engineering",
+      "title_en": "NASA’s LISA space observatory could scan 10,000 star pairs for hidden planets",
+      "description_en": "NASA researchers say the Laser Interferometer Space Antenna (LISA) could find exoplanets with gravitational waves,...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/space/exoplanets-gravitational-waves-lisa-nasa",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 16:37:00 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Space"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.579Z",
+      "created_at": "2026-12-05T19:51:17.579Z"
+    },
+    {
+      "id": 31339,
+      "source": "Interesting Engineering",
+      "title_en": "Chinese brain implant eases severe depression in early trial, delivers 100% efficacy",
+      "description_en": "Chinese researchers have developed a brain implant to treat those with severe depression who do...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 16:01:22 +0000",
+      "author": "Maria Mocerino",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.580Z",
+      "created_at": "2026-12-05T19:51:17.580Z"
+    },
+    {
+      "id": 31340,
+      "source": "Interesting Engineering",
+      "title_en": "China-linked firm’s new plug-in hybrid EV delivers 882-mile range, integrates 67-kWh battery",
+      "description_en": "SAIC-GM has launched an updated version of the Buick GL8 Encasa plug-in hybrid minivan in...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/updated-buick-gl8-encasa-phev-minivan-launches-china-738-hp",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 15:48:09 +0000",
+      "author": "Kaif Shaikh",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.580Z",
+      "created_at": "2026-12-05T19:51:17.580Z"
+    },
+    {
+      "id": 31341,
+      "source": "Interesting Engineering",
+      "title_en": "China delivers world’s first six-rotor-sail cargo ship that’s built for Airbus parts",
+      "description_en": "A cargo ship built to carry Airbus passenger aircraft components across the Atlantic was delivered...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/china-builds-worlds-first-six-sail-airbus",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 15:10:05 +0000",
+      "author": "Atharva Gosavi",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.580Z",
+      "created_at": "2026-12-05T19:51:17.580Z"
+    },
+    {
+      "id": 31342,
+      "source": "Tom's Hardware",
+      "title_en": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
+      "description_en": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/pjrmgoKBtKbTKodDFoGMB7-1920-80.jpg",
+      "pub_date": "Sat, 05 Dec 2026 16:13:39 +0000",
+      "author": " Matt Keith ",
+      "categories": [
+        "Gaming Chairs",
+        "Peripherals"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.875Z",
+      "created_at": "2026-12-05T19:51:17.875Z"
+    },
+    {
+      "id": 31343,
+      "source": "Tom's Hardware",
+      "title_en": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+      "description_en": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/pQRtDqEKCsjFZP2A4HFUPQ-1920-80.jpg",
+      "pub_date": "Sat, 05 Dec 2026 14:47:15 +0000",
+      "author": " Zak Killian ",
+      "categories": [
+        "Retro Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.875Z",
+      "created_at": "2026-12-05T19:51:17.875Z"
+    },
+    {
+      "id": 31344,
+      "source": "Tom's Hardware",
+      "title_en": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+      "description_en": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/5qbfixxoZHP7PinekFtUCA-1920-80.png",
+      "pub_date": "Sat, 05 Dec 2026 14:06:03 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Space",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.875Z",
+      "created_at": "2026-12-05T19:51:17.875Z"
+    },
+    {
+      "id": 31345,
+      "source": "Tom's Hardware",
+      "title_en": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts",
+      "description_en": "Pick up a bargain 3D printer, thanks to these big discounts on resin and filament 3DP models from big names like Creality, Elegoo, Prusa and more.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png",
+      "pub_date": "Sat, 05 Dec 2026 13:00:00 +0000",
+      "author": " Ben Stockton ",
+      "categories": [
+        "3D Printing"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.875Z",
+      "created_at": "2026-12-05T19:51:17.875Z"
+    },
+    {
+      "id": 31346,
+      "source": "Tom's Hardware",
+      "title_en": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+      "description_en": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png",
+      "pub_date": "Sat, 05 Dec 2026 12:42:33 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.875Z",
+      "created_at": "2026-12-05T19:51:17.875Z"
+    },
+    {
+      "id": 31347,
+      "source": "Tom's Hardware",
+      "title_en": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
+      "description_en": "With Tom's Hardware Premium, we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and faceoffs to news analysis from the biggest topics of the week, which we've rounded up for you right here.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/44Wyn4aPnJiSWhPaQSPz9-1920-80.jpg",
+      "pub_date": "Sat, 05 Dec 2026 12:30:00 +0000",
+      "author": " Sayem Ahmed ",
+      "categories": [
+        "Policy",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:17.875Z",
+      "created_at": "2026-12-05T19:51:17.875Z"
+    },
+    {
+      "id": 31348,
+      "source": "CNBC Tech",
+      "title_en": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "description_en": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 15:23:35 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:18.261Z",
+      "created_at": "2026-12-05T19:51:18.261Z"
+    },
+    {
+      "id": 31349,
+      "source": "CNBC Tech",
+      "title_en": "AI notetakers are spreading at work. The legal risks are growing",
+      "description_en": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 14:00:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:18.261Z",
+      "created_at": "2026-12-05T19:51:18.261Z"
+    },
+    {
+      "id": 31350,
+      "source": "CNBC Tech",
+      "title_en": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+      "description_en": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+      "image_url": null,
+      "pub_date": "Sat, 05 Dec 2026 13:52:30 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:18.261Z",
+      "created_at": "2026-12-05T19:51:18.261Z"
+    },
+    {
+      "id": 31351,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ OpenAI и Anthropic могут убить весь интернет — или спасти его. Компании сегодня выпустили новое совместное заявление, где независимо друг от друга нашли слабые места в шифровании, на которых держит",
+      "description_en": "⚡️ OpenAI и Anthropic могут убить весь интернет — или спасти его. Компании сегодня выпустили новое совместное заявление, где независимо друг от друга нашли слабые места в шифровании, на которых держится мировая сеть. Также разработчики прояснили ситуацию вокруг ранее найденных уязвимостей.Прочитали за вас и выяснили:• Проблемы лежат в самой математике. Они были там всегда, просто ранее их никто не находил.• Новое заявление не имеет отношения к статье Anthropic о постквантовых стандартах. Они пос",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33623",
+      "image_url": "https://cdn4.telesco.pe/file/U0rsrWYgfRTf5MvtpeXZGmZweC4kQOfE7A0HvEY0TnSWDR7QvbG7HrpVt2a72R2iHtzNKVutYPYcdmcw0fv1N51ly2WmmQ_9nD2sNz4VqJXYZq6W_J6vhB66PTw-tNNj-q9t2GDEp_ZhIijOusMnyXDCk21scCjMfSL8d_uCXQlfZh6cAkb0dZUpY42uzFFIR3WcvLGVTWaMtA4RVWgcDm5OkSjAAWenXcjDaKlmW7saGzhFI5MDZj2W8jX2_7_yAR5n3k4K9xXTFY-ik4pJZjivvpEiCgp1S0cOfv1Dn4Fhe1D7y-Iej3X7jOmwdld2rohyYNmVCAzRyRNBqsDLEA.jpg",
+      "pub_date": "2026-12-05T17:48:34+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:19.445Z",
+      "created_at": "2026-12-05T19:51:19.445Z"
+    },
+    {
+      "id": 31352,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Биткоин ожил — крипта взлетела на 4,5% за 10 минут после совместного заявления OpenAI и Anthropic.Криптоапокалипсис отменяется.👍 Бэкдор",
+      "description_en": "⚡️ Биткоин ожил — крипта взлетела на 4,5% за 10 минут после совместного заявления OpenAI и Anthropic.Криптоапокалипсис отменяется.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33624",
+      "image_url": "https://cdn4.telesco.pe/file/fR0lYcXpuytqpUrFfpBBnh8KL29h_jdpHr6R1WmMOuXhnAUhgMUcF9Vcr4_B8m6h1b_9PITaDByqToxZMNNOReZd3OPHbQP1BN_A9oGaUyauMKxizWgfhEJ8923l-znlCToBG3H6GAlCCQVUGvvT4NnyaxCuCBVXEAJS_8EXV5P2WYvqFZb1ZzsYOw28LvYyTsr5vVi7QcIqTKv3CisMN4FMsElGK7U_aLJQ_mP-NPI0Q_n4csc6KUss-m1Sll613vnsCCAVD4Rj_7tB1TAtVPY4EYQQ3hQwn2M3RVzlpys2H8nBZ5267nv96H-2NH1tByw4vKT6tARVUxRe4tmyTQ.jpg",
+      "pub_date": "2026-12-05T17:53:04+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T19:51:19.445Z",
+      "created_at": "2026-12-05T19:51:19.445Z"
+    },
+    {
+      "id": 31353,
+      "source": "Hi, AI English (TG)",
+      "title_en": "🔍 An AI agent made a mathematical discovery without even being askedMathematician Will Ecols revealed that his OpenAI Dot agent independently messaged him to report a new constant-weight code of size",
+      "description_en": "🔍 An AI agent made a mathematical discovery without even being askedMathematician Will Ecols revealed that his OpenAI Dot agent independently messaged him to report a new constant-weight code of size 633 for A(32,12,15) — three more than the previous record of 630.ℹ️ What's the problem?The goal is to find as many 32-bit binary strings as possible, each containing exactly 15 ones, with any two strings differing in at least 12 positions. The exact answer is unknown, making the search for better b",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/2985",
+      "image_url": "https://cdn4.telesco.pe/file/D-6WpDaeX1YHueg1NH8-UIcDiaaz9WNAyxv8u36ZZDQeSDuMOAxBzvEYhTn5Pz5cRvlNSQcC5YxKLEnwxBFk81pLb8yg3_BCWs3ThUhi9eL9JFEBWUiseIZ900buMB40YA4rhhLqbM8F-jvMGmwrNDMlX0al_wxq-NK85uSPNqR3tJ26wkUY2sGRUJ_XRo7OT_cg6qwY4_BIc8wtUyO2GJcaoW1oT4ZgY3p6n5Or-7pFGxUM9oiiWXe9jKw3GDVqTdAPrjfMRmBWmCXpxEWfQ5y7cwbE44mvpniha-3hj9YMovww-bvXXMbe2hbDFqHrB3oKGgP50laU7qOrugvrsA.jpg",
+      "pub_date": "2026-12-05T19:14:30+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T19:51:19.733Z",
+      "created_at": "2026-12-05T19:51:19.733Z"
+    },
+    {
+      "id": 31354,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🔍 ИИ-агент сделал математическое открытие, хотя пользователь его даже об этом не просилМатематик Уилл Эколс рассказал, что его агент Dot от OpenAI сам написал ему, что нашел новый код из 633 слов пос",
+      "description_en": "🔍 ИИ-агент сделал математическое открытие, хотя пользователь его даже об этом не просилМатематик Уилл Эколс рассказал, что его агент Dot от OpenAI сам написал ему, что нашел новый код из 633 слов постоянного веса для A(32,12,15) — это на три больше текущего рекорда в 630 слов. ℹ️ Что за задача?Нужно придумать как можно больше бинарных строк в 32 символа, в каждой из которых ровно 15 единиц, причем любые две строки должны различаться хотя бы в 12 позициях. Точный ответ неизвестен, поэтому матема",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3918",
+      "image_url": "https://cdn4.telesco.pe/file/MsIWWmB3VeECWLMtfmfXzV8iA7oPShDKSPu7SGe2Y1QlJIGgwi2ZW_a0ZFe8OI1xcKFmOL-1iCThcTsk6OBn1gf3f0pYvJ2o54XZFbVyVR5k0DsbmXmJ8E7YEQhVxybygw2Vfy3OoA2Btu4JIDcCtvijzhaMVLT9I6R6_NMcNSoeSAZ7dR8TehqoDsnhqlc3haygSX0Is2yRLInvxqU4_Ve8xBMDBBdfRxvPVenOmedM2LSkna45m8Xhuej7PKWsRd1C_M-T5tuWCAYWAYa6EyAzohHmAoMQbjS-3zovSjiG9XPVLSiEY_dyHr1Qvpse3Dc4QMDo8Y949zz3sONp3A.jpg",
+      "pub_date": "2026-12-05T19:13:12+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T19:51:19.757Z",
+      "created_at": "2026-12-05T19:51:19.757Z"
+    },
+    {
+      "id": 31355,
+      "source": "AI Post (TG)",
+      "title_en": "🧐 OpenAI says its unreleased AI disproved a famous math conjecture about 4D spheresSix new papers in OpenAI's math repository claim the smooth Poincaré conjecture in four dimensions is false. They bu",
+      "description_en": "🧐 OpenAI says its unreleased AI disproved a famous math conjecture about 4D spheresSix new papers in OpenAI's math repository claim the smooth Poincaré conjecture in four dimensions is false. They build \"exotic\" four-spheres: shapes that match the ordinary sphere as far as topology can tell, yet can't be smoothly reshaped into it.Grigori Perelman settled the 3D version in 2003, and Michael Freedman proved the topological 4D case in 1982. The smooth 4D case stayed open.An unnamed internal model ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9011",
+      "image_url": "https://cdn4.telesco.pe/file/nQpP5F6XgipcJoWp04Sj839SrpOCSQq0dfdFqUIskGqBgHmfB2jisPrF1GXmOvbHC3KX_sz3obYWgXyIJ13KABMqP5EU0di7RJFAAknVZNiEOQF1AX7mo_d3Kr9GYYTMNh8koKWSPTxH1FcTOV6nHHqkG69qFvJDWLu1CDACyJymFJhHTUjQOh9XoqoilCD6Z35bP_VndzwpZGaN4Vu5zt3MIajg-Fwp4G0945znqIeamNot2RrkUCWS-Gx6gx6spdLFIo6bK2i-KNA0Ok6Z8ZMoIkzRm7Gds-YLM8TFbjauz-XE9bcEPnXb1OQjqnnS8I7NRQStKNX3K-Q-cWXgPw.jpg",
+      "pub_date": "2026-12-05T15:03:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:19.977Z",
+      "created_at": "2026-12-05T19:51:19.977Z"
+    },
+    {
+      "id": 31356,
+      "source": "AI Post (TG)",
+      "title_en": "❗️ China-linked hackers likely used an AI tool to break into CIA and FBI systems, US officials sayThe tool is Artex. A Chinese engineer released it this summer to help organizations defend their netwo",
+      "description_en": "❗️ China-linked hackers likely used an AI tool to break into CIA and FBI systems, US officials sayThe tool is Artex. A Chinese engineer released it this summer to help organizations defend their networks, and hackers adapted it for attacks.US officials told The New York Times they are now more confident that China-affiliated hackers were behind a breach of an unclassified CIA system for analysing open-source intelligence. Recent break-ins at the FBI's National Crime Information Center and the Ag",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9012",
+      "image_url": "https://cdn4.telesco.pe/file/fPl7-qT9bm5uYYY6FoVkZGngKSAYLzgIX00Do0zXQHmCmk2Cwd3uBEVT_30WDZp66yKEBf-JnBqfJzkuTxMXaBnvq7VWUudbZ_dqLxKls2xce--y39gO70cHd1zqU-jbPG-8RckfXvrSPAFv7WarDEap_tzrrspvb-3heHwnx9DT6sVboR8GS-V80X3DqItLY0PqLO9hiXJqTXvDfPSFd8R_joyqHD4Wa4bbnMnNdhWhQ1pLi1-ubPqmTJum5uvlSr-FFGU-I-uYjUv9iNwn8rISSwolLI7D0dWZVxvmAGnhw_etFb7wwpxeo2kiq9LVdrumQdI4V7AOcGdcIieOzA.jpg",
+      "pub_date": "2026-12-05T17:49:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:19.977Z",
+      "created_at": "2026-12-05T19:51:19.977Z"
+    },
+    {
+      "id": 31357,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "Здравствуйте! Меня зовут Родион Фарулев, я студент Московской государственной консерватории имени П. И. Чайковского и разработчик исследовательского проекта FARULEV AI.В рамках проекта я создаю Terhon",
+      "description_en": "Здравствуйте! Меня зовут Родион Фарулев, я студент Московской государственной консерватории имени П. И. Чайковского и разработчик исследовательского проекта FARULEV AI.В рамках проекта я создаю Terhon (https://terhon.com) — экспериментальную мультиагентную систему искусственного интеллекта с долговременной памятью, голосовым взаимодействием и персонализацией.Особенно меня интересует применение искусственного интеллекта в образовании, в частности в музыкальной педагогике, изучении иностранных язы",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3470",
+      "image_url": null,
+      "pub_date": "2026-12-05T12:38:57+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:20.005Z",
+      "created_at": "2026-12-05T19:51:20.005Z"
+    },
+    {
+      "id": 31358,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🤖 Amazon drops Ergo, its first open-weight model, and it's 1.1 trillion parameters  Amazon announced Ergo, built for long-horizon agent work. You can run it yourself or serve it with SGLang and vLLM,",
+      "description_en": "🤖 Amazon drops Ergo, its first open-weight model, and it's 1.1 trillion parameters  Amazon announced Ergo, built for long-horizon agent work. You can run it yourself or serve it with SGLang and vLLM, but it's tuned for Amazon's own chips.  On Trainium3 through…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1221",
+      "image_url": null,
+      "pub_date": "2026-12-05T13:32:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:20.213Z",
+      "created_at": "2026-12-05T19:51:20.213Z"
+    },
+    {
+      "id": 31359,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 Ottawa says the AI-assisted hacking reaches beyond NEXCOL, and some federal sites may go dark  The Office of the Chief Information Officer says the unauthorized activity on federal networks has run",
+      "description_en": "🚨 Ottawa says the AI-assisted hacking reaches beyond NEXCOL, and some federal sites may go dark  The Office of the Chief Information Officer says the unauthorized activity on federal networks has run for several weeks, and some public-facing web pages may…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1222",
+      "image_url": null,
+      "pub_date": "2026-12-05T15:53:49+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-05T19:51:20.213Z",
+      "created_at": "2026-12-05T19:51:20.213Z"
+    },
+    {
+      "id": 31360,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔍 Apollo says OpenAI is narrowing what its \"independent\" safety evaluators can seeApollo's research head Alex Meinke says OpenAI treats the full scope of the assessment as one part of one model's tra",
+      "description_en": "🔍 Apollo says OpenAI is narrowing what its \"independent\" safety evaluators can seeApollo's research head Alex Meinke says OpenAI treats the full scope of the assessment as one part of one model's training.• OpenAI's Mark Chen says Apollo got the highest-compute RL run to date, plus transcripts and monitors• Nightingale says the access falls short of what OpenAI promised• OpenAI can redact \"confidential\" material from Apollo's final report",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1223",
+      "image_url": null,
+      "pub_date": "2026-12-05T18:54:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T19:51:20.213Z",
+      "created_at": "2026-12-05T19:51:20.213Z"
+    },
+    {
+      "id": 31361,
+      "source": "Prompt AI News (TG)",
+      "title_en": "Gemini Neon finally got its revenge 😭🥀@prompt 🤖",
+      "description_en": "Gemini Neon finally got its revenge 😭🥀@prompt 🤖",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1224",
+      "image_url": "https://cdn4.telesco.pe/file/lKITMEw-xQfUFAb9PKKqT7bejhPXMWPO5n8GYlzqIA4O40sDYgAGXldAAY4IdEWulXb0I0QhJPL-y-FuJSIoomvOnSYT-Ct21MEDSystTAnE_PH2NYPzYjRz6nEDOiATdH41fJp9jxCY1a42xDM5P3yoznRHiZ3c0uK7klVdnakluobmx2oNZR7jS6561f7oqMRvygUi9Ynzw-oU6ag8xZ5YEKMwSb5DO3QflA50SgoN1ue2qsOVx5Sy9pYuT-h6bj2ilTsQIX9KguZ1dzcaxNAiFHOxy4Bj-LFC_WmvyX1mHBkV5zldU6FnYGO0y39PgIZDpLSbfpBrMXIkjLaXZw.jpg",
+      "pub_date": "2026-12-05T19:01:11+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-05T19:51:20.213Z",
+      "created_at": "2026-12-05T19:51:20.213Z"
     }
   ]
 }
