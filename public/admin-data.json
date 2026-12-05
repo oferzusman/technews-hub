@@ -1,9 +1,9 @@
 {
-  "total": 31280,
-  "translated": 31271,
+  "total": 31293,
+  "translated": 31284,
   "untranslated": 9,
-  "today": 0,
-  "week": 737,
+  "today": 13,
+  "week": 750,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -13,14 +13,14 @@
     },
     {
       "name": "Interesting Engineering",
-      "total": 2772,
-      "translated": 2772,
+      "total": 2776,
+      "translated": 2776,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
       "name": "CNBC Tech",
-      "total": 2063,
-      "translated": 2063,
+      "total": 2065,
+      "translated": 2065,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
@@ -31,9 +31,9 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 1898,
-      "translated": 1896,
-      "lastDate": "2026-12-04T22:11:01+00:00"
+      "total": 1899,
+      "translated": 1897,
+      "lastDate": "2026-12-05T01:09:01+00:00"
     },
     {
       "name": "The Decoder",
@@ -55,14 +55,14 @@
     },
     {
       "name": "New Atlas",
-      "total": 1388,
-      "translated": 1388,
+      "total": 1390,
+      "translated": 1390,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
       "name": "Ars Technica",
-      "total": 1338,
-      "translated": 1338,
+      "total": 1339,
+      "translated": 1339,
       "lastDate": "Wed, 30 Sep 2026 20:44:48 +0000"
     },
     {
@@ -79,9 +79,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1073,
-      "translated": 1073,
-      "lastDate": "2026-12-04T21:48:54+00:00"
+      "total": 1075,
+      "translated": 1075,
+      "lastDate": "2026-12-05T01:28:50+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -97,8 +97,8 @@
     },
     {
       "name": "OpenAI Blog",
-      "total": 765,
-      "translated": 765,
+      "total": 766,
+      "translated": 766,
       "lastDate": "Wed, 30 Sep 2026 10:30:00 GMT"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-05T03:04:52.651Z"
+  "generatedAt": "2026-12-05T03:10:57.374Z"
 }
