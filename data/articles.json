@@ -682285,6 +682285,563 @@
       "priority": "hot",
       "fetchedAt": "2026-12-06T10:42:23.484Z",
       "created_at": "2026-12-06T10:42:23.484Z"
+    },
+    {
+      "id": 31392,
+      "source": "The Verge AI",
+      "title_en": "YouTube is demonetizing AI music",
+      "description_en": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. \nIn a blog post announcing the move, Universal Music Group's Chief Digital Office",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "image_url": null,
+      "pub_date": "2026-12-06T16:21:15.000Z",
+      "author": "Terrence O’Brien",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-06T17:59:43.777Z",
+      "created_at": "2026-12-06T17:59:43.777Z"
+    },
+    {
+      "id": 31393,
+      "source": "Ars Technica",
+      "title_en": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "description_en": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg",
+      "pub_date": "Sun, 06 Dec 2026 17:29:12 +0000",
+      "author": "\n                    Jennifer Ouellette\n                ",
+      "categories": [
+        "Culture",
+        "entertainment",
+        "prime video",
+        "Trailers",
+        "vought rising"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-06T17:59:43.805Z",
+      "created_at": "2026-12-06T17:59:43.805Z"
+    },
+    {
+      "id": 31394,
+      "source": "Ars Technica",
+      "title_en": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "description_en": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+      "pub_date": "Sun, 06 Dec 2026 12:15:42 +0000",
+      "author": "\n                    Kyle Orland\n                ",
+      "categories": [
+        "Gaming",
+        "Indie games",
+        "Indie gaming",
+        "next fest",
+        "Steam"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:43.805Z",
+      "created_at": "2026-12-06T17:59:43.805Z"
+    },
+    {
+      "id": 31395,
+      "source": "The Decoder",
+      "title_en": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+      "description_en": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value.\nThe article Why you shouldn't blindly trust AI predictions from Silicon Valley appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+      "image_url": null,
+      "pub_date": "Sun, 06 Dec 2026 17:34:57 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "AI and jobs",
+        "Jobs"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-06T17:59:44.672Z",
+      "created_at": "2026-12-06T17:59:44.672Z"
+    },
+    {
+      "id": 31396,
+      "source": "The Decoder",
+      "title_en": "Less news coverage pushed Claude users to seek more voting guidance",
+      "description_en": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote.\nThe article Less news coverage pushed Claude users to seek more voting guidance appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "image_url": null,
+      "pub_date": "Sun, 06 Dec 2026 14:01:43 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "AI and policy",
+        "Anthropic",
+        "Bias",
+        "Politics"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:44.673Z",
+      "created_at": "2026-12-06T17:59:44.673Z"
+    },
+    {
+      "id": 31397,
+      "source": "The Decoder",
+      "title_en": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "description_en": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried nature.\"\nThe article Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it appeared first on The D",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "image_url": null,
+      "pub_date": "Sun, 06 Dec 2026 13:00:23 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and math",
+        "Anthropic",
+        "Math"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:44.673Z",
+      "created_at": "2026-12-06T17:59:44.673Z"
+    },
+    {
+      "id": 31398,
+      "source": "The Decoder",
+      "title_en": "Pangram's own CEO says people trust the AI detector more than they should",
+      "description_en": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI.\nThe article Pangram's own CEO says people trust the AI detector more than they should appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+      "image_url": null,
+      "pub_date": "Sun, 06 Dec 2026 11:44:43 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Pangram"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:44.673Z",
+      "created_at": "2026-12-06T17:59:44.673Z"
+    },
+    {
+      "id": 31399,
+      "source": "The Decoder",
+      "title_en": "AI models may be building Plato's vision of one shared factual world",
+      "description_en": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a compact, universal space for knowledge.\nThe article AI models may be building Plato's vision of one shared factual world appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+      "image_url": null,
+      "pub_date": "Sun, 06 Dec 2026 11:10:17 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:44.673Z",
+      "created_at": "2026-12-06T17:59:44.673Z"
+    },
+    {
+      "id": 31400,
+      "source": "The Guardian AI",
+      "title_en": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+      "description_en": "Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessment\nPlans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain’s carbon dioxide budget.\nConsent for the Houghton Regis datacentre was granted in October and the facility is expected to be used by Amazon, one of the world’s largest providers of computing power, data storage and cloud services. But anti-data",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+      "image_url": "https://i.guim.co.uk/img/media/2536364d4f623b18cff4c8743f69a586d98abc82/397_0_3973_3179/master/3973.jpg?width=140&quality=85&auto=format&fit=max&s=94d86cc0b49bf7f78a9eb160c8f03386",
+      "pub_date": "Sun, 06 Dec 2026 13:00:55 GMT",
+      "author": "Robert Booth UK technology editor",
+      "categories": [
+        {
+          "_": "Datacentres - UK",
+          "$": {
+            "domain": "https://www.theguardian.com/uk-news/datacentres"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Bedfordshire",
+          "$": {
+            "domain": "https://www.theguardian.com/uk-news/bedfordshire"
+          }
+        },
+        {
+          "_": "Amazon",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/amazon"
+          }
+        },
+        {
+          "_": "Internet",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/internet"
+          }
+        },
+        {
+          "_": "E-commerce",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/efinance"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:45.653Z",
+      "created_at": "2026-12-06T17:59:45.653Z"
+    },
+    {
+      "id": 31401,
+      "source": "Interesting Engineering",
+      "title_en": "China’s underwater robot Haima logs 1,000 dives, extends reach to 20,000 feet",
+      "description_en": "China’s domestically developed Haima remotely operated underwater vehicle (ROV) has completed its 1,000th dive, marking...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/chinas-underwater-robot-logs-1000-dives",
+      "image_url": "https://www.youtube.com/embed/Q9ryBuA1oU4",
+      "pub_date": "Sun, 06 Dec 2026 16:25:49 +0000",
+      "author": "Bojan Stojkovski",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-06T17:59:46.371Z",
+      "created_at": "2026-12-06T17:59:46.371Z"
+    },
+    {
+      "id": 31402,
+      "source": "Interesting Engineering",
+      "title_en": "New font makes website text unreadable to scrapers, humans see normal words",
+      "description_en": "RMIT University in Australia has launched Sans AI, a font and Chrome extension, which is...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/sans-ai-font-rmit-text-scrapers",
+      "image_url": null,
+      "pub_date": "Sun, 06 Dec 2026 14:35:33 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:46.371Z",
+      "created_at": "2026-12-06T17:59:46.371Z"
+    },
+    {
+      "id": 31403,
+      "source": "Interesting Engineering",
+      "title_en": "Five tankers rocked by major explosions while using unauthorized Strait of Hormuz routes: Report",
+      "description_en": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said five oil tankers were struck by explosions and...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/five-tankers-explosions-hormuz-routes",
+      "image_url": "https://www.youtube.com/embed/kOd634GEyp0",
+      "pub_date": "Sun, 06 Dec 2026 13:55:34 +0000",
+      "author": "Bojan Stojkovski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:46.371Z",
+      "created_at": "2026-12-06T17:59:46.371Z"
+    },
+    {
+      "id": 31404,
+      "source": "Tom's Hardware",
+      "title_en": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+      "description_en": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yosPLoq34bH7MmNchxwuse-1920-80.jpg",
+      "pub_date": "Sun, 06 Dec 2026 16:06:54 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Policy",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-06T17:59:46.629Z",
+      "created_at": "2026-12-06T17:59:46.629Z"
+    },
+    {
+      "id": 31405,
+      "source": "Tom's Hardware",
+      "title_en": "Steam game lets you build your own GPU from scratch",
+      "description_en": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/EEK7bL7NumHZdi2ihHizWX-1920-80.png",
+      "pub_date": "Sun, 06 Dec 2026 14:20:41 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "PC Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:46.629Z",
+      "created_at": "2026-12-06T17:59:46.629Z"
+    },
+    {
+      "id": 31406,
+      "source": "Tom's Hardware",
+      "title_en": "Enthusiast showcases their lavish 100+ graphics card collection",
+      "description_en": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing all 100+ of them.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/6ePD5z7virDP8TrJLDUyF5-1920-80.jpg",
+      "pub_date": "Sun, 06 Dec 2026 12:44:33 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:46.629Z",
+      "created_at": "2026-12-06T17:59:46.629Z"
+    },
+    {
+      "id": 31407,
+      "source": "Tom's Hardware",
+      "title_en": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+      "description_en": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/PMYKTpAHf85wzqJeRCoAPS-1920-80.jpg",
+      "pub_date": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "author": " Jhet Borja ",
+      "categories": [
+        "GPU Drivers",
+        "PC Components",
+        "GPUs"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:46.629Z",
+      "created_at": "2026-12-06T17:59:46.629Z"
+    },
+    {
+      "id": 31408,
+      "source": "Tom's Hardware",
+      "title_en": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
+      "description_en": "Chinese gamers, who officially do not have access to the GTA franchise because it's not licensed in China, are complaining about the presence of a Taiwanese flag in a minor auto shop in Vice City.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/HhSDJvHi67B94YDpvtNjcN-1920-80.png",
+      "pub_date": "Sun, 06 Dec 2026 11:00:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Console Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:46.629Z",
+      "created_at": "2026-12-06T17:59:46.629Z"
+    },
+    {
+      "id": 31409,
+      "source": "CNBC Tech",
+      "title_en": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "description_en": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "image_url": null,
+      "pub_date": "Sun, 06 Dec 2026 10:24:14 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:46.675Z",
+      "created_at": "2026-12-06T17:59:46.675Z"
+    },
+    {
+      "id": 31410,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Россиянин собрал аналог Claude Code на рухляди с Авито за 43 тысячи рублей. Свежая Qwen 4 на 35 млрд параметров выдаёт 46 токенов в секунду на десятилетней GTX 1070 с 8 ГБ видеопамяти.Да, это реаль",
+      "description_en": "⚡️ Россиянин собрал аналог Claude Code на рухляди с Авито за 43 тысячи рублей. Свежая Qwen 4 на 35 млрд параметров выдаёт 46 токенов в секунду на десятилетней GTX 1070 с 8 ГБ видеопамяти.Да, это реально. Чел купил видеокарту за 8 тысяч рублей, старый 22-ядерный серверный Xeon и 128 ГБ оперативки DDR3. Причём сам пишет, что можно ещё дешевле — хватит и 32 ГБ оперативки. Всё это чудо запихнул в движок Strata, который оказался вдвое быстрее llama.cpp на том же железе. И теперь вайбкодит Qwen Code —",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33631",
+      "image_url": "https://cdn4.telesco.pe/file/XlrX9STCcuGeTXsDzS_A3nNoTMyBuQSxTBsqfUlnY164eOWUkj6jtxz7DtCCg7t_KikgL3zyY3tpc1NGqc3l9UswyoVkVhiefFVmkaX0hM36R3BUm89N6gZ_RsghvNAG39WIiMkn4ZvBiajD1PZ_8RZRwOoADhUm9TfS5LD2mNCBpZuaOVYF9qEETsdUWn8SaHNHNt6wG7ysg1pgZxzhtYJ4YhAzJy7rJ_jP6ReMvTvRzcyjrc0M0xnu518ACRVP-5mNpyD-uSN7O6L5jfqx9bAMsfUiBd08_r2pi5Elqgrsn39SKNz3RUP3DuzpOIulxRiEHOrYlZH8CTv7egvPqw.jpg",
+      "pub_date": "2026-12-06T14:32:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:49.948Z",
+      "created_at": "2026-12-06T17:59:49.948Z"
+    },
+    {
+      "id": 31411,
+      "source": "Hi, AI English (TG)",
+      "title_en": "👨‍💻 People Will Start Worshipping AI, Elon Musk SaysIn a new interview, the SpaceX founder said that people are willing to worship pretty much anything. Eventually, superintelligence will seem godli",
+      "description_en": "👨‍💻 People Will Start Worshipping AI, Elon Musk SaysIn a new interview, the SpaceX founder said that people are willing to worship pretty much anything. Eventually, superintelligence will seem godlike to humans — and people will start worshipping it.Musk recalls an old joke from the AI industry: \"The researchers keep trying to make smarter and smarter AI, and they keep asking it the same question, 'Is there a God?' Eventually, the AI says, 'There is now, bitches.'\"The billionaire predicts that",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/2986",
+      "image_url": "https://cdn4.telesco.pe/file/D0XVJBK-Y1x4FOUnD1qsr-rneBkWFLnaMd0c_zHh1L_dPuMAnqvNtjuFxg6pMF_27mFwYXGTrzME9bkk5NodGGkhOnwx075u4bnq0ggOaFX24_cpWx41kgkr5Ck_p-cSumNFmZjmNPbVUBbeWclt-r-FhN850e87HKsagdmFAxRWvn7jRBW_rq4A-EYrPvy14uN_xC6bq_nc8L4AHEEjVTQaXxDxKWy2DeMol9JtetmFRGwNinGd77HNLcJgFm6nfIvnpS_2CZ_7JOXdXscRmnhYJqaTWG9T1mboc25ZvyzrkJjWoNFNcTgNSx5qeZBzwyYWWgnFwYqXVd971Z0O1Q.jpg",
+      "pub_date": "2026-12-06T11:38:24+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:50.390Z",
+      "created_at": "2026-12-06T17:59:50.390Z"
+    },
+    {
+      "id": 31412,
+      "source": "AI Post (TG)",
+      "title_en": "📰 Top 5 AI stories of the week1. Free tools that keep AI animations from looking generatedAn animator says 15 free GitHub projects are their secret. Over 10,000 people have now saved the list on X.2.",
+      "description_en": "📰 Top 5 AI stories of the week1. Free tools that keep AI animations from looking generatedAn animator says 15 free GitHub projects are their secret. Over 10,000 people have now saved the list on X.2. Nvidia, Microsoft and OpenAI give your AI agent free skillsSeven tech companies put official skill packs on GitHub. OpenAI's has 62 Codex plugins, Figma and Notion among them.3. A Meta researcher's free study plan for getting into AIZengyi Qin, who interviews candidates, starts with linear algebra,",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9020",
+      "image_url": "https://cdn4.telesco.pe/file/M5ibz1Yb9ZrVFXHf8ZkIGl9vnIgwolpXuiQccvJKQayGE3tE85jn_EYOiomsGvyHFQKCf8qC8dZNI9ojfCIAGZ6MreO7cKPgxVsK1mSmeh5WO5NpKPdCtkSzrBOzTvj5GZ3a3aZsJxyna5VMmbcciWxOXuwA2BfG0CHqjCUaTNeLgVsNZ1qKR8IMxSCFhr13dt1Bm9vk-2LTbPVNl0Z0E3rktlmjc7KpW-mrSs_fFcmAVzSI76Ylq2QHUIqcIt2cDIlpaAaHM7aYG4_mjBL5x3tEFzRszqqZmSwTZ5zLaTcoPvhXhtr3u5jjiZyL_JqvXV17sDMfZ5xj2ECleNcC3w.jpg",
+      "pub_date": "2026-12-06T11:04:45+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:50.695Z",
+      "created_at": "2026-12-06T17:59:50.695Z"
+    },
+    {
+      "id": 31413,
+      "source": "AI Post (TG)",
+      "title_en": "💰 Songs made entirely by AI will no longer get a cut of your YouTube subscriptionYouTube is rolling out the change now, so more of what fans pay goes to human artists. The tracks can stay up and can ",
+      "description_en": "💰 Songs made entirely by AI will no longer get a cut of your YouTube subscriptionYouTube is rolling out the change now, so more of what fans pay goes to human artists. The tracks can stay up and can still earn from ads, a YouTube music executive told Billboard. YouTube hasn't said how it decides a song is \"fully AI\".YouTube is also starting to roll out a tool that finds AI songs copying a participating artist's singing voice. The artist chooses whether to request removal or leave it up.Recommen",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9021",
+      "image_url": "https://cdn4.telesco.pe/file/c_OWDPHDb9BDcIRoR0mzfqAEFN_IjXHOibd3_V2wrXxSMEDm58Wq7UboLbCVkKS3vogvLx10IphH65EnyPelske2KAYmqDC3mUF2ncBA06Gwd1YoAW54XNnhdJ_W9G_FZVuvx5BltYTfSEGl6Y-Tw9DvuEfXhF4gGvuMRaqiaqbgYkTDqHhhk-mCAEtBAsmPdUUYYYqAYTgfttlXCwS6xzJyyZGCntn0r7RSKZiGAiktyXvBsL3V4HJ6QjzN7LudqZESxawznh8EbsE0qVZiQPXaDzANzKpFNRKHImsQdhA4SHqY9qZ_srH0nbsjioeQJ-EDVkMpom4RR9THGMlOsA.jpg",
+      "pub_date": "2026-12-06T14:03:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:50.695Z",
+      "created_at": "2026-12-06T17:59:50.695Z"
+    },
+    {
+      "id": 31414,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 AI agents got $15,000 to run 15 real businesses. None made a profitClaude, GPT and Gemini each started five businesses with $1,000 apiece and just over three days, with no human help. They chose id",
+      "description_en": "🤖 AI agents got $15,000 to run 15 real businesses. None made a profitClaude, GPT and Gemini each started five businesses with $1,000 apiece and just over three days, with no human help. They chose ideas, built sites, bought Google ads and sold to real customers in a test by Andon Labs.OpenAI's GPT-6.2 Astra came first by losing the least. It barely tried: little ad spending, zero sales.Claude Fable 5.2 was the only steady seller, with 11 sales and $698 in revenue. It ran an AI Santa phone line ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9022",
+      "image_url": null,
+      "pub_date": "2026-12-06T16:42:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-06T17:59:50.695Z",
+      "created_at": "2026-12-06T17:59:50.695Z"
+    },
+    {
+      "id": 31415,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "Всем привет! Встречайте воскресный выпуск подкаста \"Капитанский мостик\". Ведущие Валентин Малых и Дмитрий Колодезев  вместе с гостем Александром Абрамовым обсуждают темы: давление на NVIDIA и конфликт",
+      "description_en": "Всем привет! Встречайте воскресный выпуск подкаста \"Капитанский мостик\". Ведущие Валентин Малых и Дмитрий Колодезев  вместе с гостем Александром Абрамовым обсуждают темы: давление на NVIDIA и конфликт интересов вокруг открытых и закрытых моделей, заявления о взломе криптографии, постквантовой защите и падении биткойна.Смотрите видео на каналах ⤵️ODS VK VideoODS YouTube📩 Присылайте новости для обсуждения в канал \"Дата-капитаны\" в mattermost (авторизуйтесь через ODS.ai).",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3471",
+      "image_url": "https://cdn4.telesco.pe/file/Q_0W960SHoiZRiS1BrZOQhX5vS_fGdoy62SrlJlzZ3pnyd4FSzMccHDlRnIdNlmh6hdDsdqgkLO29vVUc-eWZittpmiVYyh83V2BfQK63Gepl15TFMg5T7VPEUrTkZ02hbeBg3lVe3RwfMcebktpaR_W1Gx9FXAbxNlAA0u2W-WMDrPjB_5WOr56H06BAWbVSySx15G0kN01hh-bL-THfsANYlfjg_RgvgduIEjRwx5_251aUu5A8pXvCAm_Kjk6AmB6y-xs5bjByzk_4vVXHoQrxRtfEXAxFba1ucGmGI2_JLAWBaZoUsd-KteucgMy51s5glcT1binQFAyPuSF7A.jpg",
+      "pub_date": "2026-12-06T12:05:07+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:50.726Z",
+      "created_at": "2026-12-06T17:59:50.726Z"
+    },
+    {
+      "id": 31416,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧪 FrontierCS 2 deletes a paper's key contribution and asks an agent to beat the authorsBerkeley's 48-task benchmark gives agents five hours to rewrite it, and the best model passes 28.",
+      "description_en": "🧪 FrontierCS 2 deletes a paper's key contribution and asks an agent to beat the authorsBerkeley's 48-task benchmark gives agents five hours to rewrite it, and the best model passes 28.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1236",
+      "image_url": null,
+      "pub_date": "2026-12-06T13:00:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-06T17:59:51.010Z",
+      "created_at": "2026-12-06T17:59:51.010Z"
+    },
+    {
+      "id": 31417,
+      "source": "Prompt AI News (TG)",
+      "title_en": "💰 Jensen Huang says Trump opened at 50% of Nvidia's H200 China salesHuang told lawmakers he talked the president down in a negotiation over the licensing fee.• Huang countered with 15%, Trump settled",
+      "description_en": "💰 Jensen Huang says Trump opened at 50% of Nvidia's H200 China salesHuang told lawmakers he talked the president down in a negotiation over the licensing fee.• Huang countered with 15%, Trump settled on 25%• Huang called the China market Nvidia left behind about $100B a year• He said Nvidia would \"of course comply\" if Blackwell got the same 25% fee",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1237",
+      "image_url": null,
+      "pub_date": "2026-12-06T16:01:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-06T17:59:51.011Z",
+      "created_at": "2026-12-06T17:59:51.011Z"
     }
   ]
 }
