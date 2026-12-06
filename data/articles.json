@@ -682169,68 +682169,6 @@
       "priority": "batch",
       "fetchedAt": "2026-12-06T09:18:04.196Z",
       "created_at": "2026-12-06T09:18:04.196Z"
-    },
-    {
-      "id": 31388,
-      "source": "The Decoder",
-      "title_en": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-      "description_en": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results.\nThe article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder.",
-      "title_he": null,
-      "description_he": null,
-      "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
-      "image_url": null,
-      "pub_date": "Sun, 06 Dec 2026 09:57:43 +0000",
-      "author": "Matthias Bastian",
-      "categories": [
-        "AI research",
-        "Artificial Intelligence",
-        "Short News",
-        "AI and math",
-        "Math"
-      ],
-      "translated": false,
-      "priority": "hot",
-      "fetchedAt": "2026-12-06T10:16:21.546Z",
-      "created_at": "2026-12-06T10:16:21.546Z"
-    },
-    {
-      "id": 31389,
-      "source": "The Decoder",
-      "title_en": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-      "description_en": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size.\nThe article A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web appeared first on The Decoder.",
-      "title_he": null,
-      "description_he": null,
-      "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-      "image_url": null,
-      "pub_date": "Sun, 06 Dec 2026 09:47:05 +0000",
-      "author": "Jonathan Kemper",
-      "categories": [
-        "AI research",
-        "Artificial Intelligence",
-        "Ai2",
-        "AI21 Labs"
-      ],
-      "translated": false,
-      "priority": "hot",
-      "fetchedAt": "2026-12-06T10:16:21.546Z",
-      "created_at": "2026-12-06T10:16:21.546Z"
-    },
-    {
-      "id": 31390,
-      "source": "Prompt AI News (TG)",
-      "title_en": "🎙️ Microsoft's MAI Transcribe 2.5 chews through an hour of audio in under 6 seconds for $0.10Microsoft AI released the new version of its in-house speech model, claiming gains over v2 in accuracy and",
-      "description_en": "🎙️ Microsoft's MAI Transcribe 2.5 chews through an hour of audio in under 6 seconds for $0.10Microsoft AI released the new version of its in-house speech model, claiming gains over v2 in accuracy and diarization.• 65 languages• Up to 10,000 keywords per request, for things like drug formularies or legal glossaries• Priced at $0.10 per hour of audio",
-      "title_he": null,
-      "description_he": null,
-      "link": "https://t.me/prompt/1235",
-      "image_url": null,
-      "pub_date": "2026-12-06T09:59:29+00:00",
-      "author": null,
-      "categories": [],
-      "translated": false,
-      "priority": "hot",
-      "fetchedAt": "2026-12-06T10:16:27.923Z",
-      "created_at": "2026-12-06T10:16:27.923Z"
     }
   ]
 }
