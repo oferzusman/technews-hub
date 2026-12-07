@@ -1,14 +1,14 @@
 {
-  "total": 31519,
-  "translated": 31499,
-  "untranslated": 20,
-  "today": 101,
-  "week": 772,
+  "total": 31524,
+  "translated": 31514,
+  "untranslated": 10,
+  "today": 106,
+  "week": 777,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 2966,
-      "translated": 2964,
+      "total": 2968,
+      "translated": 2967,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
@@ -20,7 +20,7 @@
     {
       "name": "CNBC Tech",
       "total": 2081,
-      "translated": 2079,
+      "translated": 2081,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
@@ -31,26 +31,26 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 1923,
-      "translated": 1921,
-      "lastDate": "2026-12-07T19:06:30+00:00"
+      "total": 1924,
+      "translated": 1922,
+      "lastDate": "2026-12-07T21:45:16+00:00"
     },
     {
       "name": "The Decoder",
       "total": 1755,
-      "translated": 1754,
+      "translated": 1755,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
       "name": "The Guardian AI",
       "total": 1633,
-      "translated": 1632,
+      "translated": 1633,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
       "name": "Product Hunt",
       "total": 1580,
-      "translated": 1579,
+      "translated": 1580,
       "lastDate": "2026-12-06T12:03:26.000Z"
     },
     {
@@ -61,14 +61,14 @@
     },
     {
       "name": "Ars Technica",
-      "total": 1346,
-      "translated": 1346,
+      "total": 1347,
+      "translated": 1347,
       "lastDate": "Wed, 30 Sep 2026 20:44:48 +0000"
     },
     {
       "name": "XOR Journal (TG)",
       "total": 1264,
-      "translated": 1261,
+      "translated": 1262,
       "lastDate": "2026-12-07T21:10:26+00:00"
     },
     {
@@ -79,9 +79,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1098,
-      "translated": 1098,
-      "lastDate": "2026-12-07T19:10:29+00:00"
+      "total": 1099,
+      "translated": 1099,
+      "lastDate": "2026-12-07T22:11:29+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -110,7 +110,7 @@
     {
       "name": "MIT Technology Review",
       "total": 557,
-      "translated": 556,
+      "translated": 557,
       "lastDate": "Wed, 30 Sep 2026 12:10:00 +0000"
     },
     {
@@ -134,7 +134,7 @@
     {
       "name": "Hugging Face Blog",
       "total": 353,
-      "translated": 352,
+      "translated": 353,
       "lastDate": "Wed, 30 Sep 2026 00:00:00 GMT"
     },
     {
@@ -182,7 +182,7 @@
     {
       "name": "Nature Machine Intelligence",
       "total": 94,
-      "translated": 93,
+      "translated": 94,
       "lastDate": "2026-12-07T00:00:00.000Z"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-07T21:27:05.901Z"
+  "generatedAt": "2026-12-07T22:49:04.644Z"
 }
