@@ -685182,6 +685182,90 @@
       "priority": "hot",
       "fetchedAt": "2026-12-07T22:47:02.004Z",
       "created_at": "2026-12-07T22:47:02.004Z"
+    },
+    {
+      "id": 31525,
+      "source": "The Guardian AI",
+      "title_en": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "description_en": "The incoming Senate majority leader debuted his plans on the Senate floor, which include undoing healthcare cuts, ending Iran war and regulating AI\nThe incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences.\nSchumer debuted his plans in a speech on the Senate floor, just over a mon",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "image_url": "https://i.guim.co.uk/img/media/55f4173d2eac487826672c5d9ad5db065ecede9d/397_0_3972_3179/master/3972.jpg?width=140&quality=85&auto=format&fit=max&s=b05b841655bb763aa488fd0b90d6c7d5",
+      "pub_date": "Mon, 07 Dec 2026 23:36:26 GMT",
+      "author": "Chris Stein in Washington",
+      "categories": [
+        {
+          "_": "Chuck Schumer",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/chuck-schumer"
+          }
+        },
+        {
+          "_": "Democrats",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/democrats"
+          }
+        },
+        {
+          "_": "New York",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/new-york"
+          }
+        },
+        {
+          "_": "US Senate",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-senate"
+          }
+        },
+        {
+          "_": "US Congress",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-congress"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "US domestic policy",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/usdomesticpolicy"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US healthcare",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/healthcare"
+          }
+        },
+        {
+          "_": "Iran",
+          "$": {
+            "domain": "https://www.theguardian.com/world/iran"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-07T23:57:17.734Z",
+      "created_at": "2026-12-07T23:57:17.734Z"
     }
   ]
 }
