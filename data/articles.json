@@ -690460,6 +690460,743 @@
       "priority": "hot",
       "fetchedAt": "2026-12-09T18:01:23.721Z",
       "created_at": "2026-12-09T18:01:23.721Z"
+    },
+    {
+      "id": 31756,
+      "source": "Ars Technica",
+      "title_en": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+      "description_en": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1201217212-1152x648.jpg",
+      "pub_date": "Wed, 09 Dec 2026 21:49:28 +0000",
+      "author": "\n                    Beth Mole\n                ",
+      "categories": [
+        "Health",
+        "aap",
+        "american academy of pediatrics",
+        "measles",
+        "MMR",
+        "vaccine"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:11:58.675Z",
+      "created_at": "2026-12-09T22:11:58.675Z"
+    },
+    {
+      "id": 31757,
+      "source": "Ars Technica",
+      "title_en": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "description_en": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
+      "pub_date": "Wed, 09 Dec 2026 21:15:28 +0000",
+      "author": "\n                    Ashley Belanger\n                ",
+      "categories": [
+        "AI",
+        "Policy",
+        "alice huang",
+        "chip diversion",
+        "chip smuggling",
+        "Export controls",
+        "Jensen Huang",
+        "NVIDIA",
+        "supermicro"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:11:58.675Z",
+      "created_at": "2026-12-09T22:11:58.675Z"
+    },
+    {
+      "id": 31758,
+      "source": "Ars Technica",
+      "title_en": "Google will spin up quantum computer at MIT in 2028",
+      "description_en": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png",
+      "pub_date": "Wed, 09 Dec 2026 20:36:12 +0000",
+      "author": "\n                    Ryan Whitwam\n                ",
+      "categories": [
+        "Google",
+        "Science",
+        "Tech",
+        "google",
+        "MIT",
+        "quantum computing",
+        "science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:11:58.675Z",
+      "created_at": "2026-12-09T22:11:58.675Z"
+    },
+    {
+      "id": 31759,
+      "source": "Ars Technica",
+      "title_en": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+      "description_en": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/paramount-water-tower-1152x648-1796846912.jpg",
+      "pub_date": "Wed, 09 Dec 2026 20:25:04 +0000",
+      "author": "\n                    Jon Brodkin\n                ",
+      "categories": [
+        "Policy",
+        "salazar v. paramount",
+        "video privacy protection act"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:11:58.676Z",
+      "created_at": "2026-12-09T22:11:58.676Z"
+    },
+    {
+      "id": 31760,
+      "source": "Ars Technica",
+      "title_en": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+      "description_en": "Has the sleeping giant of the US space industry finally awoken?",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945-1152x648.jpeg",
+      "pub_date": "Wed, 09 Dec 2026 19:50:20 +0000",
+      "author": "\n                    Eric Berger\n                ",
+      "categories": [
+        "Space",
+        "Anomaly",
+        "blue origin",
+        "new glenn",
+        "pad rebuild",
+        "space"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:11:58.676Z",
+      "created_at": "2026-12-09T22:11:58.676Z"
+    },
+    {
+      "id": 31761,
+      "source": "The Verge AI",
+      "title_en": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "description_en": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. \nOn Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "image_url": null,
+      "pub_date": "2026-12-09T18:20:18.000Z",
+      "author": "Terrence O’Brien",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:11:58.721Z",
+      "created_at": "2026-12-09T22:11:58.721Z"
+    },
+    {
+      "id": 31762,
+      "source": "The Decoder",
+      "title_en": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+      "description_en": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, and OpenAI acknowledges a trade-off between reliable detection and text quality.\nThe article OpenAI's ChatGPT text watermark is too unreliable for everyday use appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 20:27:00 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "ChatGPT",
+        "OpenAI",
+        "Watermark",
+        "Watermarking"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:11:59.400Z",
+      "created_at": "2026-12-09T22:11:59.400Z"
+    },
+    {
+      "id": 31763,
+      "source": "The Decoder",
+      "title_en": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+      "description_en": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies.\nThe article The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 19:14:55 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "China",
+        "CIA",
+        "USA"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:11:59.400Z",
+      "created_at": "2026-12-09T22:11:59.400Z"
+    },
+    {
+      "id": 31764,
+      "source": "The Decoder",
+      "title_en": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+      "description_en": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlock \"exciting frontier capabilities for our next generation of models.\"\nThe article OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\" appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 18:51:07 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:11:59.400Z",
+      "created_at": "2026-12-09T22:11:59.400Z"
+    },
+    {
+      "id": 31765,
+      "source": "Hugging Face Blog",
+      "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 19:14:53 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:11:59.656Z",
+      "created_at": "2026-12-09T22:11:59.656Z"
+    },
+    {
+      "id": 31766,
+      "source": "OpenAI Blog",
+      "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "description_en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Safety and Alignment"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:11:59.830Z",
+      "created_at": "2026-12-09T22:11:59.830Z"
+    },
+    {
+      "id": 31767,
+      "source": "OpenAI Blog",
+      "title_en": "How much water and electricity does AI use?",
+      "description_en": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Global Affairs"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:11:59.830Z",
+      "created_at": "2026-12-09T22:11:59.830Z"
+    },
+    {
+      "id": 31768,
+      "source": "New Atlas",
+      "title_en": "Japanese glamping icon sends travel trailer-size air tent to the USA",
+      "description_en": "Any time we look at a large, multi-room hard-framed tent like the Snow Peak Zekka, we're left thinking, Cool in photos, but no way am I setting that thing up on a camping trip. It seems manufacturers are starting to think the same way, launching big, huge and positively massive tents that ditch the poles and instead inflate in a matter of minutes. Snow Peak's Aero Cumulus Shell becomes the latest, and after launching in Japan a few months ago, the air-filled multi-room base camp is on its way to",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/tents/snow-peak-aero-inflatable-tent/",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 20:33:56 GMT",
+      "author": "C.C. Weiss",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:00.037Z",
+      "created_at": "2026-12-09T22:12:00.037Z"
+    },
+    {
+      "id": 31769,
+      "source": "The Guardian AI",
+      "title_en": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+      "description_en": "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves\nExecutives who “set loose AI that puts people at risk” should face serious consequences including jail time “if someone gets hurt”, Elizabeth Warren has said.\nThe Democratic senator for Massachusetts – poised to become chair of the Senate banking committee – issued a stark warning against allowing technology companies and executives to regulate themselves in a speech on Wednesday.\n Continue",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+      "image_url": "https://i.guim.co.uk/img/media/d0c3d72aac881ce577ede27afb527c851f0e2f70/370_0_3684_2949/master/3684.jpg?width=140&quality=85&auto=format&fit=max&s=1c48daa823bbdc70dd1dc1205882b33e",
+      "pub_date": "Wed, 09 Dec 2026 21:20:38 GMT",
+      "author": "Anna Betts",
+      "categories": [
+        {
+          "_": "Elizabeth Warren",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/elizabeth-warren"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:00.569Z",
+      "created_at": "2026-12-09T22:12:00.569Z"
+    },
+    {
+      "id": 31770,
+      "source": "The Guardian AI",
+      "title_en": "Abuse of women and girls through tech is increasing, UK attorney general says",
+      "description_en": "Exclusive: Ellie Reeves promises support for victims targeted by AI and tech devices in England and Wales\nWomen and girls are being increasingly “targeted, controlled and abused” by AI and tech devices, the attorney general has said.\nEllie Reeves has promised victims they will be supported by specially trained prosecutors in England and Wales to tackle a “rapidly evolving” landscape of tech-facilitated violence.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+      "image_url": "https://i.guim.co.uk/img/media/fd81e7440689a93f2c424866fee29f739f162773/2077_171_5598_4479/master/5598.jpg?width=140&quality=85&auto=format&fit=max&s=89f15227d2c70bbeed8775bf78e5b7bc",
+      "pub_date": "Wed, 09 Dec 2026 19:30:06 GMT",
+      "author": "Alexandra Topping Political correspondent",
+      "categories": [
+        {
+          "_": "Violence against women and girls",
+          "$": {
+            "domain": "https://www.theguardian.com/society/violence-against-women-and-girls"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Ellie Reeves",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/ellie-reeves"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Crown Prosecution Service",
+          "$": {
+            "domain": "https://www.theguardian.com/law/crown-prosecution-service"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Sexual harassment",
+          "$": {
+            "domain": "https://www.theguardian.com/world/sexual-harassment"
+          }
+        },
+        {
+          "_": "Law",
+          "$": {
+            "domain": "https://www.theguardian.com/law/law"
+          }
+        },
+        {
+          "_": "Deepfake",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/deepfake"
+          }
+        },
+        {
+          "_": "Society",
+          "$": {
+            "domain": "https://www.theguardian.com/society/society"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:12:00.569Z",
+      "created_at": "2026-12-09T22:12:00.569Z"
+    },
+    {
+      "id": 31771,
+      "source": "The Guardian AI",
+      "title_en": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+      "description_en": "Dozens of protesters call on Governor Kathy Hochul to sign broader legislation to block construction of AI datacenters\nAt least 11 people calling on Kathy Hochul, New York’s governor, to sign broader legislation to block the construction of artificial intelligence datacenters were arrested on Wednesday for blocking the entrance to an annual AI summit in New York City.\n“This is just the first jump-start of the car so we can get it fully going,” said 21-year-old protester William Loreti.\n Continue",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+      "image_url": "https://i.guim.co.uk/img/media/1cd349abe6dc9c573a14341e76492a1a0082a4b3/96_0_2881_2304/master/2881.jpg?width=140&quality=85&auto=format&fit=max&s=9807a76797bf249a333dff7818d22e17",
+      "pub_date": "Wed, 09 Dec 2026 18:04:35 GMT",
+      "author": "Auzzy Byrdsell in New York",
+      "categories": [
+        {
+          "_": "New York",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/new-york"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Datacenters – US",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/datacenters--us-"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Protest (US)",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/protests--us-"
+          }
+        },
+        {
+          "_": "Kathy Hochul",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/kathy-hochul"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:12:00.569Z",
+      "created_at": "2026-12-09T22:12:00.569Z"
+    },
+    {
+      "id": 31772,
+      "source": "Interesting Engineering",
+      "title_en": "OpenAI addresses fierce data center concerns, reveals ChatGPT uses 0.002 mL of water",
+      "description_en": "OpenAI has published new figures on the electricity and water required to power ChatGPT and...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/openai-chatgpt-energy-data-center-water-consumption",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 21:54:54 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:01.162Z",
+      "created_at": "2026-12-09T22:12:01.162Z"
+    },
+    {
+      "id": 31773,
+      "source": "Interesting Engineering",
+      "title_en": "99.6% accuracy helps identify graphene structures despite noisy Raman spectroscopy",
+      "description_en": "Tohoku University researchers have created an AI that recognizes the structure of twisted bilayer graphene...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/ai-graphene-magic-angle-noisy-data",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 20:16:31 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:01.162Z",
+      "created_at": "2026-12-09T22:12:01.162Z"
+    },
+    {
+      "id": 31774,
+      "source": "Interesting Engineering",
+      "title_en": "China unveils futuristic mini-ekranoplan that skims waves at 112 mph",
+      "description_en": "This year’s Airshow China has opened with several interesting unveils, including the Chinese Air Force’s...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/china-unveils-futuristic-mini-ekranoplan",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 18:44:46 +0000",
+      "author": "Christopher McFadden",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:12:01.162Z",
+      "created_at": "2026-12-09T22:12:01.162Z"
+    },
+    {
+      "id": 31775,
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
+      "description_en": "Nvidia also delayed the filing of its December quarterly financial report because of 'material weaknesses in its internal control over financial reporting.'",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/TVYovaCvDrBoMvxiTPWqLL-1920-80.png",
+      "pub_date": "Wed, 09 Dec 2026 21:30:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Policy",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:01.898Z",
+      "created_at": "2026-12-09T22:12:01.898Z"
+    },
+    {
+      "id": 31776,
+      "source": "CNBC Tech",
+      "title_en": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "description_en": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 21:40:03 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:01.962Z",
+      "created_at": "2026-12-09T22:12:01.962Z"
+    },
+    {
+      "id": 31777,
+      "source": "CNBC Tech",
+      "title_en": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+      "description_en": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 18:46:44 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:12:01.962Z",
+      "created_at": "2026-12-09T22:12:01.962Z"
+    },
+    {
+      "id": 31778,
+      "source": "CNBC Tech",
+      "title_en": "Nvidia prioritized growth over governance. Now it's paying the price",
+      "description_en": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 19:51:39 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:12:01.962Z",
+      "created_at": "2026-12-09T22:12:01.962Z"
+    },
+    {
+      "id": 31779,
+      "source": "XOR Journal (TG)",
+      "title_en": "Anthropic выпустили свой GitHub для вайбкодеров 😨В Claude появился раздел Explore с готовыми проектами от пользователей и самих Anthropic. Внутри есть всё от игр и интерактивных дашбордов до полезных",
+      "description_en": "Anthropic выпустили свой GitHub для вайбкодеров 😨В Claude появился раздел Explore с готовыми проектами от пользователей и самих Anthropic. Внутри есть всё от игр и интерактивных дашбордов до полезных инструментов для работы.Так что просто понравившийся проект, форкаем его и допиливаем под себя. При этом публичный каталог доступен даже без регистрации.Создаем шедевры тут 🎁@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10702",
+      "image_url": null,
+      "pub_date": "2026-12-09T21:22:25+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:07.382Z",
+      "created_at": "2026-12-09T22:12:07.382Z"
+    },
+    {
+      "id": 31780,
+      "source": "Backdoor (TG)",
+      "title_en": "Anthropic выкатила свою витрину артефактов для Claude под любые задачи — можете вдохновляться схемами, планами, графиками и различными сущностями, которые сделали другие команды, а потом создавать сво",
+      "description_en": "Anthropic выкатила свою витрину артефактов для Claude под любые задачи — можете вдохновляться схемами, планами, графиками и различными сущностями, которые сделали другие команды, а потом создавать свое.Всё просто: жмем Make your own, и Claude переделывает приложение под ваши задачи. Причем витрину можно листать и изучать даже без аккаунта, а у компаний на подписках Team и Enterprise будут собственные витрины. Пока платформа находится в бете и постепенно обрастает каталогом приложений — пишет их ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33742",
+      "image_url": null,
+      "pub_date": "2026-12-09T19:13:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:12:07.408Z",
+      "created_at": "2026-12-09T22:12:07.408Z"
+    },
+    {
+      "id": 31781,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ OpenAI заменила риелторов — вышел ChatGPT for Real Estate• Подбирает недвижимость — сравнивает объекты, цены и характеристики, анализирует местный рынок.• Виртуально обставляет квартиры — превращае",
+      "description_en": "⚡️ OpenAI заменила риелторов — вышел ChatGPT for Real Estate• Подбирает недвижимость — сравнивает объекты, цены и характеристики, анализирует местный рынок.• Виртуально обставляет квартиры — превращает фотографии пустых помещений в изображения меблированных интерьеров.• Готовит объявления — пишет описания недвижимости, создает рекламные буклеты и публикации для соцсетей.• Проводит сделки — анализирует документы, составляет списки необходимых действий и отслеживает срокиПлагин доступен даже на бе",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33747",
+      "image_url": null,
+      "pub_date": "2026-12-09T21:45:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:07.409Z",
+      "created_at": "2026-12-09T22:12:07.409Z"
+    },
+    {
+      "id": 31782,
+      "source": "Habr (TG)",
+      "title_en": "Кем работать в эпоху ИИ: новые профессии, зарплаты и порог входаКак вам перспективы стать руководителем команды ИИ-агентов? Один собирает статистику, второй ищет аномалии, третий готовит отчёт, а нача",
+      "description_en": "Кем работать в эпоху ИИ: новые профессии, зарплаты и порог входаКак вам перспективы стать руководителем команды ИИ-агентов? Один собирает статистику, второй ищет аномалии, третий готовит отчёт, а начальник следит, чтобы вся эта компания сработалась и не отправила клиенту ерунду. По мнению одного из экспертов, скоро бизнесу могут понадобиться и такие специалисты.А вот инженеры синтетических данных и специалисты по безопасности LLM — уже вполне реальные профессии. Есть и весьма денежные направлени",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70240",
+      "image_url": "https://cdn4.telesco.pe/file/YBMt0TA9FshwMHmtCbAplZbkhzuZUZz_dYCrHIsJsB0TdpMVhSdmUKH8q-2lCXBIGaiwTS4qI4P3cwoBZUYx9x3a6w3t8IfqAGS3BmYVKNZscjqMUyiUcVqmg1iQZKPX4xFartPBOMOU1KH15Uk_glBqu5u-oIBpZAGNgn6Md9UhdVZzKmGNNlSBHuEkIvOByDnpt5RA4sWkEiiza0mtquZvEcR8LOGaG8xT5aTti9XMVraVwVeOLZsRYCfonjW8zyK7dmKJSC-DzpARrseRaFXLOb8xLPUw9f7HdECesGp_w7GHMpoVlLNYx8w6Anh6m87onm23UvtwVn_kaw9Y_Q.jpg",
+      "pub_date": "2026-12-09T19:01:51+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:12:07.718Z",
+      "created_at": "2026-12-09T22:12:07.718Z"
+    },
+    {
+      "id": 31783,
+      "source": "Hi, AI English (TG)",
+      "title_en": "📌 Man Uses AI to Find a Relative His Family Never Knew ExistedBini Arnberg from Jerusalem left an AI agent running overnight to research his family tree. By morning, it had uncovered a family secret ",
+      "description_en": "📌 Man Uses AI to Find a Relative His Family Never Knew ExistedBini Arnberg from Jerusalem left an AI agent running overnight to research his family tree. By morning, it had uncovered a family secret his paternal grandmother had kept her whole life. It turned out she'd had a daughter with her first husband, a girl named Polina. She died of an illness in the Jewish ghetto of Bialystok, Poland, when she was just three.👨 His grandmother survived the Holocaust, but her first husband was killed. The",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3000",
+      "image_url": "https://cdn4.telesco.pe/file/bdQYkfpX3X7LlUq3uCLEBWik1j-LLEQbhnqm666v8sKNdrQ7zVca5VftYg2FjkPWYUXbvz4gNO76FqjdyDczEst3RZHZoZcJkmRQQaZr8rJwlOYuwZWV8W3fYYRULIFkpJFVutZFToXTk5REJT-TFZc-NcsOSbpGoxNFIKEkcYeaH9mCq8KAaOPb-n8eXlRRuXzsk_LUoUlf3cn6aLCPGXyNrb6jNr97F_xUPzbdtbsWANz2FRaBW1Xs6GaR3cvfwbOEy5mjFtmBT3Ppmi7SLNRFjjSvNKvw8HA2MS7VauM-KEk5lF7HGLbWTxvTO9aaQI3mRyPFdhP9U1-g6vdAWQ.jpg",
+      "pub_date": "2026-12-09T18:45:38+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:12:07.779Z",
+      "created_at": "2026-12-09T22:12:07.779Z"
+    },
+    {
+      "id": 31784,
+      "source": "AI Post (TG)",
+      "title_en": "🇨🇳 Beijing pushes back against Anthropic CEO Dario Amodei’s attempt to drag China into an AI Cold War.China will not halt its AI research and development because of the inflated ego of some Silicon ",
+      "description_en": "🇨🇳 Beijing pushes back against Anthropic CEO Dario Amodei’s attempt to drag China into an AI Cold War.China will not halt its AI research and development because of the inflated ego of some Silicon Valley “god.”AI belongs to the world. Intelligence belongs to humanity.Global AI governance cannot be dictated by one Silicon Valley company, one American CEO, or one country’s geopolitical agenda.China has no obligation to submit to the political fantasies of a tech executive and pretend they const",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9050",
+      "image_url": null,
+      "pub_date": "2026-12-09T18:03:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-09T22:12:08.047Z",
+      "created_at": "2026-12-09T22:12:08.047Z"
+    },
+    {
+      "id": 31785,
+      "source": "AI Post (TG)",
+      "title_en": "🧐 Could AI models suffer? Microsoft's AI chief: \"I think it's bonkers\"Mustafa Suleyman, a DeepMind co-founder who now runs Microsoft AI, was asked in a Fortune Daily interview this week about Anthrop",
+      "description_en": "🧐 Could AI models suffer? Microsoft's AI chief: \"I think it's bonkers\"Mustafa Suleyman, a DeepMind co-founder who now runs Microsoft AI, was asked in a Fortune Daily interview this week about Anthropic's work on \"model welfare\", the idea that AI models could have experiences that matter morally.His test for consciousness is pain:\"Consciousness is a measure of whether the thing can suffer, and if it suffers, it hurts, and that hurt, that pain is manifested in biology.\"People have adrenaline and ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9051",
+      "image_url": null,
+      "pub_date": "2026-12-09T20:33:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:08.047Z",
+      "created_at": "2026-12-09T22:12:08.047Z"
+    },
+    {
+      "id": 31786,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 An AI-found IIS bug, NemesIIS, is already being exploited on Windows ServerSearchlight Labs found it using OpenAI's Daybreak models. It's a 9.8-severity unauthenticated RCE (CVE-2026-142748) in IIS",
+      "description_en": "🚨 An AI-found IIS bug, NemesIIS, is already being exploited on Windows ServerSearchlight Labs found it using OpenAI's Daybreak models. It's a 9.8-severity unauthenticated RCE (CVE-2026-142748) in IIS with classic ASP.NET, and attackers are already sending crafted URLs to run commands.It hits Windows Server 2012 through 2025. VulnCheck estimates at least 2 million internet-facing hosts run Microsoft products that use IIS.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1263",
+      "image_url": null,
+      "pub_date": "2026-12-09T20:13:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-09T22:12:08.352Z",
+      "created_at": "2026-12-09T22:12:08.352Z"
     }
   ]
 }
