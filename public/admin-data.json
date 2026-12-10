@@ -1,20 +1,20 @@
 {
   "total": 31836,
-  "translated": 31806,
-  "untranslated": 30,
+  "translated": 31827,
+  "untranslated": 9,
   "today": 50,
   "week": 773,
   "sources": [
     {
       "name": "Tom's Hardware",
       "total": 2997,
-      "translated": 2996,
+      "translated": 2997,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
       "total": 2831,
-      "translated": 2829,
+      "translated": 2831,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -32,13 +32,13 @@
     {
       "name": "AI Post (TG)",
       "total": 1946,
-      "translated": 1942,
+      "translated": 1944,
       "lastDate": "2026-12-10T10:17:01+00:00"
     },
     {
       "name": "The Decoder",
       "total": 1770,
-      "translated": 1768,
+      "translated": 1770,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
@@ -50,13 +50,13 @@
     {
       "name": "Product Hunt",
       "total": 1597,
-      "translated": 1593,
+      "translated": 1597,
       "lastDate": "2026-12-10T06:01:27.000Z"
     },
     {
       "name": "New Atlas",
       "total": 1410,
-      "translated": 1409,
+      "translated": 1410,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "XOR Journal (TG)",
       "total": 1282,
-      "translated": 1278,
+      "translated": 1280,
       "lastDate": "2026-12-10T09:23:54+00:00"
     },
     {
@@ -80,7 +80,7 @@
     {
       "name": "Prompt AI News (TG)",
       "total": 1119,
-      "translated": 1118,
+      "translated": 1119,
       "lastDate": "2026-12-10T08:17:29+00:00"
     },
     {
@@ -92,7 +92,7 @@
     {
       "name": "Backdoor (TG)",
       "total": 873,
-      "translated": 869,
+      "translated": 871,
       "lastDate": "2026-12-10T09:26:38+00:00"
     },
     {
@@ -122,19 +122,19 @@
     {
       "name": "Hi, AI English (TG)",
       "total": 440,
-      "translated": 439,
+      "translated": 440,
       "lastDate": "2026-12-10T07:33:19+00:00"
     },
     {
       "name": "Wylsacom Red (TG)",
       "total": 365,
-      "translated": 364,
+      "translated": 365,
       "lastDate": "2026-12-10T09:50:01+00:00"
     },
     {
       "name": "Hugging Face Blog",
       "total": 359,
-      "translated": 358,
+      "translated": 359,
       "lastDate": "Wed, 30 Sep 2026 00:00:00 GMT"
     },
     {
@@ -146,7 +146,7 @@
     {
       "name": "Habr (TG)",
       "total": 292,
-      "translated": 290,
+      "translated": 291,
       "lastDate": "2026-12-10T08:02:24+00:00"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-10T10:40:07.388Z"
+  "generatedAt": "2026-12-10T10:40:52.823Z"
 }
