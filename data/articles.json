@@ -690587,14 +690587,14 @@
       "source": "The Verge AI",
       "title_en": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
       "description_en": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. \nOn Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "אזהרת הביטחון של מתיו פרינס הפכה את X לזירת קרב בין קריפטו לקלאודפלייר",
+      "description_he": "מנכ\"ל קלאודפלייר מתיו פרינס הצית סערה בX כשהטיח רמיזה עמומה על בעיות בטחון בביטקוין, וכעת כל קהילת הקריפטו עלפיו. הוא כתב שגם לא צריך קומפיוטר קוונטי כדי להפר את הביטחון, מה שנראה כרמיזה לאיזה הודעה חדשה של OpenAI - וזה כמובן הצית מלחמה מלאה בטוויטר בין המעריצים של הבלוקצ'יין לבין הסקפטיקים. המצב עדיין מתוגבב והשאלה היא מה בדיוק פרינס יודע שאנחנו עדיין לא.",
       "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
       "image_url": null,
       "pub_date": "2026-12-09T18:20:18.000Z",
       "author": "Terrence O’Brien",
       "categories": [],
-      "translated": false,
+      "translated": true,
       "priority": "batch",
       "fetchedAt": "2026-12-09T22:11:58.721Z",
       "created_at": "2026-12-09T22:11:58.721Z"
@@ -690879,8 +690879,8 @@
       "source": "The Guardian AI",
       "title_en": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
       "description_en": "Dozens of protesters call on Governor Kathy Hochul to sign broader legislation to block construction of AI datacenters\nAt least 11 people calling on Kathy Hochul, New York’s governor, to sign broader legislation to block the construction of artificial intelligence datacenters were arrested on Wednesday for blocking the entrance to an annual AI summit in New York City.\n“This is just the first jump-start of the car so we can get it fully going,” said 21-year-old protester William Loreti.\n Continue",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "לפחות 11 מעצרים בהפגנה נגד מרכזי נתונים של AI ליד כנס בניו יורק",
+      "description_he": "ביום רביעי, משטרה עצרה 11 מפגינים שחסמו כניסה לכנס AI שנתי בניו יורק, במחאה נגד בנייה של datacenters למודלים של בינה מלאכותית. ההפגינים קוראים לנציגת ניו יורק, גברת קתי הוכול, לחתום על חקיקה רחבה יותר שתעצור את הרחבת המרכזים הללו בשטח המדינה. זה כבר קרה בהקשר של דיונים גדולים בחברה על עלויות הסביבה של AI - משהו שמעסיק טכנולוג בישראל וברחבי העולם.",
       "link": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
       "image_url": "https://i.guim.co.uk/img/media/1cd349abe6dc9c573a14341e76492a1a0082a4b3/96_0_2881_2304/master/2881.jpg?width=140&quality=85&auto=format&fit=max&s=9807a76797bf249a333dff7818d22e17",
       "pub_date": "Wed, 09 Dec 2026 18:04:35 GMT",
@@ -690929,7 +690929,7 @@
           }
         }
       ],
-      "translated": false,
+      "translated": true,
       "priority": "batch",
       "fetchedAt": "2026-12-09T22:12:00.569Z",
       "created_at": "2026-12-09T22:12:00.569Z"
