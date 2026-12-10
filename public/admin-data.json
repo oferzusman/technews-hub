@@ -1,9 +1,9 @@
 {
   "total": 31786,
-  "translated": 31775,
-  "untranslated": 11,
-  "today": 134,
-  "week": 868,
+  "translated": 31777,
+  "untranslated": 9,
+  "today": 0,
+  "week": 723,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -44,7 +44,7 @@
     {
       "name": "The Guardian AI",
       "total": 1656,
-      "translated": 1655,
+      "translated": 1656,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
@@ -74,7 +74,7 @@
     {
       "name": "The Verge AI",
       "total": 1198,
-      "translated": 1197,
+      "translated": 1198,
       "lastDate": "2026-12-09T18:20:18.000Z"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-09T22:17:58.749Z"
+  "generatedAt": "2026-12-10T04:33:16.334Z"
 }
