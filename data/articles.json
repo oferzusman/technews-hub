@@ -691197,6 +691197,703 @@
       "priority": "hot",
       "fetchedAt": "2026-12-09T22:12:08.352Z",
       "created_at": "2026-12-09T22:12:08.352Z"
+    },
+    {
+      "id": 31787,
+      "source": "The Verge AI",
+      "title_en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "description_en": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\"\nThe news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass s",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "image_url": null,
+      "pub_date": "2026-12-09T23:19:04.000Z",
+      "author": "Stevie Bonifield",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:43.177Z",
+      "created_at": "2026-12-10T07:32:43.177Z"
+    },
+    {
+      "id": 31788,
+      "source": "Ars Technica",
+      "title_en": "Microsoft finally addresses years of complaints about Windows Search",
+      "description_en": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank-914x648.png",
+      "pub_date": "Wed, 09 Dec 2026 22:18:23 +0000",
+      "author": "\n                    Nick Indge\n                ",
+      "categories": [
+        "Tech",
+        "Micosoft",
+        "search bar",
+        "security update",
+        "Taskbar search",
+        "windows 11"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:43.229Z",
+      "created_at": "2026-12-10T07:32:43.229Z"
+    },
+    {
+      "id": 31789,
+      "source": "MarkTechPost",
+      "title_en": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+      "description_en": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s.\nThe post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 04:21:02 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Open Source",
+        "Software Engineering",
+        "Staff",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:44.248Z",
+      "created_at": "2026-12-10T07:32:44.248Z"
+    },
+    {
+      "id": 31790,
+      "source": "MarkTechPost",
+      "title_en": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "description_en": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100.\nThe post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 23:43:06 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Audio Language Model",
+        "Editors Pick",
+        "For Devs",
+        "Language Model",
+        "New Releases",
+        "Staff",
+        "Tech News",
+        "Technology",
+        "Voice AI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:44.248Z",
+      "created_at": "2026-12-10T07:32:44.248Z"
+    },
+    {
+      "id": 31791,
+      "source": "Google AI Blog",
+      "title_en": "Try your Google AI Ultra plan in eligible coding agents",
+      "description_en": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+      "pub_date": "Wed, 09 Dec 2026 22:30:00 +0000",
+      "author": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Seth Odoom"
+        ],
+        "title": [
+          "Member of Technical Staff, Google DeepMind"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "categories": [
+        "Developer tools",
+        "AI",
+        "Gemini",
+        "Google DeepMind"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:44.542Z",
+      "created_at": "2026-12-10T07:32:44.542Z"
+    },
+    {
+      "id": 31792,
+      "source": "New Atlas",
+      "title_en": "'Glowing' cells reveal how herpes raises the risk of Alzheimer's disease",
+      "description_en": "It’s becoming clear that the virus behind the common cold sore is somehow connected to Alzheimer’s disease. Exactly how the two are linked remains murky.\nContinue Reading\nCategory: Alzheimer's & Dementia, Brain Health, Body and Mind\nTags: Alzheimer's disease, Herpes simplex virus, Neurodegenerative conditions, Tufts University, Dartmouth College",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/brain/alzheimers-dementia/glowing-cells-herpes-risk-alzheimers/",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 01:12:18 GMT",
+      "author": "Mike McRae",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:44.702Z",
+      "created_at": "2026-12-10T07:32:44.702Z"
+    },
+    {
+      "id": 31793,
+      "source": "The Guardian AI",
+      "title_en": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
+      "description_en": "You travel to your destination, excited for the days ahead, only to realise the accommodation you booked doesn’t actually exist. What to do next? Holidaymakers describe falling victim to this experience – and experts explain how to avoid it\nDina Jugurnauth and her three friends stood outside an abandoned, multi-storey building on a dark street in Bucharest, Romania, feeling stunned. The windows were boarded up, the passageways were dark and there was no one around. “It was scary,” she says. Noth",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+      "image_url": "https://i.guim.co.uk/img/media/c55c2a7f3d01e5a0adde74bc48e16022a9ff4666/0_1_2706_2165/master/2706.jpg?width=140&quality=85&auto=format&fit=max&s=04c086532f95c213d0e13742f24a9af2",
+      "pub_date": "Thu, 10 Dec 2026 05:00:19 GMT",
+      "author": "Emma Russell",
+      "categories": [
+        {
+          "_": "Hotels",
+          "$": {
+            "domain": "https://www.theguardian.com/travel/hotels"
+          }
+        },
+        {
+          "_": "Travel",
+          "$": {
+            "domain": "https://www.theguardian.com/travel/travel"
+          }
+        },
+        {
+          "_": "Airbnb",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/airbnb"
+          }
+        },
+        {
+          "_": "Travel websites",
+          "$": {
+            "domain": "https://www.theguardian.com/travel/travelwebsites"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Scams",
+          "$": {
+            "domain": "https://www.theguardian.com/money/scamsandfraud"
+          }
+        },
+        {
+          "_": "Crime",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/ukcrime"
+          }
+        },
+        {
+          "_": "Consumer affairs",
+          "$": {
+            "domain": "https://www.theguardian.com/money/consumer-affairs"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:44.924Z",
+      "created_at": "2026-12-10T07:32:44.924Z"
+    },
+    {
+      "id": 31794,
+      "source": "The Guardian AI",
+      "title_en": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "description_en": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details\nArtificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday.\nAn official in an affected state who was not authorized to speak publicly about the situation told the AP the US Department of Labor was told in a meeting with s",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "image_url": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=140&quality=85&auto=format&fit=max&s=66d86ee3e7bfe371aa5712aee6db7a58",
+      "pub_date": "Thu, 10 Dec 2026 02:11:31 GMT",
+      "author": "Associated Press",
+      "categories": [
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Unemployment",
+          "$": {
+            "domain": "https://www.theguardian.com/society/unemployment"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:44.924Z",
+      "created_at": "2026-12-10T07:32:44.924Z"
+    },
+    {
+      "id": 31795,
+      "source": "The Guardian AI",
+      "title_en": "Amazon trials step-climbing robot delivery dog in Texas",
+      "description_en": "Company says the new system is ‘collaborative’ as it joins fleet of unmanned warehouse robots and aerial drones\nIt has unnerving red eyes, feet that work as wheels and it won’t let kerbs or tree roots get in the way of you and your parcel. Amazon has begun trials of a new robotic delivery dog that could work alongside human couriers, and unlike existing trundling delivery systems, can also climb stairs.\nThe new addition to Amazon’s push to get parcels to its customers ever more quickly was spott",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+      "image_url": "https://i.guim.co.uk/img/media/a8ac0c628c0ea994b50764c2243764ad5f67d160/2196_0_2924_2339/master/2924.jpg?width=140&quality=85&auto=format&fit=max&s=3d3c4ecce75da78dd5cd05ad2a886b14",
+      "pub_date": "Wed, 09 Dec 2026 22:39:12 GMT",
+      "author": "Robert Booth UK technology editor",
+      "categories": [
+        {
+          "_": "Amazon",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/amazon"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Robots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/robots"
+          }
+        },
+        {
+          "_": "Couriers/delivery industry",
+          "$": {
+            "domain": "https://www.theguardian.com/business/couriers-delivery"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Texas",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/texas"
+          }
+        },
+        {
+          "_": "Austin",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/austin"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:44.924Z",
+      "created_at": "2026-12-10T07:32:44.924Z"
+    },
+    {
+      "id": 31796,
+      "source": "Interesting Engineering",
+      "title_en": "China’s PUDU D9 humanoid robot tackles rough terrain with agile, all-terrain mobility",
+      "description_en": "Chinese robotics company Pudu Robotics has unveiled an upgraded version of its full-size PUDU D9...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/pudu-upgraded-d9-humanoid-robot-all-terrain-mobility",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 03:20:01 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:47.597Z",
+      "created_at": "2026-12-10T07:32:47.597Z"
+    },
+    {
+      "id": 31797,
+      "source": "Interesting Engineering",
+      "title_en": "Nvidia cuts Huang’s salary to $1 after $189M stock loss, no cash bonuses through 2028",
+      "description_en": "Nvidia has slashed CEO Jensen Huang’s annual salary to just $1 following his return to...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/culture/nvidia-jensen-huang-1-dollar-salary-2028",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 02:42:01 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "Culture"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:47.597Z",
+      "created_at": "2026-12-10T07:32:47.597Z"
+    },
+    {
+      "id": 31798,
+      "source": "Interesting Engineering",
+      "title_en": "US Army’s low-cost IFPC 2nd Interceptor clears key warhead and seeker evaluations",
+      "description_en": "The US Army could get a new weapon against increasingly complex aerial attacks. Lockheed Martin...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/low-cost-ifpc-interceptor-clears-key-weapons-tests",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 00:59:42 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:47.597Z",
+      "created_at": "2026-12-10T07:32:47.597Z"
+    },
+    {
+      "id": 31799,
+      "source": "Interesting Engineering",
+      "title_en": "Pressure-free battery retains 90% capacity after 300 fast-charge cycles at 113°F",
+      "description_en": "Adden Energy, a Harvard University spinout and a battery technology startup, has developed all-solid-state lithium-metal...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/solid-state-battery-zero-pressure-clamps-robots-aircraft",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 00:55:16 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:47.597Z",
+      "created_at": "2026-12-10T07:32:47.597Z"
+    },
+    {
+      "id": 31800,
+      "source": "Interesting Engineering",
+      "title_en": "Google takes quantum computing beyond its labs with first commercial MIT deal",
+      "description_en": "Google Quantum AI has signed its first commercial agreement to install a dedicated quantum computing...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/google-commercial-quantum-computer-mit-2028",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 23:11:31 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:47.597Z",
+      "created_at": "2026-12-10T07:32:47.597Z"
+    },
+    {
+      "id": 31801,
+      "source": "Tom's Hardware",
+      "title_en": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
+      "description_en": "Retail SSD shipments worldwide took a 19% year-on-year hit thanks to high chip prices, lower demand, and NAND factories' continued focus on the enterprise space",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/fSrZPxQkU9RejoGbyzzFAd-1920-80.jpg",
+      "pub_date": "Wed, 09 Dec 2026 22:30:00 +0000",
+      "author": " Bruno Ferreira ",
+      "categories": [
+        "SSDs",
+        "PC Components",
+        "Storage"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:47.914Z",
+      "created_at": "2026-12-10T07:32:47.914Z"
+    },
+    {
+      "id": 31802,
+      "source": "CNBC Tech",
+      "title_en": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "description_en": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 07:18:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-10T07:32:47.968Z",
+      "created_at": "2026-12-10T07:32:47.968Z"
+    },
+    {
+      "id": 31803,
+      "source": "CNBC Tech",
+      "title_en": "TSMC’s November sales jump as AI chip demand stays strong",
+      "description_en": "TSMC's November sales jump as global demand for AI chips remains strong.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 05:56:26 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-10T07:32:47.968Z",
+      "created_at": "2026-12-10T07:32:47.968Z"
+    },
+    {
+      "id": 31804,
+      "source": "CNBC Tech",
+      "title_en": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+      "description_en": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 05:47:09 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-10T07:32:47.968Z",
+      "created_at": "2026-12-10T07:32:47.968Z"
+    },
+    {
+      "id": 31805,
+      "source": "CNBC Tech",
+      "title_en": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "description_en": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 03:13:46 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:47.968Z",
+      "created_at": "2026-12-10T07:32:47.968Z"
+    },
+    {
+      "id": 31806,
+      "source": "CNBC Tech",
+      "title_en": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "description_en": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "image_url": null,
+      "pub_date": "Wed, 09 Dec 2026 23:53:13 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:47.968Z",
+      "created_at": "2026-12-10T07:32:47.968Z"
+    },
+    {
+      "id": 31807,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Зарплату Хуанга понизили до 1️⃣ доллара в год! Он будет получать столько до конца финансового 2028 года, а также не получит ни премий, ни акций Nvidia.Для справки: ранее Хуанг получал 34 миллиона д",
+      "description_en": "⚡️ Зарплату Хуанга понизили до 1️⃣ доллара в год! Он будет получать столько до конца финансового 2028 года, а также не получит ни премий, ни акций Nvidia.Для справки: ранее Хуанг получал 34 миллиона долларов в год. Зарплату бедолаги урезали в 34 миллиона раз за его проступки.Работает за еду и секс.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33749",
+      "image_url": "https://cdn4.telesco.pe/file/aewqGpR4toEoPwkmv5PTTUWc0zksDejpx08dSb-LLgFZLVDKcAklv85HMee9daBHdHiRS9MeG4lZOlryitjSarsc8yeKRE3ikxLJqchW8_lSwW9xpNSxJEjUID8IqbpHq4GPZUZ48MX0vG3r4OwnUSKa76JxqcHpWOlsAemPpKoF0hlN2wdTwaoc8jO2w5wG6sSG9CfY-UPvhGSYMfdrTE1cOyV_Vvajb-hhLBQ_Cd1MSW5GJ9XUWteD2z7ofMW45u8byfvWzGqnVevz9ZsfoI2ez-d7szGcgK7CTdwMH_kzOShhMWjq6rRoUzuIXRwtMAQUWJl4r7DlObugllTGeA.jpg",
+      "pub_date": "2026-12-10T06:17:33+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-10T07:32:53.445Z",
+      "created_at": "2026-12-10T07:32:53.445Z"
+    },
+    {
+      "id": 31808,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Hyundai Santa Fe радикально похорошелНо обманываться масштабом редизайна внешности и салона не стоит — кроссовер не сменил поколение.В данном случае это чистая формальность. Потому что результат налиц",
+      "description_en": "Hyundai Santa Fe радикально похорошелНо обманываться масштабом редизайна внешности и салона не стоит — кроссовер не сменил поколение.В данном случае это чистая формальность. Потому что результат налицо. Да и назадницу тоже сзади изменения кардинальные. Плюсом Santa Fe обзавёлся внедорожной версией XRT — с другими бамперами и неокрашенными накладками по периметру кузова.В салоне полностью перекроили переднюю панель. От изогнутого цифрового кокпита отказались в пользу компактной приборки и мультим",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37575",
+      "image_url": "https://cdn4.telesco.pe/file/i2lntdWQ32SHYv_C-9AA1wMO7lc9th-w_rhkIO1y4dyumlO_a1hDzyFxG5zVUGQMUZsXDBWYiI94vasVYEJaJ6MHqZYVIq3rb-immyMSRtGWRawTKmlxkE0AAa2JSHe3j9SL6gcJS9FI2xy4xgMbsRuysLWiB6RhstWNVKEAsgKaP-mwqJ2rQYKC-PMv8upNc-AFwnhC4qjhutCSc0O7oS_OQedxxwmSPdI94Fo2AXALVEqMggG70oySeNcq32HLDVxPj1ulAo4rph0knCVPq9FNax8M7KLU_tdc3IF1Gi-SIbjouOXs-KUWgv5ce6o1Kgr1vBufsmhepaoVkWxlgA.jpg",
+      "pub_date": "2026-12-10T05:08:58+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:53.498Z",
+      "created_at": "2026-12-10T07:32:53.498Z"
+    },
+    {
+      "id": 31809,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👨‍💻 Скилл для ИИ-агента превращает обучение в видеоигры Исследователи из Университета Гонконга выпустили набор инструментов Game-Anything, с которым Claude Code, Codex или Cursor соберет полноценную",
+      "description_en": "👨‍💻 Скилл для ИИ-агента превращает обучение в видеоигры Исследователи из Университета Гонконга выпустили набор инструментов Game-Anything, с которым Claude Code, Codex или Cursor соберет полноценную браузерную игру по любым обучающим материалам, чтобы наглядно раскрыть тему.✅ В одном из примеров вы работаете медсестрой: подбираете время приема и дозы лекарств, чтобы не допустить передозировки.✅ В другом — скрещиваете растения, используя принципы наследования признаков.✅ В третьем — доставляете",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3943",
+      "image_url": null,
+      "pub_date": "2026-12-10T06:02:31+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-10T07:32:53.848Z",
+      "created_at": "2026-12-10T07:32:53.848Z"
+    },
+    {
+      "id": 31810,
+      "source": "AI Post (TG)",
+      "title_en": "🧐 An OpenAI model asked for a bad score so future AIs would learn to finish the jobDuring training, an internal OpenAI model sometimes stopped to think about what its actions would teach the models t",
+      "description_en": "🧐 An OpenAI model asked for a bad score so future AIs would learn to finish the jobDuring training, an internal OpenAI model sometimes stopped to think about what its actions would teach the models trained after it. Once, after failing to finish a coding task, it asked the training system to give that attempt a negative reward. \"This must always lose to a finished sample,\" it wrote.In another task it found what looked like the answer left in the project's history and chose not to read it. It re",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9052",
+      "image_url": "https://cdn4.telesco.pe/file/vhxHiy52_0rltyqMzdpcs-6XgPq6S_M2OBcHrBuz5oq1aa_wjkRnHD4Zso4Qxg4-xFeuiGq_F7R4VhCh4W16QgdQUva3CLKI9E0Y8NZ8KJpyXoK0wQq91QeY8WKn4Zi4c7fqHNmk7hvKXpcwhsR1RIqx8yfbV1chqkBEvG5dLgXlVgMV5nOsW4QS8FngTevhRIpcaE0qVGxAyIrmEWhJpF_7PQFrDpgv-2ZwoZF4BqnZSanHqgq-w9EY5gRngVTMarJ4rpe4YtzMnnQanGunbJ0u7LOpHoC3qk69BxlZxsqDVVTWTavdMFwHI4TDcJ7_vKHG5wAxH1HPOdrqyuurIQ.jpg",
+      "pub_date": "2026-12-09T23:19:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:54.340Z",
+      "created_at": "2026-12-10T07:32:54.340Z"
+    },
+    {
+      "id": 31811,
+      "source": "AI Post (TG)",
+      "title_en": "💰 Claude can now catch up on your business's books in QuickBooks, even on the free planIt sorts your transactions, matches them to invoices and bills, and reconciles your accounts against your bank s",
+      "description_en": "💰 Claude can now catch up on your business's books in QuickBooks, even on the free planIt sorts your transactions, matches them to invoices and bills, and reconciles your accounts against your bank statements. It can also find customers who owe you money and draft the reminder email.To set it up, open Plugins in Claude, search \"QuickBooks\" and add Intuit QuickBooks, then sign in with your Intuit account. Without one, you can sign up for QuickBooks Free in the chat. It has no monthly fee.Anthrop",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9053",
+      "image_url": null,
+      "pub_date": "2026-12-10T01:54:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:54.340Z",
+      "created_at": "2026-12-10T07:32:54.340Z"
+    },
+    {
+      "id": 31812,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 AI leaders are racing out of \"stupid, frankly, male\" paranoia, says Microsoft's AI chiefMustafa Suleyman doesn't buy the idea that money drives the AI race. \"I actually think the real reason is bec",
+      "description_en": "🗣 AI leaders are racing out of \"stupid, frankly, male\" paranoia, says Microsoft's AI chiefMustafa Suleyman doesn't buy the idea that money drives the AI race. \"I actually think the real reason is because they don't trust each other,\" he told Kara Swisher on her podcast this week.\"I think it's a basic, stupid, frankly, male, competitive paranoia that, you know, if I don't do it, they're going to do it.\"That, he says, is why OpenAI was started. Musk didn't want DeepMind, the lab Suleyman co-found",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9054",
+      "image_url": null,
+      "pub_date": "2026-12-10T05:08:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:54.340Z",
+      "created_at": "2026-12-10T07:32:54.340Z"
+    },
+    {
+      "id": 31813,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 OpenAI claims a proof for half of the Yang-Mills mass gap problem, a $1M Clay prize question  The 1,147-page manuscript comes with a Lean-verified proof, and an outside group of experts is now chec",
+      "description_en": "🚨 OpenAI claims a proof for half of the Yang-Mills mass gap problem, a $1M Clay prize question  The 1,147-page manuscript comes with a Lean-verified proof, and an outside group of experts is now checking whether the definitions in the code match the actual…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1264",
+      "image_url": null,
+      "pub_date": "2026-12-09T23:14:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:54.627Z",
+      "created_at": "2026-12-10T07:32:54.627Z"
+    },
+    {
+      "id": 31814,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 Nvidia is late with its 10-Q and admits material weaknesses in its financial controls  In an NT 10-Q filing, the company says senior management set the wrong \"tone at the top.\" Executives also fail",
+      "description_en": "🚨 Nvidia is late with its 10-Q and admits material weaknesses in its financial controls  In an NT 10-Q filing, the company says senior management set the wrong \"tone at the top.\" Executives also failed to report relationships as its Code of Conduct and conflict…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1265",
+      "image_url": null,
+      "pub_date": "2026-12-10T02:15:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:54.627Z",
+      "created_at": "2026-12-10T07:32:54.627Z"
+    },
+    {
+      "id": 31815,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🤖 A bipartisan House draft, the SAFE AI Act, could put limits on publishing open-weight modelsReps. Jacobs, Maloy and Beyer released a discussion draft aimed at the most capable frontier systems, wit",
+      "description_en": "🤖 A bipartisan House draft, the SAFE AI Act, could put limits on publishing open-weight modelsReps. Jacobs, Maloy and Beyer released a discussion draft aimed at the most capable frontier systems, with safety frameworks, incident reporting and independent evaluations. The open-weights angle is in the text, which also reaches foreign developers, and its definition of AI is broad enough to cover plenty of ordinary software. It's a draft with no sponsors beyond the three authors yet, so nothing is ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1266",
+      "image_url": null,
+      "pub_date": "2026-12-10T05:16:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-10T07:32:54.627Z",
+      "created_at": "2026-12-10T07:32:54.627Z"
     }
   ]
 }
