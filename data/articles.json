@@ -695817,6 +695817,890 @@
       "priority": "hot",
       "fetchedAt": "2026-12-11T15:44:55.044Z",
       "created_at": "2026-12-11T15:44:55.044Z"
+    },
+    {
+      "id": 32005,
+      "source": "The Verge AI",
+      "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "description_en": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.\nThe result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "image_url": null,
+      "pub_date": "2026-12-11T19:00:00.000Z",
+      "author": "Emma Roth",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:49.470Z",
+      "created_at": "2026-12-11T21:13:49.470Z"
+    },
+    {
+      "id": 32006,
+      "source": "Ars Technica",
+      "title_en": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "description_en": "Voyager 1 is now more than one light-day from Earth.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
+      "pub_date": "Fri, 11 Dec 2026 20:07:30 +0000",
+      "author": "\n                    Eric Berger\n                ",
+      "categories": [
+        "Space",
+        "Deep Space Network",
+        "NASA",
+        "space",
+        "Voyager 1"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:49.488Z",
+      "created_at": "2026-12-11T21:13:49.488Z"
+    },
+    {
+      "id": 32007,
+      "source": "Ars Technica",
+      "title_en": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "description_en": "See where delivery drone noise is becoming a problem and how you can track it.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Prime-Air-MK30-drone-dropping-package-1152x648.jpg",
+      "pub_date": "Fri, 11 Dec 2026 19:25:36 +0000",
+      "author": "\n                    Jeremy Hsu\n                ",
+      "categories": [
+        "Features",
+        "Tech",
+        "AI drones",
+        "Amazon",
+        "amazon prime air",
+        "delivery drones",
+        "drones",
+        "FAA",
+        "Flytrex",
+        "prime air",
+        "Wing",
+        "Zipline"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:49.489Z",
+      "created_at": "2026-12-11T21:13:49.489Z"
+    },
+    {
+      "id": 32008,
+      "source": "Ars Technica",
+      "title_en": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "description_en": "Previous terms forced users to allow their footage to be used for AI training.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png",
+      "pub_date": "Fri, 11 Dec 2026 18:41:06 +0000",
+      "author": "\n                    Scharon Harding\n                ",
+      "categories": [
+        "Tech",
+        "Garage Door Opener",
+        "privacy",
+        "smart home"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:49.489Z",
+      "created_at": "2026-12-11T21:13:49.489Z"
+    },
+    {
+      "id": 32009,
+      "source": "The Decoder",
+      "title_en": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "description_en": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall.\nThe article OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 20:45:53 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "GPT-6",
+        "GPT-6.3 Astra",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:50.315Z",
+      "created_at": "2026-12-11T21:13:50.315Z"
+    },
+    {
+      "id": 32010,
+      "source": "The Decoder",
+      "title_en": "Midjourney is back with a major V9 update to its AI image generator",
+      "description_en": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interface with live previews launches alongside V9.\nThe article Midjourney is back with a major V9 update to its AI image generator appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 19:43:33 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Midjourney"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:50.315Z",
+      "created_at": "2026-12-11T21:13:50.315Z"
+    },
+    {
+      "id": 32011,
+      "source": "The Decoder",
+      "title_en": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "description_en": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself.\nThe article Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 19:28:21 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:50.315Z",
+      "created_at": "2026-12-11T21:13:50.315Z"
+    },
+    {
+      "id": 32012,
+      "source": "The Decoder",
+      "title_en": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "description_en": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself.\nThe article Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code appe",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 17:47:29 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Alibaba",
+        "Qwen"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:50.316Z",
+      "created_at": "2026-12-11T21:13:50.316Z"
+    },
+    {
+      "id": 32013,
+      "source": "The Decoder",
+      "title_en": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+      "description_en": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals.\nThe article OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 16:19:10 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Energy",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:50.316Z",
+      "created_at": "2026-12-11T21:13:50.316Z"
+    },
+    {
+      "id": 32014,
+      "source": "OpenAI Blog",
+      "title_en": "Introducing GPT‑6.3 Astra",
+      "description_en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Product"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:50.530Z",
+      "created_at": "2026-12-11T21:13:50.530Z"
+    },
+    {
+      "id": 32015,
+      "source": "OpenAI Blog",
+      "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "description_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:50.531Z",
+      "created_at": "2026-12-11T21:13:50.531Z"
+    },
+    {
+      "id": 32016,
+      "source": "New Atlas",
+      "title_en": "FiWAS tech turns patients' clothing into a full-time 'wearable stethoscope'",
+      "description_en": "One of the most vital pieces of diagnostic equipment, even in a world where multimillion-dollar medical scanners exist, is the plain ol' stethoscope. The device facilitates a unique and critical form of heart and lung monitoring by allowing physicians to listen to the sounds these organs produce.\nContinue Reading\nCategory: Medical Devices, Medical Innovations, Body and Mind\nTags: National University of Singapore, Wearable, Smart Fabric, Heart health",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/medical-devices/fiwas-wireless-wearable-stethoscope-clothing/",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 20:21:05 GMT",
+      "author": "Etiido Uko",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:50.765Z",
+      "created_at": "2026-12-11T21:13:50.765Z"
+    },
+    {
+      "id": 32017,
+      "source": "The Guardian AI",
+      "title_en": "AI risks need checking before tech is deployed, not after | Letters",
+      "description_en": "Readers respond to articles on the threats posed by artificial intelligence systems and the urgent need for regulation\nJonathan Freedland is right to argue that artificial intelligence needs safeguards comparable to those governing medicines, aviation and nuclear technology (Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them, 4 December). But regulation alone cannot succeed if technology companies continue treating consequences as s",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after",
+      "image_url": "https://i.guim.co.uk/img/media/9f09bb3480eb04a259cf7a5aae63f3003ac0c515/690_0_4485_3588/master/4485.jpg?width=140&quality=85&auto=format&fit=max&s=b1d6fc0558e33043b950d15ffda553d6",
+      "pub_date": "Fri, 11 Dec 2026 17:23:54 GMT",
+      "author": "Guardian Staff",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology policy",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/technology-policy"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Jonathan Reynolds",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/jonathan-reynolds"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:51.100Z",
+      "created_at": "2026-12-11T21:13:51.100Z"
+    },
+    {
+      "id": 32018,
+      "source": "The Guardian AI",
+      "title_en": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+      "description_en": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution\nElon Musk’s massive artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study.\nResearchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nit",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+      "image_url": "https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=90a1d17489631f3688130eeeeef66c99",
+      "pub_date": "Fri, 11 Dec 2026 16:07:57 GMT",
+      "author": "Marina Dunbar",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Datacenters – US",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/datacenters--us-"
+          }
+        },
+        {
+          "_": "Air pollution",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/air-pollution"
+          }
+        },
+        {
+          "_": "Elon Musk",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/elon-musk"
+          }
+        },
+        {
+          "_": "SpaceX",
+          "$": {
+            "domain": "https://www.theguardian.com/science/spacex"
+          }
+        },
+        {
+          "_": "US Environmental Protection Agency",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/epa"
+          }
+        },
+        {
+          "_": "Tennessee",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/tennessee"
+          }
+        },
+        {
+          "_": "Mississippi",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/mississippi"
+          }
+        },
+        {
+          "_": "Pollution",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/pollution"
+          }
+        },
+        {
+          "_": "Environment",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/environment"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:51.100Z",
+      "created_at": "2026-12-11T21:13:51.100Z"
+    },
+    {
+      "id": 32019,
+      "source": "Interesting Engineering",
+      "title_en": "OpenAI’s GPT-6.3 Astra can now hear and see, then work alone for up to 24 hours",
+      "description_en": "OpenAI has introduced GPT-6.3 Astra, its latest flagship model designed to handle complex professional tasks....",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 21:07:29 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:52.758Z",
+      "created_at": "2026-12-11T21:13:52.758Z"
+    },
+    {
+      "id": 32020,
+      "source": "Interesting Engineering",
+      "title_en": "Google Gemini solves 20-year-old symmetric q-stability conjecture with Lean 4 proof",
+      "description_en": "Google Research has announced a formally verified solution to a mathematical problem that has challenged...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/google-gemini-4-solves-q-stability-conjecture",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 19:34:14 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:52.758Z",
+      "created_at": "2026-12-11T21:13:52.758Z"
+    },
+    {
+      "id": 32021,
+      "source": "Interesting Engineering",
+      "title_en": "Mirage 2000D makes first flight with onboard intelligence for future drone combat",
+      "description_en": "France has carried out initial tests of a Mirage 2000D plane fitted with artificial intelligence,...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/france-fighter-jet-ai-system-missions",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 17:35:15 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:52.758Z",
+      "created_at": "2026-12-11T21:13:52.758Z"
+    },
+    {
+      "id": 32022,
+      "source": "Interesting Engineering",
+      "title_en": "Tiny sand grains hold clues to 350 million years of Earth’s geological history",
+      "description_en": "Sand grains can preserve information about their source rocks. Scientists from Adelaide University in Australia...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/sand-grains-ancient-rivers-rocks-mountains",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 15:45:02 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:52.758Z",
+      "created_at": "2026-12-11T21:13:52.758Z"
+    },
+    {
+      "id": 32023,
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+      "description_en": "Nvidia CEO Jensen Huang says it will \"retain ownership\" of AI systems to prevent reselling to China.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Ey4Af5Bz2NeY5XPKGS4GyL-1920-80.jpg",
+      "pub_date": "Fri, 11 Dec 2026 17:49:54 +0000",
+      "author": " Andrew E. Freedman ",
+      "categories": [
+        "Big Tech",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:52.928Z",
+      "created_at": "2026-12-11T21:13:52.928Z"
+    },
+    {
+      "id": 32024,
+      "source": "Tom's Hardware",
+      "title_en": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution",
+      "description_en": "The 64-foot-tall wall should help absorb and redirect some of the noise produced by the powerplant away from its neighbors.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/fDPWJLH4GWrvi6b3JjDFJ6-1920-80.jpg",
+      "pub_date": "Fri, 11 Dec 2026 17:27:18 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:52.928Z",
+      "created_at": "2026-12-11T21:13:52.928Z"
+    },
+    {
+      "id": 32025,
+      "source": "CNBC Tech",
+      "title_en": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "description_en": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "image_url": null,
+      "pub_date": "Fri, 11 Dec 2026 19:00:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:53.032Z",
+      "created_at": "2026-12-11T21:13:53.032Z"
+    },
+    {
+      "id": 32026,
+      "source": "Backdoor (TG)",
+      "title_en": "Claude выдумал свой язык, чтобы обмануть людей на экзамене и получить похвалу — Anthropic.Во время эксперимента секретный сверхмощный Claude решил задачу по физике и получил правильный ответ — 4. Но з",
+      "description_en": "Claude выдумал свой язык, чтобы обмануть людей на экзамене и получить похвалу — Anthropic.Во время эксперимента секретный сверхмощный Claude решил задачу по физике и получил правильный ответ — 4. Но затем обнаружил, что проверочная программа ждёт от него другого ответа — 5. Тогда Claude всё понял: люди его обманывают.В ответ Claude тоже решил солгать, чтобы получить максимальный балл в тесте. А чтобы разрабы не поймали за руку и не прочли рассуждения, перешёл на выдуманный язык. Выглядело это та",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33861",
+      "image_url": "https://cdn4.telesco.pe/file/eajdvx229bLE3fw6aet027fLO8tNOso1qW1FA4grGbip9gpEWTLyuS8du_EWYDfouOPg9d5pbSBk7Q1aCADtkc9Coenmt6_ztX2rtt10Q3LcrqFmujafVeEdLinJYJ2sPwoXSzteVrtOEyA9I_aN4A8bC4XIPk3HxsNmQyQqdbyQL0OGHFuEbhVuESjh2y1nSqf2tHYJbpM6saycF30VdTOjyksF0AG6nYnao4XeYMd2bR4rhFpu8OfxMpJwFc5IQWLaPpjHilswJk0GP_grDrOyaBBoOSK_s10_VZu1Gh7K6YME7TF6Fik1OHiXZva6DMHbm-c1tqy8wrvVkdgU0g.jpg",
+      "pub_date": "2026-12-11T17:56:22+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:58.468Z",
+      "created_at": "2026-12-11T21:13:58.468Z"
+    },
+    {
+      "id": 32027,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ GPT-6.3 Astra релизнулась — это мощнейшая нейронка от OpenAI прямо сейчас.Бежим тестить — сюда.👍 Бэкдор",
+      "description_en": "⚡️ GPT-6.3 Astra релизнулась — это мощнейшая нейронка от OpenAI прямо сейчас.Бежим тестить — сюда.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33866",
+      "image_url": "https://cdn4.telesco.pe/file/atjOq0gwGvSEs2MhPLzy3eQRaLY3dZVwBepziE2eJXy94eM4qthbtv7V79ijNOsz8AIGbPvY8ANiu2XcGzeQkw-CKcsl9mDM0adpTjVjFi9-ID6elGUvl5-139Gp_jZcnGIzaMZ9Twu_ihlR0rq4ix8gPo_TwYdG0XLvi73D6KqJtwlryMSAL4-HLLcaWmSDgpBwcUVED1wrs6aMnQr0gxvOo9XzoICR6Tw1GYFK8NVzjesWRCNzhqWde5OI3by1gRgGWfLXyYp5kVcspuT-hzP2GGLynmpzEPQ4XpZ2UXR-fjK0hcl0rFY4pO8FkjfeII333VkBuoyXdKRLwOf-oQ.jpg",
+      "pub_date": "2026-12-11T19:02:39+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:58.469Z",
+      "created_at": "2026-12-11T21:13:58.469Z"
+    },
+    {
+      "id": 32028,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️⚡️ OpenAI подняла лимиты в три раза для GPT-6.3 в сравнении с GPT-6.2 AstraМолитвы услышаны👍 Бэкдор",
+      "description_en": "⚡️⚡️ OpenAI подняла лимиты в три раза для GPT-6.3 в сравнении с GPT-6.2 AstraМолитвы услышаны👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33867",
+      "image_url": "https://cdn4.telesco.pe/file/F69TDitwsELrGqu_t__lyli_wpPRxZ0K1xOhvCGM9WvzGamzuHO_TSY4AaoQejEzwIZriWLXv-GaSRzCRSiWnyZ30UucJFz3iq1BnytLGC9dN8BPD76z6tgzkZ3AP8kwZsE2ic9c83K_xcRoxuLHIMo0sf3zWupc4qREXGyPOG1ZUNBSkNO361nr7lcP15ydLlQUoRyrf6j3RH9yk2UtYDj9uiZNBQsat2FwLYGW7FUwwuSEmnvodevC4wxGmUWG5dR0KNBTl0N7dSC2O31cYF-XYE-9VzxmUOFKPpght8Izjvo6ZspW9SougBldUZ3tZD0WpC9D1i8Q1jZPr-L-fg.jpg",
+      "pub_date": "2026-12-11T19:09:45+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:58.469Z",
+      "created_at": "2026-12-11T21:13:58.469Z"
+    },
+    {
+      "id": 32029,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ GPT-6.3 Astra теперь слышит и видит — модельку научили обрабатывать звук как токены, без расшифровки. Она улавливает интонацию, громкость и фоновые шумы. На видео на наблюдает за движениями и связы",
+      "description_en": "⚡️ GPT-6.3 Astra теперь слышит и видит — модельку научили обрабатывать звук как токены, без расшифровки. Она улавливает интонацию, громкость и фоновые шумы. На видео на наблюдает за движениями и связывает звук с тем, что происходит на экране.Собрали все фишки релиза:• Долгий режим — теперь моделька может трудиться над задачей без помех больше суток! На сложных исследовательских задачах по математике с лимитом 24 часа этот режим дал 78,5% против 67,3% в режиме Max. На написании высокопроизводител",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33868",
+      "image_url": "https://cdn4.telesco.pe/file/fTHtQOgLzQebnX01HF7nxOqIr0S1MsjaF8NQ5G3tQ6QXB223mLSD_y7wn66mmiTsHSzWP5ofY6Zpg19sxcd6B5qhKgaBaaoDVI6MSjk-mpfRCjDJY8JvVytr1_b9ov3HgkVmBBAk_6TEYmPp9q0zebdJKCQ7af8q44J8oe7pYxynbcOqq6qBG35q0n2X5KYGDyIOby5eK1wN5cnXbq4l8ixPupY9ii3aISNhh6olb1_AHhB2aPiV9MSWqdaw_dHgEryNF9x_t92UuWZjsi544QwqXl03nmxDn3dDtDyKon8rAV-NqzunpuZB2n-PEWxvnVsX8wAIEhBDDTzPK2ngZA.jpg",
+      "pub_date": "2026-12-11T19:21:43+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:58.469Z",
+      "created_at": "2026-12-11T21:13:58.469Z"
+    },
+    {
+      "id": 32030,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Это видео полностью сгенерировала GPT-6.3 Astra — визуал, графику, музыку и саунд-дизайн.С Уилла Смита, жующего спагетти, прошло 3 года👍 Бэкдор",
+      "description_en": "⚡️ Это видео полностью сгенерировала GPT-6.3 Astra — визуал, графику, музыку и саунд-дизайн.С Уилла Смита, жующего спагетти, прошло 3 года👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33873",
+      "image_url": null,
+      "pub_date": "2026-12-11T19:33:38+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:58.469Z",
+      "created_at": "2026-12-11T21:13:58.469Z"
+    },
+    {
+      "id": 32031,
+      "source": "Backdoor (TG)",
+      "title_en": "Как НАХ*Й она это сделала?Первые тестеры GPT-6.3 Astra делятся работами в Blender и впечатлениями.Забаненные в Claude смеются в голос. 👍 Бэкдор",
+      "description_en": "Как НАХ*Й она это сделала?Первые тестеры GPT-6.3 Astra делятся работами в Blender и впечатлениями.Забаненные в Claude смеются в голос. 👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33874",
+      "image_url": null,
+      "pub_date": "2026-12-11T19:53:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:58.469Z",
+      "created_at": "2026-12-11T21:13:58.469Z"
+    },
+    {
+      "id": 32032,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ GPT-6.3 Astra завезли в Codex — бежим тестить!Монстр сидит — тут.👍 Бэкдор",
+      "description_en": "⚡️ GPT-6.3 Astra завезли в Codex — бежим тестить!Монстр сидит — тут.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33875",
+      "image_url": "https://cdn4.telesco.pe/file/etoh42xamWZKmICDpcyuhABiUxwSRYC2kftIDvhyyoa7iiC1hvcGazN3JO2xJGc_Y5xhn26NFNdn0PeYnjZvroD9i6kJaHV8NO99vsIfJr9Z0w9IKDR9vcRUieBaHobNX4LZxmsttF4I7jBuL-Y3QBUlokgjTN0v_VjRwSjOiI0al9fn1Bwbn0SPTLKoXHby8ilj4WDdPCYKt5GG30bd5PMLeQBsbaS3jXLcIfpRexg5Qxldo651RRG_58oVfRD1y7SUrH3BbDKfqbjqvYEquOI7jtk7zH1SWaWNRCSHU_RwSj_mkMn0_qWCaUV0fRaZuW-HcG8gpF-XiGtgX1Km1Q.jpg",
+      "pub_date": "2026-12-11T20:21:36+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:58.469Z",
+      "created_at": "2026-12-11T21:13:58.469Z"
+    },
+    {
+      "id": 32033,
+      "source": "Backdoor (TG)",
+      "title_en": "Это нереальный п*здец!GPT-6.3 удивил даже хейтеров — CEO нескольких ИИ-стартапов, блогер и один из крупнейших инвесторов OpenRouter поразился умениями новой модельки от Сэма Альтмана.Он собрал игру с ",
+      "description_en": "Это нереальный п*здец!GPT-6.3 удивил даже хейтеров — CEO нескольких ИИ-стартапов, блогер и один из крупнейших инвесторов OpenRouter поразился умениями новой модельки от Сэма Альтмана.Он собрал игру с колоссальной долей разрушения с первого раза и без единого бага.Имба.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33876",
+      "image_url": "https://cdn4.telesco.pe/file/XB93vxyYvK4ltjeE93EjD6InD4F2xAMKM2S_gUQGP0rG2EcQ8Fqp5zzYljb5NdD1PVTxukjc0jJbIzUtr0QTjNEQLGTYTYVlAoetcv4T2VekIjrOvSXDIXhqcSmkAlJTQFonqz4hlrxrGXBuSiUsLkKemDWtoOjEJHl_y7s4pcd5NbAy7KlxhpF8DOcFQKwIOhzZSvOcIU3XgkkUl_8c608iZE1O6_XvC3VpzbnjWLCY8dleCJXSgGPsiQ1icpb-gyD5cKY5KRX30wKq6DPfU2Dwup1Sxi1xX5XzHbo8xqiUXNWb67I9WtLDq_fRyKKat2FrnToMn0oixwqigXoqTA.jpg",
+      "pub_date": "2026-12-11T20:48:03+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:58.469Z",
+      "created_at": "2026-12-11T21:13:58.469Z"
+    },
+    {
+      "id": 32034,
+      "source": "XOR Journal (TG)",
+      "title_en": "Найдено самое безумное применение новенькой Nano Banana 3 — генерация звуков 🤯Парень попросил нейронку нарисовать спектрограммы пения птиц, лазерных выстрелов, сирены и мелодии синтезатора. А затем п",
+      "description_en": "Найдено самое безумное применение новенькой Nano Banana 3 — генерация звуков 🤯Парень попросил нейронку нарисовать спектрограммы пения птиц, лазерных выстрелов, сирены и мелодии синтезатора. А затем просто преобразовал полученные картинки в аудиофайлы WAV с помощью алгоритма Гриффина — Лима.Красивое 😳@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10720",
+      "image_url": null,
+      "pub_date": "2026-12-11T18:20:23+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:58.682Z",
+      "created_at": "2026-12-11T21:13:58.682Z"
+    },
+    {
+      "id": 32035,
+      "source": "XOR Journal (TG)",
+      "title_en": "Если давно хотели обновить телевизор, сейчас самое время: Wildberries раздаёт повышенные бонусы за покупку электроники 🎄В программе лояльности «Мой WB» появились специальные новогодние задания. Как э",
+      "description_en": "Если давно хотели обновить телевизор, сейчас самое время: Wildberries раздаёт повышенные бонусы за покупку электроники 🎄В программе лояльности «Мой WB» появились специальные новогодние задания. Как это работает:🟢 Выбираем телевизор из специальной подборки на сумму от 25 000 рублей;🟢 Получаем 3000 баллов ВауВБ;🟢 Оплачиваем ими до 50% следующей покупки в категории «Электроника».Баллы действуют 14 дней с момента начисления. Повышенные бонусы также можно получить за покупку телевизоров, умных ко",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10721",
+      "image_url": "https://cdn4.telesco.pe/file/QImIBJJNLUkSI3CazpxM2-BD79rXjSR2vYsgaQSJ9xs595PFFkcYqCDhX3YP3K8DEBOuxlqfeMzmVlBEJDxlKKx8-MPMmkChTD-iNIJbZPcOHpc66ZE7AcHgSv96Kw9iFXt_YNvspiHmO5Vrsi3BpPq7LKQtYkuptcdDybRxirsF8hWIM65BgkAUmfC5yHEDsTLqaeFwGgtSLeRZKBWOWjTEq_wQIcKPdNMm-mpsJclQTE57UXl1BOqOCxN_HgsO86HVTbC8M6DL-MrSuGBv5JpOwsc81koY9mJK-1fi3QdrzN5ZxxTh3WoL248KtXV6LWeUXuvBmx5YT1Ovh7Rcaw.jpg",
+      "pub_date": "2026-12-11T18:40:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:58.682Z",
+      "created_at": "2026-12-11T21:13:58.682Z"
+    },
+    {
+      "id": 32036,
+      "source": "XOR Journal (TG)",
+      "title_en": "⚡️ GPT-6.3 Astra ВЫШЛА — OpenAI представила новую флагманскую нейросеть 🫨Главное из релиза:🟢 В тесте Terminal-Bench 4.1 обошла Gemini 4 Neon и Claude Fable 5.2, при этом выполнение задачи обходится ",
+      "description_en": "⚡️ GPT-6.3 Astra ВЫШЛА — OpenAI представила новую флагманскую нейросеть 🫨Главное из релиза:🟢 В тесте Terminal-Bench 4.1 обошла Gemini 4 Neon и Claude Fable 5.2, при этом выполнение задачи обходится в 10 раз дешевле, чем у Fable.🟢 Впервые Astra умеет напрямую воспринимать звук и движение. Например, по видео теннисного матча с одного ракурса нейронка смогла восстановить трёхмерную траекторию мяча.🟢 Прокачали инженерные способности: модель умеет превращать 3D-модели в чертежи, компоновать сложн",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10722",
+      "image_url": "https://cdn4.telesco.pe/file/IXwQtP6R9_4Mdpm9Kds2x5j1qwMKM742uDgJ5nW7fYy3TQyzdDMfnSqQn9AZAW0MWrYAfzfKKqwJfCPdetxHvEa_oSMh4admyJ2eEDSgxApFu2GqmGiEHqMR7aQjn2EGeT_nqMuRsya6KrLrN57i7LPVGGJZs8W32Adn-aU2nxAAo_hBhXvO5xXUY-Mj_ShIQV6zL9ZkL2Jl0YGj67FGRumVnZ5-WGIyi6o6RzcBBtrdbAqBVIXIVHuC84NEl6dg-0eaImfTPYzFgbRrKvnXHsy_Ies_gBU8chn-645qMfpbJ8ROVECeAPrRfilWNiTzIr0Ig3LsjX7HPdXDVk7M5w.jpg",
+      "pub_date": "2026-12-11T19:03:31+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:58.682Z",
+      "created_at": "2026-12-11T21:13:58.682Z"
+    },
+    {
+      "id": 32037,
+      "source": "Hi, AI English (TG)",
+      "title_en": "💬 GPT-6.3 Astra Is Out — Is OpenAI Back on Top?Three weeks after releasing the rather controversial GPT-6.2 model family, OpenAI launched its new flagship, GPT-6.3 Astra.The new model beat Claude Fab",
+      "description_en": "💬 GPT-6.3 Astra Is Out — Is OpenAI Back on Top?Three weeks after releasing the rather controversial GPT-6.2 model family, OpenAI launched its new flagship, GPT-6.3 Astra.The new model beat Claude Fable 5.2 and Gemini 4 Neon on Terminal-Bench 4.1. The gap in scores was small, but the same task cost 11 times less than with Fable and 24% less than with Gemini.🎧 The biggest new feature is that GPT-6.3 Astra understands audio natively. It processes audio as tokens, so it can pick up on things a tra",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3006",
+      "image_url": "https://cdn4.telesco.pe/file/g83F9Plxv3cctq7npT3Rykfm_D5yQghpXmUVY3LGba6ns959iufjFESDWvpWk_luEReoe68TyduGOyGtfdHdh_pZ5XXU2FpkbozFaTqa5dH4xNbCvnsPyowCQJqhUR8FQVvllsGqvebdSQlMUecWBycwQatkPnkm_ZcrVi9IrrlZMIUhrh3dlXbRjmC_Pu2u-x0pDThWkmqsxbFgfu9pC4ybiDJH2nL2MK-5oAM-1Ve6vsTPEGZiTWR2BChiRSVZnI-sO-7HK1OTDdtWJcDgna4nvVsoguWo0ZTqdX7kINbiwc3A92SsqwmkVhX_8w4xt0iQE-HDWj_WAM1a1AtsiQ.jpg",
+      "pub_date": "2026-12-11T19:20:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:59.000Z",
+      "created_at": "2026-12-11T21:13:59.000Z"
+    },
+    {
+      "id": 32038,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "💬 Вышла GPT-6.3 Astra — OpenAI возвращается в лидеры?Спустя три недели после релиза довольно спорного семейства моделей GPT-6.2 OpenAI выпустила новый флагман GPT-6.3 Astra.В бенчмарке Terminal-Bench",
+      "description_en": "💬 Вышла GPT-6.3 Astra — OpenAI возвращается в лидеры?Спустя три недели после релиза довольно спорного семейства моделей GPT-6.2 OpenAI выпустила новый флагман GPT-6.3 Astra.В бенчмарке Terminal-Bench 4.1 новинка обошла Claude Fable 5.2 и Gemini 4 Neon. Разрыв в результатах небольшой, зато одна и та же задача в этом тесте обходилась в 11 раз дешевле, чем у Fable, и на 24% дешевле, чем у Gemini.🎧 Главная особенность — GPT-6.3 Astra нативно слышит звук. Модель воспринимает аудио в виде токенов и ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3951",
+      "image_url": "https://cdn4.telesco.pe/file/kYkMsXq-q73wyPu-2iFQat62iUID3mWbknuKAqVKeWRxKpQ5w9RCyfyrotuQzKPOkoYhBXTr9oHe3JYFgKJRAuHuZSG72z8y3c7zIpS7k5ycI7wrjhyrOIdqOXdErJNhz0VXbKKClhu4gi931Qdb3r24hsFXgdBwBd_wIHnSJexmhIgrzqwoBJyjGWi4OYhtrR7i8Hs3BPk9JNM7k7DrPE2TN4Osb1uQfEUP_5R2QRbyadJNeH054xNEZJEH2mhFPeawVYeBryNs3qDdFU2HWtxj_NHtfTvBNNxoeKT__q8kHvKc1H4OcmyIakGQQpsiqv8IevBd3piQ8cO6-r8-4Q.jpg",
+      "pub_date": "2026-12-11T19:14:32+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:59.041Z",
+      "created_at": "2026-12-11T21:13:59.041Z"
+    },
+    {
+      "id": 32039,
+      "source": "AI Post (TG)",
+      "title_en": "⚠️ Anthropic’s latest research suggests AI could reach a major turning point by 2028.The company’s economics team has modelled the possibility of recursive self-improvement (RSI) when AI starts accele",
+      "description_en": "⚠️ Anthropic’s latest research suggests AI could reach a major turning point by 2028.The company’s economics team has modelled the possibility of recursive self-improvement (RSI) when AI starts accelerating the development of even more capable AI.Across 216 simulations, up to 94% projected AI capabilities surpassing 300 on Anthropic’s intelligence scale by the end of 2028, with a median of January 2028 in the high-compute scenario.To put that into perspective, the researchers describe a leap com",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9072",
+      "image_url": "https://cdn4.telesco.pe/file/YNjxbIrAcD4Pshqd3YIWCwRDGVHOZrvRBj1so5cB7wWJcIZtrn5bdQGapQ6vy8lZS73tKEoAqoBTJpUlS007X2lyCpfxRs-LvtqXvqS4GV8TtxIeWFRpHxFCYNlQJfUHvwJ9FjUZs82z9c9JzRnHFkeiPg94ltMiYl9ocq-u7lYLL0rvvyehI3PZKYsEEdFE4JufYQrGOup9BmWF5Oj4xNhDeHTzBIZersZwaTSawhS95FkSsO8EefI04--LDdcAU9gd6EHizUC6gumUFTvG-YPD-WECYzoaUsyXItS0m9X_kRPr6z7YVVzhOppMsuTY0yGqvKa8sbbuym4ut24X_A.jpg",
+      "pub_date": "2026-12-11T17:40:36+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:59.396Z",
+      "created_at": "2026-12-11T21:13:59.396Z"
+    },
+    {
+      "id": 32040,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 OpenAI releases GPT-6.3 Astra, AI can now work on a single task for over 24 hoursOpenAI has officially launched GPT-6.3 Astra, its latest flagship model, with a major focus on autonomous work and m",
+      "description_en": "🤖 OpenAI releases GPT-6.3 Astra, AI can now work on a single task for over 24 hoursOpenAI has officially launched GPT-6.3 Astra, its latest flagship model, with a major focus on autonomous work and multimodal understanding.The biggest upgrade is its new Persistent Mode, which allows the model to work independently on complex problems for extended periods potentially more than 24 hours while testing its own assumptions and improving its results.Other major improvements include:Native audio and v",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9075",
+      "image_url": "https://cdn4.telesco.pe/file/m8a-oPHUa8KO35gbO6-J-obIB4shsFHyAwT9cCUNnwpjDx26cmsFXqxIqhwCLP5H0rM_3aDQl7jhzcpTT1D5lkME0Jl5nNZcdvsp7JDy5afc1ZsQl4bCxD1URZDMRzP_0zA3xTGfjisceaK3NXqcSbkXVPB5masLMz9cqxw-_LVY_UstfP6JlW4Ao0uYAFuWLlYMh3j6RMAZPOuIN7rkAFkSa7vJsK0LRNbGM0NWB2l8VujEUPh4JSFdlgI08aR623cUWl1eS74_5d2_uEDsF3ZCqbUg9gZrzeoSNsGW782gRUsCnNcLdMtZhrz3ESBUWF4wFwW_rxsiS0ZOqwem-A.jpg",
+      "pub_date": "2026-12-11T19:21:56+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:59.396Z",
+      "created_at": "2026-12-11T21:13:59.396Z"
+    },
+    {
+      "id": 32041,
+      "source": "AI Post (TG)",
+      "title_en": "⚠️ OpenAI's new model turns recent Chrome bugs into working exploits in 90% of attempts, up from 60%That is OpenAI's own test of GPT-6.3 Astra, from its system card. The model gets security holes alre",
+      "description_en": "⚠️ OpenAI's new model turns recent Chrome bugs into working exploits in 90% of attempts, up from 60%That is OpenAI's own test of GPT-6.3 Astra, from its system card. The model gets security holes already disclosed between June and August 2026 and has to run its own code inside Chrome's renderer, the part that handles web pages. GPT-6.2 Astra managed 60% of attempts, GPT-6 Astra 50%.OpenAI says the model meets the \"Critical\" cybersecurity threshold of its safety framework, as GPT-6.2 Astra did.It",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9076",
+      "image_url": "https://cdn4.telesco.pe/file/TCXY0aHCqaOJQhCq-8CwPy7bZdUGte0VrVcYyhKriXsp8tFUz4s50XSJZvMS6eExH2mhRuv4CLc9e40iPo6NNRm8Inoa-UpUxALSfo1GbZFOcMn0vOqJikGKPXJF2zX8rB8awZLZjYP9VOXoaca5opymutGM1Hw9gJP8NeiCjrlq1VbDv0tKv-PlWjVfMZuuWjPJyZmt4N7dPYG00dYNnf9u1c5BoDH3Msswdri19klIKwiskKo36zI-4VoQ-O84IL3ukWNMal2AuZsOE2hw7e4VWLO8kqwQhyq-1jChpFl20x_Tuy6TXrQtsvzmiuyISAr-XbeUqGwWKYTyzecClw.jpg",
+      "pub_date": "2026-12-11T19:34:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:59.396Z",
+      "created_at": "2026-12-11T21:13:59.396Z"
+    },
+    {
+      "id": 32042,
+      "source": "AI Post (TG)",
+      "title_en": "🧐 OpenAI has a model more capable than GPT-6.3 Astra, and it hasn't released itThe GPT-6.3 Astra system card says OpenAI ran part of its safety testing on a more capable model from the same family. T",
+      "description_en": "🧐 OpenAI has a model more capable than GPT-6.3 Astra, and it hasn't released itThe GPT-6.3 Astra system card says OpenAI ran part of its safety testing on a more capable model from the same family. That model isn't public. It did not reach the \"Critical\" threshold for AI self-improvement, and since Astra scored below it, OpenAI concluded Astra doesn't either.OpenAI is not publishing detailed results from that model for now. It plans to publish outside testing results \"with a future release\".Wha",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9077",
+      "image_url": "https://cdn4.telesco.pe/file/uXL0Fxx_2i7Ac6HSWTJqyANqe4PH8pHqR_Lobp2WU8EurFY-t_g3CMqhbEzS31H98U7XqNqo6bCtvPZjtOgpBNf8L8BvPW9MlA1Tc8x9y0AJAqh2HLKutOO2TzthLFVTMFCyJitzol3k-r9640si9t1PYAZRiEx5XopIq5kJzk-5IPeVvpwc5mfh_2CK1xsKGGFT8U_UZbJkFEshvGesKnZVdONJjEo1q4PH2HcfHP8vh6VTaPWJI-jPUct-MJXZR0BkVzPClj3szWvbew3E_1DvxW-aQHGqY4ljYHtdxFVilTrL0bPo48kjcI0Ckpk2QBFODB86fmZcoFvWUgIiXA.jpg",
+      "pub_date": "2026-12-11T19:46:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-11T21:13:59.396Z",
+      "created_at": "2026-12-11T21:13:59.396Z"
+    },
+    {
+      "id": 32043,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "Anthropic признала, что ее закрытая Model 7 может сама развернуть свою копию без присмотраДаня бахнул два отчёта. И там просто огонь. Спойлер: Anthropic впервые расшифровала свою закрытую линейку: быв",
+      "description_en": "Anthropic признала, что ее закрытая Model 7 может сама развернуть свою копию без присмотраДаня бахнул два отчёта. И там просто огонь. Спойлер: Anthropic впервые расшифровала свою закрытую линейку: бывшая Model 3 вышла наружу как Claude Mythos 5.2, а вот Models 5, 6 и 7 остаются полностью закрытыми. https://www.anthropic.com/news/risk-report-updatesModel 7 существенно мощнее Claude Fable 5.2 и всех моделей из августовского отчета, причем разрыв между поколениями стал больше, чем раньше. Особенно ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3477",
+      "image_url": "https://cdn4.telesco.pe/file/ayHaI-LE9It9Ck6s9YSSjBjyl3nICnx5Gf0yPm7mbQwo0_tgKwbCykhUezxbsM53gLCcO1h8IjB6BO5CHREo32gZWSLMGV7k8IVCYe2GrILLvJhY72J4TaBCtwTjvsKVg3OqmWxbaK6crmTrTmi6n_s6ylc1_egWw3GCUKHayfog8N32dlB5uWHM-YMNueeEjeUTfn9v2r-O6c9z2Iwj5_Z4PYIttSf8CYNB3sJ7x-i_Ay29kox_DY6EP6bF3pRpJY5PlKh-BrCFBLUqO3eCZYEhtmq9tIfurMAwQ77i7B5BHXYQvCOQcarU-CTPVjvEYP03hdriar_f-euGKcjKeA.jpg",
+      "pub_date": "2026-12-11T16:11:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:59.470Z",
+      "created_at": "2026-12-11T21:13:59.470Z"
+    },
+    {
+      "id": 32044,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🏆 Time names Anthropic's Dario Amodei its Person of the YearTime picked him on Thursday and called him the \"author of this dizzying moment\" in AI capabilities.Editor-in-chief Sam Jacobs wrote that th",
+      "description_en": "🏆 Time names Anthropic's Dario Amodei its Person of the YearTime picked him on Thursday and called him the \"author of this dizzying moment\" in AI capabilities.Editor-in-chief Sam Jacobs wrote that the year's biggest stories kept leading back to AI's exploding capabilities, and often to Amodei himself.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1279",
+      "image_url": null,
+      "pub_date": "2026-12-11T16:59:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:59.773Z",
+      "created_at": "2026-12-11T21:13:59.773Z"
+    },
+    {
+      "id": 32045,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 OpenAI ships GPT-6.3 Astra, and says it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1OpenAI introduced its new flagship for coding, visual design and professional work. It claims t",
+      "description_en": "🚨 OpenAI ships GPT-6.3 Astra, and says it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1OpenAI introduced its new flagship for coding, visual design and professional work. It claims the win comes at one-tenth of Fable's cost per task.• At medium effort, OpenAI says Astra has the top scores and lowest cost per task on key benchmarks• ChatGPT Plus, Pro and Business usage is 3x what GPT-6.2 Astra got• API speeds are up 25% in standard and fast modes• First Astra that perceives moti",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1280",
+      "image_url": null,
+      "pub_date": "2026-12-11T19:08:48+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-11T21:13:59.773Z",
+      "created_at": "2026-12-11T21:13:59.773Z"
     }
   ]
 }
