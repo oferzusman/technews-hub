@@ -697322,7 +697322,7 @@
       "author": null,
       "categories": [],
       "translated": false,
-      "priority": "hot",
+      "priority": "batch",
       "fetchedAt": "2026-12-12T11:20:16.117Z",
       "created_at": "2026-12-12T11:20:16.117Z"
     },
@@ -697478,6 +697478,1004 @@
       "priority": "hot",
       "fetchedAt": "2026-12-12T11:20:16.925Z",
       "created_at": "2026-12-12T11:20:16.925Z"
+    },
+    {
+      "id": 32089,
+      "source": "The Verge AI",
+      "title_en": "Researchers derailed AI cyberattacks with video games",
+      "description_en": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spen",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "image_url": null,
+      "pub_date": "2026-12-12T19:13:02.000Z",
+      "author": "Terrence O’Brien",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:00.554Z",
+      "created_at": "2026-12-12T23:29:00.554Z"
+    },
+    {
+      "id": 32090,
+      "source": "The Verge AI",
+      "title_en": "OpenAI’s new water and power numbers are missing the big picture",
+      "description_en": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\nIn a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed.\nBut buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massiv",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "image_url": null,
+      "pub_date": "2026-12-12T17:24:57.000Z",
+      "author": "Justine Calma",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:00.555Z",
+      "created_at": "2026-12-12T23:29:00.555Z"
+    },
+    {
+      "id": 32091,
+      "source": "The Verge AI",
+      "title_en": "AI fan films have none of their low-budget predecessors’ human charm",
+      "description_en": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun i",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "image_url": null,
+      "pub_date": "2026-12-12T12:00:00.000Z",
+      "author": "Charles Pulliam-Moore",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:00.555Z",
+      "created_at": "2026-12-12T23:29:00.555Z"
+    },
+    {
+      "id": 32092,
+      "source": "The Decoder",
+      "title_en": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "description_en": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks.\nThe article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "image_url": null,
+      "pub_date": "Sat, 12 Dec 2026 18:41:18 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and coding",
+        "Codex",
+        "Coding",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:01.115Z",
+      "created_at": "2026-12-12T23:29:01.115Z"
+    },
+    {
+      "id": 32093,
+      "source": "The Decoder",
+      "title_en": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "description_en": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe.\nThe article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "image_url": null,
+      "pub_date": "Sat, 12 Dec 2026 17:18:55 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and safety",
+        "AI and security",
+        "AI Safety",
+        "AISI",
+        "Cybersecurity"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:01.115Z",
+      "created_at": "2026-12-12T23:29:01.115Z"
+    },
+    {
+      "id": 32094,
+      "source": "The Decoder",
+      "title_en": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "description_en": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller.\nThe article Molmo 3 brings open-source 3D spatial understanding to compact vision models appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "image_url": null,
+      "pub_date": "Sat, 12 Dec 2026 12:41:15 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Ai2",
+        "Computer Vision",
+        "Molmo"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:01.115Z",
+      "created_at": "2026-12-12T23:29:01.115Z"
+    },
+    {
+      "id": 32095,
+      "source": "The Decoder",
+      "title_en": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "description_en": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters.\nThe article OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "image_url": null,
+      "pub_date": "Sat, 12 Dec 2026 12:20:45 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic",
+        "Data",
+        "Google",
+        "Google Deepmind",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:01.115Z",
+      "created_at": "2026-12-12T23:29:01.115Z"
+    },
+    {
+      "id": 32096,
+      "source": "The Decoder",
+      "title_en": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "description_en": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity.\nThe article Real-world business test shows leading AI agents still cannot turn a profit appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "image_url": null,
+      "pub_date": "Sat, 12 Dec 2026 11:58:53 +0000",
+      "author": "Tomislav Bezmalinović",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI agents",
+        "Benchmarks"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:01.115Z",
+      "created_at": "2026-12-12T23:29:01.115Z"
+    },
+    {
+      "id": 32097,
+      "source": "New Atlas",
+      "title_en": "Robotic pitstop cleans out busy driverless taxis between rides",
+      "description_en": "Robotaxis need more than just the tech for safe autonomous driving. As the number of them on the road increases, so too does the need to maintain them on the daily. That's where a Redwood City-based startup believes it's found a productivity bottleneck – and a high-tech solution.\nContinue Reading\nCategory: Transport\nTags: Robotaxi, Self-Driving, Robotics, Artificial Intelligence",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/transport/robotic-pitstop-cleans-robotaxis-aseon-labs-pods/",
+      "image_url": null,
+      "pub_date": "Sat, 12 Dec 2026 12:03:00 GMT",
+      "author": "Abhimanyu Ghoshal",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:01.700Z",
+      "created_at": "2026-12-12T23:29:01.700Z"
+    },
+    {
+      "id": 32098,
+      "source": "The Guardian AI",
+      "title_en": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
+      "description_en": "What if we have a better chance of harnessing the benefits of the technology by taking things a little slower? It’s time to hit the brakes\n\n2026 was the year the AI genie escaped the bottle; when swarms of code went rogue, making bizarre sacrificial pacts to find their way into the world. This weeks chaos of cyber-attacks on retail, banks and even the chief law office suggest it could become a feature not a bug of a future where the machine becomes a law until itself.\nDespite warnings from the g",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
+      "image_url": "https://i.guim.co.uk/img/media/1793d6c76a2c2d87aba613ac60918a80eb4bd3bb/596_0_5955_4764/master/5955.jpg?width=140&quality=85&auto=format&fit=max&s=50fa83c5ec1fac8b2a3285168b1265f3",
+      "pub_date": "Sat, 12 Dec 2026 19:00:44 GMT",
+      "author": "Peter Lewis",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Australian politics",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australian-politics"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:01.788Z",
+      "created_at": "2026-12-12T23:29:01.788Z"
+    },
+    {
+      "id": 32099,
+      "source": "The Guardian AI",
+      "title_en": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "description_en": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive\nNvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "image_url": "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=140&quality=85&auto=format&fit=max&s=43f9b8a2dfe890dc0af28f32e4945e89",
+      "pub_date": "Sat, 12 Dec 2026 12:00:35 GMT",
+      "author": "Nick Robins-Early",
+      "categories": [
+        {
+          "_": "Jensen Huang",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/jensen-huang"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US Congress",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-congress"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "US Senate",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-senate"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:01.788Z",
+      "created_at": "2026-12-12T23:29:01.788Z"
+    },
+    {
+      "id": 32100,
+      "source": "The Guardian AI",
+      "title_en": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "description_en": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised\nA spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks.\nThe development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "image_url": "https://i.guim.co.uk/img/media/9f3c8916439dab776da1fa9b46d95e6591956c47/346_0_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=a97e9ed627c6ee66e7fd9f421a86cf99",
+      "pub_date": "Sat, 12 Dec 2026 11:22:22 GMT",
+      "author": "Helena Horton",
+      "categories": [
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "Data protection",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/data-protection"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Data and computer security",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/data-computer-security"
+          }
+        },
+        {
+          "_": "Hotels",
+          "$": {
+            "domain": "https://www.theguardian.com/travel/hotels"
+          }
+        },
+        {
+          "_": "Ryanair",
+          "$": {
+            "domain": "https://www.theguardian.com/business/ryanair"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Meghan, the Duchess of Sussex",
+          "$": {
+            "domain": "https://www.theguardian.com/uk-news/meghan-duchess-of-sussex"
+          }
+        },
+        {
+          "_": "Prince Harry",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/prince-harry"
+          }
+        },
+        {
+          "_": "Boris Johnson",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/boris-johnson"
+          }
+        },
+        {
+          "_": "Tony Blair",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/tonyblair"
+          }
+        },
+        {
+          "_": "Airline industry",
+          "$": {
+            "domain": "https://www.theguardian.com/business/theairlineindustry"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:01.788Z",
+      "created_at": "2026-12-12T23:29:01.788Z"
+    },
+    {
+      "id": 32101,
+      "source": "Interesting Engineering",
+      "title_en": "China showcases a thousand-drone swarm showdown to counter mass drone raids",
+      "description_en": "A video demonstration displayed at Airshow China in Zhuhai has showcased a thousand-drone-scale counter-unmanned aerial...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/china-showcases-thousand-drone-swarm-battle",
+      "image_url": null,
+      "pub_date": "Sat, 12 Dec 2026 17:25:33 +0000",
+      "author": "Kaif Shaikh",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.288Z",
+      "created_at": "2026-12-12T23:29:02.288Z"
+    },
+    {
+      "id": 32102,
+      "source": "Interesting Engineering",
+      "title_en": "3D-printed dehumidifier turns rice husks into silica gel, removes 22 pounds hourly",
+      "description_en": "Scientists at the University of Córdoba, known as UCO, in Spain have created a 3D-printed...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/3d-printed-dehumidifier-silica-gel",
+      "image_url": null,
+      "pub_date": "Sat, 12 Dec 2026 16:30:00 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.288Z",
+      "created_at": "2026-12-12T23:29:02.288Z"
+    },
+    {
+      "id": 32103,
+      "source": "Tom's Hardware",
+      "title_en": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
+      "description_en": "As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/TPpL3AULPVhwmkFHW2ZLcU-1920-80.jpg",
+      "pub_date": "Sat, 12 Dec 2026 21:05:00 +0000",
+      "author": " Jhet Borja ",
+      "categories": [
+        "Drones",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.714Z",
+      "created_at": "2026-12-12T23:29:02.714Z"
+    },
+    {
+      "id": 32104,
+      "source": "Tom's Hardware",
+      "title_en": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
+      "description_en": "The ERCOT audit revealed that only 143 out of the 429 large load applicants have an actual customer lined up to use their facilities.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/rqn39aj9hMqYUZdPPwgxYd-1920-80.jpg",
+      "pub_date": "Sat, 12 Dec 2026 20:05:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.714Z",
+      "created_at": "2026-12-12T23:29:02.714Z"
+    },
+    {
+      "id": 32105,
+      "source": "Tom's Hardware",
+      "title_en": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling",
+      "description_en": "Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-1920-80.jpg",
+      "pub_date": "Sat, 12 Dec 2026 19:05:00 +0000",
+      "author": " Kunal Khullar ",
+      "categories": [
+        "HDDs",
+        "PC Components",
+        "Storage"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.714Z",
+      "created_at": "2026-12-12T23:29:02.714Z"
+    },
+    {
+      "id": 32106,
+      "source": "Tom's Hardware",
+      "title_en": "Free Game Claimer browser extension claims free games automatically on Steam, Epic, GOG, and more",
+      "description_en": "GitHub user spin311 built this tool to automatically claim free Epic Games and decided to share it with the world.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/acEqR7sPprKLpceoidXHUF-1920-80.png",
+      "pub_date": "Sat, 12 Dec 2026 16:40:31 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "PC Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.714Z",
+      "created_at": "2026-12-12T23:29:02.714Z"
+    },
+    {
+      "id": 32107,
+      "source": "Tom's Hardware",
+      "title_en": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates",
+      "description_en": "Irish families and households are reeling from increasing electricity costs associated with demand from AI data centers. A new report says Half of Dublin’s energy and 23% of Irish supply goes to data centers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/bPeyxdLZDtqAcaLScy22XC-1920-80.png",
+      "pub_date": "Sat, 12 Dec 2026 14:35:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.715Z",
+      "created_at": "2026-12-12T23:29:02.715Z"
+    },
+    {
+      "id": 32108,
+      "source": "Tom's Hardware",
+      "title_en": "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions",
+      "description_en": "Billionaire AI mogul Dario Amodei is fond of animals and “consults” his horse for big decisions when he’s in his vacation home in Italy.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yBpJ9nEKBu7zxtHPhnQKBX-1920-80.jpg",
+      "pub_date": "Sat, 12 Dec 2026 14:19:45 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.715Z",
+      "created_at": "2026-12-12T23:29:02.715Z"
+    },
+    {
+      "id": 32109,
+      "source": "Tom's Hardware",
+      "title_en": "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox",
+      "description_en": "A Redditor says a Corsair Vengeance DDR5-6000 64GB memory kit ordered directly was left in their mailbox inside a cardboard box with crumpled paper for padding.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/wdcchc4B8R7Cnbv6y9DrLC-1920-80.jpg",
+      "pub_date": "Sat, 12 Dec 2026 14:05:00 +0000",
+      "author": " Zhiye Liu ",
+      "categories": [
+        "RAM",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.715Z",
+      "created_at": "2026-12-12T23:29:02.715Z"
+    },
+    {
+      "id": 32110,
+      "source": "Tom's Hardware",
+      "title_en": "Grab a new pre-built gaming PC before the holidays, starting from $1,099",
+      "description_en": "These are some of the best deals on pre-built gaming PCs with current-gen AMD and Nvidia graphics cards available for you to buy right now before the holidays.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/WCuonJTNNTu7oJWuovkmN5-1920-80.png",
+      "pub_date": "Sat, 12 Dec 2026 13:35:00 +0000",
+      "author": " Ben Stockton ",
+      "categories": [
+        "Gaming PCs",
+        "Desktops"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.715Z",
+      "created_at": "2026-12-12T23:29:02.715Z"
+    },
+    {
+      "id": 32111,
+      "source": "Tom's Hardware",
+      "title_en": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "description_en": "Xusheng Li broke HDCP 2.x copy protection with 12 private keys left in public firmware for 303 monitors, including Samsung and LG.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
+      "pub_date": "Sat, 12 Dec 2026 12:35:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "Cybersecurity",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.715Z",
+      "created_at": "2026-12-12T23:29:02.715Z"
+    },
+    {
+      "id": 32112,
+      "source": "Tom's Hardware",
+      "title_en": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
+      "description_en": "A jet-powered Russian Shahed drone was stopped dead in its tracks by an AI-guided interceptor for the first time, reports the Ministry of Defense of Ukraine.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/XiT3prCHQczxaKpKF8cUE4-1920-80.jpg",
+      "pub_date": "Sat, 12 Dec 2026 12:05:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Drones",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.715Z",
+      "created_at": "2026-12-12T23:29:02.715Z"
+    },
+    {
+      "id": 32113,
+      "source": "Tom's Hardware",
+      "title_en": "U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial",
+      "description_en": "'It just becomes irresponsible for us not to do what we need to do to ensure that we can defend ourselves in that critical domain.'",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/weuJYZ7wRLJCvauEdrFjPP-1920-80.jpg",
+      "pub_date": "Sat, 12 Dec 2026 11:35:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Space",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.715Z",
+      "created_at": "2026-12-12T23:29:02.715Z"
+    },
+    {
+      "id": 32114,
+      "source": "CNBC Tech",
+      "title_en": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "description_en": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "image_url": null,
+      "pub_date": "Sat, 12 Dec 2026 13:00:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:02.778Z",
+      "created_at": "2026-12-12T23:29:02.778Z"
+    },
+    {
+      "id": 32115,
+      "source": "Backdoor (TG)",
+      "title_en": "На главной Яндекса ya.ru выросла ёлка, которую наряжают сами юзеры уже четвёртый год подряд. От нас на этой ёлке тоже есть отдельная игрушка!В преддверии 2027 года ёлка стала трехмерной, её можно вращ",
+      "description_en": "На главной Яндекса ya.ru выросла ёлка, которую наряжают сами юзеры уже четвёртый год подряд. От нас на этой ёлке тоже есть отдельная игрушка!В преддверии 2027 года ёлка стала трехмерной, её можно вращать вокруг оси, крутить и разглядывать, кто что повесил. У кого-то там памятная игрушка обезьянке Панчу, у кого-то варежка на шесть пальцев.Игрушки пользователи придумывают сами, а Алиса AI генерирует их и оживляет. И маленькая пасхалка: если раскрутить ёлку посильнее, она перейдет в режим ора. Идеа",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33891",
+      "image_url": null,
+      "pub_date": "2026-12-12T12:00:16+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.059Z",
+      "created_at": "2026-12-12T23:29:08.059Z"
+    },
+    {
+      "id": 32116,
+      "source": "Backdoor (TG)",
+      "title_en": "Claude — главный саботажник вашей работы, официально. Нейронка возглавила анти-рейтинг бесполезности и дороговизны рабочего процесса. Разработчик создал бенчмарк NERFAudit на основе года работы с разл",
+      "description_en": "Claude — главный саботажник вашей работы, официально. Нейронка возглавила анти-рейтинг бесполезности и дороговизны рабочего процесса. Разработчик создал бенчмарк NERFAudit на основе года работы с различными ИИ-агентами. Чел проанализировал 7️⃣5️⃣1️⃣ млрд токенов и выяснил, какие модели самые бесполезные. Он учитывал отказы, ослабление тестов, подмену рабочего кода забагованным, ложные отчеты о выполненной работе, подхалимство и скрытое переключение на более слабые модели.Хуже всех оказался Claud",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33901",
+      "image_url": "https://cdn4.telesco.pe/file/RpGzzV5u4nt3UITvoHqbIHaW5VYgXBfGZlLgsMd7wZF_-ZlmkfTPihZBTiDX9-eED8Pd_rYWFV4xsUBTM1gzqkaSzzbVzwvUlHuO6iCGUn6kQgK1ApK9qcOOG329CQxMnElsci9hBS-TvusildChSJ_0plfFUgWfxl9FoV_SykV7GP8aN-a2uQaKBaZAjMP6gG7wKd0e1lvSZ77eW2UHw4--vxWANlwZeBGsP4BE2h0TyCt3v2mHIQIgyQSV91_uJhATMo66LYZgjdc67MlqlsDuHyI1TS8DizPlGNZ-ggkgEUsf7LnbUGjaBDlWnX_qKE4J7guby7EIQzAELqp8Dw.jpg",
+      "pub_date": "2026-12-12T21:19:42+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.059Z",
+      "created_at": "2026-12-12T23:29:08.059Z"
+    },
+    {
+      "id": 32117,
+      "source": "Backdoor (TG)",
+      "title_en": "GPT-6.3 стал трейдером — мощнейшую нейронку научили торговать на фондовом рынке. Разрабы дропнули огромный набор скиллов и промптов для работы.• В наборе 44 готовых торговых стратегии на любые стили и",
+      "description_en": "GPT-6.3 стал трейдером — мощнейшую нейронку научили торговать на фондовом рынке. Разрабы дропнули огромный набор скиллов и промптов для работы.• В наборе 44 готовых торговых стратегии на любые стили и степени риска.• Больше 100 промптов для трейдинга.• 13 скриптов для проверки следования стратегии.• Также внутрь вшили команду ИИ-агентов, которые анализируют рынок, находят точки входа и оценивают риски. У вас будут мини-команда с Уолл стрит.• Можно развернуть виртуальный хедж-фонд и тестировать с",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33903",
+      "image_url": "https://cdn4.telesco.pe/file/b6A3ZoH9kAqHccKzZd3ZdHx_k3pwSmvjCjOk-TYQBDdyO39XvjUcuVudIvKawinmEPmJWGFCZO_5v0M_DANFIS4QpulEOfzkcsaNEDq3yLhytZDTJN0r-X6mFarpxxHDMg3CaorauX318Ju3oUb24bEf-2l1XYHDSbTVu4lkUZBSVeZLY6jSb8cjtpPESX44pl3fpVOVwkzO23o4ZLuvL1Sujuq2mSqVWg7UKyos9io-SnX7Q6tecpD8D9MeCJOHO3zP-EH0QssCr-R1TfiRzCHKernDZ32c-Zu6ohLuPCnIsS8ZdVfg0Mvx8TlKaCly2f0vaJnJPOWpmgPaNvyRdA.jpg",
+      "pub_date": "2026-12-12T22:16:16+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-12T23:29:08.059Z",
+      "created_at": "2026-12-12T23:29:08.059Z"
+    },
+    {
+      "id": 32118,
+      "source": "XOR Journal (TG)",
+      "title_en": "Claude саботирует вашу работу — нейронка возглавила антирейтинг ИИ-агентов по бесполезности и стоимости работы 😭Исследователь создал бенчмарк NERFAudit на основе года работы с ИИ-агентами. Он проанал",
+      "description_en": "Claude саботирует вашу работу — нейронка возглавила антирейтинг ИИ-агентов по бесполезности и стоимости работы 😭Исследователь создал бенчмарк NERFAudit на основе года работы с ИИ-агентами. Он проанализировал 751 млрд токенов и составил специальный «индекс бесполезности», учитывающий отказы выполнять задачи, ослабление тестов, подмену рабочего кода заглушками, ложные отчёты о выполненной работе и скрытое переключение на более слабые модели. Результаты смотрите сами (чем выше, тем хуже):🟢 Claude",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10732",
+      "image_url": "https://cdn4.telesco.pe/file/GGGxLLViK3fEJpres2pwaH_QdA_3cEiTKAsexLShLs1ehR-ChrDeysaYBd3KfuK-fBX-o_S15HIKsSGSfDlDySh7R3BKku8xhy1aZQd0WP9tZJ_raLbIMQEFpjj0h3f0dHFDjlcgVgeKUpUny5Uq6eVhBIbOCEyqG1P5NiONECq-uhvs43vK0Y8k5v8eTlnWVXMSRGYP_lyZBZ8SmAdfuTg-ftqaJH5MloG40P8HM8LqSOCB1ffzq1bq9Y4WIeAqC_5hvhE6NrXloIj0n089d2ATEkjCtTTEcePMS-2rrwqX57pC9ETgooVluUlwJVvDvc4cwNOfwboA_LBRvx6lFg.jpg",
+      "pub_date": "2026-12-12T21:09:46+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.096Z",
+      "created_at": "2026-12-12T23:29:08.096Z"
+    },
+    {
+      "id": 32119,
+      "source": "Hi, AI English (TG)",
+      "title_en": "🎥 Japanese Director Wins Festival Gold for 73-Minute Anime He Made Solo With AIRyoji Horie took home the grand prize at the inaugural film festival in Ube, Japan (the birthplace of Evangelion creator",
+      "description_en": "🎥 Japanese Director Wins Festival Gold for 73-Minute Anime He Made Solo With AIRyoji Horie took home the grand prize at the inaugural film festival in Ube, Japan (the birthplace of Evangelion creator Hideaki Anno), with his feature-length anime July Android. Every other finalist was a live-action film.It took Horie five months to make the film. He designed the characters in Midjourney, generated the animation with Seedance 2.0 and 2.5, and composed the music using Suno. He ended up with over 10",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3008",
+      "image_url": null,
+      "pub_date": "2026-12-12T14:45:42+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.331Z",
+      "created_at": "2026-12-12T23:29:08.331Z"
+    },
+    {
+      "id": 32120,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🎥 Японец с ИИ сделал 73-минутное аниме с ИИ и взял золото кинофестиваляГран-при первого кинофестиваля в японском Убе (родине создателя «Евангелиона» Хидэаки Анно) забрал Редзи Хориэ с полнометражным ",
+      "description_en": "🎥 Японец с ИИ сделал 73-минутное аниме с ИИ и взял золото кинофестиваляГран-при первого кинофестиваля в японском Убе (родине создателя «Евангелиона» Хидэаки Анно) забрал Редзи Хориэ с полнометражным аниме «Июльский андроид». Все остальные финалисты были сняты вживую.На создание фильма у Хориэ ушло пять месяцев. Персонажей он разрабатывал в Midjourney, анимацию генерировал через Seedance 2.0 и 2.5, а музыку писал через Suno. Всего у него получилось более 10 часов исходников, из которых он смонти",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3954",
+      "image_url": null,
+      "pub_date": "2026-12-12T12:47:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.380Z",
+      "created_at": "2026-12-12T23:29:08.380Z"
+    },
+    {
+      "id": 32121,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🎁 Помочь с идеями для подарков к Новому году может WBВ программе лояльности «Мой WB» появились специальные задания с повышенной выгодой на покупку электроники. Вы сможете не только порадовать близких",
+      "description_en": "🎁 Помочь с идеями для подарков к Новому году может WBВ программе лояльности «Мой WB» появились специальные задания с повышенной выгодой на покупку электроники. Вы сможете не только порадовать близких подарком на Новый Год, но и получить дополнительные бонусы.В акции участвует категория умных колонок: выбирая товары из подборки на сумму от 8 тыс. рублей, вы получите 900 баллов ВауВБ на категорию Электроника. Ими можно оплатить до 50% следующей покупки. Они действуют 14 дней после начисления.💡 П",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3955",
+      "image_url": "https://cdn4.telesco.pe/file/pF9bbTfKI7jagxmYIhs88fw9p7xhkD71d_zMDnhbIOCgxXrW4mqkKQrp2fixV93sV0VI0RbOO-7ZUJnnIMx82Oe41SWd7xQZQ2luNWTxuqIDyS1_pMkxXoC5ipqamINIgB9mYvGl_KrvEOqKx9oAXRTDtPHxsV_bOimqS5dU7e-VHHP3MV0I19aeuXBrEYPCNTOLRa8B8575Czc_rcNFZ4898N5uWfngnvr7-nCCEQrKQu1v_jI_tcSbYRNzm9IOWy9XkJZ90AkIQQfaB40v6igLyKXBV2NG2qaQF1UWYsvxJpP2mSmQp24v_t7l91J-dS_TlZ53JPg9nEuJhauvFw.jpg",
+      "pub_date": "2026-12-12T14:30:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.380Z",
+      "created_at": "2026-12-12T23:29:08.380Z"
+    },
+    {
+      "id": 32122,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👨 В 12 лет Стив Джобс позвонил сооснователю HP и получил работу на летоВ 1967 году школьник Стив из Калифорнии собирал частотомер — прибор, который измеряет частоту электрического сигнала. Деталей не",
+      "description_en": "👨 В 12 лет Стив Джобс позвонил сооснователю HP и получил работу на летоВ 1967 году школьник Стив из Калифорнии собирал частотомер — прибор, который измеряет частоту электрического сигнала. Деталей не хватало, поэтому он отыскал в телефонной книге домашний номер одного из основателей Hewlett-Packard и набрал его.Трубку взял сам Билл Хьюлетт. Мальчик представился, сказал, что ему 12 лет, и спросил, не найдется ли у компании лишних деталей для частотомера. Хьюлетт рассмеялся и проговорил со школьн",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3956",
+      "image_url": null,
+      "pub_date": "2026-12-12T17:30:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.380Z",
+      "created_at": "2026-12-12T23:29:08.380Z"
+    },
+    {
+      "id": 32123,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 AI solves problems but can't yet ask new ones. That's why it isn't AGI, says Demis HassabisComing up with the right question is still the scientist's job, the Google DeepMind co-founder told an aud",
+      "description_en": "🗣 AI solves problems but can't yet ask new ones. That's why it isn't AGI, says Demis HassabisComing up with the right question is still the scientist's job, the Google DeepMind co-founder told an audience at MIT. He doesn't think today's systems can come up with a truly new hypothesis.\"It's much harder to come up with the Riemann hypothesis than it is to solve it.\"That hypothesis, from 1859, is one of math's most famous unsolved problems.The other gap he names is consistency. Models are brillia",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9084",
+      "image_url": null,
+      "pub_date": "2026-12-12T12:39:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.562Z",
+      "created_at": "2026-12-12T23:29:08.562Z"
+    },
+    {
+      "id": 32124,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 OpenAI's new model built this zombie game in 50 minutes, its creator saysA storm-hit European city, burning cars, fog, real-time reflections and hordes of zombies. An independent AI tracker on X sa",
+      "description_en": "🤖 OpenAI's new model built this zombie game in 50 minutes, its creator saysA storm-hit European city, burning cars, fog, real-time reflections and hordes of zombies. An independent AI tracker on X says GPT-6.3 Astra made all of it, using 2% of the quota on a $200 Pro plan.The model wrote Python scripts that built 80 3D models in Blender, about 759,000 triangles in total, with no outside assets. It made the sound too. Even the thunder is synthesized as you play.The game runs in your browser and ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9085",
+      "image_url": null,
+      "pub_date": "2026-12-12T15:20:31+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.562Z",
+      "created_at": "2026-12-12T23:29:08.562Z"
+    },
+    {
+      "id": 32125,
+      "source": "AI Post (TG)",
+      "title_en": "❗️Anthropic CEO Dario Amodei says he regularly consults his horse, Calypso, before making major decisions.In TIME’s 2026 Person of the Year profile, Amodei revealed that at his vacation home in Italy,",
+      "description_en": "❗️Anthropic CEO Dario Amodei says he regularly consults his horse, Calypso, before making major decisions.In TIME’s 2026 Person of the Year profile, Amodei revealed that at his vacation home in Italy, he talks through important decisions with his horse, asks what it thinks, and tries to read its facial expressions.His reasoning? Horses can help slow down the human heart rate and synchronize their heart rate with ours. As Amodei puts it, explaining a difficult decision to a horse and reading its ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9086",
+      "image_url": "https://cdn4.telesco.pe/file/Y8k_lQMLUuYgW1y6lI4ZlomWsiMGYXbq_kiavAvFVQxeZgPZDDYX8a96-zGq0RwMsobhqRv7KsW9j6WEN9AxsPc2f81gyMuRHCEfDeiLpyBi0N9E4rYkA_kCie4hW2z4bpxVcMgtQM9EvemrNMgooXMke32G5DKp3AbaRhO49FCmr4bkQ248JaDFRUe0LhPV82sG7um6HXzSAAx-i6IvBxmUFSbIRUGwBHPjEYE-RfVOnMqwnvl9qIeqQI_43P24weXgOc1nRPKOdQniFHG4WSfwDXgL9fe-_bmcGs8t7qFsHyeLayFHQadQ29OVq6bgJ6fJEQV8FY2zqPHpwcH9Lg.jpg",
+      "pub_date": "2026-12-12T18:02:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.562Z",
+      "created_at": "2026-12-12T23:29:08.562Z"
+    },
+    {
+      "id": 32126,
+      "source": "AI Post (TG)",
+      "title_en": "💧 Rainbet is the #1 Non-KYC crypto casino & sportsbook with instant withdrawals! Use our affiliate link or code: 20boosts For 20% rakeback boost & more!⚡️ 💧 rainbet.com$25,000 Daily Race$100,000 Wee",
+      "description_en": "💧 Rainbet is the #1 Non-KYC crypto casino & sportsbook with instant withdrawals! Use our affiliate link or code: 20boosts For 20% rakeback boost & more!⚡️ 💧 rainbet.com$25,000 Daily Race$100,000 Weekly Race$1 MILLION dollars Monthly Race$20,000 Weekly RaffleAnd many more live prize pools @rainbetcom",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9088",
+      "image_url": null,
+      "pub_date": "2026-12-12T21:26:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.562Z",
+      "created_at": "2026-12-12T23:29:08.562Z"
+    },
+    {
+      "id": 32127,
+      "source": "AI Post (TG)",
+      "title_en": "😐 Big customers spent 95% less on OpenAI's last model. Now it's missing its sales goalsOpenAI trailed its fourth-quarter revenue targets in nearly every part of its business in November, according to",
+      "description_en": "😐 Big customers spent 95% less on OpenAI's last model. Now it's missing its sales goalsOpenAI trailed its fourth-quarter revenue targets in nearly every part of its business in November, according to figures seen by The Wall Street Journal. Its business product was 42% behind its internal goal for the quarter. Ads were almost 20% behind.The trigger was GPT-6.2 Astra, launched mid-November. Nearly two weeks in, GitHub, trading firm Jane Street and OpenRouter together spent 95% less on it than on",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9090",
+      "image_url": "https://cdn4.telesco.pe/file/Qsos0I30wFuXEHfwfXT1UeTbpb5Ijs2Qh_o-6AoZDKs5JLjrsfb9-z65ftx9smMEn-bOzW-0BLO0CiWkPkphCFpsdbIkefQ5p_jUlJ0o80zfktklcHZwLidHeBSNcpK86TrTfJ8m8T8VRoGNHGP_e3apkOpnow_ZqNyzCTv7KuAlYhPUjFaxyz0kEowfyeHK7XAcdVwsHSwAE-kX327ee6nHZFmGCAY_EswbCd6oC1MGjlO8jO2E01VnACncgANVP8ncAh40LSNFh_iYvyKrJw_AxYXmFT6wSTVJVUIC2iJmASTk7hzHrDjIkLJwDawtH72cfdyytmBtGTY4DcaQiQ.jpg",
+      "pub_date": "2026-12-12T21:51:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-12T23:29:08.562Z",
+      "created_at": "2026-12-12T23:29:08.562Z"
+    },
+    {
+      "id": 32128,
+      "source": "Prompt AI News (TG)",
+      "title_en": "📱 OpenAI's first hardware device won't be unveiled in 2026 after allReuters, citing Fortune, says the reveal slipped past the year-end target.",
+      "description_en": "📱 OpenAI's first hardware device won't be unveiled in 2026 after allReuters, citing Fortune, says the reveal slipped past the year-end target.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1287",
+      "image_url": null,
+      "pub_date": "2026-12-12T13:23:43+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.797Z",
+      "created_at": "2026-12-12T23:29:08.797Z"
+    },
+    {
+      "id": 32129,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔁 US and Chinese open models keep borrowing each other's architectureSebastian Raschka's 9,000-word breakdown starts with RoPE, which came from a Shenzhen lab and was credited by the original LLaMA p",
+      "description_en": "🔁 US and Chinese open models keep borrowing each other's architectureSebastian Raschka's 9,000-word breakdown starts with RoPE, which came from a Shenzhen lab and was credited by the original LLaMA paper.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1288",
+      "image_url": null,
+      "pub_date": "2026-12-12T16:24:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.797Z",
+      "created_at": "2026-12-12T23:29:08.797Z"
+    },
+    {
+      "id": 32130,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 OpenAI says it proved the abc conjectureOpenAI posted a preprint on GitHub claiming a proof of one of number theory's most famous open problems. Experts haven't checked it yet, and a proof this big",
+      "description_en": "🚨 OpenAI says it proved the abc conjectureOpenAI posted a preprint on GitHub claiming a proof of one of number theory's most famous open problems. Experts haven't checked it yet, and a proof this big takes a while to vet. Levent Alpöge had pre-announced his own solution but never released it, so OpenAI got its paper out first.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1289",
+      "image_url": null,
+      "pub_date": "2026-12-12T18:23:48+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.797Z",
+      "created_at": "2026-12-12T23:29:08.797Z"
+    },
+    {
+      "id": 32131,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧾 OpenAI staff wanted police told about the Tumbler Ridge shooter. Management said no.  The WSJ reviewed nearly 29,000 court-released messages. It found at least 39 conversations about mass-shooting ",
+      "description_en": "🧾 OpenAI staff wanted police told about the Tumbler Ridge shooter. Management said no.  The WSJ reviewed nearly 29,000 court-released messages. It found at least 39 conversations about mass-shooting scenarios, with hundreds of refusals pushed past, and employees…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1291",
+      "image_url": null,
+      "pub_date": "2026-12-12T21:24:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-12T23:29:08.797Z",
+      "created_at": "2026-12-12T23:29:08.797Z"
+    },
+    {
+      "id": 32132,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧮 OpenAI says it proved Schanuel's conjecture, a 1960s problem that would settle whether e and π are algebraically independentThe preprint is in OpenAI's math repo on GitHub. The conjecture covers nu",
+      "description_en": "🧮 OpenAI says it proved Schanuel's conjecture, a 1960s problem that would settle whether e and π are algebraically independentThe preprint is in OpenAI's math repo on GitHub. The conjecture covers numbers and their exponentials, and nobody can currently show e and π are independent. No referee or outside mathematician has confirmed the proof yet.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1292",
+      "image_url": null,
+      "pub_date": "2026-12-12T21:43:56+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-12T23:29:08.797Z",
+      "created_at": "2026-12-12T23:29:08.797Z"
+    },
+    {
+      "id": 32133,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 OpenAI's Extended Riemann Hypothesis proof passes independent Lean checksAn MIT-hosted replication rebuilt OpenAI's formalization from scratch in a sandbox. Everything came back clean, and the clai",
+      "description_en": "🚨 OpenAI's Extended Riemann Hypothesis proof passes independent Lean checksAn MIT-hosted replication rebuilt OpenAI's formalization from scratch in a sandbox. Everything came back clean, and the claim covers ERH for Dedekind zeta functions plus RH and GRH for Dirichlet characters, Hecke and Artin L-functions.• 1,081 modules, 199,784 lines of Lean on top of Mathlib only• Build took 210 s on a 192-core AWS machine, 0 errors, 0 panics• All 5 theorems depend only on propext, Classical.choice and Qu",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1293",
+      "image_url": null,
+      "pub_date": "2026-12-12T23:08:46+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-12T23:29:08.797Z",
+      "created_at": "2026-12-12T23:29:08.797Z"
     }
   ]
 }
