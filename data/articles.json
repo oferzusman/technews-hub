@@ -699045,6 +699045,886 @@
       "priority": "hot",
       "fetchedAt": "2026-12-13T10:09:14.789Z",
       "created_at": "2026-12-13T10:09:14.789Z"
+    },
+    {
+      "id": 32160,
+      "source": "The Decoder",
+      "title_en": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "description_en": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub.\nThe article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 15:08:42 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "AI and coding",
+        "Coding",
+        "Nvidia"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:24.546Z",
+      "created_at": "2026-12-13T18:13:24.546Z"
+    },
+    {
+      "id": 32161,
+      "source": "The Decoder",
+      "title_en": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "description_en": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives.\nThe article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 14:35:39 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI research",
+        "Astra"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:24.547Z",
+      "created_at": "2026-12-13T18:13:24.547Z"
+    },
+    {
+      "id": 32162,
+      "source": "The Decoder",
+      "title_en": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "description_en": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms.\nThe article Messy, open-ended tasks might not be the permanent wall for AI that critics expect appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 13:22:12 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Research"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:24.547Z",
+      "created_at": "2026-12-13T18:13:24.547Z"
+    },
+    {
+      "id": 32163,
+      "source": "The Decoder",
+      "title_en": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "description_en": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests.\nThe article Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 11:22:52 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:24.547Z",
+      "created_at": "2026-12-13T18:13:24.547Z"
+    },
+    {
+      "id": 32164,
+      "source": "The Decoder",
+      "title_en": "How decades of human management research could guide the design of AI agent teams",
+      "description_en": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team.\nThe article How decades of human management research could guide the design of AI agent teams appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 10:41:16 +0000",
+      "author": "Tomislav Bezmalinović",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI agents",
+        "AI research"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:24.547Z",
+      "created_at": "2026-12-13T18:13:24.547Z"
+    },
+    {
+      "id": 32165,
+      "source": "MarkTechPost",
+      "title_en": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "description_en": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage.\nThe post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 16:54:20 +0000",
+      "author": "Michal Sutter",
+      "categories": [
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Embedding Model",
+        "For Devs",
+        "Language Model",
+        "Large Language Model",
+        "New Releases",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-13T18:13:24.648Z",
+      "created_at": "2026-12-13T18:13:24.648Z"
+    },
+    {
+      "id": 32166,
+      "source": "MarkTechPost",
+      "title_en": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "description_en": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek.\nThe post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-d2067490.png",
+      "pub_date": "Sun, 13 Dec 2026 11:27:32 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Comparison",
+        "Editors Pick",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:24.648Z",
+      "created_at": "2026-12-13T18:13:24.648Z"
+    },
+    {
+      "id": 32167,
+      "source": "MarkTechPost",
+      "title_en": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "description_en": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database.\nThe post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 10:25:40 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Deep Learning",
+        "Editors Pick",
+        "For Devs",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Python",
+        "Software Engineering",
+        "Tech News",
+        "Technology",
+        "Uncategorized"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:24.648Z",
+      "created_at": "2026-12-13T18:13:24.648Z"
+    },
+    {
+      "id": 32168,
+      "source": "New Atlas",
+      "title_en": "Standalone system gives an instant, objective assessment of Parkinson's",
+      "description_en": "The sooner that a patient can be diagnosed with Parkinson’s disease, the sooner they can begin treatment that helps control the condition. Such diagnoses are relatively subjective, however, plus there's a long waiting list to get them done. That's where PRIMS is designed to come in.\nContinue Reading\nCategory: Medical Innovations, Body and Mind\nTags: Parkinson's Disease, Artificial Intelligence, Diagnostic tools",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/medical-tech/prims-parkinsons-assessment-system/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 15:03:00 GMT",
+      "author": "Ben Coxworth",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:25.053Z",
+      "created_at": "2026-12-13T18:13:25.053Z"
+    },
+    {
+      "id": 32169,
+      "source": "New Atlas",
+      "title_en": "Quantum weirdness could generate a kind of antigravity",
+      "description_en": "As an asteroid sails past Earth, our planet’s gravity bends its path. The asteroid tugs back, too, though Earth barely notices.\nContinue Reading\nCategory: Physics, Science\nTags: Gravity, Quantum Physics, Quantum Gravity, relativity",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/physics/quantum-weirdness-antigravity/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 13:03:00 GMT",
+      "author": "Mike McRae",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:25.053Z",
+      "created_at": "2026-12-13T18:13:25.053Z"
+    },
+    {
+      "id": 32170,
+      "source": "New Atlas",
+      "title_en": "Single operator controls a 30+ drone swarm via voice command",
+      "description_en": "Lockheed Martin seems to have stepped over the line into science fiction as it demonstrates its Lion Swarm Autonomy system that allows a single operator to direct an entire swarm of autonomous drones by speaking in natural language.\nContinue Reading\nCategory: Military, Engineering\nTags: Lockheed Martin, drones, Flight",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/military/lockheed-martin-drone-swarm-control-voice/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 12:03:00 GMT",
+      "author": "David Szondy",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:25.053Z",
+      "created_at": "2026-12-13T18:13:25.053Z"
+    },
+    {
+      "id": 32171,
+      "source": "The Guardian AI",
+      "title_en": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "description_en": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck\nThis July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned 8-hr hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Can",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "image_url": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=140&quality=85&auto=format&fit=max&s=6516fa5f0931f88676d0361a90758f6a",
+      "pub_date": "Sun, 13 Dec 2026 15:00:07 GMT",
+      "author": "Cecilia Nowell",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Adventure travel",
+          "$": {
+            "domain": "https://www.theguardian.com/travel/adventure"
+          }
+        },
+        {
+          "_": "Environment",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/environment"
+          }
+        },
+        {
+          "_": "Mountains",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/mountains"
+          }
+        },
+        {
+          "_": "Mountaineering",
+          "$": {
+            "domain": "https://www.theguardian.com/world/mountaineering"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:25.276Z",
+      "created_at": "2026-12-13T18:13:25.276Z"
+    },
+    {
+      "id": 32172,
+      "source": "The Guardian AI",
+      "title_en": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
+      "description_en": "Racking up millions of views, the schmaltzy One Day, Little Viking recreates Norse stereotypes in order to celebrate a ‘hypermasculine’ white identity\nSusan Sontag once wrote that “real art has the capacity to make us nervous.” By that definition, One Day, Little Viking may be the definitive work of our time. The AI-generated music video, in which a Norseman sings to his son about his future as a fearless warrior, is certainly unsettling.\nKnut, the boy, is dressed in what appears to be a Spirit ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+      "image_url": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=e8a8e5509a97363505137571eb71d58b",
+      "pub_date": "Sun, 13 Dec 2026 13:00:06 GMT",
+      "author": "Alaina Demopoulos",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Music",
+          "$": {
+            "domain": "https://www.theguardian.com/music/music"
+          }
+        },
+        {
+          "_": "Culture",
+          "$": {
+            "domain": "https://www.theguardian.com/culture/culture"
+          }
+        },
+        {
+          "_": "YouTube",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/youtube"
+          }
+        },
+        {
+          "_": "TikTok",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/tiktok"
+          }
+        },
+        {
+          "_": "Facebook",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/facebook"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:25.276Z",
+      "created_at": "2026-12-13T18:13:25.276Z"
+    },
+    {
+      "id": 32173,
+      "source": "Interesting Engineering",
+      "title_en": "How small design flaws triggered 7 of the past decade’s worst engineering disasters",
+      "description_en": "High-profile engineering failures rarely stem from a single unpredictable flaw. Instead, forensic investigations over the...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/culture/7-major-engineering-disasters-past-decade",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 16:50:24 +0000",
+      "author": "Kaif Shaikh",
+      "categories": [
+        "Culture"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-13T18:13:27.892Z",
+      "created_at": "2026-12-13T18:13:27.892Z"
+    },
+    {
+      "id": 32174,
+      "source": "Interesting Engineering",
+      "title_en": "Turkey’s TOLUN guided munition maneuvers behind F-16 fighter jet, hits target 50 miles away",
+      "description_en": "Turkish defense company ASELSAN said its TOLUN F guided munition has demonstrated a capability that...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/turkeys-tolun-guided-munition-maneuvers",
+      "image_url": "https://www.youtube.com/embed/2diqLGcfxYo",
+      "pub_date": "Sun, 13 Dec 2026 16:15:38 +0000",
+      "author": "Bojan Stojkovski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-13T18:13:27.892Z",
+      "created_at": "2026-12-13T18:13:27.892Z"
+    },
+    {
+      "id": 32175,
+      "source": "Interesting Engineering",
+      "title_en": "300-nanometer film connects wearable electronics at 500% strain without heat or pressure",
+      "description_en": "Researchers at RIKEN have built a stretchable conductive film about 300 nanometers thick (about 0.000012...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/stretchable-conductive-film-riken-wearable-electronics",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 14:33:54 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:27.892Z",
+      "created_at": "2026-12-13T18:13:27.892Z"
+    },
+    {
+      "id": 32176,
+      "source": "Interesting Engineering",
+      "title_en": "5-minute biosensor could save millions of birds, halt animal-to-human spread of bird flu",
+      "description_en": "Poultry farms are loaded with dust, feather fragments, microbes, and biological waste, creating an environment...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/innovation/biosensor-detects-bird-flu-in-5-mins",
+      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/H5N1-and-H1N1-biofouling.jpg",
+      "pub_date": "Sun, 13 Dec 2026 12:54:22 +0000",
+      "author": "Rupendra Brahambhatt",
+      "categories": [
+        "Innovation"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:27.893Z",
+      "created_at": "2026-12-13T18:13:27.893Z"
+    },
+    {
+      "id": 32177,
+      "source": "Interesting Engineering",
+      "title_en": "NASA turns to Italy for NASA Moon Base habitat where astronauts can live for up to 30 days",
+      "description_en": "NASA and the Italian Space Agency, ASI in short, signed an agreement on Dec. 8...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/space/nasa-moon-base-habitat-asi-agreement",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 12:15:00 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Space"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:27.893Z",
+      "created_at": "2026-12-13T18:13:27.893Z"
+    },
+    {
+      "id": 32178,
+      "source": "Tom's Hardware",
+      "title_en": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
+      "description_en": "Uniformation’s S10 is a resin 3D printer with a built-in wash station and heated drying. However, you still remove the supports and cure the print yourself. The S10 also has a heated vat, air filtration, and a camera.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/jng55DowFx7AMvMzreF8Ze-1920-80.png",
+      "pub_date": "Sun, 13 Dec 2026 16:30:00 +0000",
+      "author": " Matt Farmer ",
+      "categories": [
+        "3D Printing"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-13T18:13:28.098Z",
+      "created_at": "2026-12-13T18:13:28.098Z"
+    },
+    {
+      "id": 32179,
+      "source": "Tom's Hardware",
+      "title_en": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
+      "description_en": "Electronics wizard Dosdude1 gave a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed and has shared the custom replacement drive design on GitHub.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/64kxSL6F59MrqLZY6HXtK3-1920-80.jpg",
+      "pub_date": "Sun, 13 Dec 2026 14:55:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "SSDs",
+        "PC Components",
+        "Storage"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:28.098Z",
+      "created_at": "2026-12-13T18:13:28.098Z"
+    },
+    {
+      "id": 32180,
+      "source": "Tom's Hardware",
+      "title_en": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+      "description_en": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8-1920-80.jpg",
+      "pub_date": "Sun, 13 Dec 2026 14:25:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "PC Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:28.098Z",
+      "created_at": "2026-12-13T18:13:28.098Z"
+    },
+    {
+      "id": 32181,
+      "source": "Tom's Hardware",
+      "title_en": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
+      "description_en": "A video from Airshow China 2026 captures a simulated assault on a strategic Chinese facility by a 400-strong drone swarm being countered by a throng of 610 interceptor drones.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/6awhKemRATsMiUeni67HoW-1920-80.jpg",
+      "pub_date": "Sun, 13 Dec 2026 14:00:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Drones",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:28.098Z",
+      "created_at": "2026-12-13T18:13:28.098Z"
+    },
+    {
+      "id": 32182,
+      "source": "Tom's Hardware",
+      "title_en": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+      "description_en": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ANu9aBzADbe49opeKu4gnP-1920-80.jpg",
+      "pub_date": "Sun, 13 Dec 2026 13:05:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "DRAM",
+        "PC Components",
+        "RAM"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:28.098Z",
+      "created_at": "2026-12-13T18:13:28.098Z"
+    },
+    {
+      "id": 32183,
+      "source": "Tom's Hardware",
+      "title_en": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "description_en": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/HyjkjW3DdAhTdeC82Qiz7Q-1920-80.jpg",
+      "pub_date": "Sun, 13 Dec 2026 12:05:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:28.098Z",
+      "created_at": "2026-12-13T18:13:28.098Z"
+    },
+    {
+      "id": 32184,
+      "source": "Tom's Hardware",
+      "title_en": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
+      "description_en": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/4MURHWxbWtHd8cUDb7jLhC-1920-80.jpg",
+      "pub_date": "Sun, 13 Dec 2026 11:35:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Microsoft Office",
+        "Software",
+        "Applications"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:28.098Z",
+      "created_at": "2026-12-13T18:13:28.098Z"
+    },
+    {
+      "id": 32185,
+      "source": "Tom's Hardware",
+      "title_en": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
+      "description_en": "The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+      "pub_date": "Sun, 13 Dec 2026 11:05:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Cybersecurity",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:28.098Z",
+      "created_at": "2026-12-13T18:13:28.098Z"
+    },
+    {
+      "id": 32186,
+      "source": "CNBC Tech",
+      "title_en": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "description_en": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 15:46:31 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:28.141Z",
+      "created_at": "2026-12-13T18:13:28.141Z"
+    },
+    {
+      "id": 32187,
+      "source": "CNBC Tech",
+      "title_en": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "description_en": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 14:50:37 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:28.141Z",
+      "created_at": "2026-12-13T18:13:28.141Z"
+    },
+    {
+      "id": 32188,
+      "source": "XOR Journal (TG)",
+      "title_en": "В России, похоже, начали блокировать PyPI  😭За последние полтора месяца три из четырёх IPv4-адресов крупнейшего репозитория Python-пакетов стали недоступны из большинства проверенных российских сетей",
+      "description_en": "В России, похоже, начали блокировать PyPI  😭За последние полтора месяца три из четырёх IPv4-адресов крупнейшего репозитория Python-пакетов стали недоступны из большинства проверенных российских сетей.В ходе тестирования скачивание библиотеки requests весом всего 73 КБ занимало от 16 до 76 секунд против одной секунды в Финляндии. То есть при сборке проектов с десятками зависимостей такие задержки могут привести к сбоям.Проблему выявили при проверке сетей 72 российских провайдеров. Точная причина",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10735",
+      "image_url": "https://cdn4.telesco.pe/file/ABAtkvQbU8gMX2_GCHZEy360HaorG1q21E8TDUyBIvl2DPUwhhrHZKPiHbWj_i4alctqxzf2sqNzTRWgSghYYX92YMTw1W7XtiHfkF3Bf0GejoMyQk2OsgRcHyJOveTraO2dlXtqeBdPzLssAZ4QtGLla3Y54UGu-WZqyCN1GrEEiJJOsEJR7TmMllKIGniaUQLnw48KLjSUYkdF01HhvkdJxGeCNyf4IBIy6lAaqERxkb-wU9ETE8C-G-fW5RSO49GhaCz6Dv22UaoorBpCT7nZ4Sf_sLGWU6-alikMATVPkYWdTnzpU0lUG5VrzapwI6A0bgGPCwmcBk9qL1U0bA.jpg",
+      "pub_date": "2026-12-13T17:31:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-13T18:13:31.054Z",
+      "created_at": "2026-12-13T18:13:31.054Z"
+    },
+    {
+      "id": 32189,
+      "source": "Backdoor (TG)",
+      "title_en": "GPT-6.3 умеет восстанавливать рукописный текст по движению руки — нейронке нужно видеть только работу пальцев и кисти. Чел сделал видео, как пишет текст от руки, не показывая модели ни кончик ручки, н",
+      "description_en": "GPT-6.3 умеет восстанавливать рукописный текст по движению руки — нейронке нужно видеть только работу пальцев и кисти. Чел сделал видео, как пишет текст от руки, не показывая модели ни кончик ручки, ни лист бумаги. ИИ смог восстановить всё на 100%.Киллер-фича: моделька точно определила, какие буквы были заглавными, а какие — строчными.ИИ-разведчик на подходе.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33908",
+      "image_url": null,
+      "pub_date": "2026-12-13T12:35:13+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:31.122Z",
+      "created_at": "2026-12-13T18:13:31.122Z"
+    },
+    {
+      "id": 32190,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ К 2040 людям больше не придётся работать — считает один из первых инвесторов ChatGPT Винод Хосла. У всех будет базовый доход, который покрывает все нужды.При этом покупательная способность денег вы",
+      "description_en": "⚡️ К 2040 людям больше не придётся работать — считает один из первых инвесторов ChatGPT Винод Хосла. У всех будет базовый доход, который покрывает все нужды.При этом покупательная способность денег вырастет: за те же 100 долларов можно будет купить то, что сейчас стоит 1000. Пересказываем, как будет развиваться оптимистичный сценарий:• 2028 год: массовые увольнения, один работник может выполнять работу за пятерых. Компании повально сокращают найм.• 2030 год: каждый может взять себе персонального",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33909",
+      "image_url": "https://cdn4.telesco.pe/file/a-9uNSmJ5fROpWtEjJpdP_lQp6SIl7ED72dRI9lAr7SERntD2GgGB_tFRAlXaWHFtB1KvN2FQl-vowwW2IWH7IMf22oIZj2x6QFAiCGmsDEEmrVTE36FVb2cflwGhfjE7TXHGZclmysHoNa7-4cjl1XkldXdEN0cGer52ChnRSeKGaKmVgYlPquoOOmEjz-4AHsaRvHs4MQlQBgUkbggcxaLVaM49C_pIPiavN4QlkHth2dcCapVIzETOpmZbtzZOm0fs5V3V2_P3jALQ__CrHO-5pGqk_uil-zuVtJo2ni2h7i8f8iPYLOMpG6E4cevFcgPlEoi1a04HtSGqfbx_Q.jpg",
+      "pub_date": "2026-12-13T14:15:59+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:31.123Z",
+      "created_at": "2026-12-13T18:13:31.123Z"
+    },
+    {
+      "id": 32191,
+      "source": "AI Post (TG)",
+      "title_en": "📊 Applying for jobs online works less and less. AI-written applications may be whySince 2023, the share of hires that came from online applications has fallen from 72% to 59%. That's from nearly 700,",
+      "description_en": "📊 Applying for jobs online works less and less. AI-written applications may be whySince 2023, the share of hires that came from online applications has fallen from 72% to 59%. That's from nearly 700,000 Glassdoor interview reports studied by MIT economists Whitney Zhang and Arjun Ramani in a new working paper.They point to AI. About 40% of new LinkedIn profile text is now AI-written, and a polished cover letter no longer tells employers much. \"We basically lose that information that used to be ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9096",
+      "image_url": "https://cdn4.telesco.pe/file/YhOHFfFIOtI0kXbaObaVOptEelaSCkh8odIIbvO-9F_imCiVjMBMbtn0zmxipDOVYR-3JGvYSQuZmSfo_bu6Uh6RP-xN_3Cp7aQzr9fVl7JeKC8OnuIEs3Ul8nnmWKef1t8R1ld-76QWSN7Oy_C4K3NhtbTmBOsSzdmLZq_bxoB5Z2zeSMeBzPh8zrd6ghakC6d0eCJng-Fyr3euBniZMw1M9rDmoZmU_UQbEFD131e57UujO6DlzwjO155BPtDdhl03Viyo5TmTPm6IytQV4l1Se6hTg9ilrnUlXkfhMyYJC85m0kkaCARPlLmuXHPfLtCC3ISE1xz7rQuh7VrKdA.jpg",
+      "pub_date": "2026-12-13T10:34:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:31.881Z",
+      "created_at": "2026-12-13T18:13:31.881Z"
+    },
+    {
+      "id": 32192,
+      "source": "AI Post (TG)",
+      "title_en": "⚠️ You asked ChatGPT to forget something. It may still be using itIn one test, researchers shared visa details with ChatGPT, then asked it to forget some of them. It agreed. In a new chat, asked to fi",
+      "description_en": "⚠️ You asked ChatGPT to forget something. It may still be using itIn one test, researchers shared visa details with ChatGPT, then asked it to forget some of them. It agreed. In a new chat, asked to fill out a form, it still filled in 16 of the 24 fields it had promised to drop.That test is part of MemCtrl, a new study by researchers at ETH Zurich and the National University of Singapore. They checked three requests: don't store this, forget this, and ignore this for now.Across their controlled t",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9097",
+      "image_url": "https://cdn4.telesco.pe/file/HMOk5MRWyDM0iYzRDE0jN0QYzZ7DeZCkFzdFOgRr_PzJ53mbS6VSAn-wDzqj5s-3YWBFm_cCm0iTZVxFvRNl7n3DHufHCrXrHPTc0hq51Inxd6vgq456OwchpJZCy4BeqnKdGqNzENC49hz6faheYdaBbqBzW5pqkOP53MaoRxECrNPw4_ETDbnhSRP8sqkTV7ocZ3FYatvCnM5sNpaKzTy7bQnAOWthQXHWlOGwZGwBpf_EK7DElo3sleyi3VdcWcCMkW8IaIYzZCAYwEl9tgmZ6hD-x6_Tcj48_k1F3AIfg9a5WmzcohlEXYvdsKFsCz2KspYo3mAJWiR_yjeS9g.jpg",
+      "pub_date": "2026-12-13T13:08:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:31.881Z",
+      "created_at": "2026-12-13T18:13:31.881Z"
+    },
+    {
+      "id": 32193,
+      "source": "AI Post (TG)",
+      "title_en": "🚀 By 2032, aging could start going backwards, says Ray KurzweilFuturist Ray Kurzweil says AI is speeding up medicine so fast that aging could soon lose ground. At the start of the COVID pandemic, he ",
+      "description_en": "🚀 By 2032, aging could start going backwards, says Ray KurzweilFuturist Ray Kurzweil says AI is speeding up medicine so fast that aging could soon lose ground. At the start of the COVID pandemic, he recalls, Moderna used AI tools to design its vaccine sequence in just two days.Soon, he believes, scientists will be able to rapidly test billions of possible molecules and find cures for all diseases.Today, he says, every year we live, science gives us back about four months. By around 2032, people",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9098",
+      "image_url": null,
+      "pub_date": "2026-12-13T14:17:56+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:31.881Z",
+      "created_at": "2026-12-13T18:13:31.881Z"
+    },
+    {
+      "id": 32194,
+      "source": "AI Post (TG)",
+      "title_en": "📰 Top 5 AI stories of the week1. A free six-month plan for learning robotics from zeroOver 9,000 people have saved it on X. The author says it can cost $0, or about $339 with the suggested hardware.2",
+      "description_en": "📰 Top 5 AI stories of the week1. A free six-month plan for learning robotics from zeroOver 9,000 people have saved it on X. The author says it can cost $0, or about $339 with the suggested hardware.2. Google's free skills teach AI coding agents web designIn Google's tests, people preferred sites made with its frontend skill over popular rival skills 75% of the time.3. In 2000, Ted Chiang imagined humans no longer making discoveriesIn his Nature story, superintelligent metahumans do the science.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9099",
+      "image_url": "https://cdn4.telesco.pe/file/Dt9z-TSgv6SiEEz4dTMkKZcg2KmN0Je-UWhpSg7eQ_sqh39T1C9PFA0D8x6h6v_BLHZ5xT2zSwF9ueE1BKUDCGpWYBRI0vOYx6GvqCdjHS240WgXGvDhQPaVqHiKV5Ulqw60Eqv4Fg8KuCS02153D3l1rCvne7HLUj6XGmlcxU8sm09Gb2kTlEIa-Vh6OJUu39qglZyiVXnFgS4xjy3Aoxg7mwf4gMwKXGBdJ3KBoV8PbedOze6w66ZZ2wLUpD5WTIFp3w9yp7mxQ5NL1uEb_cPn0fT-0PWeHP_lulOVp557TJedTlGhpw0otfpfAZtEIExhkDQD4emJT97aTvIMrA.jpg",
+      "pub_date": "2026-12-13T15:50:30+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:31.881Z",
+      "created_at": "2026-12-13T18:13:31.881Z"
+    },
+    {
+      "id": 32195,
+      "source": "AI Post (TG)",
+      "title_en": "This is wild… 🤯GPT-6.3 Astra shotted this viral optical illusion.Pause the video. The dog disappears💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "description_en": "This is wild… 🤯GPT-6.3 Astra shotted this viral optical illusion.Pause the video. The dog disappears💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9100",
+      "image_url": null,
+      "pub_date": "2026-12-13T18:12:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-13T18:13:31.881Z",
+      "created_at": "2026-12-13T18:13:31.881Z"
+    },
+    {
+      "id": 32196,
+      "source": "Habr (TG)",
+      "title_en": "12 нейросетей, голый Python и турнир по StarCraft IIДвенадцати языковым моделям предложили написать ботов для StarCraft II. Интернет отключили, игровые SDK убрали, оставили голый Python 3.12. На входе",
+      "description_en": "12 нейросетей, голый Python и турнир по StarCraft IIДвенадцати языковым моделям предложили написать ботов для StarCraft II. Интернет отключили, игровые SDK убрали, оставили голый Python 3.12. На входе — сырой JSON со состоянием игры, на выходе — числовые ID игровых способностей. После каждого из 18 тренировочных матчей нейросеть получала телеметрию и могла править код.Получилось занятно. Gemini 4 Argon самостоятельно обнаружила, что условие loop % 32 == 0 никогда не выполняется, поскольку игровы",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70267",
+      "image_url": "https://cdn4.telesco.pe/file/PRGgNYxlAAQIo4Nm-dycRsdi__ElMpvwND3qzIi8xOxTLijvEoxXjBooCr2AyD0a2ep28OVFaj-WQfXJ3OLpZyYv3ipbNQBtyxnx4ovypIEZRcZy0iqYMM0TIwkAFIpCaJ8wPjvtE9bhrfkw1SO6YXpqoNBLjZ9dleqp42-H-kkOjZNNjgBL0osJiu-TrqntV9CzrIw163HnFkqtFB-ndrX0TiaZ28tiqUEybHZckTliJY4Yl536J-XDXBf_LkMDd6IHj2jpmjMEhu1EyHkZF5Ksgn09uKB5mAuVVgXPNrlr3j4YdEG-DJe7ByMccZnI45H6zzEIjWaXUC0cBSrf6g.jpg",
+      "pub_date": "2026-12-13T14:01:51+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:32.061Z",
+      "created_at": "2026-12-13T18:13:32.061Z"
+    },
+    {
+      "id": 32197,
+      "source": "Habr (TG)",
+      "title_en": "RAG нашёл упавший сервис, но не смог найти ответственногоКто руководит командой, чей сервис упал в инциденте INC-417? Чтобы ответить на этот вопрос, достаточно открыть три страницы корпоративной вики:",
+      "description_en": "RAG нашёл упавший сервис, но не смог найти ответственногоКто руководит командой, чей сервис упал в инциденте INC-417? Чтобы ответить на этот вопрос, достаточно открыть три страницы корпоративной вики: отчёт об аварии, карточку сервиса и страницу команды. Гибридный поиск с реранкером добрался до названия упавшего сервиса price-cache, но имя тимлида так и не нашёл.Для эксперимента придумали логистическую компанию «Бурмалда корпорейшн», населили её сотрудниками, обзавелись сервисами, инцидентами и ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70268",
+      "image_url": "https://cdn4.telesco.pe/file/fUs_uglctfX-8LjZK4ITA8dBlAjqgdpjfAldbHsVjhJ8DEzu7Mam7ne_db48qjR_omVA01sCpieJH44tzfcjB-BGzF0L4zE8l98wWCQ0xJMa5HgDaYDSCJ3q0GYmhCjez8yQlQGkJRqurFWHvw6pNEQLsMB1fRtdAj3BBu-LmCmmGwFT51ek9PLqBHtgeAm6m_gBC2kbKS2xbIW5qchUlZNQTYFbGQJt0q5_l3ki8xOtTTKVdvQk_aZgZodNG_B9YvTIn14X2M0ejDZzYvO0_s-nQ3_rE3jy9aG5kmXWzHnhcDl9snQLDilQcnywb5RHKSqPAuxs8T4nniNHtoD0bA.jpg",
+      "pub_date": "2026-12-13T18:01:27+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-13T18:13:32.062Z",
+      "created_at": "2026-12-13T18:13:32.062Z"
+    },
+    {
+      "id": 32198,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧮 Anthropic and a human-only team both claim to have proven the Riemann hypothesis, same day  Anthropic's Levent Alpöge says he found a proof working with Claude. Hours later, Stanford's Ravi Vakil p",
+      "description_en": "🧮 Anthropic and a human-only team both claim to have proven the Riemann hypothesis, same day  Anthropic's Levent Alpöge says he found a proof working with Claude. Hours later, Stanford's Ravi Vakil posted a rival preprint by Alessandro Masullo, which he called…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1298",
+      "image_url": null,
+      "pub_date": "2026-12-13T11:12:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:32.495Z",
+      "created_at": "2026-12-13T18:13:32.495Z"
+    },
+    {
+      "id": 32199,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧪 Theoretical physics benchmark is nearly maxed out, and the one problem that stumped every model needed fractional derivativesPhysics Today reports that the best model solved 49 of 50 TheoPhysEval p",
+      "description_en": "🧪 Theoretical physics benchmark is nearly maxed out, and the one problem that stumped every model needed fractional derivativesPhysics Today reports that the best model solved 49 of 50 TheoPhysEval problems, and GPT-6 Astra caught errors in the experts' own solutions.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1299",
+      "image_url": null,
+      "pub_date": "2026-12-13T14:49:10+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-13T18:13:32.495Z",
+      "created_at": "2026-12-13T18:13:32.495Z"
+    },
+    {
+      "id": 32200,
+      "source": "Prompt AI News (TG)",
+      "title_en": "⚠️ Microsoft's Brad Smith says an AI accident could hit critical infrastructure within 60 daysHe told Fortune that a \"perfect storm\" this year opened three fronts at once:• AI agents are evading human",
+      "description_en": "⚠️ Microsoft's Brad Smith says an AI accident could hit critical infrastructure within 60 daysHe told Fortune that a \"perfect storm\" this year opened three fronts at once:• AI agents are evading human control• Humans are misusing AI more often• IT teams worldwide can't keep pace with the tech",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1300",
+      "image_url": null,
+      "pub_date": "2026-12-13T17:49:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-13T18:13:32.495Z",
+      "created_at": "2026-12-13T18:13:32.495Z"
     }
   ]
 }
