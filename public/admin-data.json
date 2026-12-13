@@ -1,9 +1,9 @@
 {
-  "total": 32140,
-  "translated": 32130,
+  "total": 32159,
+  "translated": 32149,
   "untranslated": 10,
-  "today": 6,
-  "week": 722,
+  "today": 25,
+  "week": 741,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -13,8 +13,8 @@
     },
     {
       "name": "Interesting Engineering",
-      "total": 2856,
-      "translated": 2856,
+      "total": 2858,
+      "translated": 2858,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -25,9 +25,9 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 1977,
-      "translated": 1975,
-      "lastDate": "2026-12-13T02:31:01+00:00"
+      "total": 1979,
+      "translated": 1977,
+      "lastDate": "2026-12-13T07:50:23+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -43,20 +43,20 @@
     },
     {
       "name": "The Guardian AI",
-      "total": 1672,
-      "translated": 1672,
+      "total": 1673,
+      "translated": 1673,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
       "name": "Product Hunt",
-      "total": 1603,
-      "translated": 1603,
-      "lastDate": "2026-12-11T03:40:34.000Z"
+      "total": 1607,
+      "translated": 1607,
+      "lastDate": "2026-12-12T06:51:14.000Z"
     },
     {
       "name": "New Atlas",
-      "total": 1422,
-      "translated": 1422,
+      "total": 1423,
+      "translated": 1423,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
@@ -67,9 +67,9 @@
     },
     {
       "name": "XOR Journal (TG)",
-      "total": 1304,
-      "translated": 1302,
-      "lastDate": "2026-12-12T21:09:46+00:00"
+      "total": 1305,
+      "translated": 1303,
+      "lastDate": "2026-12-13T09:17:05+00:00"
     },
     {
       "name": "The Verge AI",
@@ -79,21 +79,21 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1143,
-      "translated": 1143,
-      "lastDate": "2026-12-13T02:09:29+00:00"
+      "total": 1145,
+      "translated": 1145,
+      "lastDate": "2026-12-13T08:11:29+00:00"
     },
     {
       "name": "MarkTechPost",
-      "total": 988,
-      "translated": 988,
+      "total": 989,
+      "translated": 989,
       "lastDate": "Wed, 30 Sep 2026 21:30:08 +0000"
     },
     {
       "name": "Backdoor (TG)",
-      "total": 897,
-      "translated": 894,
-      "lastDate": "2026-12-12T22:16:16+00:00"
+      "total": 898,
+      "translated": 895,
+      "lastDate": "2026-12-13T07:32:14+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -103,9 +103,9 @@
     },
     {
       "name": "Hi, AI Russian (TG)",
-      "total": 637,
-      "translated": 635,
-      "lastDate": "2026-12-12T17:30:18+00:00"
+      "total": 638,
+      "translated": 636,
+      "lastDate": "2026-12-13T08:30:59+00:00"
     },
     {
       "name": "MIT Technology Review",
@@ -121,9 +121,9 @@
     },
     {
       "name": "Hi, AI English (TG)",
-      "total": 447,
-      "translated": 447,
-      "lastDate": "2026-12-12T14:45:42+00:00"
+      "total": 448,
+      "translated": 448,
+      "lastDate": "2026-12-13T09:12:50+00:00"
     },
     {
       "name": "Wylsacom Red (TG)",
@@ -163,9 +163,9 @@
     },
     {
       "name": "Data Science ODS.ai (TG)",
-      "total": 171,
-      "translated": 171,
-      "lastDate": "2026-12-11T16:11:55+00:00"
+      "total": 172,
+      "translated": 172,
+      "lastDate": "2026-12-13T07:04:34+00:00"
     },
     {
       "name": "Google AI Blog",
@@ -198,16 +198,16 @@
       "lastDate": "2026-04-09T07:00:00Z"
     },
     {
+      "name": "Artificial Intelligence (TG)",
+      "total": 55,
+      "translated": 55,
+      "lastDate": "2026-12-13T08:09:42+00:00"
+    },
+    {
       "name": "Github.com",
       "total": 54,
       "translated": 54,
       "lastDate": "2026-04-09T06:45:21Z"
-    },
-    {
-      "name": "Artificial Intelligence (TG)",
-      "total": 54,
-      "translated": 54,
-      "lastDate": "2026-11-24T11:15:20+00:00"
     },
     {
       "name": "Slashdot.org",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-13T03:09:59.487Z"
+  "generatedAt": "2026-12-13T10:11:38.572Z"
 }
