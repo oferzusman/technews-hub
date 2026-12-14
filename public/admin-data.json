@@ -1,7 +1,7 @@
 {
   "total": 32228,
-  "translated": 32203,
-  "untranslated": 25,
+  "translated": 32218,
+  "untranslated": 10,
   "today": 28,
   "week": 703,
   "sources": [
@@ -20,13 +20,13 @@
     {
       "name": "CNBC Tech",
       "total": 2125,
-      "translated": 2123,
+      "translated": 2125,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
       "total": 1989,
-      "translated": 1985,
+      "translated": 1987,
       "lastDate": "2026-12-14T06:36:01+00:00"
     },
     {
@@ -44,19 +44,19 @@
     {
       "name": "The Guardian AI",
       "total": 1679,
-      "translated": 1677,
+      "translated": 1679,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
       "name": "Product Hunt",
       "total": 1608,
-      "translated": 1607,
+      "translated": 1608,
       "lastDate": "2026-12-12T06:51:14.000Z"
     },
     {
       "name": "New Atlas",
       "total": 1428,
-      "translated": 1427,
+      "translated": 1428,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "XOR Journal (TG)",
       "total": 1310,
-      "translated": 1305,
+      "translated": 1308,
       "lastDate": "2026-12-14T08:04:59+00:00"
     },
     {
@@ -80,7 +80,7 @@
     {
       "name": "Prompt AI News (TG)",
       "total": 1153,
-      "translated": 1151,
+      "translated": 1153,
       "lastDate": "2026-12-14T07:13:57+00:00"
     },
     {
@@ -104,7 +104,7 @@
     {
       "name": "Hi, AI Russian (TG)",
       "total": 639,
-      "translated": 636,
+      "translated": 637,
       "lastDate": "2026-12-14T06:42:32+00:00"
     },
     {
@@ -122,7 +122,7 @@
     {
       "name": "Hi, AI English (TG)",
       "total": 449,
-      "translated": 448,
+      "translated": 449,
       "lastDate": "2026-12-14T07:35:03+00:00"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-14T08:10:04.890Z"
+  "generatedAt": "2026-12-14T08:10:29.806Z"
 }
