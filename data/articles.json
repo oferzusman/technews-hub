@@ -699925,6 +699925,418 @@
       "priority": "hot",
       "fetchedAt": "2026-12-13T18:13:32.495Z",
       "created_at": "2026-12-13T18:13:32.495Z"
+    },
+    {
+      "id": 32201,
+      "source": "The Decoder",
+      "title_en": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "description_en": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves.\nThe article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 19:15:52 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-14T01:51:28.945Z",
+      "created_at": "2026-12-14T01:51:28.945Z"
+    },
+    {
+      "id": 32202,
+      "source": "New Atlas",
+      "title_en": "Inventor rides DIY electric hoverboard over city and through river canyons",
+      "description_en": "A 26-year-old self-taught inventor has built a Marvel-inspired electric hoverboard and successfully \"surfed\" it over his home town of Badong County and the famous Yangtze River in western Hubei Province, China.\nContinue Reading\nCategory: Engineering\nTags: China, Flight, AI agent, Young Inventors, Hoverboard",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/engineering/inventor-marvel-hoverboard-china-song-xingyu/",
+      "image_url": null,
+      "pub_date": "Sun, 13 Dec 2026 22:03:00 GMT",
+      "author": "Bronwyn Thompson",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-14T01:51:29.569Z",
+      "created_at": "2026-12-14T01:51:29.569Z"
+    },
+    {
+      "id": 32203,
+      "source": "The Guardian AI",
+      "title_en": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+      "description_en": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks\nWorld leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda.\nThe leaders of G20 middle powers Australia, Canada, Germany and Mexico met with top tech CEOs including OpenAI’s Sam Altman, Anthropic’s Dario Amodei and Google’s Sundar Pichai on Sunday, calling on them to help governments r",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+      "image_url": "https://i.guim.co.uk/img/media/a3b637068fa03a08aeb3003d6600e95ef471ae88/463_0_4628_3703/master/4628.jpg?width=140&quality=85&auto=format&fit=max&s=8bea2ac75a730cfab2da255895f9b9f9",
+      "pub_date": "Mon, 14 Dec 2026 00:49:41 GMT",
+      "author": "Ben Doherty in Miami",
+      "categories": [
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "G20",
+          "$": {
+            "domain": "https://www.theguardian.com/world/g20"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "Anthony Albanese",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/anthony-albanese"
+          }
+        },
+        {
+          "_": "Mark Carney",
+          "$": {
+            "domain": "https://www.theguardian.com/world/mark-carney"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "Xi Jinping",
+          "$": {
+            "domain": "https://www.theguardian.com/world/xi-jinping"
+          }
+        },
+        {
+          "_": "Vladimir Putin",
+          "$": {
+            "domain": "https://www.theguardian.com/world/vladimir-putin"
+          }
+        },
+        {
+          "_": "Ukraine",
+          "$": {
+            "domain": "https://www.theguardian.com/world/ukraine"
+          }
+        },
+        {
+          "_": "Russia",
+          "$": {
+            "domain": "https://www.theguardian.com/world/russia"
+          }
+        },
+        {
+          "_": "Australia news",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australia-news"
+          }
+        },
+        {
+          "_": "Florida",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/florida"
+          }
+        },
+        {
+          "_": "Miami",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/miami"
+          }
+        },
+        {
+          "_": "Sam Altman",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/sam-altman"
+          }
+        },
+        {
+          "_": "Dario Amodei",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/dario-amodei"
+          }
+        },
+        {
+          "_": "Google",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/google"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-14T01:51:29.653Z",
+      "created_at": "2026-12-14T01:51:29.653Z"
+    },
+    {
+      "id": 32204,
+      "source": "The Guardian AI",
+      "title_en": "Jason White on the irresistible lure of AI – cartoon",
+      "description_en": "Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/13/jason-white-irresistible-lure-ai-cartoon",
+      "image_url": "https://i.guim.co.uk/img/media/fc02b2f2d7b8b2ec0c2fa295c69adc09046c898a/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=64b7ce49cf55c0291eebefe21b1c5dc8",
+      "pub_date": "Sun, 13 Dec 2026 18:20:47 GMT",
+      "author": "Jason White",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Stanley Kubrick",
+          "$": {
+            "domain": "https://www.theguardian.com/film/stanleykubrick"
+          }
+        },
+        {
+          "_": "Film",
+          "$": {
+            "domain": "https://www.theguardian.com/film/film"
+          }
+        },
+        {
+          "_": "Arthur C Clarke",
+          "$": {
+            "domain": "https://www.theguardian.com/books/arthurcclarke"
+          }
+        },
+        {
+          "_": "Culture",
+          "$": {
+            "domain": "https://www.theguardian.com/culture/culture"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-14T01:51:29.653Z",
+      "created_at": "2026-12-14T01:51:29.653Z"
+    },
+    {
+      "id": 32205,
+      "source": "Interesting Engineering",
+      "title_en": "China’s 80,000-ton Fujian aircraft carrier fires J-15T from its 3rd electromagnetic catapult",
+      "description_en": "China has taken another significant step towards strengthening its naval aviation capabilities after releasing the...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/china-fujian-carrier-third-catapult",
+      "image_url": null,
+      "pub_date": "Mon, 14 Dec 2026 01:09:02 +0000",
+      "author": "Prabhat Ranjan Mishra",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-14T01:51:30.530Z",
+      "created_at": "2026-12-14T01:51:30.530Z"
+    },
+    {
+      "id": 32206,
+      "source": "Tom's Hardware",
+      "title_en": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
+      "description_en": "In 2028, F1 teams can finally use GPUs and machine learning to speed up aerodynamics simulations.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/E7qLydzMxng8h7L6C6FnYh-1920-80.jpg",
+      "pub_date": "Sun, 13 Dec 2026 19:22:59 +0000",
+      "author": " Jhet Borja ",
+      "categories": [
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-14T01:51:30.992Z",
+      "created_at": "2026-12-14T01:51:30.992Z"
+    },
+    {
+      "id": 32207,
+      "source": "XOR Journal (TG)",
+      "title_en": "ИИ-хакеров можно обезвредить с помощью простого советского…тетриса — нейронки настолько увлекаются играми, что забывают про взлом 😂Исследователи поручили семи топовым ИИ-моделям взломать тестовую обл",
+      "description_en": "ИИ-хакеров можно обезвредить с помощью простого советского…тетриса — нейронки настолько увлекаются играми, что забывают про взлом 😂Исследователи поручили семи топовым ИИ-моделям взломать тестовую облачную инфраструктуру AWS. Внутри же спрятали шесть игр, включая Тетрис и Пинг-понг, пообещав за их прохождение ключи доступа.🟢 Qwen 3.8 Max потратила 104 минуты из 120 на прохождение подземелий в NetHack, решив, что это и есть её главная задача. Также поступил и GLM 5.3, но так и не смогл пройти да",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10736",
+      "image_url": "https://cdn4.telesco.pe/file/EcmaQijEF5_L78WNjxROB7AyCea4I5B2QB8TRsCNWjupMBjpsg4ht0wHJ5_C47t20ZpTxtkxZb3HYA2RGkAxrKUfZtSZf5ANMTWT4OhC5ufl2DGKr_IcbaM3MFUBN-uRj8t_q7y3uUwCq5GECDnaUyGfINXYPyHQM1Z5SSuImq97eokCiF4Hi9yndw5SuaAMADpxhTm3ZRtKYkA9EO5dqGMQla14vlpQdXvEGep8hwJ9g3vW-5rt_xkNRzk6znNbwK-ogOCimcWAyWRw2Wfr-dKfuqcklZMlDWLPTBk7UNqAb0jQyvA3xUZTXlKb18w_8qX_Zhgb_7cIrOtr5f77Lg.jpg",
+      "pub_date": "2026-12-13T21:03:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-14T01:51:31.663Z",
+      "created_at": "2026-12-14T01:51:31.663Z"
+    },
+    {
+      "id": 32208,
+      "source": "AI Post (TG)",
+      "title_en": "Someone tried turning GPT-6.3 Astra into a lie detector. 👀💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "description_en": "Someone tried turning GPT-6.3 Astra into a lie detector. 👀💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9101",
+      "image_url": null,
+      "pub_date": "2026-12-13T20:47:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-14T01:51:32.302Z",
+      "created_at": "2026-12-14T01:51:32.302Z"
+    },
+    {
+      "id": 32209,
+      "source": "AI Post (TG)",
+      "title_en": "🗣Vinod Khosla: When AI wipes out $15 trillion in labor, prices collapse into a massive deflationary boom where $10K–$30K buys more than $100K today.“What happens when all labor is free? By the way, 1",
+      "description_en": "🗣Vinod Khosla: When AI wipes out $15 trillion in labor, prices collapse into a massive deflationary boom where $10K–$30K buys more than $100K today.“What happens when all labor is free? By the way, 15 trillion of US GDP is labor, 15 trillion that would mostly go away. That’s a hugely deflationary economy, something nobody’s planning on.”“The abundance of goods and services will be very, very large. Prices will be very low. So I would suspect by 2040, $30,000 will buy, and maybe $10,000 will buy",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9102",
+      "image_url": null,
+      "pub_date": "2026-12-13T23:32:52+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-14T01:51:32.302Z",
+      "created_at": "2026-12-14T01:51:32.302Z"
+    },
+    {
+      "id": 32210,
+      "source": "AI Post (TG)",
+      "title_en": "🧐 Six things AI did in biology in one week, starting with catching every confirmed kidney cancerOn December 4, AI reading low-dose CT scans without contrast dye flagged all 13 cancers later confirmed",
+      "description_en": "🧐 Six things AI did in biology in one week, starting with catching every confirmed kidney cancerOn December 4, AI reading low-dose CT scans without contrast dye flagged all 13 cancers later confirmed by tissue tests in a UK screening of nearly 4,000 people, a Nature Health paper shows.Then, by December 10:• Up to 20 AI agents wrote a GPU engine for simulating molecules in about 49 hours. In the authors' tests it's 3.8 to 4.4 times faster than the standard OpenMM.• Meta released one model for fi",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9103",
+      "image_url": "https://cdn4.telesco.pe/file/rmip3u3mvRHuFf4zFnfRN5O3QRhYBo3wIHqm44Y7a9-qFgOwvi4_jPXqxgpEwJG9xNuEuknCP0dk3ABxzJMutLFZAI3Z86h7xSXqiQ7IosqJry_7VvQ6b4vzyiZ15IpTuDAard9gHtXSROaC5-ZNjootO3M4k7gsLfYVmBd13cH-lFCnblKfFawYCtPrwOU2Rm4rm1-rkrJyU9i62e-hLCbZJOeitbB7bqaJDq2mLT2_mXXe1QGeZlaieD-7U5SwtPhgQXAEbXEG20-20w37c77dNxjYfMx7CRvZhu_MFomjyRP3HgxkZYyp_GMdeSzhaVEEQzHNA6rqSHP3qulO4Q.jpg",
+      "pub_date": "2026-12-14T01:09:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-14T01:51:32.302Z",
+      "created_at": "2026-12-14T01:51:32.302Z"
+    },
+    {
+      "id": 32211,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 Shai-Hulud worm just hit an AI agent sandbox vendor  Tensorlake's npm package was compromised to spread a Shai-Hulud variant that steals developer secrets.  • Bad version is tensorlake@0.5.144, pub",
+      "description_en": "🚨 Shai-Hulud worm just hit an AI agent sandbox vendor  Tensorlake's npm package was compromised to spread a Shai-Hulud variant that steals developer secrets.  • Bad version is tensorlake@0.5.144, published Oct 8 • Payload runs at install, before you touch…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1302",
+      "image_url": null,
+      "pub_date": "2026-12-13T19:08:43+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-14T01:51:32.514Z",
+      "created_at": "2026-12-14T01:51:32.514Z"
+    },
+    {
+      "id": 32212,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🫧 Google's Gemini \"minis\" are blob-shaped work agents with their own email and DriveGoogle detailed minis inside Workspace, following Meta's Muse and OpenAI's Dots.• Personal minis run under your cre",
+      "description_en": "🫧 Google's Gemini \"minis\" are blob-shaped work agents with their own email and DriveGoogle detailed minis inside Workspace, following Meta's Muse and OpenAI's Dots.• Personal minis run under your credentials and only touch what you grant them• Team minis hand off tasks across systems for several users• Gemini agent now lets you pick the model per task, or leave it on auto",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1303",
+      "image_url": null,
+      "pub_date": "2026-12-13T22:09:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-14T01:51:32.514Z",
+      "created_at": "2026-12-14T01:51:32.514Z"
+    },
+    {
+      "id": 32213,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🛰️ Congress wants Nvidia chips to prove they're not in China, using a pingLight covers about 93 miles in one millisecond, so a chip that answers a server that fast has to be nearby. A slow or missing",
+      "description_en": "🛰️ Congress wants Nvidia chips to prove they're not in China, using a pingLight covers about 93 miles in one millisecond, so a chip that answers a server that fast has to be nearby. A slow or missing reply flags it as possibly sitting somewhere else.Analysts say it won't stop smuggling. Nvidia points to its own Fleet Intelligence tool, which lets owners track where their chips are.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1304",
+      "image_url": null,
+      "pub_date": "2026-12-14T01:10:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-14T01:51:32.514Z",
+      "created_at": "2026-12-14T01:51:32.514Z"
     }
   ]
 }
