@@ -701703,6 +701703,154 @@
       "priority": "hot",
       "fetchedAt": "2026-12-14T16:31:20.726Z",
       "created_at": "2026-12-14T16:31:20.726Z"
+    },
+    {
+      "id": 32278,
+      "source": "The Verge AI",
+      "title_en": "Gemini AI is getting a Muse-like agentic makeover",
+      "description_en": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse.\nGoogle is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing harder to position Gemini as a compe",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "image_url": null,
+      "pub_date": "2026-12-14T17:00:00.000Z",
+      "author": "Jay Peters",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-14T17:14:23.979Z",
+      "created_at": "2026-12-14T17:14:23.979Z"
+    },
+    {
+      "id": 32279,
+      "source": "Ars Technica",
+      "title_en": "The free Gemini Agent begins rolling out in Gemini app today",
+      "description_en": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+      "pub_date": "Mon, 14 Dec 2026 17:00:04 +0000",
+      "author": "\n                    Ryan Whitwam\n                ",
+      "categories": [
+        "AI",
+        "Google",
+        "Artificial Intelligence",
+        "gemini",
+        "google"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-14T17:14:24.029Z",
+      "created_at": "2026-12-14T17:14:24.029Z"
+    },
+    {
+      "id": 32280,
+      "source": "OpenAI Blog",
+      "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "description_en": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "image_url": null,
+      "pub_date": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-14T17:14:24.770Z",
+      "created_at": "2026-12-14T17:14:24.770Z"
+    },
+    {
+      "id": 32281,
+      "source": "The Guardian AI",
+      "title_en": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
+      "description_en": "PM says he hopes to finalise deal when UK hosts meeting next year but it will be ‘challenge’ to win over US and China\n\nG20 summit – live updates\n\nAndy Burnham has begun a charm offensive at the G20 to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement.\nHe met the Chinese president, Xi Jinping, on Monday, earlier saying it was “crucial” that Beijing was onboard with any international accord.\n Continue read",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "image_url": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=4ff75a729d8fc3bae91461c22a85c714",
+      "pub_date": "Mon, 14 Dec 2026 17:00:56 GMT",
+      "author": "Jessica Elgot in Miami",
+      "categories": [
+        {
+          "_": "G20",
+          "$": {
+            "domain": "https://www.theguardian.com/world/g20"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Internet safety",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/internet-safety"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Foreign policy",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/foreignpolicy"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-14T17:14:25.113Z",
+      "created_at": "2026-12-14T17:14:25.113Z"
+    },
+    {
+      "id": 32282,
+      "source": "Interesting Engineering",
+      "title_en": "China’s first eight-ton-class civil tiltrotor pairs 311-mph cruise with 746-mile range",
+      "description_en": "The Aviation Industry Corporation of China (AVIC) has shown its first eight-ton-class civil tiltrotor in...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/china-tiltrotor-avic-civil-aircraft-airshow-china",
+      "image_url": null,
+      "pub_date": "Mon, 14 Dec 2026 17:01:11 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-14T17:14:27.810Z",
+      "created_at": "2026-12-14T17:14:27.810Z"
     }
   ]
 }
