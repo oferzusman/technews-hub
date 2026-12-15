@@ -1,7 +1,7 @@
 {
   "total": 32334,
-  "translated": 32322,
-  "untranslated": 12,
+  "translated": 32324,
+  "untranslated": 10,
   "today": 52,
   "week": 682,
   "sources": [
@@ -98,7 +98,7 @@
     {
       "name": "OpenAI Blog",
       "total": 786,
-      "translated": 784,
+      "translated": 786,
       "lastDate": "Wed, 30 Sep 2026 10:30:00 GMT"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-15T05:38:44.939Z"
+  "generatedAt": "2026-12-15T08:02:22.199Z"
 }
