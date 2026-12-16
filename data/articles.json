@@ -706118,6 +706118,615 @@
       "priority": "hot",
       "fetchedAt": "2026-12-16T01:29:17.703Z",
       "created_at": "2026-12-16T01:29:17.703Z"
+    },
+    {
+      "id": 32463,
+      "source": "The Decoder",
+      "title_en": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+      "description_en": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made.\nThe article Anthropic rejects UK Parliament's second request for unredacted AI safety report appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 19:56:35 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic",
+        "Claude"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:43.813Z",
+      "created_at": "2026-12-16T06:21:43.813Z"
+    },
+    {
+      "id": 32464,
+      "source": "The Decoder",
+      "title_en": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+      "description_en": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. OpenAI says even leading companies have barely tapped the features available to them.\nThe article Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 19:27:47 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:43.813Z",
+      "created_at": "2026-12-16T06:21:43.813Z"
+    },
+    {
+      "id": 32465,
+      "source": "The Decoder",
+      "title_en": "Google opens background Computer Use to free Gemini Mac users",
+      "description_en": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive.\nThe article Google opens background Computer Use to free Gemini Mac users appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/Gemini-Computer-Use.mp4",
+      "pub_date": "Tue, 15 Dec 2026 19:20:13 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Gemini",
+        "Google",
+        "Google Gemini"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:43.813Z",
+      "created_at": "2026-12-16T06:21:43.813Z"
+    },
+    {
+      "id": 32466,
+      "source": "The Decoder",
+      "title_en": "Deepseek's newest model beat rivals on hacking performance and price",
+      "description_en": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds.\nThe article Deepseek's newest model beat rivals on hacking performance and price appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 18:47:30 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and China",
+        "China",
+        "Cybersecurity",
+        "Deepseek"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:43.813Z",
+      "created_at": "2026-12-16T06:21:43.813Z"
+    },
+    {
+      "id": 32467,
+      "source": "The Decoder",
+      "title_en": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "description_en": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects.\nThe article Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/klinge_examples-2.mp4",
+      "pub_date": "Tue, 15 Dec 2026 17:31:38 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and Video",
+        "Kling",
+        "Kling AI",
+        "Video"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:43.813Z",
+      "created_at": "2026-12-16T06:21:43.813Z"
+    },
+    {
+      "id": 32468,
+      "source": "MarkTechPost",
+      "title_en": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+      "description_en": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial.\nThe post Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 02:12:42 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:43.921Z",
+      "created_at": "2026-12-16T06:21:43.921Z"
+    },
+    {
+      "id": 32469,
+      "source": "New Atlas",
+      "title_en": "Hypersonic Quarterhorse military contract ceiling tops $1 billion",
+      "description_en": "Hermeus is moving its Quarterhorse hypersonic technology closer to a military variant as the US government's Defense Innovation Unit (DIU) increases the company's contract ceiling to US$1.15 billion to move the test prototypes toward an operational aircraft.\nContinue Reading\nCategory: Military, Engineering\nTags: Hermeus, Hypersonic, drones",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/military/military-version-hypersonic-quarterhorse-contract-ceiling-tops-one-billion/",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 05:26:33 GMT",
+      "author": "David Szondy",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T06:21:44.200Z",
+      "created_at": "2026-12-16T06:21:44.200Z"
+    },
+    {
+      "id": 32470,
+      "source": "New Atlas",
+      "title_en": "Arched-roof box camper makes hero's return as value-loaded family RV",
+      "description_en": "A few weeks ago, we took a look at the Pleasure-Way Everbound, a travel trailer with a dramatically curved nose and a razor-straight roofline. Now we have the reverse: a vertically walled box trailer with a swoopy arched roof.\nContinue Reading\nCategory: Camping Trailers, Adventure Vehicles, Outdoors\nTags: Caravan, trailers, Trailer, Camping, Outdoors and Camping, RV, Lightweight",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/camping-trailers/runaway-wav-family-drop-camper/",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 02:37:00 GMT",
+      "author": "C.C. Weiss",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:44.200Z",
+      "created_at": "2026-12-16T06:21:44.200Z"
+    },
+    {
+      "id": 32471,
+      "source": "The Guardian AI",
+      "title_en": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "description_en": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks\nCyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash.\nSpeaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "image_url": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8",
+      "pub_date": "Wed, 16 Dec 2026 06:02:47 GMT",
+      "author": "Jessica Elgot in Miami",
+      "categories": [
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T06:21:44.326Z",
+      "created_at": "2026-12-16T06:21:44.326Z"
+    },
+    {
+      "id": 32472,
+      "source": "The Guardian AI",
+      "title_en": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "description_en": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing\nThe future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami.\n“If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "image_url": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=89fa4c2c7129a21adc72174e3ba0d670",
+      "pub_date": "Wed, 16 Dec 2026 05:06:20 GMT",
+      "author": "Amy Hawkins in Beijing and Ben Doherty in Miami",
+      "categories": [
+        {
+          "_": "G20",
+          "$": {
+            "domain": "https://www.theguardian.com/world/g20"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "Xi Jinping",
+          "$": {
+            "domain": "https://www.theguardian.com/world/xi-jinping"
+          }
+        },
+        {
+          "_": "China",
+          "$": {
+            "domain": "https://www.theguardian.com/world/china"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T06:21:44.326Z",
+      "created_at": "2026-12-16T06:21:44.326Z"
+    },
+    {
+      "id": 32473,
+      "source": "The Guardian AI",
+      "title_en": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+      "description_en": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take\n\nGet our weekend culture and lifestyle email\n\nAustralian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI CEO Sam Altman, saying it was being used “to promote an AI agenda that potentially unde",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "image_url": "https://i.guim.co.uk/img/media/d386d7b30dd979061d64f8c3dbc1a456b62131cf/528_0_8171_6537/master/8171.jpg?width=140&quality=85&auto=format&fit=max&s=3c44449e201d4fb839d0c19a529735b0",
+      "pub_date": "Wed, 16 Dec 2026 03:54:28 GMT",
+      "author": "Sian Cain",
+      "categories": [
+        {
+          "_": "Australian music",
+          "$": {
+            "domain": "https://www.theguardian.com/music/australian-music"
+          }
+        },
+        {
+          "_": "Music",
+          "$": {
+            "domain": "https://www.theguardian.com/music/music"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Culture",
+          "$": {
+            "domain": "https://www.theguardian.com/culture/culture"
+          }
+        },
+        {
+          "_": "Sam Altman",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/sam-altman"
+          }
+        },
+        {
+          "_": "Anthony Albanese",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/anthony-albanese"
+          }
+        },
+        {
+          "_": "Australia news",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australia-news"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:44.326Z",
+      "created_at": "2026-12-16T06:21:44.326Z"
+    },
+    {
+      "id": 32474,
+      "source": "The Guardian AI",
+      "title_en": "Did ChatGPT help plan a school shooting? – podcast",
+      "description_en": "Jesse van Rootselaar, 18, killed eight people in Tumbler Ridge. She had been speaking to ChatGPT for more than a year. Leyland Cecco and Michael Safi report\nIn February, Leyland Cecco, the Guardian’s senior Canada correspondent, travelled to the small Rocky Mountains town of Tumbler Ridge after a school shooting there. “The police are blocking certain roads off. And so you get this, just like this heaviness right away that something very bad has happened,” Leyland tells Helen Pidd.\nThe town had ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+      "image_url": "https://i.guim.co.uk/img/media/0c892bf8b2cb3267e29cd3767fd18441133dd49b/4_0_1250_1000/master/1250.jpg?width=140&quality=85&auto=format&fit=max&s=1e6c12f4f2c8b2ca7db3414e4985e2fd",
+      "pub_date": "Wed, 16 Dec 2026 03:00:26 GMT",
+      "author": "Presented by Helen Pidd, with Leyland Cecco and Michael Safi; produced by Alex Atack and Brian McNamara; executive producers Eli Block and Homa Khaleeli",
+      "categories": [
+        {
+          "_": "Tumbler Ridge school shooting",
+          "$": {
+            "domain": "https://www.theguardian.com/world/tumbler-ridge-school-shooting"
+          }
+        },
+        {
+          "_": "Canada",
+          "$": {
+            "domain": "https://www.theguardian.com/world/canada"
+          }
+        },
+        {
+          "_": "Gun crime",
+          "$": {
+            "domain": "https://www.theguardian.com/world/gun-crime"
+          }
+        },
+        {
+          "_": "Americas",
+          "$": {
+            "domain": "https://www.theguardian.com/world/americas"
+          }
+        },
+        {
+          "_": "ChatGPT",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatgpt"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:44.326Z",
+      "created_at": "2026-12-16T06:21:44.326Z"
+    },
+    {
+      "id": 32475,
+      "source": "Interesting Engineering",
+      "title_en": "Turkey’s autonomous underwater drone images sunken World War II-era C-47 aircraft",
+      "description_en": "Turkey’s STM NETA 300 autonomous underwater vehicle (AUV) has captured images of a wrecked C-47...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/turkey-autonomous-underwater-drone-sunken-c47",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 01:34:47 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:45.657Z",
+      "created_at": "2026-12-16T06:21:45.657Z"
+    },
+    {
+      "id": 32476,
+      "source": "CNBC Tech",
+      "title_en": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "description_en": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 04:13:32 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:45.915Z",
+      "created_at": "2026-12-16T06:21:45.915Z"
+    },
+    {
+      "id": 32477,
+      "source": "CNBC Tech",
+      "title_en": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "description_en": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 02:54:29 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:45.915Z",
+      "created_at": "2026-12-16T06:21:45.915Z"
+    },
+    {
+      "id": 32478,
+      "source": "XOR Journal (TG)",
+      "title_en": "IT-ипотека в России — ВСЁ: с 1 января 2027 года выдачу новых кредитов по федеральной программе прекратят. Информацию РБК подтвердили в Минфине и Минцифры.Программу сворачивают на четыре года раньше за",
+      "description_en": "IT-ипотека в России — ВСЁ: с 1 января 2027 года выдачу новых кредитов по федеральной программе прекратят. Информацию РБК подтвердили в Минфине и Минцифры.Программу сворачивают на четыре года раньше запланированного срока. При этом Минцифры предложило сохранить IT-ипотеку в регионах, но финансировать её уже за счёт региональных бюджетов.Остался месяц, чтобы успеть 😭@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10756",
+      "image_url": "https://cdn4.telesco.pe/file/p2HxC8JKhBR1ETOl9qAMNr0fMnzqSlPht8rWUDEdPPLFytVH5LHxj6-5v8aaS1wZYgdYMQ7a19m8lx1Q9t5b1EvzIaFj0-ZCwcrIlVTzlonn-qDqlipG9Fj-KPDjSQC4K6e4yCyIxg6J3QsjmIULBuuBu7MwL-w8shbdmaM-MA1YdvHA7Ep-sEutBOdoBOaMbRinjv-rtHe5FS5844TIUFGuolWjmWUtyE7m47LLbZJ6AerlzgV8PUy4TeX8j80cBRoQ_s7lqG470J4CkEBxjxMYuB_6t4AyYdkO-A_2yKr5a8qExHKtwc9VZdp9jv_zImNc8tzsjUsuGIHL24resw.jpg",
+      "pub_date": "2026-12-16T06:18:42+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T06:21:51.099Z",
+      "created_at": "2026-12-16T06:21:51.099Z"
+    },
+    {
+      "id": 32479,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🎁 Мальчик из Британии напечатал на 3D-принтере коляску для незнакомого малыша с ДЦПДевятилетний Зак использовал подаренный дедушкой 3D-принтер, чтобы собрать инвалидную коляску для трехлетнего Ромео.",
+      "description_en": "🎁 Мальчик из Британии напечатал на 3D-принтере коляску для незнакомого малыша с ДЦПДевятилетний Зак использовал подаренный дедушкой 3D-принтер, чтобы собрать инвалидную коляску для трехлетнего Ромео. Из-за ДЦП малыш не может передвигаться сам: раньше его носили на руках или возили в прогулочной коляске.В напечатанной коляске есть столик, подстаканник и страховочные ремни. Зак печатал ее из синего пластика — как оказалось, это любимый цвет Ромео. Мальчики впервые встретились 6 декабря, когда сем",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3967",
+      "image_url": "https://cdn4.telesco.pe/file/nKFL1EoVOpSvd8bK983qqm7A6rPq1A-cVM3F7_9ZMiycQ0zj1Kc-0C4decCwWRW3XIGwkbCfxkz0XK8oHox6SyEjfK2yEbojEzQxR0btJ-sz35VdnrACdlPG0ryLKjFD5G64OCF8lMDyH-dC4lybdoMvC5Lx6P3kDwaXFoD9DRYb217cr8IAPSd55pEKp42-KkXmBuocX2NwlQZ9rZFoANU3xf7vFUHSqFhmZn9vfnnSMOafFocBI21u-YGVOIOQhrtIKDDsf1MCIQAGpEN00HP7hLh1xTLoSsTQP8lpMgxiTaWsYm5-ojkpwVy51vaj2OF2sW8i9TPG4RokNzHQ4g.jpg",
+      "pub_date": "2026-12-16T06:13:25+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T06:21:51.579Z",
+      "created_at": "2026-12-16T06:21:51.579Z"
+    },
+    {
+      "id": 32480,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 Trump tells the G20 the US \"totally rejects\" global rules for superintelligenceDonald Trump spoke to world leaders at the G20 summit in Florida on Tuesday. \"Super intelligence\" is his preferred ter",
+      "description_en": "🗣 Trump tells the G20 the US \"totally rejects\" global rules for superintelligenceDonald Trump spoke to world leaders at the G20 summit in Florida on Tuesday. \"Super intelligence\" is his preferred term for AI.\"The United States totally rejects any attempt to construct a globalist regime to restrict or overregulate super intelligence.\"He left the door open to talks with China:\"I'll be talking to President Xi about that because we're both the leaders by a lot, and we want to see if guardrails will",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9123",
+      "image_url": null,
+      "pub_date": "2026-12-16T01:58:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:52.038Z",
+      "created_at": "2026-12-16T06:21:52.038Z"
+    },
+    {
+      "id": 32481,
+      "source": "AI Post (TG)",
+      "title_en": "📢 No EU country voted against Tesla's FSD. It could reach all EU roads by early next yearEU member states backed Tesla's supervised FSD on Tuesday, called Assisted Driving in Europe. A European Commi",
+      "description_en": "📢 No EU country voted against Tesla's FSD. It could reach all EU roads by early next yearEU member states backed Tesla's supervised FSD on Tuesday, called Assisted Driving in Europe. A European Commission spokesperson said no member voted against it, Reuters reports.The system steers and controls speed by itself, but the driver must keep paying attention. It has been available in the US for years and in about a dozen EU countries already.Tesla says \"the software is ready to go.\" Rollout begins ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9124",
+      "image_url": "https://cdn4.telesco.pe/file/SohuesB4DD17b5kB9VqsAtaZVbPQ4t1xH2zHZdkK73Ty8_gUzhj8-nIq0vSyuJJAIPWOI6OhsPREI67c8zUJPE1zTLugB728w1pddFzoil1ebGaWEMvsy2550h57Elky9T0SSQ7e0K_iWHVrPJ_AClWhy9OrT59hiAyEz7X5j4vPi4LQoYe39gxW1GPSpDT0P-Ofc4_kl3vAX2yXv5ivGVigeMENdYiAlaLGpBwC7-z7QoSO3NRx4bYUbMyAQ3S174mV4eW6b10N8HMpTPiigp-Yx0k5gXUJ6Zq6BBAqYEKcpvDFwJFECZf3YkVGwKBl5Ea4XtlDzy2dq6f2mtmHwQ.jpg",
+      "pub_date": "2026-12-16T04:40:14+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T06:21:52.038Z",
+      "created_at": "2026-12-16T06:21:52.038Z"
+    },
+    {
+      "id": 32482,
+      "source": "Habr (TG)",
+      "title_en": "Глазами противника: как в 1997 году без исходников вписали в DOOM2.EXE «картинку в картинке»В deathmatch в Doom II о сопернике обычно знаешь одно: цифру FRAG на статус-баре. А в одной пропатченной вер",
+      "description_en": "Глазами противника: как в 1997 году без исходников вписали в DOOM2.EXE «картинку в картинке»В deathmatch в Doom II о сопернике обычно знаешь одно: цифру FRAG на статус-баре. А в одной пропатченной версии игры 1997 года в углу экрана было окошко, где движок в реальном времени рисовал мир глазами противника. Когда тот погибал, окошко заранее показывало, где он возродится.Исходники Doom id Software выложила только через два месяца, так что 5,4 КБ ассемблера неизвестный автор, явно с постсоветского ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70286",
+      "image_url": "https://cdn4.telesco.pe/file/ZY151HIwzQdiC4eJeQ0SyWn2rAUyXv8pCfT5IbUgZWq9QOLNmscFrjWgY-L_igHZCq4EIX2rZrj5PEstKHiIHmNDIUy7iJ_ReinJfiJq0ai4OmkrD7-DK4Nu_hlx-GHTevyaKEavCIzh8dp4l42_BryYpIkCWfznEEd_LixrAY2h04DTnv9DnIFcEBwGqKmpNJRiSwbp3-r0bDQoMlZorKkNA_PyDcokr6e74wrcOxldKjNwa9Epo642B3l3zd0bsjva08fzrhXDs18amyKa4x68Fsbvhh94ynKrdLfkKFqOdTJgkgZU2tOquk-WkJZzTU07JCBHVWQeks4VBjcJTw.jpg",
+      "pub_date": "2026-12-16T06:02:25+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T06:21:52.189Z",
+      "created_at": "2026-12-16T06:21:52.189Z"
+    },
+    {
+      "id": 32483,
+      "source": "Prompt AI News (TG)",
+      "title_en": "⚡️ OpenAI's Jalapeño chip beats Nvidia Blackwell on perf/W  SemiAnalysis ran OpenAI's in-house inference silicon (built with Broadcom) against Blackwell in their InferenceX benchmark. Jalapeño wins ac",
+      "description_en": "⚡️ OpenAI's Jalapeño chip beats Nvidia Blackwell on perf/W  SemiAnalysis ran OpenAI's in-house inference silicon (built with Broadcom) against Blackwell in their InferenceX benchmark. Jalapeño wins across almost all scenarios, low-latency AND high-throughput…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1323",
+      "image_url": null,
+      "pub_date": "2026-12-16T03:15:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T06:21:53.089Z",
+      "created_at": "2026-12-16T06:21:53.089Z"
+    },
+    {
+      "id": 32484,
+      "source": "Prompt AI News (TG)",
+      "title_en": "💻 Google puts Antigravity inside Workspace, no Cloud console neededEligible Workspace customers can now buy Antigravity through Gemini for business, and developers sign in with their work account.• T",
+      "description_en": "💻 Google puts Antigravity inside Workspace, no Cloud console neededEligible Workspace customers can now buy Antigravity through Gemini for business, and developers sign in with their work account.• Team Standard is comparable to Google AI Pro, and Premium gives 5x the quota• Pay-as-you-go prepaid credits cover overages, and third-party models stay off by default• Admins get budgets and model controls in Gemini's admin console",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1324",
+      "image_url": null,
+      "pub_date": "2026-12-16T06:16:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T06:21:53.089Z",
+      "created_at": "2026-12-16T06:21:53.089Z"
     }
   ]
 }
