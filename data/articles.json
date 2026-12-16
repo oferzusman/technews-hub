@@ -704343,6 +704343,1781 @@
       "priority": "hot",
       "fetchedAt": "2026-12-15T13:20:00.989Z",
       "created_at": "2026-12-15T13:20:00.989Z"
+    },
+    {
+      "id": 32386,
+      "source": "The Verge AI",
+      "title_en": "Gemini’s computer use is now free on Mac",
+      "description_en": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\"\nThe feature initially launched last month for A",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "image_url": null,
+      "pub_date": "2026-12-15T21:45:14.000Z",
+      "author": "Stevie Bonifield",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.795Z",
+      "created_at": "2026-12-16T01:29:07.795Z"
+    },
+    {
+      "id": 32387,
+      "source": "The Verge AI",
+      "title_en": "The New York Times reaches AI licensing deal with Google",
+      "description_en": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.\nThis marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "image_url": null,
+      "pub_date": "2026-12-15T21:09:49.000Z",
+      "author": "Emma Roth",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.796Z",
+      "created_at": "2026-12-16T01:29:07.796Z"
+    },
+    {
+      "id": 32388,
+      "source": "The Verge AI",
+      "title_en": "AI is getting smarter — and better at hiding what it’s up to",
+      "description_en": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.\nThe organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety moni",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "image_url": null,
+      "pub_date": "2026-12-15T19:00:00.000Z",
+      "author": "Emma Roth",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.796Z",
+      "created_at": "2026-12-16T01:29:07.796Z"
+    },
+    {
+      "id": 32389,
+      "source": "The Verge AI",
+      "title_en": "Muse AI now has a Windows app",
+      "description_en": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That Mac launch arrived a little over a week after it released Muse itself.)\nThis new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central repo",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "image_url": null,
+      "pub_date": "2026-12-15T18:46:25.000Z",
+      "author": "Jay Peters",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.796Z",
+      "created_at": "2026-12-16T01:29:07.796Z"
+    },
+    {
+      "id": 32390,
+      "source": "The Verge AI",
+      "title_en": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "description_en": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song.\nThe expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "image_url": null,
+      "pub_date": "2026-12-15T18:12:17.000Z",
+      "author": "Stevie Bonifield",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.796Z",
+      "created_at": "2026-12-16T01:29:07.796Z"
+    },
+    {
+      "id": 32391,
+      "source": "The Verge AI",
+      "title_en": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "description_en": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.\nIncreases in traffic from AI bots and scrapers are making the situation even worse:\n\"At the same time, costly bot and scraper traffic is straining our infrastru",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "image_url": null,
+      "pub_date": "2026-12-15T16:46:04.000Z",
+      "author": "Stevie Bonifield",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.796Z",
+      "created_at": "2026-12-16T01:29:07.796Z"
+    },
+    {
+      "id": 32392,
+      "source": "The Verge AI",
+      "title_en": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "description_en": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about.\nJoe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford Univers",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "image_url": null,
+      "pub_date": "2026-12-15T16:30:00.000Z",
+      "author": "Emma Roth",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.796Z",
+      "created_at": "2026-12-16T01:29:07.796Z"
+    },
+    {
+      "id": 32393,
+      "source": "The Verge AI",
+      "title_en": "Public’s new trading platform is built around AI",
+      "description_en": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.\nIn an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "image_url": null,
+      "pub_date": "2026-12-15T16:03:16.000Z",
+      "author": "Emma Roth",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.796Z",
+      "created_at": "2026-12-16T01:29:07.796Z"
+    },
+    {
+      "id": 32394,
+      "source": "Ars Technica",
+      "title_en": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "description_en": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
+      "pub_date": "Tue, 15 Dec 2026 23:33:33 +0000",
+      "author": "\n                    Beth Mole\n                ",
+      "categories": [
+        "Health",
+        "blood test",
+        "cancer",
+        "fda",
+        "Galleri",
+        "GRAIL"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T01:29:07.812Z",
+      "created_at": "2026-12-16T01:29:07.812Z"
+    },
+    {
+      "id": 32395,
+      "source": "Ars Technica",
+      "title_en": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "description_en": "Cases of the parasitic flies have tripled since the start of November.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
+      "pub_date": "Tue, 15 Dec 2026 19:44:38 +0000",
+      "author": "\n                    Beth Mole\n                ",
+      "categories": [
+        "Health",
+        "screwworm",
+        "texas",
+        "USDA"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.812Z",
+      "created_at": "2026-12-16T01:29:07.812Z"
+    },
+    {
+      "id": 32396,
+      "source": "Ars Technica",
+      "title_en": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "description_en": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
+      "pub_date": "Tue, 15 Dec 2026 18:49:20 +0000",
+      "author": "\n                    Jeremy Hsu\n                ",
+      "categories": [
+        "AI",
+        "Tech",
+        "ai data centers",
+        "ai scraping",
+        "ai servers",
+        "data centers",
+        "hardware cost",
+        "servers",
+        "web servers",
+        "Wikimedia",
+        "Wikimedia Enterprise",
+        "Wikimedia Foundation",
+        "wikipedia"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.812Z",
+      "created_at": "2026-12-16T01:29:07.812Z"
+    },
+    {
+      "id": 32397,
+      "source": "Ars Technica",
+      "title_en": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "description_en": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+      "pub_date": "Tue, 15 Dec 2026 18:00:31 +0000",
+      "author": "\n                    Ryan Whitwam\n                ",
+      "categories": [
+        "AI",
+        "Google",
+        "AI music",
+        "Artificial Intelligence",
+        "google",
+        "lyria 4"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.812Z",
+      "created_at": "2026-12-16T01:29:07.812Z"
+    },
+    {
+      "id": 32398,
+      "source": "Ars Technica",
+      "title_en": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "description_en": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg",
+      "pub_date": "Tue, 15 Dec 2026 15:33:28 +0000",
+      "author": "\n                    Rick Thoman, Matthew L. Druckenmiller, Twila A. Moon, The Conversation\n                ",
+      "categories": [
+        "Science",
+        "global warming",
+        "ocean acidificaiton",
+        "syndication"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.812Z",
+      "created_at": "2026-12-16T01:29:07.812Z"
+    },
+    {
+      "id": 32399,
+      "source": "Ars Technica",
+      "title_en": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "description_en": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1-1152x648.jpg",
+      "pub_date": "Tue, 15 Dec 2026 14:32:10 +0000",
+      "author": "\n                    Jennifer Ouellette\n                ",
+      "categories": [
+        "Culture",
+        "C.S. Lewis",
+        "entertainment",
+        "film trailers",
+        "Greta Gerwig",
+        "Narnia: The Magician's Nephew",
+        "Netflix",
+        "Trailers"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:07.812Z",
+      "created_at": "2026-12-16T01:29:07.812Z"
+    },
+    {
+      "id": 32400,
+      "source": "MIT Technology Review",
+      "title_en": "The Download: Teaching robots to move and the AI clone economy",
+      "description_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 13:10:00 +0000",
+      "author": "Thomas Macaulay",
+      "categories": [
+        "The Download"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.796Z",
+      "created_at": "2026-12-16T01:29:12.796Z"
+    },
+    {
+      "id": 32401,
+      "source": "MarkTechPost",
+      "title_en": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+      "description_en": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.\nThe post Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 01:13:58 +0000",
+      "author": "Michal Sutter",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "For Devs",
+        "New Releases",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T01:29:12.846Z",
+      "created_at": "2026-12-16T01:29:12.846Z"
+    },
+    {
+      "id": 32402,
+      "source": "OpenAI Blog",
+      "title_en": "The judgement bubble",
+      "description_en": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Intelligence Age"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.941Z",
+      "created_at": "2026-12-16T01:29:12.941Z"
+    },
+    {
+      "id": 32403,
+      "source": "OpenAI Blog",
+      "title_en": "Dynamic Weird Machine Programming",
+      "description_en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Research"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.941Z",
+      "created_at": "2026-12-16T01:29:12.941Z"
+    },
+    {
+      "id": 32404,
+      "source": "OpenAI Blog",
+      "title_en": "AI use is accelerating. So is the gap between companies.",
+      "description_en": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Company"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.941Z",
+      "created_at": "2026-12-16T01:29:12.941Z"
+    },
+    {
+      "id": 32405,
+      "source": "OpenAI Blog",
+      "title_en": "How Meesho lets AI clear low-risk pull requests",
+      "description_en": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.941Z",
+      "created_at": "2026-12-16T01:29:12.941Z"
+    },
+    {
+      "id": 32406,
+      "source": "Hugging Face Blog",
+      "title_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 18:00:53 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.963Z",
+      "created_at": "2026-12-16T01:29:12.963Z"
+    },
+    {
+      "id": 32407,
+      "source": "Hugging Face Blog",
+      "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 15:47:52 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.963Z",
+      "created_at": "2026-12-16T01:29:12.963Z"
+    },
+    {
+      "id": 32408,
+      "source": "Hugging Face Blog",
+      "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 15:13:08 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.963Z",
+      "created_at": "2026-12-16T01:29:12.963Z"
+    },
+    {
+      "id": 32409,
+      "source": "Hugging Face Blog",
+      "title_en": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.963Z",
+      "created_at": "2026-12-16T01:29:12.963Z"
+    },
+    {
+      "id": 32410,
+      "source": "Hugging Face Blog",
+      "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/phonon-small",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:12.963Z",
+      "created_at": "2026-12-16T01:29:12.963Z"
+    },
+    {
+      "id": 32411,
+      "source": "Google AI Blog",
+      "title_en": "A more helpful creative agent in Google Flow",
+      "description_en": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+      "pub_date": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "author": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Anika Ahluwalia"
+        ],
+        "title": [
+          "Product Manager, Google Labs"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "categories": [
+        "Google Labs",
+        "AI",
+        "Gemini"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.076Z",
+      "created_at": "2026-12-16T01:29:13.076Z"
+    },
+    {
+      "id": 32412,
+      "source": "Google AI Blog",
+      "title_en": "How Gemini 4 is helping scientists accelerate their research",
+      "description_en": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+      "pub_date": "Tue, 15 Dec 2026 17:30:00 +0000",
+      "author": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Google DeepMind Science team"
+        ],
+        "title": [
+          ""
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "categories": [
+        "Google DeepMind",
+        "AI",
+        "Gemini"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.076Z",
+      "created_at": "2026-12-16T01:29:13.076Z"
+    },
+    {
+      "id": 32413,
+      "source": "Google AI Blog",
+      "title_en": "How scientists really use AI, according to new data",
+      "description_en": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+      "pub_date": "Tue, 15 Dec 2026 15:00:00 +0000",
+      "author": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Mihai Codreanu"
+        ],
+        "title": [
+          "Senior Research Economist"
+        ],
+        "department": [
+          "Chief Economist’s Office"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "categories": [
+        "AI",
+        "Google Research",
+        "Google DeepMind",
+        "Gemini"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.076Z",
+      "created_at": "2026-12-16T01:29:13.076Z"
+    },
+    {
+      "id": 32414,
+      "source": "Google AI Blog",
+      "title_en": "3 things we learned from 60 million AI interactions",
+      "description_en": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
+      "pub_date": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "author": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Zanna Iscenko"
+        ],
+        "title": [
+          "AI & Economy Research Program Co-Lead, Chief Economist’s Office"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "categories": [
+        "AI",
+        "Google Research"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.076Z",
+      "created_at": "2026-12-16T01:29:13.076Z"
+    },
+    {
+      "id": 32415,
+      "source": "New Atlas",
+      "title_en": "Fiery steel sleeve supercharges tiny burner into windproof camp heater",
+      "description_en": "Designed to turn a basic backpacking stove into a windproof cooking system and infrared campsite furnace, the compact stainless steel Flarex intensifies a small burner flame into a 360-degree radiant heating system. It drops onto the burner to deliver physical wind protection while also transforming the flickering flame into red-hot infrared radiation. Designed to fit comfortably in a backpack as well as a vehicle, the Flarex could prove the ultimate companion for backcountry winter camping in c",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/outdoor-cooking/flarex-infrared-camp-heater-stove/",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 22:03:00 GMT",
+      "author": "C.C. Weiss",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.162Z",
+      "created_at": "2026-12-16T01:29:13.162Z"
+    },
+    {
+      "id": 32416,
+      "source": "New Atlas",
+      "title_en": "You can now 3D-print stainless steel straight from your desk",
+      "description_en": "3D printers for makers and DIY enthusiasts have come a long way over the years, and we're about to see the next chapter unfold: 3D metal printers that fit on your workbench.\nContinue Reading\nCategory: 3D Printing, Manufacturing, Engineering\nTags: Metals, Kickstarter, Compact, additive manufacturing, 3D Printers",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/3d-printing/3d-metal-printer-snowpod-snowx/",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 19:15:53 GMT",
+      "author": "Abhimanyu Ghoshal",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.162Z",
+      "created_at": "2026-12-16T01:29:13.162Z"
+    },
+    {
+      "id": 32417,
+      "source": "New Atlas",
+      "title_en": "This remarkable skyscraper is actually three connected towers in one",
+      "description_en": "At its best, there are few firms with the ability to wow quite like ZHA. This is definitely the case with its almost-complete Taikang Financial Centre, which takes the form of one eye-catching skyscraper that's actually made from three separate interconnected towers.\nContinue Reading\nCategory: Architecture, Engineering\nTags: Building and Construction, Skyscrapers, China, ZHA",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/architecture/taikang-financial-centre-zha/",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 15:04:20 GMT",
+      "author": "Adam Williams",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.162Z",
+      "created_at": "2026-12-16T01:29:13.162Z"
+    },
+    {
+      "id": 32418,
+      "source": "The Guardian AI",
+      "title_en": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+      "description_en": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations\nAndy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister hopes to broker at the UK’s G20 summit.\nDonald Trump formally handed over the presidency of the G20 to the UK on Tuesday, giving Burnham a ceremonial gavel.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+      "image_url": "https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=140&quality=85&auto=format&fit=max&s=46db5dac0468a905aa193223a77a69f4",
+      "pub_date": "Tue, 15 Dec 2026 21:42:25 GMT",
+      "author": "Jessica Elgot in Miami",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "G20",
+          "$": {
+            "domain": "https://www.theguardian.com/world/g20"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.336Z",
+      "created_at": "2026-12-16T01:29:13.336Z"
+    },
+    {
+      "id": 32419,
+      "source": "The Guardian AI",
+      "title_en": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
+      "description_en": "The billionaire owner of AI firm Anthropic, just named Time’s person of the year, likes to talk through business decisions with his trusty steed. I have some questions for Calypso, too\nIf you’re worried about an imminent cyberpocalypse, don’t be. A very stable genius (no, not that one) has everything under control.\nI speak of Anthropic’s CEO, Dario Amodei, whom Time has named its person of the year. The choice puzzled a few people, but Time’s rationale seems to be that “experts predict – some wi",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+      "image_url": "https://i.guim.co.uk/img/media/fc69068f647534e361485355b8a624808eb246a3/1196_1136_812_650/master/812.jpg?width=140&quality=85&auto=format&fit=max&s=0ed4ad7dd964bfd47a4de5845ec42a9a",
+      "pub_date": "Tue, 15 Dec 2026 16:00:52 GMT",
+      "author": "Arwa Mahdawi",
+      "categories": [
+        {
+          "_": "Dario Amodei",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/dario-amodei"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Time magazine",
+          "$": {
+            "domain": "https://www.theguardian.com/media/time-magazine"
+          }
+        },
+        {
+          "_": "Magazines",
+          "$": {
+            "domain": "https://www.theguardian.com/media/magazines"
+          }
+        },
+        {
+          "_": "Media",
+          "$": {
+            "domain": "https://www.theguardian.com/media/media"
+          }
+        },
+        {
+          "_": "US press and publishing",
+          "$": {
+            "domain": "https://www.theguardian.com/media/us-press-publishing"
+          }
+        },
+        {
+          "_": "Consumer magazines",
+          "$": {
+            "domain": "https://www.theguardian.com/media/consumer-magazines"
+          }
+        },
+        {
+          "_": "Newspapers & magazines",
+          "$": {
+            "domain": "https://www.theguardian.com/media/pressandpublishing"
+          }
+        },
+        {
+          "_": "Pets",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/pets"
+          }
+        },
+        {
+          "_": "Horses",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/horses"
+          }
+        },
+        {
+          "_": "Life and style",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/lifeandstyle"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.337Z",
+      "created_at": "2026-12-16T01:29:13.337Z"
+    },
+    {
+      "id": 32420,
+      "source": "The Guardian AI",
+      "title_en": "Five tech predictions for 2026: which came true and which fell short?",
+      "description_en": "Some predictions proved spot-on, while others fell flat as datacenters faced backlash, AI reshaped workplaces and self-driving cars hit roadblocks\n\nThis was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here.\n\nToday in tech, we’re discussing the five predictions we made in this newsletter a year ago.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/global/2026/dec/14/2026-tech-predictions-right-wrong",
+      "image_url": "https://i.guim.co.uk/img/media/4c1eb7294a81f300a341d148dfc1ced6e00c683e/685_0_6822_5461/master/6822.jpg?width=140&quality=85&auto=format&fit=max&s=f3a723143ee74d6e6af1ef39ae0f89dc",
+      "pub_date": "Tue, 15 Dec 2026 15:47:23 GMT",
+      "author": "Blake Montgomery",
+      "categories": [
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Datacenters – US",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/datacenters--us-"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "Technology sector",
+          "$": {
+            "domain": "https://www.theguardian.com/business/technology"
+          }
+        },
+        {
+          "_": "Elon Musk",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/elon-musk"
+          }
+        },
+        {
+          "_": "Tesla",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/tesla"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "Self-driving cars",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/self-driving-cars"
+          }
+        },
+        {
+          "_": "Waymo",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/waymo"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.337Z",
+      "created_at": "2026-12-16T01:29:13.337Z"
+    },
+    {
+      "id": 32421,
+      "source": "The Guardian AI",
+      "title_en": "Australians are crying out for someone to make sense of this chaotic year. It’s not too late for Albanese to reset | Peter Lewis",
+      "description_en": "The test of leadership in a time of global crisis is more than simply managing. It’s about telling the nation a story about itself and galvanising the population to pull together \nAs the Australian prime minister joins sovereign leaders at the G20 in Miami this week, the happy snaps will be more forced than usual, with those attending weighed down by the poisoned chalice of incumbency at the end of what has been a shitshow of a year.\nThe foolish, costly war on Iran has throttled global energy su",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/16/australians-are-crying-out-for-someone-to-make-sense-of-this-chaotic-year-albanese-g20-summit2026",
+      "image_url": "https://i.guim.co.uk/img/media/482d875e0fe26e2ecba4908a4b286170074f5a5f/678_0_4738_3793/master/4738.jpg?width=140&quality=85&auto=format&fit=max&s=31d1299abb58c65e79498d91665d697f",
+      "pub_date": "Tue, 15 Dec 2026 14:00:03 GMT",
+      "author": "Peter Lewis",
+      "categories": [
+        {
+          "_": "Essential poll",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/essential-poll"
+          }
+        },
+        {
+          "_": "Australian politics",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australian-politics"
+          }
+        },
+        {
+          "_": "Australia news",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australia-news"
+          }
+        },
+        {
+          "_": "Anthony Albanese",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/anthony-albanese"
+          }
+        },
+        {
+          "_": "Australian economy",
+          "$": {
+            "domain": "https://www.theguardian.com/business/australia-economy"
+          }
+        },
+        {
+          "_": "Australian foreign policy",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australian-foreign-policy"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "G20",
+          "$": {
+            "domain": "https://www.theguardian.com/world/g20"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.337Z",
+      "created_at": "2026-12-16T01:29:13.337Z"
+    },
+    {
+      "id": 32422,
+      "source": "The Guardian AI",
+      "title_en": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+      "description_en": "Record number believe country headed in wrong direction – but there is one silver lining for Labor\n\nGet our breaking news email, free app or daily news podcast\n\nAustralians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries.\nAnthony Albanese’s personal approval rating remains at historic rock-bottom, while nea",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
+      "image_url": "https://i.guim.co.uk/img/media/2e594595c5e55f32f2e557a763b2e6d55c225aaf/540_0_3946_3159/master/3946.jpg?width=140&quality=85&auto=format&fit=max&s=266a6cfb9200b7b2d13884c37385e2a2",
+      "pub_date": "Tue, 15 Dec 2026 14:00:03 GMT",
+      "author": "Josh Butler",
+      "categories": [
+        {
+          "_": "Essential poll",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/essential-poll"
+          }
+        },
+        {
+          "_": "Australia news",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australia-news"
+          }
+        },
+        {
+          "_": "Australian politics",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australian-politics"
+          }
+        },
+        {
+          "_": "Anthony Albanese",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/anthony-albanese"
+          }
+        },
+        {
+          "_": "Cost of living crisis",
+          "$": {
+            "domain": "https://www.theguardian.com/world/cost-of-living-crisis"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:13.337Z",
+      "created_at": "2026-12-16T01:29:13.337Z"
+    },
+    {
+      "id": 32423,
+      "source": "Interesting Engineering",
+      "title_en": "Anthropic, Meta and OpenAI expose Russian $15,000 job scam to lure men into Ukraine war",
+      "description_en": "Anthropic has made a shocking revelation that OpenAI, Meta, and its own AI services detected...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/anthropic-meta-openai-russian-military-recruitment-scam",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 22:57:53 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "AI and Robotics",
+        "Culture"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.141Z",
+      "created_at": "2026-12-16T01:29:15.141Z"
+    },
+    {
+      "id": 32424,
+      "source": "Interesting Engineering",
+      "title_en": "Trump wants US and China to decide AI safety guardrails as G20 leaders push back",
+      "description_en": "Amid the growing concerns about fast-accelerating artificial intelligence threats, U.S. President Donald Trump has rejected...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/trump-rejects-global-ai-rules-us-china-safety-guardrails",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 20:53:00 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "AI and Robotics",
+        "Culture"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.141Z",
+      "created_at": "2026-12-16T01:29:15.141Z"
+    },
+    {
+      "id": 32425,
+      "source": "Interesting Engineering",
+      "title_en": "USS Abraham Lincoln arrives in Bremerton for major carrier maintenance and upgrades",
+      "description_en": "The Nimitz-class aircraft carrier USS Abraham Lincoln (CVN 72) arrived at Naval Base Kitsap in...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/uss-abraham-lincoln-bremerton-dpia",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 20:26:40 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.141Z",
+      "created_at": "2026-12-16T01:29:15.141Z"
+    },
+    {
+      "id": 32426,
+      "source": "Interesting Engineering",
+      "title_en": "US to add 54 MW solar power and 27 MWh energy storage across New York, Massachusetts",
+      "description_en": "A US solar and energy storage firm will support the deployment of 54 megawatts (MW)...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/solar-power-massachusetts-new-york",
+      "image_url": "https://www.youtube.com/embed/XMdeEpMCalk",
+      "pub_date": "Tue, 15 Dec 2026 19:38:38 +0000",
+      "author": "Georgina Jedikovska",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.141Z",
+      "created_at": "2026-12-16T01:29:15.141Z"
+    },
+    {
+      "id": 32427,
+      "source": "Interesting Engineering",
+      "title_en": "SpaceX pulls 1,000 Starlink satellites from orbit under new safety rule",
+      "description_en": "Starlink said on December 1 that it is commanding about 1,000 satellites into a controlled...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/space/starlink-deorbit-1000-satellites",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 18:57:55 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Space"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.141Z",
+      "created_at": "2026-12-16T01:29:15.141Z"
+    },
+    {
+      "id": 32428,
+      "source": "Interesting Engineering",
+      "title_en": "China debuts 5MW integrated solar and energy storage units with 8-hour capacity",
+      "description_en": "A Chinese battery giant has recently unveiled two five-megawatt (MW) integrated solar and energy storage...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/china-unveils-solar-energy-storage",
+      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/storage_2.jpg",
+      "pub_date": "Tue, 15 Dec 2026 18:28:22 +0000",
+      "author": "Georgina Jedikovska",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.141Z",
+      "created_at": "2026-12-16T01:29:15.141Z"
+    },
+    {
+      "id": 32429,
+      "source": "Tom's Hardware",
+      "title_en": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
+      "description_en": "Superheat's I2C appliance uses waste heat generated from AI inference on two RTX 4090s to help create hot water for your home.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/pmsFT9awZK6KkFFXQwZez6-1920-80.png",
+      "pub_date": "Tue, 15 Dec 2026 20:03:56 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.328Z",
+      "created_at": "2026-12-16T01:29:15.328Z"
+    },
+    {
+      "id": 32430,
+      "source": "Tom's Hardware",
+      "title_en": "AI agents at Anthropic now outnumber employees 8 to 1",
+      "description_en": "Improvements in AI performance and a new understanding of how AI agents work in groups have greatly improved the speed and accuracy of Anthropic's internal agent workforce, which now dominates the company's 5,300-person team by a factor of 8 to 1. It puts the progress of 2026 into perspective, but it also raises questions about what corporate employment will change as businesses adopt agentic workflows.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yw5MbtykwkPMNVVs6n2PwU-1920-80.jpg",
+      "pub_date": "Tue, 15 Dec 2026 17:05:00 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.328Z",
+      "created_at": "2026-12-16T01:29:15.328Z"
+    },
+    {
+      "id": 32431,
+      "source": "Tom's Hardware",
+      "title_en": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI",
+      "description_en": "A defense tech expert used AI to predict messages broadcast by mysterious Russian radio station UVB-76, also sometimes called the 'Doomsday Radio.'",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/g4GBgq7bUVpJEXFdXQfn6S-1920-80.jpg",
+      "pub_date": "Tue, 15 Dec 2026 15:03:14 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.328Z",
+      "created_at": "2026-12-16T01:29:15.328Z"
+    },
+    {
+      "id": 32432,
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill",
+      "description_en": "Nvidia decided to settle a debate about how to pronounce not just the company name, but also a controversial product name.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/G8DTTjsaHajbbynSh2VRKj-1920-80.jpg",
+      "pub_date": "Tue, 15 Dec 2026 14:11:16 +0000",
+      "author": " Monica J White ",
+      "categories": [
+        "Big Tech",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.328Z",
+      "created_at": "2026-12-16T01:29:15.328Z"
+    },
+    {
+      "id": 32433,
+      "source": "Tom's Hardware",
+      "title_en": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’",
+      "description_en": "Daniel Vogel says that OpenAI's Astra 6.3 is powerful enough to outpace Rockstar and build a game at the scale of GTA VI in just a few months.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/DniFB7JmyfyMRoPRjgmZ29-1920-80.png",
+      "pub_date": "Tue, 15 Dec 2026 13:54:37 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.328Z",
+      "created_at": "2026-12-16T01:29:15.328Z"
+    },
+    {
+      "id": 32434,
+      "source": "Tom's Hardware",
+      "title_en": "Google’s Antigravity AI tool patched after it was caught writing 287GB to an SSD in 3.5 hours, ate 20% of a drive's lifespan",
+      "description_en": "Developers found that Google Antigravity can place extreme wear on SSDs during long background tasks on Windows, Linux, and macOS. Google's latest updates to the Antigravity CLI and desktop app attempt to fix this behavior, though users may need to update manually if their client failed to automatically install the latest release.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/7tgzCTWUNt3Fg9pAUdwo4A-1920-80.jpg",
+      "pub_date": "Tue, 15 Dec 2026 13:26:52 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.328Z",
+      "created_at": "2026-12-16T01:29:15.328Z"
+    },
+    {
+      "id": 32435,
+      "source": "CNBC Tech",
+      "title_en": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "description_en": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 20:25:57 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.440Z",
+      "created_at": "2026-12-16T01:29:15.440Z"
+    },
+    {
+      "id": 32436,
+      "source": "CNBC Tech",
+      "title_en": "Oracle pops 10% as analysts applaud earnings momentum",
+      "description_en": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 21:01:02 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.440Z",
+      "created_at": "2026-12-16T01:29:15.440Z"
+    },
+    {
+      "id": 32437,
+      "source": "CNBC Tech",
+      "title_en": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "description_en": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 23:41:39 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T01:29:15.440Z",
+      "created_at": "2026-12-16T01:29:15.440Z"
+    },
+    {
+      "id": 32438,
+      "source": "CNBC Tech",
+      "title_en": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "description_en": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "image_url": null,
+      "pub_date": "Tue, 15 Dec 2026 13:30:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:15.440Z",
+      "created_at": "2026-12-16T01:29:15.440Z"
+    },
+    {
+      "id": 32439,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ DeepSeek V4.1 Flash бесплатно дропнули в OpenCode — свежую версию китайской нейронки можно юзать для вайбкодинга, не тратя ни копейки на токены.Новые DeepSeek мощный — догнал GPT-6.2 Sol в работе с",
+      "description_en": "⚡️ DeepSeek V4.1 Flash бесплатно дропнули в OpenCode — свежую версию китайской нейронки можно юзать для вайбкодинга, не тратя ни копейки на токены.Новые DeepSeek мощный — догнал GPT-6.2 Sol в работе с терминалом и уделал Claude Opus 5.5 в поиске багов.Погнали — тут.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33993",
+      "image_url": "https://cdn4.telesco.pe/file/X_ixO2bki9AJCZxtzKt9v-Yd5XJ0whDOr9wjyCOJ33s6feFpjT8uBXnrdPiksgm_1TDbwdPXW_9zABMrps5EbymavD6KV4NrqBg9pm6fxxYRQUcmRvPZk3VBOWEFHWCLjuktwTS1cNzJgETPo7SAi9vqp5-JL95KepUwkLj4aCs0d68pUCfM5I_cyfgVsXSkiZ1OpyA5EekoLPr45QQYVhq2-VbiFQTIejhS55FVax2z4gTDY5DtcEcSYJ9AMPuGQQiTIM62k50AMeB2ZUV6OVtI3jRUjs-lV7zyAlyyymFh9H20nTqna8-qpJ7a54ysv4YAbjK1RlC-ldhKrhAa8A.jpg",
+      "pub_date": "2026-12-15T14:46:43+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.358Z",
+      "created_at": "2026-12-16T01:29:16.358Z"
+    },
+    {
+      "id": 32440,
+      "source": "Backdoor (TG)",
+      "title_en": "GPT-6.3 Astra собрала клон Dead Space за 45 минут — игра работает прямо в браузере и на любом железе. Причем разработчик использовал только два промпта.Чел поставил режим «Очень высокий», нейронка сам",
+      "description_en": "GPT-6.3 Astra собрала клон Dead Space за 45 минут — игра работает прямо в браузере и на любом железе. Причем разработчик использовал только два промпта.Чел поставил режим «Очень высокий», нейронка сама создала модели, объемный туман, кровь, кишки, пушки, звук, боевку и окружение героя. Вся игра уместилась в HTML-файле весом в 28 МБ.Что получилось:• Космический корабль на семь секторов и 25 видов монстров. • ИИ полностью сделал 3D-окружение в Blender и даже без ассетов.• Добавил к этому объемный ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/33995",
+      "image_url": null,
+      "pub_date": "2026-12-15T15:43:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.358Z",
+      "created_at": "2026-12-16T01:29:16.358Z"
+    },
+    {
+      "id": 32441,
+      "source": "Backdoor (TG)",
+      "title_en": "Генерим любые 3D-модели на своем компе за секунду и на уровне Claude Opus 5.5 — релизнулось целое семейство локальных нейронок Dust. Это мастхев для 3D-дизайнеров и моушенов.• Всего три модели на базе",
+      "description_en": "Генерим любые 3D-модели на своем компе за секунду и на уровне Claude Opus 5.5 — релизнулось целое семейство локальных нейронок Dust. Это мастхев для 3D-дизайнеров и моушенов.• Всего три модели на базе Qwen 3.5: на 2, 4 и 9 млрд параметров.• Старшая с первой попытки генерит трехмерные объекты на уровне Claude Opus 5.5, достигая 98% результата на тематических бенчах.• Среди моделей с открытыми весами семейство вообще занимает уверенный топ-1 на всех профильных тестах.• Модели превращают ваши текст",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34001",
+      "image_url": null,
+      "pub_date": "2026-12-15T21:11:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.358Z",
+      "created_at": "2026-12-16T01:29:16.358Z"
+    },
+    {
+      "id": 32442,
+      "source": "Backdoor (TG)",
+      "title_en": "Забираем бесплатную замену AnyDesk и TeamViewer размером меньше 1 МБ — релизнулась тулза TailRemote, с помощью которой можно управлять компом прямо из браузера.• Да, бесплатно и полный опен-сорс.• Мож",
+      "description_en": "Забираем бесплатную замену AnyDesk и TeamViewer размером меньше 1 МБ — релизнулась тулза TailRemote, с помощью которой можно управлять компом прямо из браузера.• Да, бесплатно и полный опен-сорс.• Можно передавать изображение с экрана до 120 FPS с аппаратным кодированием HEVC/H.264.• Обмениваться файлами и синхронизировать буфер обмена.• Создавать виртуальные мониторы, даже если на вашем компе нет физического дисплея.• Можно также разблокировать комп удаленно и подтверждать системные запросы UAC",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34002",
+      "image_url": "https://cdn4.telesco.pe/file/VGoXYclXaX86GKWgTXBAmUdTq65dB6DWYmraS55cJx5oRnRBzFYR3Y-NbSWIbtgxg9MzEERuocvYdlnFtMBQpLO_9CuQsbYQlKf2oc2Q8wTNXcqKRTKizGnIQwZKwzg2zjAnaOOQR9e31xe0_4_sT0QMXv3gGDIFdwsoYB6Uo3yzOnYcgB9UpsYrLBH8ws44MQRZBr9E9js2u4UgJ5Nrqf1j0kkMmoWkXHSt-g1eTTZP7QU4cDpHZZkYeT4c02dtzV_jpdOq2YPlsIzNXMnhLwxleowoHrNr33p5_Oqvfqfw-s3QGn2qCJADci03misoBcWk0Xd3phgZw4Mtptf4eA.jpg",
+      "pub_date": "2026-12-15T21:22:28+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.358Z",
+      "created_at": "2026-12-16T01:29:16.358Z"
+    },
+    {
+      "id": 32443,
+      "source": "XOR Journal (TG)",
+      "title_en": "Узнаём, за что можем получить налоговый вычет и сколько денег вернуть за этот год с помощью ИИ 💰В СберБанк Онлайн работает налоговый помощник на базе ИИ, который покажет подходящие расходы у компаний",
+      "description_en": "Узнаём, за что можем получить налоговый вычет и сколько денег вернуть за этот год с помощью ИИ 💰В СберБанк Онлайн работает налоговый помощник на базе ИИ, который покажет подходящие расходы у компаний-партнёров, рассчитает возможную сумму возврата и с вашего согласия запустит процесс оформления вычета. Компании, в которой вы тратили, останется проверить данные и отправить документы в налоговую. А если компания еще не подключена к сервису, Налоговый помощник подскажет, как оформить вычет самостоя",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10752",
+      "image_url": "https://cdn4.telesco.pe/file/dstSnpCrzxEnvUTMWduHtZMrp3-YPgnu5fciIiJiOzBVJaxBE0tYdr7xoRYZwxuLROh_2zOOkgHJbRCb-bZ8CJke_D67aSr0fCokTso89H2T3JhAUSxhzxdAF11Rd8PYwBgpLS977CevpQXLeqxlrbhiCG6oupVxjax9ThyDnKyPHI5-8UefmvW8YUQvtOsrJe_tjACDRk4hcP0mdD8CtzV3cAv3kyrbTphvNY9tsPOMmTmh7JxZAvWQXrYWoGIWwGLS6aIJitUkSihGrhX9W-vkg-_cU8APPXZZTQlMLlb6duDfrUN9ENaBBtDjyV_6PlEO802co_RAZfZIUUcvWw.jpg",
+      "pub_date": "2026-12-15T14:12:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.401Z",
+      "created_at": "2026-12-16T01:29:16.401Z"
+    },
+    {
+      "id": 32444,
+      "source": "XOR Journal (TG)",
+      "title_en": "Skydive реверснул сам себя: разраб попросил новинку OpenAI создать собственный опенсорсный аналог — и через 30 минут получил Freefall 😳В разработке участвовали GPT-6.3 Astra и Claude Fable 5.2. Как и",
+      "description_en": "Skydive реверснул сам себя: разраб попросил новинку OpenAI создать собственный опенсорсный аналог — и через 30 минут получил Freefall 😳В разработке участвовали GPT-6.3 Astra и Claude Fable 5.2. Как и оригинал, Freefall видит экран в реальном времени и управляет компом по голосовым командам. Плюс поддерживает даже локальные модели. Исходники уже лежат на GitHub под лицензией MIT.Сэм Альтман в шоке 😂@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10753",
+      "image_url": null,
+      "pub_date": "2026-12-15T14:41:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.402Z",
+      "created_at": "2026-12-16T01:29:16.402Z"
+    },
+    {
+      "id": 32445,
+      "source": "XOR Journal (TG)",
+      "title_en": "Признавайтесь, кто из вас теперь хостинг  😂@xor_journal",
+      "description_en": "Признавайтесь, кто из вас теперь хостинг  😂@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10754",
+      "image_url": null,
+      "pub_date": "2026-12-15T16:12:54+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.402Z",
+      "created_at": "2026-12-16T01:29:16.402Z"
+    },
+    {
+      "id": 32446,
+      "source": "XOR Journal (TG)",
+      "title_en": "Генерируем 3D-модели на своём компе на уровне Claude Opus 5.5 — вышло мощное семейство локальных нейронок Dust 😎Всего три модели на базе Qwen 3.5: на 2, 4 и 9 млрд параметров. Старшая с первой попытк",
+      "description_en": "Генерируем 3D-модели на своём компе на уровне Claude Opus 5.5 — вышло мощное семейство локальных нейронок Dust 😎Всего три модели на базе Qwen 3.5: на 2, 4 и 9 млрд параметров. Старшая с первой попытки и без режима рассуждений достигает 98% результата Opus 5.5 на 3D-бенчмарках. А среди моделей с открытыми весами вообще забирает первое место на всех профильных тестах.Нейронки могут превращать ваш текст, фотографии и чертежи в редактируемый Python-код с заданными размерами и материалами деталей. В",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10755",
+      "image_url": null,
+      "pub_date": "2026-12-15T21:04:47+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.402Z",
+      "created_at": "2026-12-16T01:29:16.402Z"
+    },
+    {
+      "id": 32447,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Тим Суини уверен, что ИИ сможет создавать шедевры уровня GTA VI уже через несколько недельНейросетям должно хватить всего пары месяцев, чтобы воссоздать проект с масштабом и степенью проработки Grand ",
+      "description_en": "Тим Суини уверен, что ИИ сможет создавать шедевры уровня GTA VI уже через несколько недельНейросетям должно хватить всего пары месяцев, чтобы воссоздать проект с масштабом и степенью проработки Grand Theft Auto VI, — написал в «Твиттере» операционный директор Epic Games Даниель Вогель.Своего подчинённого тут же поддержал глава Epic Games Тим Суини: «Это правда! Любой, кто наблюдает за Gemini Neon и GPT-6.3 Astra, знает: вопрос не в том, возможно ли это. Вопрос лишь когда — через несколько недель",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37701",
+      "image_url": "https://cdn4.telesco.pe/file/Bj6TrAWeRrU7R1IXTPPjrvKAZ2dolOt7QuGpU7QsxQxHPRo-pMs6Qys4oAsORZ9C8FHbj0tPW6C8BvRd4tHQUZstNmC8Mb6kzKyKZe4sznue5uHLNxNmiJTZ0l_1kBHpD1GAA_6-9JKp2jvaWYHM1tZxgAmST2CqKwj7-nub9bzySFGwz9g6Rj1TouXNlwBlZZSybakOrCLKiXawgjS2m_fZjnisGpx4cwjqoOmUZsDYmcAi_GD9x0IXbw2VQl4ni_NosO1Ou8gfUKqwQ3Kw2rL6XnJi5X3aH8f9V_mbrAhgiLIE6NiSiF7vF2UpzAxcvAl-eRyQ8OUec2fd4MqB_Q.jpg",
+      "pub_date": "2026-12-15T13:45:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.449Z",
+      "created_at": "2026-12-16T01:29:16.449Z"
+    },
+    {
+      "id": 32448,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Apple откладывает запуск 24-часовой прослушки на часахФункции Siri Recap и Live Rewind не попадут в watchOS 27.3 из-за проблем с приватностью, — пишет Марк Гурман из Bloomberg. С ними Apple Watch прев",
+      "description_en": "Apple откладывает запуск 24-часовой прослушки на часахФункции Siri Recap и Live Rewind не попадут в watchOS 27.3 из-за проблем с приватностью, — пишет Марк Гурман из Bloomberg. С ними Apple Watch превращаются в гаджет для прослушки: постоянно слушают окружающую болтовню, пересказывают её и дают относительно точную расшифровку последних 15 секунд.Это должны были быть две (единственные) причины купить Watch Series 12 и Watch Ultra 4, потому что AI-функции работают только на чипе S11 с модулем конф",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37704",
+      "image_url": "https://cdn4.telesco.pe/file/sBHRkqwpfy3WzWX4u3CnahYPHWvjzOEGsQfBAVpIeM0g3i-CoKvzqE4kycxu_3q6L1RtNgIROPAbjI6VZsjEZx09RCCCfOAxaJA2AmFafyBN1DSgWVEkVZGl3QAXACuA5FJB1Q-oYOi_QipXwWg7n0UoTPJ4TGXRE85G1F0nKlk20y6ZLBP0WBxuN7L3HW3A2_WbJawm6takb3SRhRlP5IYmAW-v4msf1c1Hwx88ZLMFHNksZ9OLsmOm86PeTxVe23EhYqlWLK5EQwJUS8SxNtdD5WHt9-qslEHvDVyqivewKFzy9AbsIKcCFZVm_SwlXr-sA2Gpt05gwZ7E8D83Ow.jpg",
+      "pub_date": "2026-12-15T15:45:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.449Z",
+      "created_at": "2026-12-16T01:29:16.449Z"
+    },
+    {
+      "id": 32449,
+      "source": "Hi, AI English (TG)",
+      "title_en": "🎓 Hundreds of Scientific Papers Used Random Numbers Instead of Real DataThe team behind the Blacklight project analyzed the raw data from more than a million scientific publications and identified 50",
+      "description_en": "🎓 Hundreds of Scientific Papers Used Random Numbers Instead of Real DataThe team behind the Blacklight project analyzed the raw data from more than a million scientific publications and identified 500 papers in which values produced by random number generators were presented as actual measurements. These include papers published in Nature.💡 Computer-based pseudorandom number generators produce the same sequence when initialized with the same parameters. These were precisely the matches the res",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3012",
+      "image_url": "https://cdn4.telesco.pe/file/o9p7FoADtoknNlu2nu_hzrIf9Ih1EYdmohLzlbJJfbteIuK2EKh1MOSeyiF2BOeeAsEimjzU_yPAY8kaQdGbTSJb42vwi9jVTdphu2puI3AQgb89kw__0vu-PiuanJWeL3O1XxjdTqac-M1qBg7T4vL2cMs2p-AAeSKelkkZPtUZPqXGWzottNdrYTU5-it5Pym3-uV29BspyOlUoXGP2qbxShEfje6LsTcGMYAO3zJVT6YDiYm9t8f5H5p3xwMk3mT_FJPNK6zMV3BuW0DRShsfoGNMP-XUL6q3DQwwAwjoSRjTwCEAiKaCPNsBs4eXMuUoOpMjkLVWqFGgUl4CLQ.jpg",
+      "pub_date": "2026-12-15T13:26:10+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.829Z",
+      "created_at": "2026-12-16T01:29:16.829Z"
+    },
+    {
+      "id": 32450,
+      "source": "Hi, AI English (TG)",
+      "title_en": "👨‍💻 AI Chatbots Tailor Their Searches to Confirm Their Own AssumptionsWhile discussing the hourly rates of psychotherapists in Seattle with his wife, Dan Shapiro, a Wharton Research Fellow, asked Ch",
+      "description_en": "👨‍💻 AI Chatbots Tailor Their Searches to Confirm Their Own AssumptionsWhile discussing the hourly rates of psychotherapists in Seattle with his wife, Dan Shapiro, a Wharton Research Fellow, asked ChatGPT to estimate the 95th percentile, the level only the top 5% charge above.The $250 figure provided by the bot seemed improbable, so Shapiro asked ChatGPT to tell him exactly what it had searched for. It turned out that $250 was already in its search queries: the model was looking for web pages t",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3013",
+      "image_url": "https://cdn4.telesco.pe/file/lC3tMFAN-evGSOQnjEsT_DefeCbyNbKtE4tyEidR7zTSyUknbOF_OGzuGbbrPi5n6ZyGfhTZ9wIiqMtQLW8u_pv3seRt6fVw39VABgNULNJ97zj4ikNw6dx-BVZqi6DYofNo3-zgLUxe1zOW76ZJa-lzbhrKpDyoiN0yFe39Cm_j-fSo_EgrDuovMxb2up4FgYTvV01mqrqb6nRYF6EDN5Op4pxPHKDQxpheDvzaW5Dy12rMMorhJptDg7rrgAGCsTvOM1zaKNfRSGvzc2FinGxmKo9pNd-xtAe-ZivaCFmLvE1mwXmAW-jCzvW_Ecqopx2DgJD233OjgwOziitEXQ.jpg",
+      "pub_date": "2026-12-15T16:31:34+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.829Z",
+      "created_at": "2026-12-16T01:29:16.829Z"
+    },
+    {
+      "id": 32451,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👨‍💻 Нейросети подгоняют поиск под собственные догадкиОбсуждая с женой ставки психотерапевтов в Сиэтле, исследователь Уортонской школы Дэн Шапиро попросил ChatGPT оценить 95-й процентиль: то есть сум",
+      "description_en": "👨‍💻 Нейросети подгоняют поиск под собственные догадкиОбсуждая с женой ставки психотерапевтов в Сиэтле, исследователь Уортонской школы Дэн Шапиро попросил ChatGPT оценить 95-й процентиль: то есть сумму, больше которой в час просят 5% самых дорогих специалистов города. Ценник в $250, который назвал бот, показался слишком низким, поэтому Шапиро проверил, как ChatGPT решал задачу. Оказалось, $250 уже стояли в поисковых запросах: модель искала страницы, на которых упоминается предложенная ею же цен",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3964",
+      "image_url": "https://cdn4.telesco.pe/file/giMFJ8GY4Tu03z7sm4ClppjxSJ6yKYTt-Zrz9tv0HPCwVsUVLky_CTSOMsqDLCqqO5j6O5XF18RaZSDf-fOUso7SMLkntlMXHR1TAEgnAAPl7mMa6-EfTM9A1BSBAmB27ynf5R8ZW6490Zd0TNZPduy8fDDcwRRV9Q74skZYiryrmLb9ptZMw6Lr1DYnnQDJwDi_FlblYiDKvWUnNsOxxgv5WyCoUjAD8D9Uiioj4PRiOypWlT4iekI8AxWmvCbiAtpZZxa2eJaP2NmWXCXL4vA8tTJUW1IpE6of53L1WuZkst1FC-c80bV7x4dGmHiCbWH2t-IRcmI7BVMwvQqebA.jpg",
+      "pub_date": "2026-12-15T15:31:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.914Z",
+      "created_at": "2026-12-16T01:29:16.914Z"
+    },
+    {
+      "id": 32452,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🔍 В VK Видео запустили ИИ-помощника, который ищет фильмы по описаниюТеперь необязательно помнить название фильма или сериала для его поиска на платформе. Можно описать сюжет, жанр или даже отдельную ",
+      "description_en": "🔍 В VK Видео запустили ИИ-помощника, который ищет фильмы по описаниюТеперь необязательно помнить название фильма или сериала для его поиска на платформе. Можно описать сюжет, жанр или даже отдельную сцену, а помощник предложит подходящие варианты.ℹ️ Как это работает?В основе ассистента — нейропоиск Discovery, технология, которая объединяет большую языковую модель, семантический поиск и рекомендательные алгоритмы. LLM понимает запрос и контекст диалога, поиск находит видео по содержанию контента",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3965",
+      "image_url": "https://cdn4.telesco.pe/file/lTS2XHfaoMCzCi5ufLkli8mD9mRS6jZcwa36lM4KQrZLg0GtzY39JpB5rjd71CqH-7yB3wIkZ-o0_yVm7p2TRkoNdxBorvgDlA0Ojt6d1Ml6SEq05r9VIVMMye3LX-l54eNui3H2x9QO0ZBmgJ7zcEnzGdDAVddiKrdcFqKwmNqSwgxv7ah_Zr0AEKtu6GgdsRXSjcQAieERiLes2cRnuLUfqFXaGbLNxHbdVvFmKXAIeXaC4ssakSlk5HkdAv5Ixo0HSSRMfGCwLKZFm-T_TCPkF_0LcRlJJ2IN7qbh4qTlvH0CznNomNCM3TQDBmIFO4bEygjngy0-D2kfrfuUCQ.jpg",
+      "pub_date": "2026-12-15T16:31:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.915Z",
+      "created_at": "2026-12-16T01:29:16.915Z"
+    },
+    {
+      "id": 32453,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👨 Женщине вернули голос с помощью нейрочипа и ИИМэри из Мичигана уже десять лет живет с первичным боковым склерозом — редким заболеванием двигательных нейронов, родственным БАС. Из-за него она лишила",
+      "description_en": "👨 Женщине вернули голос с помощью нейрочипа и ИИМэри из Мичигана уже десять лет живет с первичным боковым склерозом — редким заболеванием двигательных нейронов, родственным БАС. Из-за него она лишилась речи, с трудом ходит и глотает. Разобрать ее слова иногда удается только мужу Бобу.💻 В июне 2026 года в мозг Мэри вживили имплант Connexus от американского стартапа Paradromics. На устройстве размером с монету стоит 421 электрод тоньше человеческого волоса.Они улавливают сигналы отдельных нейрон",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3966",
+      "image_url": null,
+      "pub_date": "2026-12-15T19:32:39+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:16.915Z",
+      "created_at": "2026-12-16T01:29:16.915Z"
+    },
+    {
+      "id": 32454,
+      "source": "AI Post (TG)",
+      "title_en": "📰 A new bill would let the US order AI labs to halt a dangerous step for up to 30 daysSenators Jim Banks, a Republican, and Andy Kim, a Democrat, announced the Frontier Model Visibility Act on Decemb",
+      "description_en": "📰 A new bill would let the US order AI labs to halt a dangerous step for up to 30 daysSenators Jim Banks, a Republican, and Andy Kim, a Democrat, announced the Frontier Model Visibility Act on December 14.The Commerce Department could issue a temporary cease-and-desist order when a specific action creates an imminent or substantial national security risk. Each order would need written findings and a narrow scope, could be challenged in court and would last no more than 30 days at a time.Labs wo",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9118",
+      "image_url": "https://cdn4.telesco.pe/file/agAC3fQNY2bWohqFDcg-ltF9bft793gdJEBeVClbyA4milj74AYEwQVZFc5uX6jFMg7i13RZ_e8SKLKjPZTVZjK8dDvA5EB082fXcvWsNmwDHM09ooXkzsunyxE49syUN_tsb22XTCeshIKzKTRkRCly2zEbNOnFFv7LJyTaGdE3he58bC06tWevnh2okLL7_y0pF1-IcIlLYXs2LaHyFcWgnh4XXs-6SkP3qZja3qCm_tqEjKElyCgJ4oCZ-Sp_b7LitRo_Kg8bdWZw9y1P4fBsx3D_OZ83LbxYp2Hl3QQhVTBj9r844x1IMnhH52mZRHSTyJOSjLVSjYejYBUJFA.jpg",
+      "pub_date": "2026-12-15T14:38:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:17.227Z",
+      "created_at": "2026-12-16T01:29:17.227Z"
+    },
+    {
+      "id": 32455,
+      "source": "AI Post (TG)",
+      "title_en": "🧐 OpenAI's unreleased AI claims a proof of a $1 million math problem from 1993OpenAI added four papers to its public math repo, dated December 14. They claim a proof of Beal's conjecture and, with it",
+      "description_en": "🧐 OpenAI's unreleased AI claims a proof of a $1 million math problem from 1993OpenAI added four papers to its public math repo, dated December 14. They claim a proof of Beal's conjecture and, with it, a new proof of Fermat's Last Theorem, which took mathematicians more than 350 years to prove the first time.Fermat says aⁿ + bⁿ = cⁿ has no solutions in positive whole numbers when n is above 2. In 1993, banker Andrew Beal asked what happens when the three powers can differ. His guess: in any solu",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9119",
+      "image_url": "https://cdn4.telesco.pe/file/X6PRukAum-BjgKseT4XLiOnq9XHauYv9eXVz0zw-di_P4pzi-Fezoo9jiDlbynzKFtIJZa1WxyHcU_sfmGDpaqmTJKY1HpfEdU3eP3vzmO4b0SsZkVRTfhKuaMhQND_-dA072nvyYA-xg4_M5jm7tep7cj46cU8DaoE2LwR3LUmdmxuzOghuzO7MEKYKYOjQ3oMJ8YG8IDVDJfTuugnYt0ZXChjzjjNAeM_c0Nao9uU5amz4FCeuJIbMDmC7WXqMbmEVTZSVuGhWJyEWh32bZCnLtNovxwfWAELnXjgfHVPIdKfbKczHdYmG2HpL3zOTOycyW-vwB7Xwxk3rtINsEQ.jpg",
+      "pub_date": "2026-12-15T17:21:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:17.227Z",
+      "created_at": "2026-12-16T01:29:17.227Z"
+    },
+    {
+      "id": 32456,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 Dario Amodei says Anthropic's AI found possible new ways to edit and repair genesA team of 50 to 100 people at Anthropic is having its models search the genomes of humans and their evolutionary anc",
+      "description_en": "🗣 Dario Amodei says Anthropic's AI found possible new ways to edit and repair genesA team of 50 to 100 people at Anthropic is having its models search the genomes of humans and their evolutionary ancestors, Amodei said in the 60 Minutes interview that aired on December 13.\"We found potential new mechanisms for gene editing and gene repair.\"One example he gave is a bacterial version of the vault protein, a capsule of proteins thought to carry material in and out of cells. Anthropic is also testi",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9120",
+      "image_url": null,
+      "pub_date": "2026-12-15T20:11:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:17.227Z",
+      "created_at": "2026-12-16T01:29:17.227Z"
+    },
+    {
+      "id": 32457,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 Anthropic's AI sped up making its next AI by 5% two years ago, and by 20-30% six months agoDario Amodei gave 60 Minutes his own numbers for AI building AI. Two years ago, he said, the models could ",
+      "description_en": "🗣 Anthropic's AI sped up making its next AI by 5% two years ago, and by 20-30% six months agoDario Amodei gave 60 Minutes his own numbers for AI building AI. Two years ago, he said, the models could speed up Anthropic's work on the next model by about 5%. A year ago it was about 10%, and six months ago \"maybe 20 or 30%.\"\"the faster a thing is, the faster it makes the next thing\"That is how he described the snowball effect. Interviewer Ross Douthat put the risk to him: if the models are not alwa",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9121",
+      "image_url": null,
+      "pub_date": "2026-12-15T20:33:54+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:17.227Z",
+      "created_at": "2026-12-16T01:29:17.227Z"
+    },
+    {
+      "id": 32458,
+      "source": "AI Post (TG)",
+      "title_en": "😎 Hum a tune and Google's new AI turns it into a full studio trackLyria 4, Google DeepMind's new music model, plans a song before it plays and builds it around your own recordings: a hummed melody, a",
+      "description_en": "😎 Hum a tune and Google's new AI turns it into a full studio trackLyria 4, Google DeepMind's new music model, plans a song before it plays and builds it around your own recordings: a hummed melody, a voice clip or a single instrument layer.You can then change one section, swap the genre or rework one instrument without starting the song over. Songs run up to 5 minutes, in 48 kHz stereo.In the Gemini API it costs $0.10 per request, and each edit counts as one. Every track carries an invisible Sy",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9122",
+      "image_url": null,
+      "pub_date": "2026-12-15T23:10:06+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:17.227Z",
+      "created_at": "2026-12-16T01:29:17.227Z"
+    },
+    {
+      "id": 32459,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🌐 Perplexity's Agent API now ships with a hosted browserPerplexity added a Chromium browser tool. Add {\"type\": \"browser\"} to one request and it spins up a container where the model can log in, fill c",
+      "description_en": "🌐 Perplexity's Agent API now ships with a hosted browserPerplexity added a Chromium browser tool. Add {\"type\": \"browser\"} to one request and it spins up a container where the model can log in, fill carts and check out on sites with no API.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1318",
+      "image_url": null,
+      "pub_date": "2026-12-15T16:17:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:17.703Z",
+      "created_at": "2026-12-16T01:29:17.703Z"
+    },
+    {
+      "id": 32460,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧪 Gemini 4 helps prove passive 3D quantum memory is possible, and the proof is checked in Lean 4Google DeepMind published case studies of Gemini models running inside its Antigravity agent platform. ",
+      "description_en": "🧪 Gemini 4 helps prove passive 3D quantum memory is possible, and the proof is checked in Lean 4Google DeepMind published case studies of Gemini models running inside its Antigravity agent platform. The headline one is a quantum result from Stanford's Patrick Hayden, a visiting DeepMind researcher.• Passive quantum memory was only known to work in 4D, not our 3D space• Earlier this year, a 3D model was shown to resist thermal noise• Hayden's explicit family of 3D local models also withstands sm",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1319",
+      "image_url": null,
+      "pub_date": "2026-12-15T18:12:45+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:17.703Z",
+      "created_at": "2026-12-16T01:29:17.703Z"
+    },
+    {
+      "id": 32461,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🎵 Google's Lyria 4 plans the whole song first, then lets you rewrite just one sectionDeepMind launched its new music model, which builds around your own recordings and swaps single instrument stems w",
+      "description_en": "🎵 Google's Lyria 4 plans the whole song first, then lets you rewrite just one sectionDeepMind launched its new music model, which builds around your own recordings and swaps single instrument stems without regenerating the track. It also analyzes audio into timestamped sections with BPM, instruments and lyrics. It's live in Flow Music, AI Studio, the Gemini API and the Gemini app, but only for eligible Google AI Ultra subscribers for now.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1321",
+      "image_url": null,
+      "pub_date": "2026-12-15T21:13:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T01:29:17.703Z",
+      "created_at": "2026-12-16T01:29:17.703Z"
+    },
+    {
+      "id": 32462,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧮 OpenAI says it proved Beal's Conjecture, the $1M problem that swallows Fermat's Last TheoremOpenAI's preprint leans on computation, with a bound of 2^57 in some cases and exhaustive search below it",
+      "description_en": "🧮 OpenAI says it proved Beal's Conjecture, the $1M problem that swallows Fermat's Last TheoremOpenAI's preprint leans on computation, with a bound of 2^57 in some cases and exhaustive search below it. Nobody outside the lab has checked it yet. It's the fourth big AI math claim in a few weeks, so the bottleneck is now referees, not provers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1322",
+      "image_url": null,
+      "pub_date": "2026-12-16T00:14:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T01:29:17.703Z",
+      "created_at": "2026-12-16T01:29:17.703Z"
     }
   ]
 }
