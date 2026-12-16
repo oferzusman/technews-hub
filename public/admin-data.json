@@ -1,13 +1,13 @@
 {
-  "total": 32571,
+  "total": 32574,
   "translated": 32561,
-  "untranslated": 10,
-  "today": 186,
-  "week": 785,
+  "untranslated": 13,
+  "today": 189,
+  "week": 788,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3071,
+      "total": 3072,
       "translated": 3071,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
@@ -19,7 +19,7 @@
     },
     {
       "name": "CNBC Tech",
-      "total": 2148,
+      "total": 2149,
       "translated": 2148,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
@@ -181,7 +181,7 @@
     },
     {
       "name": "Nature Machine Intelligence",
-      "total": 98,
+      "total": 99,
       "translated": 98,
       "lastDate": "2026-12-16T00:00:00.000Z"
     },
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-16T17:35:17.532Z"
+  "generatedAt": "2026-12-16T17:37:12.687Z"
 }
