@@ -706744,6 +706744,929 @@
       "priority": "hot",
       "fetchedAt": "2026-12-16T06:40:07.790Z",
       "created_at": "2026-12-16T06:40:07.790Z"
+    },
+    {
+      "id": 32486,
+      "source": "Ars Technica",
+      "title_en": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "description_en": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
+      "pub_date": "Wed, 16 Dec 2026 12:15:53 +0000",
+      "author": "\n                    Cyrus Farivar\n                ",
+      "categories": [
+        "AI",
+        "Policy",
+        "law",
+        "openai"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:30.899Z",
+      "created_at": "2026-12-16T12:50:30.899Z"
+    },
+    {
+      "id": 32487,
+      "source": "The Verge AI",
+      "title_en": "AI shopping is glitchy, messy, and maybe great for business",
+      "description_en": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as we understand it was typically done by a store clerk, who did the actual collecting of grocery items on behalf of the customer. It seems obvious now, but at the time ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "image_url": null,
+      "pub_date": "2026-12-16T12:00:00.000Z",
+      "author": "Mia Sato",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:30.918Z",
+      "created_at": "2026-12-16T12:50:30.918Z"
+    },
+    {
+      "id": 32488,
+      "source": "The Decoder",
+      "title_en": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+      "description_en": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how chatbots store and retrieve memories across chats.\nThe article ChatGPT and Claude often keep using personal details after agreeing to forget them appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 11:42:54 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:31.399Z",
+      "created_at": "2026-12-16T12:50:31.399Z"
+    },
+    {
+      "id": 32489,
+      "source": "The Decoder",
+      "title_en": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "description_en": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months.\nThe article Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into f",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 09:08:30 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and music",
+        "Google Deepmind",
+        "Lyria"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:31.399Z",
+      "created_at": "2026-12-16T12:50:31.399Z"
+    },
+    {
+      "id": 32490,
+      "source": "MIT Technology Review",
+      "title_en": "Introducing AI @ Work",
+      "description_en": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "author": "Mat Honan",
+      "categories": [
+        "Uncategorized",
+        "AI",
+        "AI at Work",
+        "App",
+        "artificial intelligence"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:31.438Z",
+      "created_at": "2026-12-16T12:50:31.438Z"
+    },
+    {
+      "id": 32491,
+      "source": "MarkTechPost",
+      "title_en": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+      "description_en": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index.\nThe post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 11:04:07 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Context Engineering",
+        "Decision Models",
+        "Editors Pick",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Python",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:31.566Z",
+      "created_at": "2026-12-16T12:50:31.566Z"
+    },
+    {
+      "id": 32492,
+      "source": "OpenAI Blog",
+      "title_en": "How Deutsche Telekom turns conversation into connection",
+      "description_en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:31.604Z",
+      "created_at": "2026-12-16T12:50:31.604Z"
+    },
+    {
+      "id": 32493,
+      "source": "The Guardian AI",
+      "title_en": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "description_en": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology\n“Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases.\nPreviously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the sig",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "image_url": "https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=140&quality=85&auto=format&fit=max&s=b1c1ea9c07b98d477d9e971a2c3d758a",
+      "pub_date": "Wed, 16 Dec 2026 11:08:31 GMT",
+      "author": "Helena Horton",
+      "categories": [
+        {
+          "_": "Deafness and hearing loss",
+          "$": {
+            "domain": "https://www.theguardian.com/society/deafness"
+          }
+        },
+        {
+          "_": "Society",
+          "$": {
+            "domain": "https://www.theguardian.com/society/society"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Language",
+          "$": {
+            "domain": "https://www.theguardian.com/science/language"
+          }
+        },
+        {
+          "_": "Science",
+          "$": {
+            "domain": "https://www.theguardian.com/science/science"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Scotland",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/scotland"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:31.952Z",
+      "created_at": "2026-12-16T12:50:31.952Z"
+    },
+    {
+      "id": 32494,
+      "source": "The Guardian AI",
+      "title_en": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "description_en": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year\nThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.\nThe surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "image_url": "https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=140&quality=85&auto=format&fit=max&s=c5eb9c266a2f368fca5a507ff59436c0",
+      "pub_date": "Wed, 16 Dec 2026 11:01:36 GMT",
+      "author": "Oliver Milman",
+      "categories": [
+        {
+          "_": "Environment",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/environment"
+          }
+        },
+        {
+          "_": "Datacenters – US",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/datacenters--us-"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Greenhouse gas emissions",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/carbon-emissions"
+          }
+        },
+        {
+          "_": "Gas",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/gas"
+          }
+        },
+        {
+          "_": "Canada",
+          "$": {
+            "domain": "https://www.theguardian.com/world/canada"
+          }
+        },
+        {
+          "_": "Germany",
+          "$": {
+            "domain": "https://www.theguardian.com/world/germany"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Americas",
+          "$": {
+            "domain": "https://www.theguardian.com/world/americas"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Energy",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/energy"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:31.952Z",
+      "created_at": "2026-12-16T12:50:31.952Z"
+    },
+    {
+      "id": 32495,
+      "source": "The Guardian AI",
+      "title_en": "What can slime mould teach us about intelligence? - video",
+      "description_en": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it?\n\nTo understand the extraordinary capabilities of slime moulds, Madeleine Finlay speaks to Dr Audrey Dussutour, director of resea",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video",
+      "image_url": "https://i.guim.co.uk/img/media/e88b93cb55680bd9bbfef0463a32ce3c29513b41/0_209_5625_4499/master/5625.jpg?width=140&quality=85&auto=format&fit=max&s=4b94096ae5406ed1b0c3c89138595dbb",
+      "pub_date": "Wed, 16 Dec 2026 10:55:46 GMT",
+      "author": "Presented and produced Madeleine Finlay, Joshan Chana, Luke John Smith , the executive producer was Ellie Bury",
+      "categories": [
+        {
+          "_": "Science",
+          "$": {
+            "domain": "https://www.theguardian.com/science/science"
+          }
+        },
+        {
+          "_": "Biology",
+          "$": {
+            "domain": "https://www.theguardian.com/science/biology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:31.952Z",
+      "created_at": "2026-12-16T12:50:31.952Z"
+    },
+    {
+      "id": 32496,
+      "source": "Interesting Engineering",
+      "title_en": "Tiny shrew found in US mountains becomes first new land mammal discovery in 88 years",
+      "description_en": "After an 88-year hiatus, a new mammal species, the Miipʉvʉchi shrew (Sorex miipuvuchi), has been...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/us-finds-new-land-mammal-in-80-years",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 11:30:40 +0000",
+      "author": "Muskan Bhatia",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:32.321Z",
+      "created_at": "2026-12-16T12:50:32.321Z"
+    },
+    {
+      "id": 32497,
+      "source": "Interesting Engineering",
+      "title_en": "25,402 feet down: China’s ‘Hainiu III’ sets new deep-sea drilling world record",
+      "description_en": "China has unlocked a new deep-sea power. The country has developed a powerful new underwater...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/innovation/chinas-deep-sea-drill-sets-world-record",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 09:03:16 +0000",
+      "author": "Mrigakshi Dixit",
+      "categories": [
+        "Innovation"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:32.321Z",
+      "created_at": "2026-12-16T12:50:32.321Z"
+    },
+    {
+      "id": 32498,
+      "source": "Nature Machine Intelligence",
+      "title_en": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.nature.com/articles/s42256-026-01355-0",
+      "image_url": null,
+      "pub_date": "2026-12-16T00:00:00.000Z",
+      "author": "Greta Ontrup",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:32.677Z",
+      "created_at": "2026-12-16T12:50:32.677Z"
+    },
+    {
+      "id": 32499,
+      "source": "Nature Machine Intelligence",
+      "title_en": "Cumulative agentic skill creation through autonomous development and evolution",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.nature.com/articles/s42256-026-01350-5",
+      "image_url": null,
+      "pub_date": "2026-12-16T00:00:00.000Z",
+      "author": "Xu Huang",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:32.677Z",
+      "created_at": "2026-12-16T12:50:32.677Z"
+    },
+    {
+      "id": 32500,
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia may not be restarting RTX 3070 Ti production after all",
+      "description_en": "RTX 3070 Ti factory restart rumors may be false: a reputable Chinese hardware modder says incoming GPUs use silicon from a stalled order.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/tfWBZZqGX9igb7KLpVrcMe-1920-80.jpg",
+      "pub_date": "Wed, 16 Dec 2026 12:45:00 +0000",
+      "author": " Zhiye Liu ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:32.861Z",
+      "created_at": "2026-12-16T12:50:32.861Z"
+    },
+    {
+      "id": 32501,
+      "source": "Tom's Hardware",
+      "title_en": "Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing'",
+      "description_en": "Tech provocateur Riley Walz set out to find out how little work he could actually do in the pursuit of an online associate's degree and discovered that an AI agent could do virtually all of his assignments — including navigating him through one-on-one meetings with instructors meant to catch cheating.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-engineer-used-an-ai-agent-to-complete-an-entire-associates-degree-without-learning-a-single-thing-riley-walz-even-used-ai-assistance-to-dodge-one-on-one-instructor-meetings-meant-to-combat-cheating",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/JhEhsXKBBg4CDijg8xHvk7-1920-80.png",
+      "pub_date": "Wed, 16 Dec 2026 12:20:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:32.862Z",
+      "created_at": "2026-12-16T12:50:32.862Z"
+    },
+    {
+      "id": 32502,
+      "source": "Tom's Hardware",
+      "title_en": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027",
+      "description_en": "Some OEM manufacturers are putting used memory chips on new phones to save on costs, with more considering engaging in the practice for the first time.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ce5RgnMaYwbBMisjZwL8LR-1920-80.png",
+      "pub_date": "Wed, 16 Dec 2026 11:55:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "DRAM",
+        "PC Components",
+        "RAM"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:32.862Z",
+      "created_at": "2026-12-16T12:50:32.862Z"
+    },
+    {
+      "id": 32503,
+      "source": "Tom's Hardware",
+      "title_en": "Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
+      "description_en": "Hard drive shortage hits even large customers like Backblaze — firm says it was pushed to by 20+ TB models, though it was shifting to bigger drives anyway",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/v6cCW4kZrWnXNzsfUDhn3U-1920-80.png",
+      "pub_date": "Wed, 16 Dec 2026 10:46:37 +0000",
+      "author": " Bruno Ferreira ",
+      "categories": [
+        "Storage",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:32.862Z",
+      "created_at": "2026-12-16T12:50:32.862Z"
+    },
+    {
+      "id": 32504,
+      "source": "CNBC Tech",
+      "title_en": "Wall Street under pressure as 2026 gains slip away",
+      "description_en": "Wall Street is under pressure as the major averages are on the verge of losing their gains for the year.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 12:10:11 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:32.893Z",
+      "created_at": "2026-12-16T12:50:32.893Z"
+    },
+    {
+      "id": 32505,
+      "source": "CNBC Tech",
+      "title_en": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "description_en": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 12:00:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:32.893Z",
+      "created_at": "2026-12-16T12:50:32.893Z"
+    },
+    {
+      "id": 32506,
+      "source": "CNBC Tech",
+      "title_en": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "description_en": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "image_url": null,
+      "pub_date": "Wed, 16 Dec 2026 10:21:11 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:32.893Z",
+      "created_at": "2026-12-16T12:50:32.893Z"
+    },
+    {
+      "id": 32507,
+      "source": "Product Hunt",
+      "title_en": "viewtower.ai",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/viewtower-ai",
+      "image_url": null,
+      "pub_date": "2026-12-14T16:13:36.000Z",
+      "author": "fmerian",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:33.812Z",
+      "created_at": "2026-12-16T12:50:33.812Z"
+    },
+    {
+      "id": 32508,
+      "source": "Product Hunt",
+      "title_en": "Blip AI for Linux",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "image_url": null,
+      "pub_date": "2026-12-10T21:19:35.000Z",
+      "author": "Ayush Bansal",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:33.812Z",
+      "created_at": "2026-12-16T12:50:33.812Z"
+    },
+    {
+      "id": 32509,
+      "source": "Backdoor (TG)",
+      "title_en": "Шредер теперь не может уничтожить документы — GPT-6.3 Astra спокойно восстановила ценные бумаги из мельчайших частиц.Налоговая бежит закупать ChatGPT.👍 Бэкдор",
+      "description_en": "Шредер теперь не может уничтожить документы — GPT-6.3 Astra спокойно восстановила ценные бумаги из мельчайших частиц.Налоговая бежит закупать ChatGPT.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34007",
+      "image_url": null,
+      "pub_date": "2026-12-16T07:39:10+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:34.336Z",
+      "created_at": "2026-12-16T12:50:34.336Z"
+    },
+    {
+      "id": 32510,
+      "source": "Backdoor (TG)",
+      "title_en": "MWS Cloud — топ-1 среди российских провайдеров инференса открытых LLM по версии TAdviser. Аналитики сравнили шесть площадок по выбору моделей, ценам и возможностям AI-платформы. Итог — 22,85 балла, пр",
+      "description_en": "MWS Cloud — топ-1 среди российских провайдеров инференса открытых LLM по версии TAdviser. Аналитики сравнили шесть площадок по выбору моделей, ценам и возможностям AI-платформы. Итог — 22,85 балла, причём за последний критерий компания получила максимум.Из каталога MWS GPT Model Hub в рейтинг вошли шесть открытых LLM:• GLM-5.3• DeepSeek-V4.1-Flash• Qwen3.6-35B-A3B• Gemma-4-31B-IT• GPT-OSS-120B• Kimi-K2.6Плюс эмбеддинги, реранкеры, распознавание и синтез речи. По ценам среди моделей на 40–500 млр",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34008",
+      "image_url": null,
+      "pub_date": "2026-12-16T08:01:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:34.337Z",
+      "created_at": "2026-12-16T12:50:34.337Z"
+    },
+    {
+      "id": 32511,
+      "source": "Backdoor (TG)",
+      "title_en": "GPT-6.3 распознает ваши пароли по видео — нейронка понимает, какие кнопки вы нажимаете всего лишь по движению пальцев. Грузим ролик, где человек набирает что-то на экране и в ответ получаем текст, пар",
+      "description_en": "GPT-6.3 распознает ваши пароли по видео — нейронка понимает, какие кнопки вы нажимаете всего лишь по движению пальцев. Грузим ролик, где человек набирает что-то на экране и в ответ получаем текст, пароль, сообщение и прочее.Приватность убита, официально.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34009",
+      "image_url": null,
+      "pub_date": "2026-12-16T08:21:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:34.337Z",
+      "created_at": "2026-12-16T12:50:34.337Z"
+    },
+    {
+      "id": 32512,
+      "source": "Backdoor (TG)",
+      "title_en": "AGI на базе:",
+      "description_en": "AGI на базе:",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34010",
+      "image_url": "https://cdn4.telesco.pe/file/HpvgrOdfIichqOoZHE3qCHSEDNK8nSjeUeb9XClwfq8gTOMWN0AVZWu28-lNzz9ewrfE0NNZ5uG2VgOlvLbEhmEdkxF4SOJLoHNodULmlKsZBxrwFffOe1TSdA8oZdDdYqqK4U1_bhN7mDXnHN0J9FZ20jM5mYA2-EQksC3pbZQQMuOwWE86n05v6AS2OXm-pn2hRN3CFEe_Ts9h3Vd1SA-86nt7kDImbGfgK8krv-gARZVtDCQ7Kek_ud58m2n6lwAVxiijb_R0NAZYMMnzrFSPAuzsqoaOYw_675RZt6bI5Y2zWzVpj-6P8Y6W3inV2XIQMh5YBQlBKXYai1SK2Q.jpg",
+      "pub_date": "2026-12-16T09:11:52+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:34.337Z",
+      "created_at": "2026-12-16T12:50:34.337Z"
+    },
+    {
+      "id": 32513,
+      "source": "Backdoor (TG)",
+      "title_en": "AI-коллекция Сбера пополнилась: встречаем новый символ года. Дракон, Змея, Лошадь — и теперь Огненная Коза. Сбер выпустил четвёртую монету в ежегодной коллекции.Её дизайн разработала собственная нейро",
+      "description_en": "AI-коллекция Сбера пополнилась: встречаем новый символ года. Дракон, Змея, Лошадь — и теперь Огненная Коза. Сбер выпустил четвёртую монету в ежегодной коллекции.Её дизайн разработала собственная нейросеть Kandinsky. На монете Коза изображена на вершине скалы — символ уверенности и стремления вперёд, а объёмный рельеф придаёт изображению глубину. По-настоящему необычный и редкий новогодний подарок.Приобрести монету можно в офисах Сбера а проверить наличие — на сайте.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34011",
+      "image_url": null,
+      "pub_date": "2026-12-16T09:26:11+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:34.337Z",
+      "created_at": "2026-12-16T12:50:34.337Z"
+    },
+    {
+      "id": 32514,
+      "source": "Backdoor (TG)",
+      "title_en": "Забираем бесплатный Skydive — разрабы Steelman Labs запустили полную опен-сорс замену ИИ-агентам OpenAI без огромных денег за подписку.• Parakeet локально слушает и распознает речь, в том числе на рус",
+      "description_en": "Забираем бесплатный Skydive — разрабы Steelman Labs запустили полную опен-сорс замену ИИ-агентам OpenAI без огромных денег за подписку.• Parakeet локально слушает и распознает речь, в том числе на русском языке.• Планирует действия любая LLM с поддержкой OpenAI Responses API. • VLA-модель Dexter-1 на 0,8 млрд параметров от разрабов управляет курсором вашего компа.• Агент начинает выполнять задачи еще до окончания вашей фразы, меняя план в реальном времени.• Можно также прервать выполнение задачи",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34012",
+      "image_url": null,
+      "pub_date": "2026-12-16T10:00:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:34.337Z",
+      "created_at": "2026-12-16T12:50:34.337Z"
+    },
+    {
+      "id": 32515,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "GPT-6.3 Astra восстановила уничтоженные шредером документы за считанные минутыНейронка просчитала все возможные комбинации и корректно растасовала отсканированные фрагменты. По словам автора экспериме",
+      "description_en": "GPT-6.3 Astra восстановила уничтоженные шредером документы за считанные минутыНейронка просчитала все возможные комбинации и корректно растасовала отсканированные фрагменты. По словам автора эксперимента Thijs, нейросеть не видела оригиналы картинок до того, как они были уничтожены шредером. Самое сложное было разложить, перевернуть и отсканировать обрывки бумаги, при этом не психанув на пол пути.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37713",
+      "image_url": null,
+      "pub_date": "2026-12-16T12:14:41+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:34.405Z",
+      "created_at": "2026-12-16T12:50:34.405Z"
+    },
+    {
+      "id": 32516,
+      "source": "XOR Journal (TG)",
+      "title_en": "У налоговой появился новый любимый инструмент: GPT-6.3 Astra научилась восстанавливать документы после шредера 🫨Парень уничтожил четыре документа, сфотографировал получившиеся обрывки и скормил их не",
+      "description_en": "У налоговой появился новый любимый инструмент: GPT-6.3 Astra научилась восстанавливать документы после шредера 🫨Парень уничтожил четыре документа, сфотографировал получившиеся обрывки и скормил их нейронке. Всего за 20 минут Astra восстановила все документы, не зная при этом ни исходного количества листов, ни их содержания.Передайте бухгалтерии, что теперь всё надо жечь дотла 😕@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10757",
+      "image_url": null,
+      "pub_date": "2026-12-16T07:40:48+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:34.435Z",
+      "created_at": "2026-12-16T12:50:34.435Z"
+    },
+    {
+      "id": 32517,
+      "source": "XOR Journal (TG)",
+      "title_en": "Жуть: учёные начали выращивать мини-мозги прямо на кремниевых пластинах — так они хотят создать компьютеры нового поколения для ИИ.Исследователи из Китая вырастили и соединили 800 мини-мозгов из челов",
+      "description_en": "Жуть: учёные начали выращивать мини-мозги прямо на кремниевых пластинах — так они хотят создать компьютеры нового поколения для ИИ.Исследователи из Китая вырастили и соединили 800 мини-мозгов из человеческих стволовых клеток на одной пластине. В такой гибридной системе вычисления будут выполнять живые нейроны, а кремниевые чипы — считывать и стимулировать их сигналы.И даже это еще не всё: в планах у безумцев построить семитонный биокомпьютер из 1000 таких пластин, на каждой из которых будет до 8",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10758",
+      "image_url": "https://cdn4.telesco.pe/file/L5cwbmt2IngZou6aJxqyElB0aUfvYvIiZCJhTOyD2S_fviHq2d81eO2mZPEFEC_e3Ho_NiV68scPpzBtgIfzjSrEQhl0xT7-lwUxWiNHuoXNRuiDyqNrPHkD1xBa88-xj0dreY4nnKIR6JsA8T3V8rTL3qPESchlb4q5H2oSJkfoh4pMUCkfgL1_S7kLw9xOBq571wqxEJGyZ7ZJEA3HqRqNQ4Oj7JCQ6mpiVq29tzmuHLxb-YGGoisVcvWdknaedsUEt7ED1ENsjhkWYGdb8kOQHJenNEL1SjbZCUF8EaIbhtgVCqICekQ7gMgf9Nd0cEWm5nyZleOamLTYwxJTUw.jpg",
+      "pub_date": "2026-12-16T12:12:49+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:34.435Z",
+      "created_at": "2026-12-16T12:50:34.435Z"
+    },
+    {
+      "id": 32518,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🎁 Новый смартфон Samsung Galaxy + связь от МТС в подарок Встречайте смартфон Galaxy A57 с поддержкой 5G и полезными возможностями на каждый день! 🤖 Galaxy AI поможет удалить лишнее с фото, выбрать л",
+      "description_en": "🎁 Новый смартфон Samsung Galaxy + связь от МТС в подарок Встречайте смартфон Galaxy A57 с поддержкой 5G и полезными возможностями на каждый день! 🤖 Galaxy AI поможет удалить лишнее с фото, выбрать лучшие эмоции и найти информацию прямо с экрана.📸 Камера 50 МП с OIS и Nightography позволит делать красивые снимки даже при слабом освещении.📱 Ультратонкий корпус сочетает стиль и удобство. Покупайте Samsung Galaxy A57 в салоне МТС и получайте связь в подарок!",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3968",
+      "image_url": "https://cdn4.telesco.pe/file/aacbr8JEEJYlXilxVykpK0tAYJm3OSbQOASRqReghcA_nin61emtGm9lPRc273iXlgj2zS-zp7oK_KBlqdDoC6WxpB81cSjzfuXyIcgW1RiMkb_bEK31sFL4OmkyNux_2K_J39JKzvagNSVzxUf2XC_Pco7bqxcfsOwgwR9EJfChaLhuPB7W5yidml_4GOIGbU7OleYj4L_8kPSizMkR4Df_oBdFo9UiKkcciTEG45lwEULCrywCmBTWMNBjUCf_EZawbBeApdCW6ewAigCgQZmt27LEHRSUDCoHSaYSqqp1k_Mj5_cSlJJbBOhQaEZc_qnzFPYMX_mjQ5NtroblUQ.jpg",
+      "pub_date": "2026-12-16T09:05:11+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:34.842Z",
+      "created_at": "2026-12-16T12:50:34.842Z"
+    },
+    {
+      "id": 32519,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🎓 ИИ-агент окончил вуз за студента Программист Райли Уолз поступил на двухлетнюю программу в аккредитованный американский онлайн-университет Ньюлейн и доверил все 22 курса — по философии, истории Евр",
+      "description_en": "🎓 ИИ-агент окончил вуз за студента Программист Райли Уолз поступил на двухлетнюю программу в аккредитованный американский онлайн-университет Ньюлейн и доверил все 22 курса — по философии, истории Европы, политологии, бизнесу и другим предметам — ИИ-агенту.🤖 Чтобы вуз ничего не заподозрил, Уолз настроил бота работать только днем, выполнять задания по одному и делать перерывы в случайное время. Тексты нейросеть писала как троечник: использовала разговорную речь и сленг, а еще нарочно допускала о",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3969",
+      "image_url": null,
+      "pub_date": "2026-12-16T12:05:33+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:34.842Z",
+      "created_at": "2026-12-16T12:50:34.842Z"
+    },
+    {
+      "id": 32520,
+      "source": "Hi, AI English (TG)",
+      "title_en": "🎁 9-Year-Old British Boy 3D-Prints a Wheelchair for a Toddler He'd Never MetNine-year-old Zach used a 3D printer his grandfather had given him for his birthday to build a wheelchair for three-year-ol",
+      "description_en": "🎁 9-Year-Old British Boy 3D-Prints a Wheelchair for a Toddler He'd Never MetNine-year-old Zach used a 3D printer his grandfather had given him for his birthday to build a wheelchair for three-year-old Romeo. The toddler was born with cerebral palsy, relying on being carried or pushed around in a stroller.The 3D-printed wheelchair comes with a tray, a cupholder, and safety harnesses. Zach made it out of blue plastic, which is Romeo's favorite color. The two boys met for the first time on Decembe",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3014",
+      "image_url": "https://cdn4.telesco.pe/file/oU53amWhgMIp6dtecxaZtLpeWaXSHdyKelygB93LTCNL46d4mPg6XIstUOLDDAnwI6I0eO0bAOh2QOWNJ3s1eyUYeBhuOH1_i6E7-fnVTYSXKyYutNs25hE7U97Yfjxc1wXrOLyd7SLc9pdLHa5GfPGZqvyBMaJStAfVySQ6HcNr7tZnaU4q8MaVbSAvjJBzdeu7bmorLOhp8yM1cHq5X3VMXidKNXPVITlBljSdgKv2We0b09cuvWTDErKAHB352lMw6MwlV3WAMfL-hjE3xnItTy15YFCrXue5I3ap0S4c478FZuJOxwpO-PvMmC9-pukXQjD90x_Ih8iIc8DdLw.jpg",
+      "pub_date": "2026-12-16T07:02:54+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:34.990Z",
+      "created_at": "2026-12-16T12:50:34.990Z"
+    },
+    {
+      "id": 32521,
+      "source": "Hi, AI English (TG)",
+      "title_en": "🎓 AI Agent Earns a College Degree for a StudentSoftware engineer Riley Walz enrolled in a two-year program at Newlane, an accredited US online university, and handed all 22 courses — in philosophy, E",
+      "description_en": "🎓 AI Agent Earns a College Degree for a StudentSoftware engineer Riley Walz enrolled in a two-year program at Newlane, an accredited US online university, and handed all 22 courses — in philosophy, European history, political science, business, and other subjects — over to an AI agent.🤖 To keep the university from suspecting anything, Walz set the bot to work only during the day, complete assignments one at a time, and take breaks at random times. The AI wrote its essays like a C student: it u",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3015",
+      "image_url": null,
+      "pub_date": "2026-12-16T12:14:24+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:34.990Z",
+      "created_at": "2026-12-16T12:50:34.990Z"
+    },
+    {
+      "id": 32522,
+      "source": "AI Post (TG)",
+      "title_en": "❗️ A Moscow firm used Claude to lure job seekers into Russia's armyThey were promised noncombat jobs as drivers, plumbers and technicians, a one-time payment of about $15,000 and around $2,500 a month",
+      "description_en": "❗️ A Moscow firm used Claude to lure job seekers into Russia's armyThey were promised noncombat jobs as drivers, plumbers and technicians, a one-time payment of about $15,000 and around $2,500 a month. Anthropic says recruits were meant to be enlisted as frontline soldiers, and the one-time payment was never meant to be paid in full.At least 52 people at a Moscow software company, a front for the scheme, targeted job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Co",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9125",
+      "image_url": "https://cdn4.telesco.pe/file/bNhP612BZSy3GsTvnzz-jDrO2SOUl5I-e4SUNS_xNg806AYNBWphORgVwezhSHSKO2BgtBMMPAqlrnYk6GVG0OT_lC4LHOnmBG3gpZQioZzAyTXkov3Gw42zR8ug2zKOUBLHQgLUq0UuE903LayEE_T3URFaGLFUhRM1n8WZv4Jk5jtEgLuAkqLGZGXKMcrqD-bwT6tsZzcVoiTNvlBWEBdbIrprl6SIjgPOyEhnDSU-N6OeTi67D_5TY7ImFaWGBgiSuneGBoMZ1iFyP3-gOgaN64438fysFww_GVw_QVerig6ilA99hka-O8CQBbdx0rRhW3AuHi4atKvCZr074g.jpg",
+      "pub_date": "2026-12-16T07:29:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:35.124Z",
+      "created_at": "2026-12-16T12:50:35.124Z"
+    },
+    {
+      "id": 32523,
+      "source": "AI Post (TG)",
+      "title_en": "❗️Anthropic co-founder Jack Clark says 2027 will feel like “10 times this year.”AI is about to do to science and robotics what it did to coding, ushering in a new age of discovery driven by AI systems",
+      "description_en": "❗️Anthropic co-founder Jack Clark says 2027 will feel like “10 times this year.”AI is about to do to science and robotics what it did to coding, ushering in a new age of discovery driven by AI systems conducting frontier research.Interesting that Anthropic is now pointing to robotics as well. Anyways, crazy times ahead. I think that’s for sure now.💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9126",
+      "image_url": null,
+      "pub_date": "2026-12-16T10:06:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:35.124Z",
+      "created_at": "2026-12-16T12:50:35.124Z"
+    },
+    {
+      "id": 32524,
+      "source": "AI Post (TG)",
+      "title_en": "❗️New Anthropic report: If you want to see what recursive self-improvement looks like in practice, have a look at these numbers: Anthropic now has about 43,000 Claude agents running at any one time. I",
+      "description_en": "❗️New Anthropic report: If you want to see what recursive self-improvement looks like in practice, have a look at these numbers: Anthropic now has about 43,000 Claude agents running at any one time. It has 5,300 employees.In October, those agents needed 3.8 hours to get through as much work as in all of March, Anthropic estimates. In February, Claude led under 1% of the company's AI R&D. By August it was 26%.Claude's capability score has climbed more than twice as fast since late 2025 as in the ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9127",
+      "image_url": "https://cdn4.telesco.pe/file/Dv0jH0taJqjuALnv1R1wstJ_LxIgAsudhYHQp2H3gE4fFWTmYAHosxoQm7M151zcAOJ-cOtIgiAINPWFeTTizbnMt5Chq0pLd8ahi30ajCQ1sak6Im_wy1IQKFDYLe4godspggSZE4WREZIZifH3YT8Q6VeTF59qbrvQlW7k41mBz61mv35QUBf2IDdvqoXPXpOiZYxVdX3Sy1_aAgleYA2TUHJfzvaDhcAZaAZXjMNw7LVIIUfoN2wCQnraPsw1bG5Mb6lE5BSqLtwdDOf6s4fGVEpzJnrS2LIOs6J0IRFYNkNozAq6MfzgoLEROiQQ90HbVpCSLmTC-WlUNwGCow.jpg",
+      "pub_date": "2026-12-16T12:34:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:35.124Z",
+      "created_at": "2026-12-16T12:50:35.124Z"
+    },
+    {
+      "id": 32525,
+      "source": "Habr (TG)",
+      "title_en": "«Тушка», которая слетала на водороде задолго до обещаний AirbusAirbus обещал водородный самолёт к 2035 году, а теперь говорит уже про 2040-е. А в апреле 1988-го в Жуковском на водороде поднялась самая",
+      "description_en": "«Тушка», которая слетала на водороде задолго до обещаний AirbusAirbus обещал водородный самолёт к 2035 году, а теперь говорит уже про 2040-е. А в апреле 1988-го в Жуковском на водороде поднялась самая обычная с виду «тушка».В хвосте салона у Ту-155 вместо кресел стоял термос размером с комнату, а внутри плескался жидкий водород при −253 °C.Водородный двигатель для него собрали в Куйбышеве люди, которые до этого делали двигатели для лунной ракеты. Проект назывался «Холод», с названием, видимо, ос",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70287",
+      "image_url": "https://cdn4.telesco.pe/file/C1hjRWDrhRVMmYwH495jQN-tF_94sWTG7hjKYvH_zpRnHL8yiLz5HVaZRiLG6-zzGw2NCexzSiOgLZEml1raF05O5j6IlLEK_zZxeFIVKJ4wXQh35gS7I084g-uF38cxhZuTtJa5fj_0B2rZ1Bh7HdTsAi6JiOCFr15qvT-vo6DL-l7prXctnKc78w4F0-mBK91PcE-f1wDca_oXDP8dAr_-eyFGcy9P3w4dtW8zkrvwkfmq-c5COKN_5kzg2ygAI0soaRo-55lz41MnFIJsBW0DI_U2SLhlfwGigP2EkCOGEeBfy9DJC8B26TRut6BYnH4PyAfyjvlbUpN4EIjv1A.jpg",
+      "pub_date": "2026-12-16T10:01:46+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:37.509Z",
+      "created_at": "2026-12-16T12:50:37.509Z"
+    },
+    {
+      "id": 32526,
+      "source": "Habr (TG)",
+      "title_en": "⚡ Новости к этому часубустануть канал 👉👩‍💻 Представлен открытый проект RSCode — VS Code переписали на Rust с помощью нейросетей🖥 На Reddit появилась проверка возраста и ограничения для несовершенн",
+      "description_en": "⚡ Новости к этому часубустануть канал 👉👩‍💻 Представлен открытый проект RSCode — VS Code переписали на Rust с помощью нейросетей🖥 На Reddit появилась проверка возраста и ограничения для несовершеннолетних [IMG]🤏 Вышел открытый проект TailRemote размером менее 1 МБ для удалённого управления ПК из браузера🕷 В Google Antigravity обнаружили влияющий на срок службы SSD баг🕹️ Nintendo ужесточит правила публикации игр в цифровом магазине eShop для борьбы с низкокачественными проектами🆕 В Microso",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70288",
+      "image_url": "https://cdn4.telesco.pe/file/C_jVJrQKiSD-iSXizQTHFjuxCbwUs8lRFPg7plcBRKCfiM01-lA08x_sVYwk-2XsGau_ZoZLlOw5ZetdvhHvr_D56_nAQsDNebep6J69bujalguM20SbAgI1vHpONM45mxOxbQOgs2rvX2Lifm7by7qH9HMIHNkHUIb1kDoRJF_mJKJ7JmVRVCZQz90NqOt-u6E3ZfGGf12rUNfQa2KiAUxY_S-8N-Ev4s2SXewWnsISaFL9qKV2_bOZDWnP2qX-rDT5dMc-zPT28Ukla9U1dQf80E69CSgCsmo1jpAkPIium2ZSAZ4K-DbFz4NLBfbQ9YLEhR6VqrcrTWup3yFN0Q.jpg",
+      "pub_date": "2026-12-16T12:08:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:37.509Z",
+      "created_at": "2026-12-16T12:50:37.509Z"
+    },
+    {
+      "id": 32527,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🌀 Anthropic's Jack Clark says the singularity started this summerClark told a London conference he's now spending all his time preparing for it.• His evidence is the recent AI-assisted math results, ",
+      "description_en": "🌀 Anthropic's Jack Clark says the singularity started this summerClark told a London conference he's now spending all his time preparing for it.• His evidence is the recent AI-assisted math results, including a mathematician's claim that Claude solved the Riemann hypothesis• He expects similar discoveries to sweep through the sciences• Queen Mary's Gina Neff calls the term science fiction and wants accountability from the labs instead",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1325",
+      "image_url": null,
+      "pub_date": "2026-12-16T09:17:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-16T12:50:37.910Z",
+      "created_at": "2026-12-16T12:50:37.910Z"
+    },
+    {
+      "id": 32528,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔭 LLM agents tried to discover the physics of fake universes, and the best ones passed under 75% of themFlatiron and NYU researchers tested 16 models on 22 simulated worlds. Several fit the trajector",
+      "description_en": "🔭 LLM agents tried to discover the physics of fake universes, and the best ones passed under 75% of themFlatiron and NYU researchers tested 16 models on 22 simulated worlds. Several fit the trajectories well without being able to explain the physics.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1326",
+      "image_url": null,
+      "pub_date": "2026-12-16T12:18:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-16T12:50:37.910Z",
+      "created_at": "2026-12-16T12:50:37.910Z"
     }
   ]
 }
