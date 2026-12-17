@@ -710529,6 +710529,1430 @@
       "priority": "hot",
       "fetchedAt": "2026-12-17T10:25:50.561Z",
       "created_at": "2026-12-17T10:25:50.561Z"
+    },
+    {
+      "id": 32651,
+      "source": "Ars Technica",
+      "title_en": "Science Corp. is making a \"living\" brain implant",
+      "description_en": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg",
+      "pub_date": "Thu, 17 Dec 2026 13:00:01 +0000",
+      "author": "\n                    Emily Mullin, Wired.com\n                ",
+      "categories": [
+        "Science",
+        "Parkinson's disease",
+        "syndication"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:08.832Z",
+      "created_at": "2026-12-17T15:38:08.832Z"
+    },
+    {
+      "id": 32652,
+      "source": "Ars Technica",
+      "title_en": "Open models had a moment this year: Here's what you need to know about them.",
+      "description_en": "Experts explain why open models don’t work quite like open source software.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
+      "pub_date": "Thu, 17 Dec 2026 12:00:05 +0000",
+      "author": "\n                    Samuel Axon\n                ",
+      "categories": [
+        "AI",
+        "Features",
+        "agentic AI",
+        "Agentic AI Foundation",
+        "large language models",
+        "Linux Foundation",
+        "Mark Collier",
+        "Mark Surtani",
+        "Ming-Yu Liu",
+        "NVIDIA",
+        "open source",
+        "Open weights AI",
+        "open-weights models",
+        "PyTorch",
+        "red hat",
+        "Stephen Watt"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:08.832Z",
+      "created_at": "2026-12-17T15:38:08.832Z"
+    },
+    {
+      "id": 32653,
+      "source": "The Verge AI",
+      "title_en": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "description_en": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.\nAs users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "image_url": null,
+      "pub_date": "2026-12-17T13:30:00.000Z",
+      "author": "Mia Sato",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:08.843Z",
+      "created_at": "2026-12-17T15:38:08.843Z"
+    },
+    {
+      "id": 32654,
+      "source": "The Decoder",
+      "title_en": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+      "description_en": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000 lines of garbled historical handwriting in a single hour, a task that would be nearly impossible to do by hand.\nThe article AI models uncover earliest known Shakespeare court document from 1593 in digi",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 15:19:58 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Short News",
+        "Claude",
+        "Glyph Machina"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:09.370Z",
+      "created_at": "2026-12-17T15:38:09.370Z"
+    },
+    {
+      "id": 32655,
+      "source": "The Decoder",
+      "title_en": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+      "description_en": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive.\nThe article Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon appeared first on ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/pi1_main_compressed.mp4",
+      "pub_date": "Thu, 17 Dec 2026 15:06:45 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Physical Intelligence",
+        "Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:09.370Z",
+      "created_at": "2026-12-17T15:38:09.370Z"
+    },
+    {
+      "id": 32656,
+      "source": "The Decoder",
+      "title_en": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "description_en": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the researcher recommend moving quickly to post-quantum cryptography.\nThe article GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryptio",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 12:47:00 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "cryptography"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.370Z",
+      "created_at": "2026-12-17T15:38:09.370Z"
+    },
+    {
+      "id": 32657,
+      "source": "The Decoder",
+      "title_en": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+      "description_en": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets.\nThe article OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time appeared first on T",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 12:03:01 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and safety",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.371Z",
+      "created_at": "2026-12-17T15:38:09.371Z"
+    },
+    {
+      "id": 32658,
+      "source": "The Decoder",
+      "title_en": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+      "description_en": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Speech-to-Speech Index. Live 1 targets production voice agents with support for more than 70 languages.\nThe article Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations appeare",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 11:56:38 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Gemini",
+        "Google"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.371Z",
+      "created_at": "2026-12-17T15:38:09.371Z"
+    },
+    {
+      "id": 32659,
+      "source": "The Decoder",
+      "title_en": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+      "description_en": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatbot for accounts belonging to children under 13 without parental consent.\nThe article Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 10:49:51 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and education",
+        "Google"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.371Z",
+      "created_at": "2026-12-17T15:38:09.371Z"
+    },
+    {
+      "id": 32660,
+      "source": "The Decoder",
+      "title_en": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+      "description_en": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations \"Fake News\" and is due to testify before the Senate on Thursday.\nThe article Reports detail a $",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 10:27:01 +0000",
+      "author": "Maximilian Schreiner",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "China",
+        "Nvidia",
+        "USA"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.371Z",
+      "created_at": "2026-12-17T15:38:09.371Z"
+    },
+    {
+      "id": 32661,
+      "source": "MIT Technology Review",
+      "title_en": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "description_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 13:10:00 +0000",
+      "author": "Thomas Macaulay",
+      "categories": [
+        "The Download"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.470Z",
+      "created_at": "2026-12-17T15:38:09.470Z"
+    },
+    {
+      "id": 32662,
+      "source": "MIT Technology Review",
+      "title_en": "Why is the world so worried about China’s control of rare earths?",
+      "description_en": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "author": "Casey Crownhart",
+      "categories": [
+        "Climate change and energy",
+        "App",
+        "Summary",
+        "The Spark"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.470Z",
+      "created_at": "2026-12-17T15:38:09.470Z"
+    },
+    {
+      "id": 32663,
+      "source": "Hugging Face Blog",
+      "title_en": "SmolSwarm: learning to collaborate through self-distillation",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/smolswarm",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.543Z",
+      "created_at": "2026-12-17T15:38:09.543Z"
+    },
+    {
+      "id": 32664,
+      "source": "MarkTechPost",
+      "title_en": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+      "description_en": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. […]\nThe post Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 14:14:33 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Python",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:09.734Z",
+      "created_at": "2026-12-17T15:38:09.734Z"
+    },
+    {
+      "id": 32665,
+      "source": "Google AI Blog",
+      "title_en": "What artists taught us about creative tools in 2026",
+      "description_en": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
+      "pub_date": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "author": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Mira Lane"
+        ],
+        "title": [
+          "VP"
+        ],
+        "department": [
+          "Technology & Society"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "categories": [
+        "AI",
+        "Arts & Culture",
+        "Gemini models",
+        "Google DeepMind"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:09.740Z",
+      "created_at": "2026-12-17T15:38:09.740Z"
+    },
+    {
+      "id": 32666,
+      "source": "The Guardian AI",
+      "title_en": "House voting under way in effort to override Trump’s veto of Epstein bill – live",
+      "description_en": "Trump called his last-minute veto ‘courageous’ and vowed to repeatedly veto future Epstein bills, despite not having that power\n\nHouse to vote on overriding Trump veto of Epstein bill\n\nSign up for the Breaking News US email\n\nThe House debate on overriding Donald Trump’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET. That will be followed by the vote which is scheduled for 10.15am.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "image_url": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=140&quality=85&auto=format&fit=max&s=0921f8f760f48f57dbdddae3535f61d4",
+      "pub_date": "Thu, 17 Dec 2026 15:36:02 GMT",
+      "author": "Lucy Campbell (now) and Taz Ali (earlier)",
+      "categories": [
+        {
+          "_": "Jeffrey Epstein",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/jeffrey-epstein"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US Congress",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-congress"
+          }
+        },
+        {
+          "_": "House of Representatives",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/house-of-representatives"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "Republicans",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/republicans"
+          }
+        },
+        {
+          "_": "Democrats",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/democrats"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:09.985Z",
+      "created_at": "2026-12-17T15:38:09.985Z"
+    },
+    {
+      "id": 32667,
+      "source": "The Guardian AI",
+      "title_en": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+      "description_en": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original\n\nGet our weekend culture and lifestyle email\n\nNas Nakarus’s video game is tedious – which is why it’s kind of genius. It’s called Needle in a Haystack Simulator. The goal is right there in the title: to win, you must sort through 5m strands of hay to locate a single needle.\nWhen I speak to Nakarus, who leads Studio BitDot in the UK, it’s past midnight in mid-November and",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+      "image_url": "https://i.guim.co.uk/img/media/434aa4aecd14c13dcc5542b4e7e0cede2117273c/0_0_1130_904/master/1130.jpg?width=140&quality=85&auto=format&fit=max&s=99f0bb07d27907c4cb4794afd524ea07",
+      "pub_date": "Thu, 17 Dec 2026 14:00:42 GMT",
+      "author": "Jackson Ryan",
+      "categories": [
+        {
+          "_": "Games",
+          "$": {
+            "domain": "https://www.theguardian.com/games/games"
+          }
+        },
+        {
+          "_": "Culture",
+          "$": {
+            "domain": "https://www.theguardian.com/culture/culture"
+          }
+        },
+        {
+          "_": "Mobile games",
+          "$": {
+            "domain": "https://www.theguardian.com/games/mobile"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Steam",
+          "$": {
+            "domain": "https://www.theguardian.com/games/steam"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:09.985Z",
+      "created_at": "2026-12-17T15:38:09.985Z"
+    },
+    {
+      "id": 32668,
+      "source": "The Guardian AI",
+      "title_en": "HSBC prevents AI agents from accessing customer accounts",
+      "description_en": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology\nHSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”.\nThe leading British bank, which has 41 million global customers, said banking needed a “safe route” for agents before it fully embraced the technology and let customers connect a third party’s AI tools to their accounts.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "image_url": "https://i.guim.co.uk/img/media/de38ed069a25b74ed73272559d522330463e1147/292_30_3679_2942/master/3679.jpg?width=140&quality=85&auto=format&fit=max&s=c88f234ffce2fa0266d72302365121e8",
+      "pub_date": "Thu, 17 Dec 2026 13:33:05 GMT",
+      "author": "Dan Milmo Global technology editor",
+      "categories": [
+        {
+          "_": "HSBC",
+          "$": {
+            "domain": "https://www.theguardian.com/business/hsbcholdings"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Banking",
+          "$": {
+            "domain": "https://www.theguardian.com/business/banking"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Technology sector",
+          "$": {
+            "domain": "https://www.theguardian.com/business/technology"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Europe",
+          "$": {
+            "domain": "https://www.theguardian.com/world/europe-news"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Meta",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/meta"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Consumer affairs",
+          "$": {
+            "domain": "https://www.theguardian.com/money/consumer-affairs"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.985Z",
+      "created_at": "2026-12-17T15:38:09.985Z"
+    },
+    {
+      "id": 32669,
+      "source": "The Guardian AI",
+      "title_en": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+      "description_en": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story\nAn AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers.\nAccording to Entertainment Weekly, Gable, who died in 1960 aged 59, will appear in a short-form story The King of Hollywood alongside the licensed image of Bettie Page, the celebrated 1950s model, on the",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+      "image_url": "https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=42aec50d8c3e0f42e28705e0f0b48031",
+      "pub_date": "Thu, 17 Dec 2026 12:02:40 GMT",
+      "author": "Andrew Pulver",
+      "categories": [
+        {
+          "_": "Film",
+          "$": {
+            "domain": "https://www.theguardian.com/film/film"
+          }
+        },
+        {
+          "_": "Romance films",
+          "$": {
+            "domain": "https://www.theguardian.com/film/romance"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Culture",
+          "$": {
+            "domain": "https://www.theguardian.com/culture/culture"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.985Z",
+      "created_at": "2026-12-17T15:38:09.985Z"
+    },
+    {
+      "id": 32670,
+      "source": "The Guardian AI",
+      "title_en": "The law needs to protect both AI innovation and human knowledge | Stephen LaPorte",
+      "description_en": "The Wikimedia Foundation’s general counsel argues that if courts choose between two absolutes, we’ll all lose\nThe solution to our high-stakes battles over AI and copyright is expanding beyond an all-or-nothing framework of fair use, instead looking to one that gets specific about the ways content is used, and to what end.\nDespite the extreme arguments that either let tech companies off the hook or limit access to content, there remains another path through this copyright battle that starts to pu",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
+      "image_url": "https://i.guim.co.uk/img/media/8c896b79ac27be5f4b21850d59fedbc37f295094/232_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=f89ae731a8df9333f0a019198fdb16b6",
+      "pub_date": "Thu, 17 Dec 2026 12:00:39 GMT",
+      "author": "Stephen LaPorte",
+      "categories": [
+        {
+          "_": "Wikipedia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/wikipedia"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Intellectual property",
+          "$": {
+            "domain": "https://www.theguardian.com/law/intellectual-property"
+          }
+        },
+        {
+          "_": "Law (US)",
+          "$": {
+            "domain": "https://www.theguardian.com/law/law-us"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:09.985Z",
+      "created_at": "2026-12-17T15:38:09.985Z"
+    },
+    {
+      "id": 32671,
+      "source": "Interesting Engineering",
+      "title_en": "US Army tests 150-ton autonomous ship on 90-day mission with six supply runs",
+      "description_en": "The US Army has begun a 90-day mission using an autonomous vessel from Charleston, South...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/army-autonomous-surface-vessel-resupply-mission",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 13:15:40 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:10.445Z",
+      "created_at": "2026-12-17T15:38:10.445Z"
+    },
+    {
+      "id": 32672,
+      "source": "Interesting Engineering",
+      "title_en": "US-built driverless MUSKOX passes Army evaluation, targets frontline resupply",
+      "description_en": "American Rheinmetall said its autonomous MUSKOX supply vehicle successfully undertook evaluation as a part of...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/rheinmetall-muskox-us-army-evaluation",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 13:06:50 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:10.445Z",
+      "created_at": "2026-12-17T15:38:10.445Z"
+    },
+    {
+      "id": 32673,
+      "source": "Interesting Engineering",
+      "title_en": "US-built smart insole reads ground forces from 16 sensors to estimate joint strain",
+      "description_en": "A robotics team at Sandia National Laboratories has built a smart insole with 16 sensors...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/sandia-smart-insole-workers-joint",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 12:59:06 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:10.445Z",
+      "created_at": "2026-12-17T15:38:10.445Z"
+    },
+    {
+      "id": 32674,
+      "source": "Tom's Hardware",
+      "title_en": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
+      "description_en": "The theft has been going on for months and even involved employees working directly on the production line.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/jBucZjroVBQrZ2kdWyG5bb-1920-80.png",
+      "pub_date": "Thu, 17 Dec 2026 15:15:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Semiconductors",
+        "Tech Industry",
+        "Manufacturing"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32675,
+      "source": "Tom's Hardware",
+      "title_en": "AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case",
+      "description_en": "AceMagic has rejigged its Retro X5 NES-a-like mini PC, powering it with an AMD Ryzen AI 9 365 this time, and packing 32GB of soldered LPDDR5-7500 RAM. It offers nostalgic looks for retro fans, plus quiet and capable performance.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/EEp3qs6peojBimGsHEb4SY-1920-80.jpg",
+      "pub_date": "Thu, 17 Dec 2026 15:00:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Mini PCs",
+        "Desktops"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32676,
+      "source": "Tom's Hardware",
+      "title_en": "‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action",
+      "description_en": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/aoANFKrKBsUQLwvN699Ga3-1920-80.jpg",
+      "pub_date": "Thu, 17 Dec 2026 14:50:51 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Cloud Storage",
+        "Software",
+        "Applications"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32677,
+      "source": "Tom's Hardware",
+      "title_en": "$80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS",
+      "description_en": "YouTuber RandomGaminginHD picked up a Barco MXRT-6700, an $80 GPU for medical imaging and turned it into a budget gaming graphics card.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/9vWFUBkoDwAeTRZ7Ge7qbT-1920-80.jpg",
+      "pub_date": "Thu, 17 Dec 2026 13:35:00 +0000",
+      "author": " Zhiye Liu ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32678,
+      "source": "Tom's Hardware",
+      "title_en": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache",
+      "description_en": "A newly-leaked render of the Intel Nova Lake desktop CPU appears to confirm rumors of a 144 MB \"BFC\" cache. This dramatic CPU upgrade should help Intel claw back the memory latency advantage that AMD gained with its X3D cache, providing a boost for gaming and other workloads.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/bU79BiREt6AcKHDzyocbrj-1920-80.jpg",
+      "pub_date": "Thu, 17 Dec 2026 13:14:59 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "CPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32679,
+      "source": "Tom's Hardware",
+      "title_en": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
+      "description_en": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/xv2RS7eumNSutaxmzShLBo-1920-80.jpg",
+      "pub_date": "Thu, 17 Dec 2026 13:08:05 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Nintendo",
+        "Video Games",
+        "Console Gaming"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32680,
+      "source": "Tom's Hardware",
+      "title_en": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
+      "description_en": "Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/m6jEmpcbG6MXktTdS7Y5p8-1920-80.jpg",
+      "pub_date": "Thu, 17 Dec 2026 13:05:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "Semiconductors",
+        "Tech Industry",
+        "Manufacturing"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32681,
+      "source": "Tom's Hardware",
+      "title_en": "Chinese state media claims Trump is open to expanding chip exports",
+      "description_en": "Washington and Beijing reportedly agreed to 'cooperate' in the semiconductor sector, according to a report from China, but the details remain unclear.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/bLvKBigA9BMbxtcKuUymNF-1920-80.jpg",
+      "pub_date": "Thu, 17 Dec 2026 12:40:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Semiconductors",
+        "Tech Industry",
+        "Manufacturing"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32682,
+      "source": "Tom's Hardware",
+      "title_en": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+      "description_en": "38% three-month drop in 32 GB DDR5 RDIMM spot pricing may be the harbinger of a market correction — yet contract prices remain stubbornly high",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/f86Sa3Pvav4Mwqi8kRfG5n-1920-80.jpg",
+      "pub_date": "Thu, 17 Dec 2026 12:15:00 +0000",
+      "author": " Bruno Ferreira ",
+      "categories": [
+        "DDR5",
+        "PC Components",
+        "RAM",
+        "DRAM"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32683,
+      "source": "Tom's Hardware",
+      "title_en": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan",
+      "description_en": "Sources say the several Commerce officials have been frustrated by inaction within the department's leadership.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ipgCNgLaTUebcxZ99hdU36-1920-80.png",
+      "pub_date": "Thu, 17 Dec 2026 12:10:37 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Policy",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32684,
+      "source": "Tom's Hardware",
+      "title_en": "Ancient board game Go resurrected as online quantum computer-powered experience",
+      "description_en": "A quantum computer-powered version of the ancient boardgame Go went online today. Its maker, Moth, hopes to replicate how Google DeepMind’s AlphaGo helped usher AI into the mainstream a decade ago.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/TjEk3ipQQ9dBuLHbhfiuYY-1920-80.jpg",
+      "pub_date": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Quantum Computing",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.041Z",
+      "created_at": "2026-12-17T15:38:11.041Z"
+    },
+    {
+      "id": 32685,
+      "source": "CNBC Tech",
+      "title_en": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "description_en": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 14:30:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:11.104Z",
+      "created_at": "2026-12-17T15:38:11.104Z"
+    },
+    {
+      "id": 32686,
+      "source": "CNBC Tech",
+      "title_en": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
+      "description_en": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 15:36:15 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:11.104Z",
+      "created_at": "2026-12-17T15:38:11.104Z"
+    },
+    {
+      "id": 32687,
+      "source": "CNBC Tech",
+      "title_en": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+      "description_en": "Commerce Secretary Howard Lutnick is due to provide his public testimony on his department's enforcement of chip export controls.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 12:43:19 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.104Z",
+      "created_at": "2026-12-17T15:38:11.104Z"
+    },
+    {
+      "id": 32688,
+      "source": "CNBC Tech",
+      "title_en": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "description_en": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+      "image_url": null,
+      "pub_date": "Thu, 17 Dec 2026 10:30:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:11.104Z",
+      "created_at": "2026-12-17T15:38:11.104Z"
+    },
+    {
+      "id": 32689,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Льготную ипотеку вместо айтишников получат электронщики — в России хотят сделать убийцу Nvidia, чтобы создавать крутые чипы, поэтому льготная ипотека перейдёт радиоэлектронщикам.Дефицит кадров в эл",
+      "description_en": "⚡️ Льготную ипотеку вместо айтишников получат электронщики — в России хотят сделать убийцу Nvidia, чтобы создавать крутые чипы, поэтому льготная ипотека перейдёт радиоэлектронщикам.Дефицит кадров в элетронике на 2025–2027 годы превышает 21 тыс. человек, пишут аналитики. Минпромторг уже развивает меры поддержки области по указу президента.Берём в руки паяльник.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34053",
+      "image_url": "https://cdn4.telesco.pe/file/fyyCOzmNgWn9zcEQl2bqxWD_EiJD3JcLUuyH7jNEVTu8nrnwtVeAdT6aEU0fd8oJU1IYCl3OYcAodtSXrN1M5C-au4ImPJwhoCin5C9eOi1fvxS753a8D2JIVM9WpPd234CXjPYFFKO9X8aXlCxjl7byUBd9doCL1kVsi6cBnS4AwEtUJE5j1ly6MHOIvZpcRyJwBTl66v_9tzwqoum7F17fuHPYfnRFqLQAVDxi5l9bDDqYic6kaqXaXOdD2FfiO3xNcJKMuXG8ORsRnYU-3_vrGV1FVBapdlnkmA8gl1-Qr3-0tDW6RtI1BxohHarr9g1koofg2PXeC5XYtzRomg.jpg",
+      "pub_date": "2026-12-17T12:10:44+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:13.874Z",
+      "created_at": "2026-12-17T15:38:13.874Z"
+    },
+    {
+      "id": 32690,
+      "source": "Backdoor (TG)",
+      "title_en": "17-летний парень дропнул лучшую в мире модель по защите данных на экране — она весит 12 Мб и моментально скрывает пароли, адреса и любую чувствительную информацию на экране.По всем бенчмаркам модель B",
+      "description_en": "17-летний парень дропнул лучшую в мире модель по защите данных на экране — она весит 12 Мб и моментально скрывает пароли, адреса и любую чувствительную информацию на экране.По всем бенчмаркам модель Blink уделала NVIDIA and OpenAI в два раза! Она скрывает инфу за <0.3 секунды и почти не занимает ресурсы ПК.Мастхев для стримеров, ютуберов и любых контент-мейкеров уже лежит на Hugging Face.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34055",
+      "image_url": null,
+      "pub_date": "2026-12-17T13:01:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:13.874Z",
+      "created_at": "2026-12-17T15:38:13.874Z"
+    },
+    {
+      "id": 32691,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Бойлер с дата-центром, который можно монетизировать, — это Superheat I2CНекоторые технологии, кажется, никогда не должны сталкиваться, но когда это всё же происходит, то рождаетсябойлер с нагревателем",
+      "description_en": "Бойлер с дата-центром, который можно монетизировать, — это Superheat I2CНекоторые технологии, кажется, никогда не должны сталкиваться, но когда это всё же происходит, то рождаетсябойлер с нагревателем в виде двух RTX 4090.Компания Superheat позиционирует свой дата-центр как невероятно выгодное решение для душа. Внутри бойлера, помимо двух карточек NVIDIA, находятся Ryzen 9 9950X3D, 128 ГБ ОЗУ и SSD на 6,5 ТБ. Вместе они генерируют достаточно тепла, чтобы нагреть 189 л воды до 60 ℃.А пока вы моет",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37726",
+      "image_url": null,
+      "pub_date": "2026-12-17T11:23:36+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:14.529Z",
+      "created_at": "2026-12-17T15:38:14.529Z"
+    },
+    {
+      "id": 32692,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Умный дом и колонки «Яндекса» теперь можно настроить через ИИ-агентаДля этого достаточно описать желаемое в чате своими словами. «Алиса AI» запускает агента по команде «Действуй!». После можно написат",
+      "description_en": "Умный дом и колонки «Яндекса» теперь можно настроить через ИИ-агентаДля этого достаточно описать желаемое в чате своими словами. «Алиса AI» запускает агента по команде «Действуй!». После можно написать, что хочется получить. А она уже сама разберётся, какие из устройств для этого нужны, что настроить и в какой последовательности запускать события, — сообщает пресс-служба «Яндекса».К примеру, просим выключать свет в детской по команде «Спокойной ночи». «Алиса» сама найдёт нужные источники света, ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37728",
+      "image_url": "https://cdn4.telesco.pe/file/R56vKJk5lRmHydGBo-YiBwnIJPJVJkZVb7Yp2dKJI0PBi-JYEJzfbcIy_6cOCCqDGSly3ZPIhmKX0Zy2Nl6YE77jHHTb4M7ZxAXH8FGNZEl5Ob3druzHMMjTuQW2vkLJR5F_m4xMYYAexq_qomTjj3wkDRvVS27jQx4KmlG0f-3vpqWeIrsgwVGxI4FrTEzHksEBs8esj3rN6EkY-xyHNX8PgnN84BLK3fTHYIfAJ8ZaX_ukavRSVOkM6mJfcSN1tHOHhLSw1OEl-DQwJIg-_bxvpJ--83pD0wzaFx_DimOK2AvH5_iBdABG9bLAlXRJLEW05sxy8ZfimPDqTEmmEw.jpg",
+      "pub_date": "2026-12-17T13:14:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:14.529Z",
+      "created_at": "2026-12-17T15:38:14.529Z"
+    },
+    {
+      "id": 32693,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Casio выпустила доступные «дайверы» на солнечной батарееВ серию MTPS130 вошли четыре модели: три с безелем из нержавейки и одна с чёрным ионным покрытием. Всё это сочетается с чёрным, зелёным и жёлтым",
+      "description_en": "Casio выпустила доступные «дайверы» на солнечной батарееВ серию MTPS130 вошли четыре модели: три с безелем из нержавейки и одна с чёрным ионным покрытием. Всё это сочетается с чёрным, зелёным и жёлтым циферблатами.Часы работают на кварцевом механизме QW-5272 с питанием от солнечной батареи, его можно встретить и в других Casio, например Edifice. На полном заряде он проработает до 8 месяцев темноте, а когда заряд сильно упадёт, сам об этом сообщит.Цена относительно невысокая — $160 (около 13 тыся",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37730",
+      "image_url": "https://cdn4.telesco.pe/file/DTvJT8q8e1zIQPvjlYim5O1_Ct2bgU2iWUbCSY8yTf4jCHiY7ltrp1tHIOLCMR8RvMAMNjHHjX0XcGgEjPrGYDLJULv_Y2BJxo32e_hkK3JPDvsbooXdd0OLB7bAbjmueZiEL42-3MTaRFVAOKCkQjyGshMf796pLhNn7w9U4YapKne8cu6eWP0ffth52464YSXmqaJiIh1UHEZCD4AlX0y5l1R1cnsdOaIig-gyCjyLfulhZuLJenFxke77LSE79MHEdnfRHw6Ez_IR485bLRa-wUzd8JE-WrSmm1pWkMySiD3VbFIpsPA2xeiifzAWigQLhNmi8PDlhRhrUb05vA.jpg",
+      "pub_date": "2026-12-17T15:30:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:14.529Z",
+      "created_at": "2026-12-17T15:38:14.529Z"
+    },
+    {
+      "id": 32694,
+      "source": "XOR Journal (TG)",
+      "title_en": "Стример xQc изобрёл рейджкодинг — это как вайбкодинг, но нужно просто ОРАТЬ на нейросети. Чувак, не написавший ни строчки кода, уже неделю разрабатывает игры на стримах и сходит с ума.За это время ген",
+      "description_en": "Стример xQc изобрёл рейджкодинг — это как вайбкодинг, но нужно просто ОРАТЬ на нейросети. Чувак, не написавший ни строчки кода, уже неделю разрабатывает игры на стримах и сходит с ума.За это время гений успел:— Создать целую игровую студию из ИИ-агентов, разделить их на отделы и построить для них виртуальный офис;— Заставить 23 нейронки работать над ОДНОЙ машиной. Этого ему показалось мало и число агентов увеличилось до 53, после чего комп начал лагать;— Подключить ножную педаль, чтобы орать на ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10762",
+      "image_url": null,
+      "pub_date": "2026-12-17T11:18:53+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:17.241Z",
+      "created_at": "2026-12-17T15:38:17.241Z"
+    },
+    {
+      "id": 32695,
+      "source": "XOR Journal (TG)",
+      "title_en": "Вот мы и посмотрим, кто косячил 😁@xor_journal",
+      "description_en": "Вот мы и посмотрим, кто косячил 😁@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10764",
+      "image_url": "https://cdn4.telesco.pe/file/hhrf9Z7SAsNzBzcvkLWprWa-en7nuxx7lpME9UFuWzR4HmLEaFZkgvdSC3SK31wO4qZAJUdA5PXTf6hIxzMCjiEz6Z0uPq7a0iCf9DJvkxIn_OkyscTDO6MMt-4qM49s6qZAD4p66nwYF0OGggrsDS94GuQmLkCcsaqbepondqADKY8sdddyJ1mtUw_XiOd_uVFYXeOXlXtdlEOIkQzsurodb4TX8dPvf-TIqNfYMHzezMoOfuC2hzyTaUz4jvhmlaAlASTcxM3mJxVDKUU6rdbRG4_4pzOEGqlzeA8xur8KW3W0lgZLqi8IODr1K02CB0seRmJR_fods_Qljodt1Q.jpg",
+      "pub_date": "2026-12-17T12:34:57+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:17.241Z",
+      "created_at": "2026-12-17T15:38:17.241Z"
+    },
+    {
+      "id": 32696,
+      "source": "XOR Journal (TG)",
+      "title_en": "🤖 Зачем роверам звук? И правда ли, что они стали быстрее? Отвечаем на эти и многие другие вопросы пользователей про роботов-доставщиков — в YaC 2026 Live. ↘️ Собрали лучшие моменты пятичасового стрим",
+      "description_en": "🤖 Зачем роверам звук? И правда ли, что они стали быстрее? Отвечаем на эти и многие другие вопросы пользователей про роботов-доставщиков — в YaC 2026 Live. ↘️ Собрали лучшие моменты пятичасового стрима на Кинопоиске, YouTube-канале Яндекса и в VK Видео. А полную запись — на Кинопоиске, Twitch и в VK Видео.Подписывайтесь 〰️ @yandex",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10765",
+      "image_url": null,
+      "pub_date": "2026-12-17T13:00:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:17.241Z",
+      "created_at": "2026-12-17T15:38:17.241Z"
+    },
+    {
+      "id": 32697,
+      "source": "XOR Journal (TG)",
+      "title_en": "Разраб запихнул нейронку прямо в механическую клавиатуру 😳Крошечный трансформер весом всего 36 КБ работает на собственном чипе клавиатуры, исправляет опечатки и подсвечивает клавиши, которые юзер, ве",
+      "description_en": "Разраб запихнул нейронку прямо в механическую клавиатуру 😳Крошечный трансформер весом всего 36 КБ работает на собственном чипе клавиатуры, исправляет опечатки и подсвечивает клавиши, которые юзер, вероятнее всего, нажмёт следующими. При этом в тестах нейронка даже обошла автокоррекцию macOS.И самое классное — модель выложили в опенсорс. Демо тут, HF здесь.@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10766",
+      "image_url": null,
+      "pub_date": "2026-12-17T13:30:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:17.241Z",
+      "created_at": "2026-12-17T15:38:17.241Z"
+    },
+    {
+      "id": 32698,
+      "source": "XOR Journal (TG)",
+      "title_en": "Все этапы профессионального роста безопасника 😂@xor_journal",
+      "description_en": "Все этапы профессионального роста безопасника 😂@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10767",
+      "image_url": "https://cdn4.telesco.pe/file/rJDQ-BO7iMv7rAjwgpHApvvkds2o0cg1o6cVEPEAXp7i5nSN7zTJL0sUT4ZklizO9KyaGTjSLm1ScbhPkWhhqG2_Nwcx9VCDbUCLA-v-EDebfPO4iDp1f0hL526sdBUdW1maO6togaxrkNMiqh2sptumTY4Qm7T9W7y9APy14xusadM1cMmj_HJFf8KX2uXEQ0YeG7v80xyFKxJwcUQT6ne3wybMr1c6PMfdi2ArD-OXmOF_xEnn_f9BX3Xw4U-Q8p-hxNlZ3wNWa70Fqk0oCJA815PRWszb_rDGoQhIX5awd4L0Pc8zz5ti_KeYWJBNeP2n6J7iY9QDao3xYPGebw.jpg",
+      "pub_date": "2026-12-17T13:56:17+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:17.241Z",
+      "created_at": "2026-12-17T15:38:17.241Z"
+    },
+    {
+      "id": 32699,
+      "source": "XOR Journal (TG)",
+      "title_en": "35 млн человек смогут делегировать нейронке поиск товаров и услуг — Авито масштабирует своего ИИ-ассистента Ави  😎Нейронку в течение года обучали понимать текстовые и голосовые запросы, искать товары",
+      "description_en": "35 млн человек смогут делегировать нейронке поиск товаров и услуг — Авито масштабирует своего ИИ-ассистента Ави  😎Нейронку в течение года обучали понимать текстовые и голосовые запросы, искать товары по фотографиям, сравнивать предложения с учётом характеристик, цен и отзывов и даже составлять сообщения продавцам. По словам управляющего директора по ИИ Авито Андрея Рыбинцева, пользователи обращаются к ИИ-ассистенту на разных этапах покупки, в том числе когда еще не определились с выбором товара",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10768",
+      "image_url": "https://cdn4.telesco.pe/file/hVySZqlLE7TPbuWzbhhgz-KmtxhuuPePaBJZT4hybdJrkCc7-a_DbVopzOQDZnMLDVnEoVRZXAm9v4rrKpxbP3xQGCpnA5tJR8iQQwIXwvXKtY8p_cheOObYwQy8sD_Ze6Y9cxQOXLa54MgVeveHWQ-3VTt-F5iXoq1uqDRELKsPr8wPQIXcFwjj65EOLPRHvxdynflezD10WBZAwBnwBbQZl3HHkoVYED5P61vfmwBjuRBVfE20j-lIcsM4CmpWjgAMxbv2McMayOARd6NulaWigb-P3IeeccqRAPA7uTtXm1PMR7Fbo7-YZg1D3ex_vNmIh4A3SStn90BNP9YkaA.jpg",
+      "pub_date": "2026-12-17T14:25:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:17.241Z",
+      "created_at": "2026-12-17T15:38:17.241Z"
+    },
+    {
+      "id": 32700,
+      "source": "XOR Journal (TG)",
+      "title_en": "Вежливость сегодня обходится дорого 😂@xor_journal",
+      "description_en": "Вежливость сегодня обходится дорого 😂@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10769",
+      "image_url": "https://cdn4.telesco.pe/file/ZR7ZlzoIQ1JwyfuS-o3X8WPpkb0da_3tjW7bEhRKBpT-0ZIY2BxZMPXSqtlByaGefH4dM_qcDgaaYkAOx3RxlVb2vbctm8wdq-QhkSm-gi7lstwUT2dL5Og0hJuCJonXuMs2R-DWDu9B_v6oP3QJMGDuNzkFFpPteiIS1FhMTkJPKvLXVH9KVkDKH_MYmE4WUGpImzlqId4Y-Gg_GIvXYRXwuIZgjE9Bt9kb5XeDTGABQj4MY5RYPTG3Mq0u7lcvVJIgeYX9jPkl_cCMrNPGYu8sl-4IEsPSZL_Lg3HFJJixKHohLMu9j4BzszKg1118pz5Z1-z6oxjq5EGn7yjkXw.jpg",
+      "pub_date": "2026-12-17T15:14:03+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:17.241Z",
+      "created_at": "2026-12-17T15:38:17.241Z"
+    },
+    {
+      "id": 32701,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "💡 Объявлены лауреаты Научной премии Сбера 2026 15 декабря в Москве состоялась церемония вручения крупнейшей премии для ученых в России — это признание тем, чьи научные открытия создают будущее. На ре",
+      "description_en": "💡 Объявлены лауреаты Научной премии Сбера 2026 15 декабря в Москве состоялась церемония вручения крупнейшей премии для ученых в России — это признание тем, чьи научные открытия создают будущее. На рекордные 111 млн рублей призового фонда в этом году претендовало 400 кандидатов. Лауреатами основных номинаций с премией 30 млн рублей стали: ✅ «Физический мир» — академик Владимир Федин из Новосибирска, отмечен за разработку новых функциональных материалов.✅ «Науки о жизни» — Андрей Кульбачинский, ч",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3981",
+      "image_url": null,
+      "pub_date": "2026-12-17T10:30:10+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:17.709Z",
+      "created_at": "2026-12-17T15:38:17.709Z"
+    },
+    {
+      "id": 32702,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🔥 ИИ научили генерировать запахи по запросуЗапах объятий близкого человека или медового месяца на море теперь можно воссоздать с помощью ИИ. Исследователи MIT разработали AromaGen — устройство, котор",
+      "description_en": "🔥 ИИ научили генерировать запахи по запросуЗапах объятий близкого человека или медового месяца на море теперь можно воссоздать с помощью ИИ. Исследователи MIT разработали AromaGen — устройство, которое генерирует ароматы по текстовому или голосовому запросу. Языковая модель анализирует описание пользователя и рассчитывает пропорции 12 базовых ароматов. Среди компонентов — сандал, лаванда, роза, цитрусовые, кофе, эвкалипт и даже чеснок.«Представьте, что вы фотографируете свежесваренный кофе и от",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3982",
+      "image_url": null,
+      "pub_date": "2026-12-17T13:31:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:17.709Z",
+      "created_at": "2026-12-17T15:38:17.709Z"
+    },
+    {
+      "id": 32703,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🤖 ИИ-компаньон люмен появился в развлекательных сервисах ЯндексаТеперь подписчика сопровождает личный ИИ-компаньон.🎥 В Кинопоиске он поможет подготовиться к новому сезону сериала — коротко расскажет",
+      "description_en": "🤖 ИИ-компаньон люмен появился в развлекательных сервисах ЯндексаТеперь подписчика сопровождает личный ИИ-компаньон.🎥 В Кинопоиске он поможет подготовиться к новому сезону сериала — коротко расскажет, что было ранее.📌 В Яндекс Книгах ассистент напомнит, на чем вы остановились и что происходило с героями, если давно не открывали книгу.🎧 В Яндекс Музыке ИИ раскроет смыслы звучащей песни, а Мою волну запустит под настроение или ситуацию, которые вы опишете текстом в поиске.Один и тот же люмен ес",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3983",
+      "image_url": "https://cdn4.telesco.pe/file/Wz8qTYJPUBvh64JnEDO7hbPYSGcHSYvjGLzxkRV-yT4LlR7bNOLNPHc5W_rloVqmhhBGiSICbDbioUPjOhTnHUzcykHfKbmoYbqU0aCjtnuVj-6YEd3huiyTWINK8eAY8ctezrrdq8AuYFNoMyaRJsa-EQgcn7yCSDhtzwhTsvWU5TfdJrhdk_kEVoJhMmbmWC5eQS24yCPTS9S5wWZzmJNDFB8uPY_Iwuvnop4fBXPQR4bHJY0F6gTIjcTZ7UlX4FIVPqbUDvGals0rMWsGEbvlH7miTR4hB2c5bCiU2AdQOkNWVdoXVTelcAicpcOkgyPSTKBlbt2l7UnLCKqZjw.jpg",
+      "pub_date": "2026-12-17T15:05:41+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:17.709Z",
+      "created_at": "2026-12-17T15:38:17.709Z"
+    },
+    {
+      "id": 32704,
+      "source": "Habr (TG)",
+      "title_en": "⚡️ Новости к этому часубустануть канал 👉🫡 Anna's Archive объявил о прекращении работы🖥 Представлен проект неофициального драйвера на Rust для видеокарт Nvidia💻 Microsoft подтвердила баг высокой на",
+      "description_en": "⚡️ Новости к этому часубустануть канал 👉🫡 Anna's Archive объявил о прекращении работы🖥 Представлен проект неофициального драйвера на Rust для видеокарт Nvidia💻 Microsoft подтвердила баг высокой нагрузки на процессор в ПК без модуля TPM👶 Учёные, возможно, нашли способ вернуть стареющим костям молодость [IMG]📽 Представлен децентрализованный онлайн-кинотеатр Galley🎮 В Steam появились персональные итоги года#новости",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70301",
+      "image_url": "https://cdn4.telesco.pe/file/KRjoEUI-WV7UiWqBfc4sPPo4t0TwuesjB7BHvx6cH19F9cbqXBwcaiOFJYfpO1t68x2JTe7f6mK10ncK7InItJkUXYZe6N0LxE8EocVv0j28h98qNVhlxGxIB_H8E4aUTRqls_yV1O1hDzCzt7k9GWyW978j0kGvr6VN9KmuEGwWQCJ1iXN25iWXlh6c4T7QynwtsshZhys4VdJMWOaiR7YfgUaK43RmL9q6XryaZzNB4_AQ-h0BWzCfujX0EdmLme4V0HirnpIdrkOmyg8NwjTu1VIzU4a1ne8PmV_4KMjMk-xosXyfCJJwe9K-ZdP1Q5bzxi6czbXeUegfGasmhw.jpg",
+      "pub_date": "2026-12-17T10:33:36+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:17.761Z",
+      "created_at": "2026-12-17T15:38:17.761Z"
+    },
+    {
+      "id": 32705,
+      "source": "Habr (TG)",
+      "title_en": "Американская Superheat представила прототип водонагревателя I2C с двумя видеокартами Nvidia GeForce RTX 4090, которые одновременно запускают ИИ-модели и греют воду для душа. Бойлер оснастили 16-ядерны",
+      "description_en": "Американская Superheat представила прототип водонагревателя I2C с двумя видеокартами Nvidia GeForce RTX 4090, которые одновременно запускают ИИ-модели и греют воду для душа. Бойлер оснастили 16-ядерным Ryzen 9 9950X3D, 128 ГБ оперативной памяти DDR5-6000 и SSD на 6,5 ТБ. Система жидкостного охлаждения через теплообменник передаёт тепло от видеокарт воде в 190-литровом баке, нагревая её до 60 °C.За аренду бойлера просят $800 в месяц, а при предзаказе нужно внести депозит в размере $4000, который ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70302",
+      "image_url": "https://cdn4.telesco.pe/file/oEhblMP1-ySkbjw0Dx-ccxJ1JCATY4f-SiF_NeZwPTTMGTaUJrO7HpLYcUruHckpP-la0p007i3ekayn8-AgWWJnjlSmrOcuJ-hz-W5iPLxZCW9o6-wWGXixfIVw02hIu4iiqwUg8In0MVVEMBQpff8wPySV9Vk5H-rqQLwCFtQdl26xDyI3x5Net7KF4dFPSDw2M2nSpp_7c5ciKgvVms0IGIR3ZESfXjYnLg3mDgCjkQyffmqdgNGRrMJXxqvm5YAMBMZnpizskdSsfp1TZnuENDDHXTzA7ZEHBdJmdfQz2Z0eOl4pshIHLltgrAwAz-WlMyCKiGBscerZkDQNzw.jpg",
+      "pub_date": "2026-12-17T13:03:05+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:17.761Z",
+      "created_at": "2026-12-17T15:38:17.761Z"
+    },
+    {
+      "id": 32706,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 Google's new voice AI doesn't wait its turn. It can cut in to catch your mistakeGemini Live Duplex 1 listens, watches your camera or screen and talks, all at the same time. Most voice AI still take",
+      "description_en": "🤖 Google's new voice AI doesn't wait its turn. It can cut in to catch your mistakeGemini Live Duplex 1 listens, watches your camera or screen and talks, all at the same time. Most voice AI still takes turns, Google says, and a quick \"yeah\" from you while it speaks can make it stop mid-sentence.This one drops in its own \"mm-hmm\" while you think out loud and can interrupt to push back in a debate. In Google's demo it watches a sketch take shape, guessing out loud from a flat line to a boat to a p",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9137",
+      "image_url": null,
+      "pub_date": "2026-12-17T11:44:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:19.717Z",
+      "created_at": "2026-12-17T15:38:19.717Z"
+    },
+    {
+      "id": 32707,
+      "source": "AI Post (TG)",
+      "title_en": "🤨 AI guessed phone PINs in 4 of 5 videos without ever seeing the screenThe webcam saw only the back of a phone and the thumb tapping on it. From that, OpenAI's GPT-6.3 Astra put the right four-digit ",
+      "description_en": "🤨 AI guessed phone PINs in 4 of 5 videos without ever seeing the screenThe webcam saw only the back of a phone and the thumb tapping on it. From that, OpenAI's GPT-6.3 Astra put the right four-digit code among its first 10 guesses in four of the five clips. In one, the real code, 5194, was its third guess.The test comes from Intelligence, the startup behind the DesignArena benchmark. Its researcher filmed every clip on a MacBook webcam, to imitate a shot \"you could very easily take in public (o",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9138",
+      "image_url": null,
+      "pub_date": "2026-12-17T13:07:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:19.717Z",
+      "created_at": "2026-12-17T15:38:19.717Z"
+    },
+    {
+      "id": 32708,
+      "source": "AI Post (TG)",
+      "title_en": "😎 Meta's new video AI just beat Google's in a public ranking. It's coming to InstagramMuse Video 2 makes clips up to 30 seconds long, with sound that matches the picture. Ask Meta's Muse assistant fo",
+      "description_en": "😎 Meta's new video AI just beat Google's in a public ranking. It's coming to InstagramMuse Video 2 makes clips up to 30 seconds long, with sound that matches the picture. Ask Meta's Muse assistant for a longer story and it shoots several scenes and stitches them together. You can extend a clip with the same motion, lighting and audio, or pick one frame and say what to change.On Instagram, Meta says, it turns a photo into a short styled video for your Story. The new image model, Muse Image 2, co",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9139",
+      "image_url": null,
+      "pub_date": "2026-12-17T15:31:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:19.717Z",
+      "created_at": "2026-12-17T15:38:19.717Z"
+    },
+    {
+      "id": 32709,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🏫 LA Unified blocks Google's AI Mode on student devices and says it can swap the default search engine overnight  The district's CIO told a school board committee that it's weighing a full exit from ",
+      "description_en": "🏫 LA Unified blocks Google's AI Mode on student devices and says it can swap the default search engine overnight  The district's CIO told a school board committee that it's weighing a full exit from Google products. Staff still have access.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1336",
+      "image_url": null,
+      "pub_date": "2026-12-17T11:47:16+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-17T15:38:21.769Z",
+      "created_at": "2026-12-17T15:38:21.769Z"
+    },
+    {
+      "id": 32710,
+      "source": "Prompt AI News (TG)",
+      "title_en": "💸 Open models won 2026 on cost, not ideologyArs Technica's explainer says Uber burned its whole year's Anthropic budget by April, and open-weights models only slightly behind the leaders started look",
+      "description_en": "💸 Open models won 2026 on cost, not ideologyArs Technica's explainer says Uber burned its whole year's Anthropic budget by April, and open-weights models only slightly behind the leaders started looking very good.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1337",
+      "image_url": null,
+      "pub_date": "2026-12-17T14:48:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-17T15:38:21.769Z",
+      "created_at": "2026-12-17T15:38:21.769Z"
     }
   ]
 }
