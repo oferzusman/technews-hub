@@ -715871,7 +715871,7 @@
       "author": null,
       "categories": [],
       "translated": false,
-      "priority": "hot",
+      "priority": "batch",
       "fetchedAt": "2026-12-18T20:40:11.552Z",
       "created_at": "2026-12-18T20:40:11.552Z"
     },
@@ -716078,6 +716078,23 @@
       "priority": "hot",
       "fetchedAt": "2026-12-18T20:40:12.307Z",
       "created_at": "2026-12-18T20:40:12.307Z"
+    },
+    {
+      "id": 32904,
+      "source": "AI Post (TG)",
+      "title_en": "💻 Claude Code now works for hours on its own. Its team says fix your setup, not your promptsAnthropic's Claude Code team says its best practices \"used to be about the prompt.\" Now they are \"a lot mor",
+      "description_en": "💻 Claude Code now works for hours on its own. Its team says fix your setup, not your promptsAnthropic's Claude Code team says its best practices \"used to be about the prompt.\" Now they are \"a lot more about your setup.\" The deep dive, December 16:1. Trim CLAUDE.md. Old \"IMPORTANT\" or \"NEVER DO THIS\" lines can push newer models off track. /doctor prompt-audit flags what it no longer needs.2. Block what you can't undo. Deny rules stop Claude from reading .env or running git reset --hard.3. Turn o",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9151",
+      "image_url": "https://cdn4.telesco.pe/file/ODfjNIsONcqKZfg03iBR4Q6VZe5zS3eBYYWGWFXMe5yquv7GipioGXZhg2BI34Yaj3C8hakusY9asiIL8L-N3zZWrDJllOPaY00VSYh3knZiteZc18Jslobi_1Z-hpsEWzyVcVuKCra5IUg1HLAWsDPoNb90crI05dsedqk962gYdryWoiZNVnbJCHvHSvHUo5LsW5v5jMbZsCSHrq2S5LeQyaEPxGq_v3vn22srcPzjJzJCOE5FrpRtWUW8AChSt24uRbO-dyXJxQKr3kGby4WuymhQCRTMEutKaGfKjTs3WK-VnNxRVN_1VR81EuHVBiN-ghBDsevfuR_8g1PVNg.jpg",
+      "pub_date": "2026-12-18T20:55:23+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T20:56:41.036Z",
+      "created_at": "2026-12-18T20:56:41.036Z"
     }
   ]
 }
