@@ -713364,6 +713364,53 @@
       "priority": "hot",
       "fetchedAt": "2026-12-18T03:58:46.362Z",
       "created_at": "2026-12-18T03:58:46.362Z"
+    },
+    {
+      "id": 32777,
+      "source": "MarkTechPost",
+      "title_en": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "description_en": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.\nThe post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+      "image_url": "https://www.marktechpost.com/dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/czlas193rl2qv940hnip.png",
+      "pub_date": "Fri, 18 Dec 2026 02:26:21 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Agents",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Harness",
+        "New Releases",
+        "Promote",
+        "Software Engineering",
+        "Sponsored",
+        "Staff",
+        "Tech News"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T04:38:38.136Z",
+      "created_at": "2026-12-18T04:38:38.136Z"
+    },
+    {
+      "id": 32778,
+      "source": "New Atlas",
+      "title_en": "New artificial muscles could finally give robots a human touch",
+      "description_en": "Given some of the hilarious things we’ve made robots do, from funny dances to races where they end up tumbling, they would probably be rolling their eyes at us if they could. Well, it may only be a matter of time before they can. Scientists have developed artificial muscles that can sense and regulate their own contractions, giving robots the ability to perform delicate, coordinated movements.\nContinue Reading\nCategory: Robotics, Engineering\nTags: University of Pennsylvania, Artificial Muscles",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
+      "image_url": null,
+      "pub_date": "Fri, 18 Dec 2026 04:18:00 GMT",
+      "author": "Etiido Uko",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T04:38:38.587Z",
+      "created_at": "2026-12-18T04:38:38.587Z"
     }
   ]
 }
