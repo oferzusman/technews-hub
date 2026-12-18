@@ -715203,8 +715203,8 @@
       "source": "Ars Technica",
       "title_en": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
       "description_en": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "גוגל מוותרת על מספרי גרסה ל-AI, מכריזה על Gemini Helium כאפשרות קלה וחדשה",
+      "description_he": "גוגל הודיעה על שינוי חדש בדרך שלה: Gemini Helium - גרסה קלילה של המודל שמצליחה להביס את Hydrogen תוך שימוש בפחות tokens. זה בעצם אומר שתוכלו להשתמש בזה יותר בחינם ובמהירות רבה יותר.",
       "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
       "pub_date": "Fri, 18 Dec 2026 16:33:45 +0000",
@@ -715216,7 +715216,7 @@
         "gemini",
         "google"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-18T16:37:32.492Z",
       "created_at": "2026-12-18T16:37:32.492Z"
