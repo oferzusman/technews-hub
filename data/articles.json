@@ -713411,6 +713411,560 @@
       "priority": "hot",
       "fetchedAt": "2026-12-18T04:38:38.587Z",
       "created_at": "2026-12-18T04:38:38.587Z"
+    },
+    {
+      "id": 32779,
+      "source": "The Decoder",
+      "title_en": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+      "description_en": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission.\nThe article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+      "image_url": null,
+      "pub_date": "Fri, 18 Dec 2026 10:03:32 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Hermes",
+        "Nous Research"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T10:18:17.459Z",
+      "created_at": "2026-12-18T10:18:17.459Z"
+    },
+    {
+      "id": 32780,
+      "source": "The Decoder",
+      "title_en": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "description_en": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the change will help prevent malicious activity and keep its platforms stable.\nThe article Google will ban AI agents from accessing its ad platforms starting in January 2027 appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "image_url": null,
+      "pub_date": "Fri, 18 Dec 2026 08:55:23 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Gemini",
+        "Google",
+        "Google Gemini"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T10:18:17.460Z",
+      "created_at": "2026-12-18T10:18:17.460Z"
+    },
+    {
+      "id": 32781,
+      "source": "MarkTechPost",
+      "title_en": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "description_en": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.\nThe post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "image_url": null,
+      "pub_date": "Fri, 18 Dec 2026 08:24:50 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Context Engineering",
+        "Editors Pick",
+        "Enterprise AI",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T10:18:17.581Z",
+      "created_at": "2026-12-18T10:18:17.581Z"
+    },
+    {
+      "id": 32782,
+      "source": "Hugging Face Blog",
+      "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "image_url": null,
+      "pub_date": "Fri, 18 Dec 2026 05:00:13 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:17.657Z",
+      "created_at": "2026-12-18T10:18:17.657Z"
+    },
+    {
+      "id": 32783,
+      "source": "The Guardian AI",
+      "title_en": "UK immigration used child refugees’ images without consent to test AI age verification",
+      "description_en": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say\nThe British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “racist bias” in its “flawed” system.\nThe Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+      "image_url": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=1b5e85e98436a7e71984761b9cc892a8",
+      "pub_date": "Fri, 18 Dec 2026 09:00:02 GMT",
+      "author": "Kaamil Ahmed",
+      "categories": [
+        {
+          "_": "Global development",
+          "$": {
+            "domain": "https://www.theguardian.com/global-development/global-development"
+          }
+        },
+        {
+          "_": "Home Office",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/home-office"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Immigration and asylum",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/immigration"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Migration and development",
+          "$": {
+            "domain": "https://www.theguardian.com/global-development/migration"
+          }
+        },
+        {
+          "_": "Migration",
+          "$": {
+            "domain": "https://www.theguardian.com/world/migration"
+          }
+        },
+        {
+          "_": "Facial recognition",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/facial-recognition"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T10:18:17.943Z",
+      "created_at": "2026-12-18T10:18:17.943Z"
+    },
+    {
+      "id": 32784,
+      "source": "The Guardian AI",
+      "title_en": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "description_en": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record\n• Have you protected your passwords? What to do if you’re caught in a data hack\nBritain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record.\nAfter the supermarket Sainsbury’s, the fashion retailer New Look and the investment platform AJ Bell became the la",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "image_url": "https://i.guim.co.uk/img/media/c3fef15132c15b17ff0a61aae290e8b029d26e71/142_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=cf59dbde26892dfc6614fc67aaf0f5a0",
+      "pub_date": "Fri, 18 Dec 2026 08:22:11 GMT",
+      "author": "Robert Booth UK technology editor",
+      "categories": [
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T10:18:17.943Z",
+      "created_at": "2026-12-18T10:18:17.943Z"
+    },
+    {
+      "id": 32785,
+      "source": "New Atlas",
+      "title_en": "Common dietary mineral helps the body switch off inflammation",
+      "description_en": "A trace mineral found in Brazil nuts, seafood and eggs plays a key role in silencing gut inflammation – and now scientists, for the first time, have uncovered how it does it. And it could be used to treat conditions including inflammatory bowel disease (IBD) flares.\nContinue Reading\nCategory: Diet & Nutrition, Wellness and Healthy Living, Body and Mind\nTags: Pennsylvania State University, Gut health, Inflammatory, Anti-inflammatory, The Immune System, Chronic pain, irritable-bowel-disease, Miner",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/diet-nutrition/common-dietary-mineral-inflammation/",
+      "image_url": null,
+      "pub_date": "Fri, 18 Dec 2026 06:03:00 GMT",
+      "author": "Bronwyn Thompson",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:17.998Z",
+      "created_at": "2026-12-18T10:18:17.998Z"
+    },
+    {
+      "id": 32786,
+      "source": "Interesting Engineering",
+      "title_en": "Errant Tesla Cybercab forces Miami Beach pedestrians aside before cyclist stops it",
+      "description_en": "In yet another instance of driverless cars going AWOL, a Tesla Cybercab reportedly drove onto...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/innovation/errant-tesla-cybercab-in-miami-beach",
+      "image_url": "https://www.youtube.com/embed/uALcxReboH4",
+      "pub_date": "Fri, 18 Dec 2026 08:24:01 +0000",
+      "author": "Jijo Malayil",
+      "categories": [
+        "Innovation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T10:18:18.518Z",
+      "created_at": "2026-12-18T10:18:18.518Z"
+    },
+    {
+      "id": 32787,
+      "source": "CNBC Tech",
+      "title_en": "How managers can coach their teams as AI changes the job",
+      "description_en": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "image_url": null,
+      "pub_date": "Fri, 18 Dec 2026 05:01:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:19.170Z",
+      "created_at": "2026-12-18T10:18:19.170Z"
+    },
+    {
+      "id": 32788,
+      "source": "Product Hunt",
+      "title_en": "Inflow AI",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/meridian-16",
+      "image_url": null,
+      "pub_date": "2026-12-17T13:48:13.000Z",
+      "author": "Rohan Chaubey",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:23.568Z",
+      "created_at": "2026-12-18T10:18:23.568Z"
+    },
+    {
+      "id": 32789,
+      "source": "Product Hunt",
+      "title_en": "Raycast Agents",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/raycast",
+      "image_url": null,
+      "pub_date": "2026-12-17T16:01:56.000Z",
+      "author": "Chris Messina",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:23.568Z",
+      "created_at": "2026-12-18T10:18:23.568Z"
+    },
+    {
+      "id": 32790,
+      "source": "Product Hunt",
+      "title_en": "Swytchcode Agent Policies",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/swytchcode",
+      "image_url": null,
+      "pub_date": "2026-12-05T15:35:12.000Z",
+      "author": "fmerian",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:23.569Z",
+      "created_at": "2026-12-18T10:18:23.569Z"
+    },
+    {
+      "id": 32791,
+      "source": "Product Hunt",
+      "title_en": "agentcall",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/agentcall-3",
+      "image_url": null,
+      "pub_date": "2026-12-11T08:59:36.000Z",
+      "author": "Anand Balakrishnan",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:23.569Z",
+      "created_at": "2026-12-18T10:18:23.569Z"
+    },
+    {
+      "id": 32792,
+      "source": "Backdoor (TG)",
+      "title_en": "Делаем из Codex и Claude Code целую студию моушен-дизайна — вышел скилл Cinetic v3 для крутых профессиональных видосов.Это реальная имба для рекламы, соцсетей и презентаций: пишете промпт, а в ответ п",
+      "description_en": "Делаем из Codex и Claude Code целую студию моушен-дизайна — вышел скилл Cinetic v3 для крутых профессиональных видосов.Это реальная имба для рекламы, соцсетей и презентаций: пишете промпт, а в ответ получаете ролик со сценарием, анимацией, монтажом и переходами. Качество — топ: 1080p при 60 FPS.Забираем с Гитхаба по ссылке.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34085",
+      "image_url": null,
+      "pub_date": "2026-12-18T07:19:12+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:24.217Z",
+      "created_at": "2026-12-18T10:18:24.217Z"
+    },
+    {
+      "id": 32793,
+      "source": "Backdoor (TG)",
+      "title_en": "Забираем лучшие практики по работе с Claude Code — разрабы Anthropic обновили свой подробный гайд. Внутри: конкретные советы, примеры промптов и готовые кейсы.Разрабы в обновлении рассказали, как заст",
+      "description_en": "Забираем лучшие практики по работе с Claude Code — разрабы Anthropic обновили свой подробный гайд. Внутри: конкретные советы, примеры промптов и готовые кейсы.Разрабы в обновлении рассказали, как заставить нейронку лучше фокусироваться на одной задаче, автоматически проверять код и выдавать качественный результат без галлюцинаций и придумок.Забираем — тут.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34088",
+      "image_url": "https://cdn4.telesco.pe/file/hJ4T2W1tt-zWcf8IMZqtQF--2osXFsc07AqEtmBGoc-r0nkb-wApByFzl_C8BSzvZv9yQszNPtt7iaVD0VilgmNuxYDTEVq77QIGNUGCPz1z6sH3s9npURQ7wCXRiHGgduAL-Q1vFQaIBvBSxGZrlP4T0iZG5vKBrolreoxE0POJH2koE_k3A3Z_7ksDQjTIJq5qr7vi_j_kTqNOdG4awDZ3SFElXWP_ptpiZ1UmbkTmZ_LMH-bomAZIy6h0qVJEfUxVIUUCKTw9ELNlc67msz5n4q6vqJlt7VaRIKaMBHRfn_F28jVnD7__lVrt-UexcTIzwFUPrO37EaIBCtzmTg.jpg",
+      "pub_date": "2026-12-18T09:23:33+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T10:18:24.217Z",
+      "created_at": "2026-12-18T10:18:24.217Z"
+    },
+    {
+      "id": 32794,
+      "source": "XOR Journal (TG)",
+      "title_en": "В ИТ из-за нейросетей появился еще один новый термин — техническая дефляция.Именно так создатель Claude Code Борис Черни назвал тенденцию, которую заметил в командах: инженеры начали откладывать реали",
+      "description_en": "В ИТ из-за нейросетей появился еще один новый термин — техническая дефляция.Именно так создатель Claude Code Борис Черни назвал тенденцию, которую заметил в командах: инженеры начали откладывать реализацию сложных фич на месяц-другой (знакомо?) в ожидании более мощных нейронок. По сути, это противоположность технического долга — работу откладывают в расчёте на удешевление разработки в будущем. Хотя сам Черни допускает и то, что инженеры просто обленились из-за ИИ и не хотят работать.Пора вводить",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10771",
+      "image_url": "https://cdn4.telesco.pe/file/IVUl0Qh-9IQHiuT_aYcLR7TGPeKdrvhdlS2XKRUqZTVsoOquka2QpKeF142uzeZIfDlcC4xroVVenVAVkqXiLgs1Wz5q8RtoPmBG2KQtuqV6OadAoJDXCGZkbzKtA7Gp0hkCFIgPd4hYKxEV71kcy2OVven24ALAoCllv6MrD_dTe2We69vF1PWygNzPxXcfofdKpQd2XvFX5y0boROw6MS0lOrEZEn-PQre76ZidaqoXLu7npberZITCXHHxiqBJEo44HYmYSBVfvPTbmEgGjUNqnb_9nzH72Y_aqoJ8h-aPXdWx3K1P69uIA9aeGh_jnZ0H-BG6TkVRQZ4VC0Kcw.jpg",
+      "pub_date": "2026-12-18T06:45:32+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:24.685Z",
+      "created_at": "2026-12-18T10:18:24.685Z"
+    },
+    {
+      "id": 32795,
+      "source": "XOR Journal (TG)",
+      "title_en": "Anthropic пересмотрела лучшие практики работы с Claude Code и выпустила новый гайд  🍆Модели стали настолько самостоятельными, что старые инструкции в CLAUDE.md могут только мешать их работе. Так что ",
+      "description_en": "Anthropic пересмотрела лучшие практики работы с Claude Code и выпустила новый гайд  🍆Модели стали настолько самостоятельными, что старые инструкции в CLAUDE.md могут только мешать их работе. Так что разрабы рекомендуют сосредоточиться на настройке окружения, задавать жёсткие ограничения и автоматизировать проверку кода. Всего внутри гайда 11 рекомендаций, готовые промпты и примеры конфигов.Обновляем сетап  😎@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10772",
+      "image_url": "https://cdn4.telesco.pe/file/PI5tkAteTSUFIhev4oQgvv02EAGDoNKIJK6uTdiNOqWxdeYK_5w5-8ux6VkMy-KFZ3CYhwiMD6smPYQFJ3faR5o5m5sskxFTn1Q_1Jds-gzf8Bp_d2wFcHlfrqGKdj7JNAwUUaRA0J4Z21wLQbqHiAx00oshFLHDza8ttNA8jUxuuz3DzSWYzxzIpxtgPFWMSVeeN7qSCefgz4R0mZCkXddkIdtd57eknjNOAuE4HydnOtcRgDeYZo5HPddgsar9GlaAjclRxGerT10FS4CgyOsURr2I2w2biqe_Ik_Su7xc8K0s12WR0OcK8-UM7ZcHB45-JB26adLKO8OCAaGySw.jpg",
+      "pub_date": "2026-12-18T09:26:22+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T10:18:24.685Z",
+      "created_at": "2026-12-18T10:18:24.685Z"
+    },
+    {
+      "id": 32796,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "⏳ Сможет ли ИИ из 1999 года предсказать будущее?Стартап General Reasoning представил языковую модель Relic-Y2K на 20 млрд параметров, обученную исключительно на данных до 31 декабря 1999 года. О событ",
+      "description_en": "⏳ Сможет ли ИИ из 1999 года предсказать будущее?Стартап General Reasoning представил языковую модель Relic-Y2K на 20 млрд параметров, обученную исключительно на данных до 31 декабря 1999 года. О событиях XXI века она ничего не знает.Модель удивляют рассказы о финансовом кризисе 2008 года или терактах 11 сентября 2001-го. Есть и другие приметы времени. Например, Relic-Y2K создает сайты с максимально аутентичным дизайном эпохи Web 1.0 — других примеров она просто не видела.🌐 Впрочем, у General Re",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3985",
+      "image_url": "https://cdn4.telesco.pe/file/B-ME99wm5uFT4vBLCj0CmTTswMayNPpeWHvMDpd3WW4AMJwNw6sc3JzEorhWcgRnSIO48SwlOTNrUXw7riE_GIrAgafv9RqMBjyMTtePYhGgPhtowcrxvLaLlZkKg34BL9lFuIj7spEhJ_OPYiBaR15wiPnKwFd9gGUWa_uOeIiZ6K4M9fQLT8KBIzTyGLJg1FG0Huh_s7oCuT-WE1B2JEwiya96nKMfth8qhnNmMh-9NDX-oSiGR1qBi5DkKFZGj_WT1F_U-Ds8hK9DHCpx8JnTf-syrhxhFnjmLYDXUGvNbLr4tKTHq0bzS97DHC5nKVbmshJn-vmJCSp0gJa-7A.jpg",
+      "pub_date": "2026-12-18T05:40:53+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:25.169Z",
+      "created_at": "2026-12-18T10:18:25.169Z"
+    },
+    {
+      "id": 32797,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👨‍💻 Почему ИИ-агенты ускоряют одного разработчика, но не всю команду?Код, которые писали ранние ИИ-модели, разработчику почти всегда приходилось доводить вручную. Но с появлением агентов программист",
+      "description_en": "👨‍💻 Почему ИИ-агенты ускоряют одного разработчика, но не всю команду?Код, которые писали ранние ИИ-модели, разработчику почти всегда приходилось доводить вручную. Но с появлением агентов программисты разделились на два лагеря, объясняет управляющий директор СберТеха и лидер платформы GitVerse Анатолий Шипов в колонке для Код.ру.💡 Кто-то внедряет ИИ-код в привычный конвейер с ревью, согласованиями и остальными шагами — традиционный подход позволяет сохранить контроль, но становится долгим и до",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3986",
+      "image_url": "https://cdn4.telesco.pe/file/gfOhjz6aarRNSSBszdXHL5zzhM-x9spLJ9L9LxLz53LwwUGNlBY9WMy84ajE7JTK7pHZ0Lz2c4qvYutB5PLZ-6UTY-Xxse4FV1-baHFRWkziEqaxZYCbmS_BaCZOO-m1GCvC2RFv3iJv5dGrvbZgJoUecac2W5Jh7xrq9jWaa6Q_eJJUgXwLrdsx5-HRTCoHksMztLEJ-hGQ63NpYDzr6TFm7jaXLQuudY8xt9t_kP6L9pOhOJhRxfEUlteNjJNlY_34-DBkUklr3a8gAAG_Z2ewMzbOZxfmEE_4HA545NH9ReCdcrpHj4QGdv615QC-ZGB3M6BUtscLHlW-1w0AKg.jpg",
+      "pub_date": "2026-12-18T08:00:12+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:25.169Z",
+      "created_at": "2026-12-18T10:18:25.169Z"
+    },
+    {
+      "id": 32798,
+      "source": "Habr (TG)",
+      "title_en": "Модель на чёрный день, которая выдаёт 300 токенов в секунду на ноутбукеБлокировки закрытых ИИ-сервисов и угрозы подводным кабелям навели автора на мысль держать модель на чёрный день у себя. Для неё н",
+      "description_en": "Модель на чёрный день, которая выдаёт 300 токенов в секунду на ноутбукеБлокировки закрытых ИИ-сервисов и угрозы подводным кабелям навели автора на мысль держать модель на чёрный день у себя. Для неё нашёлся обычный игровой ноутбук Legion с RTX 5080 на 16 ГБ, а модель он выбрал Qwen4-35B-A3B.Сначала он попробовал llama.cpp и Strata, но скорость не поднималась выше 170 токенов в секунду. На движке Basalt она стабильно держится на 300+, а на коде и английском доходит до 550–650. Автор отреагировал ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70310",
+      "image_url": "https://cdn4.telesco.pe/file/BS60RZzItMHC0prbhZRMjTpnj4T64KTmaTvh_VmPZev0R84hZv1ywj1uh-E8GW5FMqFO8UEUCnE9Xg_8ESX-3bkHWbVuPoNOehyz2wRfwXvKR4u-iXMp85jLus9FaonCSOP5g_qV13qos1epr_HddaozPDfMs3HjrpZi3-wNaZ1CGgl4fqbdxUzQG6nATctnYI_Bf45P_jQwdMU6rCoagCE172iRjiL0yRUFCwfnZZPwnEtxyUdnCHjOB35FX6AtL75nYGAY3HsrQkTsFTOuWnSzH8xV7wQf0_buBjtH3srbrVSVTpXjHJku8Lk3VT7CzK6CpjKIln5fdVUjCEifoQ.jpg",
+      "pub_date": "2026-12-18T06:01:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:25.208Z",
+      "created_at": "2026-12-18T10:18:25.208Z"
+    },
+    {
+      "id": 32799,
+      "source": "Hi, AI English (TG)",
+      "title_en": "⏳ Can an AI From 1999 Predict the Future?Startup General Reasoning has introduced Relic-Y2K, a 20-billion-parameter language model trained exclusively on data up to December 31, 1999. It knows nothing",
+      "description_en": "⏳ Can an AI From 1999 Predict the Future?Startup General Reasoning has introduced Relic-Y2K, a 20-billion-parameter language model trained exclusively on data up to December 31, 1999. It knows nothing about the events of the 21st century.The model is surprised to learn about the 2008 financial crisis or the September 11 attacks. There are other signs of its era, too. For example, Relic-Y2K creates websites with remarkably authentic Web 1.0 designs — it has simply never seen anything else.🌐 Howe",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3021",
+      "image_url": "https://cdn4.telesco.pe/file/CoHWrq4ycZV5miLQNtTxjtE7LmVF-_Ou37qsUnLIVJ1M0iMeKufHvjFa0b9ZDP1jlfsIHowpkePoYGgp3g1v-n8P0FLdmRtAa_sD4lU1LZGz6UwZR14wy-HZluxnkD2oll3PUOROPT4KgJS0fe1_CYA3KDtBaSI9RSYhsGOqAMYVPMvm3rJ6HZXUSd17-M3JTzkhYUqveP2Arfg9jfLOzJcM4tKgtNLr0QA3BhvrVr8YxXIZkePITwA0zO_LNyjGkMmKpUKK8BkMBIiIUGH88nINJh59xa_v8KWIVGZ768_NLFsgAYYdJqIK3pb-XH6GdFETF7SaNQFLcm5XnOD7wQ.jpg",
+      "pub_date": "2026-12-18T07:07:53+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:25.286Z",
+      "created_at": "2026-12-18T10:18:25.286Z"
+    },
+    {
+      "id": 32800,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 Mira Murati's new AI watches your screen and speaks up when you go wrongInkling Interaction is always on, following what you see, say and do, so it decides when to jump in and when to stay quiet. S",
+      "description_en": "🤖 Mira Murati's new AI watches your screen and speaks up when you go wrongInkling Interaction is always on, following what you see, say and do, so it decides when to jump in and when to stay quiet. Share your screen while changing a Mac setting, and it walks you through step by step, cutting in if you take a wrong turn.It keeps talking while it works. In one of Thinking Machines' demos, it turns a spoken idea into a chart, a 3D model and a web page at once, without pausing the conversation.The ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9144",
+      "image_url": null,
+      "pub_date": "2026-12-18T05:19:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:25.339Z",
+      "created_at": "2026-12-18T10:18:25.339Z"
+    },
+    {
+      "id": 32801,
+      "source": "AI Post (TG)",
+      "title_en": "👽 He gave an AI photos of his key and 3D-printed a working copyA developer uploaded photos of his key to OpenAI's Astra 6.3 and asked it to recreate the shape in Blender, a free 3D modeling app.He 3D",
+      "description_en": "👽 He gave an AI photos of his key and 3D-printed a working copyA developer uploaded photos of his key to OpenAI's Astra 6.3 and asked it to recreate the shape in Blender, a free 3D modeling app.He 3D-printed the file and tested it in the lock. It turned and opened on camera.The 16-second clip has passed 450,000 views on X. His reaction: \"I’m never posting a photo of my keys on the internet again.\"💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9145",
+      "image_url": null,
+      "pub_date": "2026-12-18T08:58:09+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-18T10:18:25.339Z",
+      "created_at": "2026-12-18T10:18:25.339Z"
+    },
+    {
+      "id": 32802,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🛰️ Congress wants Nvidia chips to prove they're not in China, using a ping  Light covers about 93 miles in one millisecond, so a chip that answers a server that fast has to be nearby. A slow or missi",
+      "description_en": "🛰️ Congress wants Nvidia chips to prove they're not in China, using a ping  Light covers about 93 miles in one millisecond, so a chip that answers a server that fast has to be nearby. A slow or missing reply flags it as possibly sitting somewhere else.  Analysts…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1345",
+      "image_url": null,
+      "pub_date": "2026-12-18T05:16:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:25.716Z",
+      "created_at": "2026-12-18T10:18:25.716Z"
+    },
+    {
+      "id": 32803,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🖥️ Nvidia wants to own the servers and take the first $5 an hourPer Bloomberg, Nvidia is pitching overseas cloud providers a model where it keeps ownership of the Vera Rubin 200 servers. It would cla",
+      "description_en": "🖥️ Nvidia wants to own the servers and take the first $5 an hourPer Bloomberg, Nvidia is pitching overseas cloud providers a model where it keeps ownership of the Vera Rubin 200 servers. It would claim roughly the first $5 of the hourly GPU rate. The provider keeps what's above that, up to about $8.Nvidia is asking for multi-year commitments, and the terms could still change. Jensen Huang said last week the setup would also make it harder for chips to leak into China.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1346",
+      "image_url": null,
+      "pub_date": "2026-12-18T08:17:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-18T10:18:25.716Z",
+      "created_at": "2026-12-18T10:18:25.716Z"
     }
   ]
 }
