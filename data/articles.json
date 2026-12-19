@@ -716921,6 +716921,209 @@
       "priority": "hot",
       "fetchedAt": "2026-12-19T09:58:25.084Z",
       "created_at": "2026-12-19T09:58:25.084Z"
+    },
+    {
+      "id": 32948,
+      "source": "The Decoder",
+      "title_en": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "description_en": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and calling on governments to act while he thinks there's still time to regulate AI.\nThe article Google Deepmind safety researcher steps down, warns we could lose control of AI appeared first on The Decoder",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 11:09:35 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "AI and safety",
+        "AI Safety",
+        "Anthropic",
+        "Google Deepmind",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T11:32:01.419Z",
+      "created_at": "2026-12-19T11:32:01.419Z"
+    },
+    {
+      "id": 32949,
+      "source": "The Decoder",
+      "title_en": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+      "description_en": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding.\nThe article Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/glimmer_demo.mp4",
+      "pub_date": "Sat, 19 Dec 2026 10:00:53 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Meta",
+        "Muse",
+        "Muse Glimmer"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T11:32:01.419Z",
+      "created_at": "2026-12-19T11:32:01.419Z"
+    },
+    {
+      "id": 32950,
+      "source": "The Guardian AI",
+      "title_en": "Becky Barnicoat on AI’s Twelve Days of Christmas – cartoon",
+      "description_en": "Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/becky-barnicoat-twelve-days-of-christmas-ai-2026-cartoon",
+      "image_url": "https://i.guim.co.uk/img/media/4d8db07459f8682182ab916613e03b29eb1bb252/0_0_1080_863/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=9a1a8d708827c60b65e6a5fd7629fd54",
+      "pub_date": "Sat, 19 Dec 2026 11:00:34 GMT",
+      "author": "Becky Barnicoat",
+      "categories": [
+        {
+          "_": "Christmas",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/christmas"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK cost of living crisis",
+          "$": {
+            "domain": "https://www.theguardian.com/business/cost-of-living-crisis"
+          }
+        },
+        {
+          "_": "Life and style",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/lifeandstyle"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T11:32:02.033Z",
+      "created_at": "2026-12-19T11:32:02.033Z"
+    },
+    {
+      "id": 32951,
+      "source": "Interesting Engineering",
+      "title_en": "World’s first mass-produced right-hand-drive robotaxi rolls off factory line in China",
+      "description_en": "WeRide has said that its first mass-produced right-hand-drive (RHD) robotaxi, the Robotaxi GXR, has rolled...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/worlds-first-right-hand-robotaxi-china",
+      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/robotaxi-1.jpg",
+      "pub_date": "Sat, 19 Dec 2026 11:07:21 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T11:32:02.604Z",
+      "created_at": "2026-12-19T11:32:02.604Z"
+    },
+    {
+      "id": 32952,
+      "source": "Tom's Hardware",
+      "title_en": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
+      "description_en": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/8TyBkdx4D7DUPLWjQRsSRC-1920-80.jpg",
+      "pub_date": "Sat, 19 Dec 2026 11:05:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T11:32:03.382Z",
+      "created_at": "2026-12-19T11:32:03.382Z"
+    },
+    {
+      "id": 32953,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Первый взгляд на AirPods Pro 4 с камерамиИнсайдер Джон Проссер попытался представить, как именно будут выглядеть грядущие наушники Apple, которые станут глазами и ушами Siri, и бахнул несколько сочных",
+      "description_en": "Первый взгляд на AirPods Pro 4 с камерамиИнсайдер Джон Проссер попытался представить, как именно будут выглядеть грядущие наушники Apple, которые станут глазами и ушами Siri, и бахнул несколько сочных концептов.По слухам, камеры в наушниках будут работать всё время, сканируя окружающую обстановку, но передавать данные нейронке исключительно по голосовому запросу пользователя. Можно будет попросить Siri взглянуть на товар в магазине и погуглить, хорошая ли цена и где его можно найти дешевле.При э",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37764",
+      "image_url": "https://cdn4.telesco.pe/file/kLu8Su9b2x0co94LZMS9KnCrNB-C4V3NUGtkqo2Gx-7zI2MEU3vuk4Kq0fNX8MaMKuvBsaEzGWXC28w1A2wz0BpQpTTbAF-YD7YsX2rapNruyDcXsEKM0HOeVE-g627rD4AHv7xUd55ZchrKWxAEVPjRRj681AOBBsLbSlOKZVJMKJtMEirL1x1VvsAYxR7SnyF4ZxfH_a4xVq-aHG57R8Si0NtViXDm28OLHmopedMBRFzAEAabjDH-eDZyJ8i0FGOk_ZG6R6TsPrJisWM6PzF7WAF1ArKc8wLr1B-6ZozfrYnLMHcMqC-oWyP2EEx_WDkOx70tALoNhriNpNfnIg.jpg",
+      "pub_date": "2026-12-19T10:29:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T11:32:06.202Z",
+      "created_at": "2026-12-19T11:32:06.202Z"
+    },
+    {
+      "id": 32954,
+      "source": "XOR Journal (TG)",
+      "title_en": "Anthropic вставляет палки в колёса ИИ-исследователям — следующая Claude Opus откажется помогать в предобучении новых LLM 😖Под ограничения попадут исследования архитектур моделей, токенизаторов, оптим",
+      "description_en": "Anthropic вставляет палки в колёса ИИ-исследователям — следующая Claude Opus откажется помогать в предобучении новых LLM 😖Под ограничения попадут исследования архитектур моделей, токенизаторов, оптимизаторов и масштабирования. Более того, компания ещё с релиза Fable 5.2 намеренно сдерживает рост способностей публичных версий Claude в разработке нейросетей.В Anthropic якобы боятся неконтролируемого скачка интеллекта, появления опасных нейронок и того, что Китай догонит США. Поэтому да, лично вам",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10788",
+      "image_url": "https://cdn4.telesco.pe/file/ltPs8yxWahCqw7zYSrMnqb8SfdXprA7CTaOnRd5eK6d9Rit3Y5A7zw0ox-PyFwAeGueRo0ZNCfXnVjdRaPL076mfbPwda8unr6qKLB_GpBy9HiGnzhoKfxkJZc8Jv5Xj7gynw3ETS4ZAMMy2y9nfQp4trCqd9PbGtAxkmnwFfynaeOfUR3pWA5cT13JeQ3PW1CXzH6ns3fkONJwmrYFLZCy1UhO_zDHzMUux29U_C1XhQl2UQ6_4tuCmutnDBN2r37lvUlKHAZMsXZIO2EAnO-P2BDJeunHCIHQjAdwEzyXfRB2vpRmuiam80z1Bdg-7DVDwulaFGOqdqTDhNJtmiA.jpg",
+      "pub_date": "2026-12-19T10:46:40+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T11:32:06.613Z",
+      "created_at": "2026-12-19T11:32:06.613Z"
+    },
+    {
+      "id": 32955,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ OpenAI сбросят лимиты Codex до 03:00 20 декабря по Москве.Квоты обновят всем юзерам без исключения, чтобы они еще дольше тестили имбовую GPT-6.3 Astra.Вайбкодеры, ликуем.👍 Бэкдор",
+      "description_en": "⚡️ OpenAI сбросят лимиты Codex до 03:00 20 декабря по Москве.Квоты обновят всем юзерам без исключения, чтобы они еще дольше тестили имбовую GPT-6.3 Astra.Вайбкодеры, ликуем.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34137",
+      "image_url": "https://cdn4.telesco.pe/file/j_Uhn3yrwozf-7Ibdw1eBVjsBro1WnOPYJDJrhutIbeQXLNGgum3ZoSIjRgwtNfQXAoWr67PYR-0I-59JD__efNfgWbOp1WnNlXc55bC06nzj3LgnV9TFR8y7Reojfb6aNEwKF2-BR6L4ItZ7w4X31yo_g_qW35PxY4o8Jmk9vBQeI1klaMFZWnt_VjL0-dAZyshwdWcWJAmcCmPBqhXdzssRm5464cHHsqsMJDdV2xTSQI2N2tRRJ2-dkdgDWjTBlM0bZcDgPyktH5YmU9JxZGir-J3S4FU0Z89L_oiJz3cZCXAzrQuhGwXgIFZRdFD7M1mi65YC7eRYCdSgGAjJA.jpg",
+      "pub_date": "2026-12-19T10:56:35+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T11:32:07.064Z",
+      "created_at": "2026-12-19T11:32:07.064Z"
+    },
+    {
+      "id": 32956,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🔍 Кажется, у меня зависимость от ИИ. Что делать?Где проходит граница между привычкой пользоваться нейросетями и зависимостью от них и что делать, если вы ее уже переступили? Разбираемся, что говорят ",
+      "description_en": "🔍 Кажется, у меня зависимость от ИИ. Что делать?Где проходит граница между привычкой пользоваться нейросетями и зависимостью от них и что делать, если вы ее уже переступили? Разбираемся, что говорят исследования и эксперты.1️⃣ Бывает ли вообще зависимость от ИИ?Официального диагноза пока не существует. Но почти сразу после массового распространения ChatGPT ученые заметили случаи проблемного использования ИИ и изучают феномен.Он проявляется по-разному: одни люди не могут оторваться от общения с ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/3994",
+      "image_url": "https://cdn4.telesco.pe/file/LNlVpYN76XV7isQrqybklLgcS2ua7mUApnTLKSqkPISpfXCtfTgyAUW2o9QMFRroJa9qbbUJPSSbIrzCK525Z_4uqYiCqea_YgkIxngMdTp2fsCzchPU4EwrBaI9EsnPs8T9TvtDPFn94cyi0B6dhLUwzs9izcZLR0Cp1NxqyFUcrEZFelXSOvtYS595lADYHTshbcHJwrDpUaurXSx4w6aw8Cg0bgdCtX-k8uy2mUQdDsdHn-K9M5qFDTkQ0do8bqVoOvWjYoOPYsSOEvUWjIE1-iovQSGFc9YgkqH6F1tuS8ShRO4P9bt15kGMP8rXRy5z_can3wOcJZKBRgqeLg.jpg",
+      "pub_date": "2026-12-19T11:31:12+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T11:32:07.618Z",
+      "created_at": "2026-12-19T11:32:07.618Z"
     }
   ]
 }
