@@ -717124,6 +717124,652 @@
       "priority": "hot",
       "fetchedAt": "2026-12-19T11:32:07.618Z",
       "created_at": "2026-12-19T11:32:07.618Z"
+    },
+    {
+      "id": 32957,
+      "source": "The Verge AI",
+      "title_en": "Of course AI can’t make GTA VI",
+      "description_en": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "image_url": null,
+      "pub_date": "2026-12-19T14:00:00.000Z",
+      "author": "Andrew Webster",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T14:47:21.226Z",
+      "created_at": "2026-12-19T14:47:21.226Z"
+    },
+    {
+      "id": 32958,
+      "source": "The Verge AI",
+      "title_en": "Our favorite Installer things of 2026",
+      "description_en": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary Gulman's excellent new stand-up special, becoming surprisingly emotional at an XKCD comic, turning my Xteink reader into an MP3 player with Crossfade, listening to ProPublica's",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "image_url": null,
+      "pub_date": "2026-12-19T13:00:00.000Z",
+      "author": "David Pierce",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T14:47:21.226Z",
+      "created_at": "2026-12-19T14:47:21.226Z"
+    },
+    {
+      "id": 32959,
+      "source": "Ars Technica",
+      "title_en": "Trump aims to cement lax methane rules for oil and gas",
+      "description_en": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+      "pub_date": "Sat, 19 Dec 2026 12:15:32 +0000",
+      "author": "\n                    Dylan Baddour, Inside Climate News\n                ",
+      "categories": [
+        "Policy",
+        "methane",
+        "methane emissions",
+        "oil and gas",
+        "syndication"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:21.246Z",
+      "created_at": "2026-12-19T14:47:21.246Z"
+    },
+    {
+      "id": 32960,
+      "source": "The Decoder",
+      "title_en": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "description_en": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use.\nThe article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 14:17:14 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and coding",
+        "Anthropic"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T14:47:21.891Z",
+      "created_at": "2026-12-19T14:47:21.891Z"
+    },
+    {
+      "id": 32961,
+      "source": "The Decoder",
+      "title_en": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "description_en": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own.\nThe article Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 12:48:12 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Agents",
+        "Anthropic",
+        "Claude"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T14:47:21.891Z",
+      "created_at": "2026-12-19T14:47:21.891Z"
+    },
+    {
+      "id": 32962,
+      "source": "The Decoder",
+      "title_en": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+      "description_en": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records.\nThe article US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime da",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 12:41:16 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Ballistics",
+        "Police"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:21.891Z",
+      "created_at": "2026-12-19T14:47:21.891Z"
+    },
+    {
+      "id": 32963,
+      "source": "The Decoder",
+      "title_en": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "description_en": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews.\nThe article Former researchers accuse OpenAI and Anthropic of bending safety standards t",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 12:31:48 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and safety"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:21.891Z",
+      "created_at": "2026-12-19T14:47:21.891Z"
+    },
+    {
+      "id": 32964,
+      "source": "The Decoder",
+      "title_en": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "description_en": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety.\nThe article Anthropic to block Claude users from AI pretraining research while exempting its own labs appear",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 12:04:45 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:21.891Z",
+      "created_at": "2026-12-19T14:47:21.891Z"
+    },
+    {
+      "id": 32965,
+      "source": "New Atlas",
+      "title_en": "1980s office block being reborn as lush vertical forest",
+      "description_en": "Every city has them: aging, unloved office buildings that are no longer needed. But rather than simply demolish these eyesores, Stefano Boeri Architetti offers an alternative with its Villa Verde project, which transforms one such building into a lush vertical forest filled with apartments.\nContinue Reading\nCategory: Architecture, Engineering\nTags: Building and Construction, sustainable design, Office",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/architecture/villa-verde-vertical-forest/",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 14:03:00 GMT",
+      "author": "Adam Williams",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T14:47:22.554Z",
+      "created_at": "2026-12-19T14:47:22.554Z"
+    },
+    {
+      "id": 32966,
+      "source": "The Guardian AI",
+      "title_en": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "description_en": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures\nLeading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist.\nA Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real peo",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "image_url": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
+      "pub_date": "Sat, 19 Dec 2026 14:00:38 GMT",
+      "author": "Sarah Marsh and Miatta Mbriwa",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Models",
+          "$": {
+            "domain": "https://www.theguardian.com/fashion/models"
+          }
+        },
+        {
+          "_": "Fashion",
+          "$": {
+            "domain": "https://www.theguardian.com/fashion/fashion"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Asos",
+          "$": {
+            "domain": "https://www.theguardian.com/business/asos"
+          }
+        },
+        {
+          "_": "Fashion industry",
+          "$": {
+            "domain": "https://www.theguardian.com/fashion/fashion-industry"
+          }
+        },
+        {
+          "_": "Consumer affairs",
+          "$": {
+            "domain": "https://www.theguardian.com/money/consumer-affairs"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Money",
+          "$": {
+            "domain": "https://www.theguardian.com/money/money"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T14:47:22.712Z",
+      "created_at": "2026-12-19T14:47:22.712Z"
+    },
+    {
+      "id": 32967,
+      "source": "The Guardian AI",
+      "title_en": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+      "description_en": "Elliot Callender, 22, says the OpenAI Hugging Face hack moved him to dedicate his time to activism\nElliot Callender has been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.”\nHis spot is directly in front of Anthropic’s headquarters – a glittery skyscraper a ston",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "image_url": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=140&quality=85&auto=format&fit=max&s=97f18d0468cf423f74ae02040fec867e",
+      "pub_date": "Sat, 19 Dec 2026 14:00:39 GMT",
+      "author": "Dara Kerr in San Francisco",
+      "categories": [
+        {
+          "_": "San Francisco",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/san-francisco"
+          }
+        },
+        {
+          "_": "Protest (US)",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/protests--us-"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Activism",
+          "$": {
+            "domain": "https://www.theguardian.com/world/activism"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "West Coast",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/west-coast"
+          }
+        },
+        {
+          "_": "California",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/california"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T14:47:22.712Z",
+      "created_at": "2026-12-19T14:47:22.712Z"
+    },
+    {
+      "id": 32968,
+      "source": "The Guardian AI",
+      "title_en": "‘It’s me but not me’: can AI give good beauty advice?",
+      "description_en": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini?\nOn the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age. And, while I want to know if the drab light is the reason I looked so peaky, I also want the unvarnished",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "image_url": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=ae49a1c0fe853a275f2e24b01b6be273",
+      "pub_date": "Sat, 19 Dec 2026 12:00:38 GMT",
+      "author": "Morwenna Ferrier",
+      "categories": [
+        {
+          "_": "Life and style",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/lifeandstyle"
+          }
+        },
+        {
+          "_": "Women",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/women"
+          }
+        },
+        {
+          "_": "Women",
+          "$": {
+            "domain": "https://www.theguardian.com/society/women"
+          }
+        },
+        {
+          "_": "Society",
+          "$": {
+            "domain": "https://www.theguardian.com/society/society"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "ChatGPT",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatgpt"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Chatbots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatbots"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Makeup",
+          "$": {
+            "domain": "https://www.theguardian.com/fashion/makeup"
+          }
+        },
+        {
+          "_": "Beauty",
+          "$": {
+            "domain": "https://www.theguardian.com/fashion/beauty"
+          }
+        },
+        {
+          "_": "Skincare",
+          "$": {
+            "domain": "https://www.theguardian.com/fashion/skincare"
+          }
+        },
+        {
+          "_": "Fashion",
+          "$": {
+            "domain": "https://www.theguardian.com/fashion/fashion"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:22.712Z",
+      "created_at": "2026-12-19T14:47:22.712Z"
+    },
+    {
+      "id": 32969,
+      "source": "The Guardian AI",
+      "title_en": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+      "description_en": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas\nA few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a city street, and it wasn’t the first time. She is protesting against the “corporations that displace human delivery workers in order to enrich their own bottom line”.\nShe’s not wrong. Some corporations are replacing people with technology. And, if you believe the predictions, th",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+      "image_url": "https://i.guim.co.uk/img/media/7b1f624edc3adeaa3a0351a7e6aacaec7e204e2f/719_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=892aa38dfb8a51e55645cdf555be932d",
+      "pub_date": "Sat, 19 Dec 2026 12:00:38 GMT",
+      "author": "Gene Marks",
+      "categories": [
+        {
+          "_": "US small business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/us-small-business"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:22.712Z",
+      "created_at": "2026-12-19T14:47:22.712Z"
+    },
+    {
+      "id": 32970,
+      "source": "Interesting Engineering",
+      "title_en": "China recalls over 25,000 Huawei-backed Maextro EVs after brake pedal design defect",
+      "description_en": "Chinese regulators have traced brake pedal bracket failures in Huawei and JAC Motors’ Maextro V800...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/china-recalls-over-25000-evs-brake-flaw",
+      "image_url": "https://www.youtube.com/embed/rkxMdmipYqM",
+      "pub_date": "Sat, 19 Dec 2026 13:42:40 +0000",
+      "author": "Bojan Stojkovski",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T14:47:22.809Z",
+      "created_at": "2026-12-19T14:47:22.809Z"
+    },
+    {
+      "id": 32971,
+      "source": "Interesting Engineering",
+      "title_en": "China’s reusable PLFR-1 interceptor aims to take on entire swarms of enemy drones",
+      "description_en": "China’s Aviation Industry Corporation of China, or AVIC, has revealed a new reusable interceptor designed...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/china-plfr-1-interceptor-aerial-threats",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 12:30:00 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:22.809Z",
+      "created_at": "2026-12-19T14:47:22.809Z"
+    },
+    {
+      "id": 32972,
+      "source": "Tom's Hardware",
+      "title_en": "Dune II 3D remake expands game footprint from four to 5,000 floppy disks",
+      "description_en": "A fan project based on Westwood's seminal RTS title Dune II has been released 24 years after the original laid the foundations for the RTS genre. It adds toggleable 3D graphics.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/emaxcferSy4JC6ZzwVUVbe-1920-80.jpg",
+      "pub_date": "Sat, 19 Dec 2026 14:00:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Retro Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T14:47:23.969Z",
+      "created_at": "2026-12-19T14:47:23.969Z"
+    },
+    {
+      "id": 32973,
+      "source": "Tom's Hardware",
+      "title_en": "PBS station recovers 50 terabytes of 70-year-old TV archives after cloud provider went under",
+      "description_en": "Nine PBS has recovered its TV archive after suing Iron Mountain over data stranded when cloud vendor Open Source Storage shut down.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/WVMd7mn5YGPzvTTh9MpPa7-1920-80.jpg",
+      "pub_date": "Sat, 19 Dec 2026 12:40:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "Cloud Storage",
+        "Software",
+        "Applications"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:23.969Z",
+      "created_at": "2026-12-19T14:47:23.969Z"
+    },
+    {
+      "id": 32974,
+      "source": "Tom's Hardware",
+      "title_en": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
+      "description_en": "The largest self-storage operator in the U.S. partnered with Microsoft to convert 347 of its sites into tiny data centers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/NCKtQyLs79qmMgEAzANqp3-1920-80.png",
+      "pub_date": "Sat, 19 Dec 2026 12:20:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:23.969Z",
+      "created_at": "2026-12-19T14:47:23.969Z"
+    },
+    {
+      "id": 32975,
+      "source": "Tom's Hardware",
+      "title_en": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
+      "description_en": "The new open-source tool, called UnhobbleX, unlocks multi-threaded CPU support for classic PhysX PC games. It gives gamers on AMD and Intel systems the opportunity to play titles like Batman: Arkham Asylum in their original glory, and it can boost the frame rates of PhysX titles even on Nvidia gaming PCs.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/e7iTAiyvXRQXVZxbXASskX-1920-80.jpg",
+      "pub_date": "Sat, 19 Dec 2026 11:55:00 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "PC Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:23.969Z",
+      "created_at": "2026-12-19T14:47:23.969Z"
+    },
+    {
+      "id": 32976,
+      "source": "AI Post (TG)",
+      "title_en": "❗️Anthropic is putting restrictions on how much the public can use Claude to advance AI research.Starting with its next Opus model, Anthropic will block research involving LLM pretraining data, tokeni",
+      "description_en": "❗️Anthropic is putting restrictions on how much the public can use Claude to advance AI research.Starting with its next Opus model, Anthropic will block research involving LLM pretraining data, tokenizers, model architectures, optimizers and scaling across all model sizes.The company is also deliberately limiting how quickly publicly released Claude models improve at AI research, including developing better training methods, architectures and kernels.The goal is to prevent public models from adv",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9157",
+      "image_url": "https://cdn4.telesco.pe/file/LkG-zajzi97jQZCz7z1cDl4hUMVLgy2f4ZEUACUV0_FFlILYnFElz7QLgFr7rbQVmAW6qNP5WTlfkYReAt0gTtQpe8B1YNU5EYF9H3zgSxJ6KG9qZshqaNKY9JDiKQ1mVYD23-RMYSA6w3ocQ86CUQKuJT3KeIA7s_hP_8ONuzbAv-lBi87uKW_scMTsL_69x2IgfLBVaRm8IH3nRMycCDN8zb9-BwPrrmPSR1rV3FY9E689_Q9ZnEZv4Tv8PzLTage35HXrAZW4HjxFqzfGpWmXnvWB4WgBYBAaUlmZikA4XXGdd9sNltQ7ThfusYB8Zp539JRdXoPZyFyHTjh2-g.jpg",
+      "pub_date": "2026-12-19T12:02:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:27.969Z",
+      "created_at": "2026-12-19T14:47:27.969Z"
+    },
+    {
+      "id": 32977,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧱 Anthropic will have Claude refuse pretraining research, starting with its next OpusReuters reports the target is \"compute multipliers\", algorithmic tricks that cut the compute needed to train a mod",
+      "description_en": "🧱 Anthropic will have Claude refuse pretraining research, starting with its next OpusReuters reports the target is \"compute multipliers\", algorithmic tricks that cut the compute needed to train a model.• Claude will decline pretraining-related requests• Public models will be trained to improve more slowly at this kind of work• Chips come from a few factories and are easy to control, but ideas spread through papers and job changesSo the lab is fencing off its own model from the one kind of resea",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1358",
+      "image_url": null,
+      "pub_date": "2026-12-19T12:42:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-19T14:47:28.388Z",
+      "created_at": "2026-12-19T14:47:28.388Z"
     }
   ]
 }
