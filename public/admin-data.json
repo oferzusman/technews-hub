@@ -1,20 +1,20 @@
 {
-  "total": 32947,
-  "translated": 32937,
+  "total": 32956,
+  "translated": 32946,
   "untranslated": 10,
-  "today": 25,
-  "week": 813,
+  "today": 34,
+  "week": 822,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3108,
-      "translated": 3108,
+      "total": 3109,
+      "translated": 3109,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 2926,
-      "translated": 2926,
+      "total": 2927,
+      "translated": 2927,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -37,14 +37,14 @@
     },
     {
       "name": "The Decoder",
-      "total": 1849,
-      "translated": 1849,
+      "total": 1851,
+      "translated": 1851,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
       "name": "The Guardian AI",
-      "total": 1729,
-      "translated": 1729,
+      "total": 1730,
+      "translated": 1730,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
@@ -67,9 +67,9 @@
     },
     {
       "name": "XOR Journal (TG)",
-      "total": 1350,
-      "translated": 1348,
-      "lastDate": "2026-12-19T07:30:51+00:00"
+      "total": 1351,
+      "translated": 1349,
+      "lastDate": "2026-12-19T10:46:40+00:00"
     },
     {
       "name": "The Verge AI",
@@ -91,9 +91,9 @@
     },
     {
       "name": "Backdoor (TG)",
-      "total": 940,
-      "translated": 937,
-      "lastDate": "2026-12-19T00:05:14+00:00"
+      "total": 941,
+      "translated": 938,
+      "lastDate": "2026-12-19T10:56:35+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -103,9 +103,9 @@
     },
     {
       "name": "Hi, AI Russian (TG)",
-      "total": 666,
-      "translated": 664,
-      "lastDate": "2026-12-19T08:30:39+00:00"
+      "total": 667,
+      "translated": 665,
+      "lastDate": "2026-12-19T11:31:12+00:00"
     },
     {
       "name": "MIT Technology Review",
@@ -127,9 +127,9 @@
     },
     {
       "name": "Wylsacom Red (TG)",
-      "total": 385,
-      "translated": 385,
-      "lastDate": "2026-12-19T08:59:01+00:00"
+      "total": 386,
+      "translated": 386,
+      "lastDate": "2026-12-19T10:29:01+00:00"
     },
     {
       "name": "Hugging Face Blog",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-19T10:45:13.364Z"
+  "generatedAt": "2026-12-19T11:34:05.873Z"
 }
