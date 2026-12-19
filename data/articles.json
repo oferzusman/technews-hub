@@ -716604,6 +716604,61 @@
       "priority": "batch",
       "fetchedAt": "2026-12-19T02:56:58.993Z",
       "created_at": "2026-12-19T02:56:58.993Z"
+    },
+    {
+      "id": 32931,
+      "source": "Interesting Engineering",
+      "title_en": "Anthropic restricts Claude’s research capabilities to slow advanced model development",
+      "description_en": "Anthropic is introducing new restrictions on its Claude models to prevent them from accelerating the...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 03:49:50 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T04:02:29.783Z",
+      "created_at": "2026-12-19T04:02:29.783Z"
+    },
+    {
+      "id": 32932,
+      "source": "Interesting Engineering",
+      "title_en": "OpenAI models write software for unfamiliar chips, hit 97% of peak speed in 28 hours",
+      "description_en": "OpenAI has demonstrated how its models can develop and optimize software for unfamiliar computer hardware,...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+      "image_url": null,
+      "pub_date": "Sat, 19 Dec 2026 03:13:32 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T04:02:29.784Z",
+      "created_at": "2026-12-19T04:02:29.784Z"
+    },
+    {
+      "id": 32933,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧠 NVIDIA's Cascade-3 is a 30B open model with only 3B active, built for agentic codingNVIDIA released Nemotron-Labs Cascade-3, trained on nearly 1M coding environments and tasks:• Covers SWE, termina",
+      "description_en": "🧠 NVIDIA's Cascade-3 is a 30B open model with only 3B active, built for agentic codingNVIDIA released Nemotron-Labs Cascade-3, trained on nearly 1M coding environments and tasks:• Covers SWE, terminal use, front-end, cybersecurity and 3D creation• Trained with Cascade RL and multi-domain on-policy distillation• Weights are on Hugging Face, and the technical report is still to come",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1355",
+      "image_url": null,
+      "pub_date": "2026-12-19T03:39:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T04:02:37.087Z",
+      "created_at": "2026-12-19T04:02:37.087Z"
     }
   ]
 }
