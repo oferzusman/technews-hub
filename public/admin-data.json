@@ -1,9 +1,9 @@
 {
-  "total": 32941,
-  "translated": 32931,
+  "total": 32947,
+  "translated": 32937,
   "untranslated": 10,
-  "today": 19,
-  "week": 807,
+  "today": 25,
+  "week": 813,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -19,15 +19,15 @@
     },
     {
       "name": "CNBC Tech",
-      "total": 2180,
-      "translated": 2180,
+      "total": 2181,
+      "translated": 2181,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
-      "total": 2037,
-      "translated": 2035,
-      "lastDate": "2026-12-19T08:04:01+00:00"
+      "total": 2038,
+      "translated": 2036,
+      "lastDate": "2026-12-19T09:33:01+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -37,8 +37,8 @@
     },
     {
       "name": "The Decoder",
-      "total": 1848,
-      "translated": 1848,
+      "total": 1849,
+      "translated": 1849,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
@@ -79,14 +79,14 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1201,
-      "translated": 1201,
-      "lastDate": "2026-12-19T06:40:15+00:00"
+      "total": 1202,
+      "translated": 1202,
+      "lastDate": "2026-12-19T09:41:15+00:00"
     },
     {
       "name": "MarkTechPost",
-      "total": 1010,
-      "translated": 1010,
+      "total": 1011,
+      "translated": 1011,
       "lastDate": "Wed, 30 Sep 2026 21:30:08 +0000"
     },
     {
@@ -127,9 +127,9 @@
     },
     {
       "name": "Wylsacom Red (TG)",
-      "total": 384,
-      "translated": 384,
-      "lastDate": "2026-12-19T06:01:01+00:00"
+      "total": 385,
+      "translated": 385,
+      "lastDate": "2026-12-19T08:59:01+00:00"
     },
     {
       "name": "Hugging Face Blog",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-19T08:51:30.546Z"
+  "generatedAt": "2026-12-19T09:59:55.670Z"
 }
