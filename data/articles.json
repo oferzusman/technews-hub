@@ -718079,6 +718079,36 @@
       "priority": "hot",
       "fetchedAt": "2026-12-19T18:57:41.770Z",
       "created_at": "2026-12-19T18:57:41.770Z"
+    },
+    {
+      "id": 32991,
+      "source": "MarkTechPost",
+      "title_en": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "description_en": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model.\nThe post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6.png",
+      "pub_date": "Sat, 19 Dec 2026 19:11:05 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "Tech News",
+        "Technology",
+        "Uncategorized"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-19T19:13:22.678Z",
+      "created_at": "2026-12-19T19:13:22.678Z"
     }
   ]
 }
