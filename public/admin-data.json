@@ -1,14 +1,14 @@
 {
-  "total": 33053,
-  "translated": 33043,
+  "total": 33061,
+  "translated": 33051,
   "untranslated": 10,
-  "today": 56,
-  "week": 853,
+  "today": 64,
+  "week": 861,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3126,
-      "translated": 3126,
+      "total": 3129,
+      "translated": 3129,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
@@ -37,8 +37,8 @@
     },
     {
       "name": "The Decoder",
-      "total": 1861,
-      "translated": 1861,
+      "total": 1864,
+      "translated": 1864,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
@@ -85,15 +85,15 @@
     },
     {
       "name": "MarkTechPost",
-      "total": 1014,
-      "translated": 1014,
+      "total": 1015,
+      "translated": 1015,
       "lastDate": "Wed, 30 Sep 2026 21:30:08 +0000"
     },
     {
       "name": "Backdoor (TG)",
-      "total": 948,
-      "translated": 945,
-      "lastDate": "2026-12-20T13:17:28+00:00"
+      "total": 949,
+      "translated": 946,
+      "lastDate": "2026-12-20T15:50:05+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-20T15:51:24.151Z"
+  "generatedAt": "2026-12-20T15:52:44.715Z"
 }
