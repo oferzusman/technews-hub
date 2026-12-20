@@ -719872,6 +719872,111 @@
       "priority": "hot",
       "fetchedAt": "2026-12-20T20:39:26.575Z",
       "created_at": "2026-12-20T20:39:26.575Z"
+    },
+    {
+      "id": 33077,
+      "source": "The Guardian AI",
+      "title_en": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+      "description_en": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going?\nThey’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like a joke and it is, but only because if I don’t make one I will have a panic attack. This is very, very serious.\nIn the old days (2025), hackers were mostly interested in stealing dat",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+      "image_url": "https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=41d53a4811350bb3c4db46916a68b921",
+      "pub_date": "Sun, 20 Dec 2026 22:03:31 GMT",
+      "author": "Anna Spargo-Ryan",
+      "categories": [
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Woolworths",
+          "$": {
+            "domain": "https://www.theguardian.com/business/woolworths-australia"
+          }
+        },
+        {
+          "_": "Australia news",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australia-news"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-20T22:41:24.029Z",
+      "created_at": "2026-12-20T22:41:24.029Z"
+    },
+    {
+      "id": 33078,
+      "source": "CNBC Tech",
+      "title_en": "SpaceX aborts Starship test flight due to fuel leak",
+      "description_en": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "image_url": null,
+      "pub_date": "Sun, 20 Dec 2026 22:39:30 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-20T22:41:24.992Z",
+      "created_at": "2026-12-20T22:41:24.992Z"
+    },
+    {
+      "id": 33079,
+      "source": "XOR Journal (TG)",
+      "title_en": "В России перехватывают запросы к зарубежным DNS 🫨Раньше для обхода некоторых ограничений было достаточно прописать в настройках интернета DNS от Google (8.8.8.8) или Cloudflare (1.1.1.1). Теперь даже",
+      "description_en": "В России перехватывают запросы к зарубежным DNS 🫨Раньше для обхода некоторых ограничений было достаточно прописать в настройках интернета DNS от Google (8.8.8.8) или Cloudflare (1.1.1.1). Теперь даже такие запросы перехватывают и подменяют ответы.Исследователь Red Atlas проанализировал 122 тысячи DNS-ответов в 265 российских сетях: в 41% случаев при запросе адресов YouTube и WhatsApp через DNS Google приходит ложный ответ о том, что таких сайтов вообще не существует. Причём вместо Google отвеча",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10798",
+      "image_url": "https://cdn4.telesco.pe/file/TdwUUlcX3be2vNS196RNt_03CQa5py58419S0lzGwHnvzAyITYSbdB8knnLvEKbMu32OQDvZgl1sk_moMyv8XXNbjO4cmv7zix3cg68DhHERGD5hjg-pSaLofa4S-HmXD9eklC7lFT1Ersp7JUPJ0IQK_ugcNenq0Iz_nafPbaTYPT-_UGPvm7OZlTT_pI2mO6Engj_6OVgBB2IKL9VL402DWt-EzKid1VLWwoC8y7cE_LtDQM92nVZ7XIt7E1SbvWEpqAKKyVIwLwtavXw9uhRMImkEtcGeFHj3LBkm6hhYaIkgDDPpvc93e4n9DwtgLSkciE5G7gv0bceVI7NJiA.jpg",
+      "pub_date": "2026-12-20T21:01:37+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-20T22:41:28.398Z",
+      "created_at": "2026-12-20T22:41:28.398Z"
+    },
+    {
+      "id": 33080,
+      "source": "AI Post (TG)",
+      "title_en": "🚨 OpenAI claims proof of a $1M Millennium Prize math problemOpenAI published an 896-page paper claiming a proof of the rank part of the Birch and Swinnerton-Dyer conjecture, one of the Clay Mathemati",
+      "description_en": "🚨 OpenAI claims proof of a $1M Millennium Prize math problemOpenAI published an 896-page paper claiming a proof of the rank part of the Birch and Swinnerton-Dyer conjecture, one of the Clay Mathematics Institute's seven $1 million Millennium Prize Problems.The conjecture, open since the 1960s, asks how to predict the number of rational solutions to an elliptic curve equation. Earlier work resolved the simplest cases in the 1980s, while the general case stayed open for nearly four decades.OpenAI",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9173",
+      "image_url": "https://cdn4.telesco.pe/file/MgN0VDdYm6JpyY49F8PDOyCN0Kuh9z1gRHHUGthnxyrO-OX-TS80y87itXdQVveQGOU8zNKdZAIeV6R6RQaw_h6vnteebzeNzdqmqGj30TYNR53uhYvAuxnP1yOC5uhNrN18QGf2wXmBzY3zhDmJ-1vlbLb51PMB_DbSxwXONC6qZqTXxgqmuGxL3xPc02Ugf3F7TALtGRqvTR8KaUR3XvxS4nOZWWnuv_tO3wiU1d5Bkda2EN1UEvoaaTNelW6rdlv2idS0PreqbgzNmBU9iO_J7KT-6wAfMv8nGGAN3iv1AjZ8mV_k5zmmW9qD8EQHdJFoWAfiwg_9SV3jbX3VFA.jpg",
+      "pub_date": "2026-12-20T21:03:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-20T22:41:29.222Z",
+      "created_at": "2026-12-20T22:41:29.222Z"
     }
   ]
 }
