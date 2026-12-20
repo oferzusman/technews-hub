@@ -1,9 +1,9 @@
 {
-  "total": 33071,
-  "translated": 33061,
+  "total": 33075,
+  "translated": 33065,
   "untranslated": 10,
-  "today": 74,
-  "week": 871,
+  "today": 78,
+  "week": 875,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -19,15 +19,15 @@
     },
     {
       "name": "CNBC Tech",
-      "total": 2182,
-      "translated": 2182,
+      "total": 2184,
+      "translated": 2184,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
-      "total": 2049,
-      "translated": 2047,
-      "lastDate": "2026-12-20T13:37:50+00:00"
+      "total": 2051,
+      "translated": 2049,
+      "lastDate": "2026-12-20T18:21:01+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-20T17:44:38.878Z"
+  "generatedAt": "2026-12-20T19:29:33.635Z"
 }
