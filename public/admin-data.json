@@ -1,9 +1,9 @@
 {
-  "total": 33080,
+  "total": 33082,
   "translated": 33070,
-  "untranslated": 10,
-  "today": 83,
-  "week": 880,
+  "untranslated": 12,
+  "today": 0,
+  "week": 800,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -55,7 +55,7 @@
     },
     {
       "name": "New Atlas",
-      "total": 1456,
+      "total": 1457,
       "translated": 1456,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
@@ -79,9 +79,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1214,
+      "total": 1215,
       "translated": 1214,
-      "lastDate": "2026-12-20T19:43:15+00:00"
+      "lastDate": "2026-12-20T22:44:15+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-20T22:44:12.908Z"
+  "generatedAt": "2026-12-21T00:08:51.197Z"
 }
