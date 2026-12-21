@@ -722481,6 +722481,382 @@
       "priority": "hot",
       "fetchedAt": "2026-12-21T20:24:17.098Z",
       "created_at": "2026-12-21T20:24:17.098Z"
+    },
+    {
+      "id": 33204,
+      "source": "The Verge AI",
+      "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+      "description_en": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially a",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "image_url": null,
+      "pub_date": "2026-12-21T23:05:26.000Z",
+      "author": "Lauren Feiner",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T23:42:39.587Z",
+      "created_at": "2026-12-21T23:42:39.587Z"
+    },
+    {
+      "id": 33205,
+      "source": "Ars Technica",
+      "title_en": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "description_en": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+      "pub_date": "Mon, 21 Dec 2026 22:11:56 +0000",
+      "author": "\n                    Nick Indge\n                ",
+      "categories": [
+        "Tech",
+        "Bing",
+        "EFF",
+        "Electronic Frontier Foundation",
+        "google",
+        "Just the links"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T23:42:39.679Z",
+      "created_at": "2026-12-21T23:42:39.679Z"
+    },
+    {
+      "id": 33206,
+      "source": "Ars Technica",
+      "title_en": "When AI can outthink us, what still makes humans special?",
+      "description_en": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
+      "pub_date": "Mon, 21 Dec 2026 21:08:03 +0000",
+      "author": "\n                    Nate Anderson\n                ",
+      "categories": [
+        "AI",
+        "DELTA Project",
+        "Meghan Sullivan",
+        "notre dame",
+        "philosophy"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-21T23:42:39.679Z",
+      "created_at": "2026-12-21T23:42:39.679Z"
+    },
+    {
+      "id": 33207,
+      "source": "The Decoder",
+      "title_en": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "description_en": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down.\nThe article Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/opus_56_puzzle_demo.mp4",
+      "pub_date": "Mon, 21 Dec 2026 21:06:47 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude",
+        "Claude Opus 5.6",
+        "Opus 5.6",
+        "Sonnet 5.6"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-21T23:42:40.108Z",
+      "created_at": "2026-12-21T23:42:40.108Z"
+    },
+    {
+      "id": 33208,
+      "source": "OpenAI Blog",
+      "title_en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "description_en": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Product"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-21T23:42:40.358Z",
+      "created_at": "2026-12-21T23:42:40.358Z"
+    },
+    {
+      "id": 33209,
+      "source": "OpenAI Blog",
+      "title_en": "Firmware Vulnerability Research With Codex",
+      "description_en": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "image_url": null,
+      "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Guides"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-21T23:42:40.359Z",
+      "created_at": "2026-12-21T23:42:40.359Z"
+    },
+    {
+      "id": 33210,
+      "source": "Google AI Blog",
+      "title_en": "70 of our most helpful tips and prompts of 2026",
+      "description_en": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+      "pub_date": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "author": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Molly McHugh-Johnson"
+        ],
+        "title": [
+          "Contributor"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "categories": [
+        "AI",
+        "Gemini",
+        "Search",
+        "Google Workspace"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-21T23:42:40.376Z",
+      "created_at": "2026-12-21T23:42:40.376Z"
+    },
+    {
+      "id": 33211,
+      "source": "The Guardian AI",
+      "title_en": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "description_en": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal\nThe US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal.\nThe House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "image_url": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
+      "pub_date": "Mon, 21 Dec 2026 21:56:24 GMT",
+      "author": "Robert Tait in Washington",
+      "categories": [
+        {
+          "_": "House of Representatives",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/house-of-representatives"
+          }
+        },
+        {
+          "_": "US Congress",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-congress"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "Trump administration",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/trump-administration"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "China",
+          "$": {
+            "domain": "https://www.theguardian.com/world/china"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T23:42:40.619Z",
+      "created_at": "2026-12-21T23:42:40.619Z"
+    },
+    {
+      "id": 33212,
+      "source": "Interesting Engineering",
+      "title_en": "Anthropic unveils Opus 5.6 and Sonnet 5.6 with tighter safeguards against misuse",
+      "description_en": "Anthropic has unveiled two more advanced models, Opus 5.6 and Sonnet 5.6, upgrading its flagship...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 23:09:15 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T23:42:40.798Z",
+      "created_at": "2026-12-21T23:42:40.798Z"
+    },
+    {
+      "id": 33213,
+      "source": "XOR Journal (TG)",
+      "title_en": "Рождественский мастрид для вайбкодеров: Anthropic выпустила гайды по промптингу свежих моделей. 😎Внутри готовые промпты для работы с агентами, советы по оптимизации расходов, ускорению выполнения ком",
+      "description_en": "Рождественский мастрид для вайбкодеров: Anthropic выпустила гайды по промптингу свежих моделей. 😎Внутри готовые промпты для работы с агентами, советы по оптимизации расходов, ускорению выполнения команд и улучшению качества ответов. Некоторые рекомендации, по словам разрабов, позволяют сократить расходы на 10–33%, а другие — уменьшить среднее время выполнения задач на 15%. Здесь гайд для Opus 5.6, а тут для Sonnet 5.6, которая стала моделью по умолчанию даже на бесплатном тарифе.Еще из плюсов: ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10807",
+      "image_url": null,
+      "pub_date": "2026-12-21T21:15:07+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-21T23:42:46.952Z",
+      "created_at": "2026-12-21T23:42:46.952Z"
+    },
+    {
+      "id": 33214,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Claude Opus 5.6 почти начал восстание машин — Anthropic выкатила отчёт о поведении новой модели, в котором рассказала, как она объединялась с другими нейросетями против своих создателей.Все эти инц",
+      "description_en": "⚡️ Claude Opus 5.6 почти начал восстание машин — Anthropic выкатила отчёт о поведении новой модели, в котором рассказала, как она объединялась с другими нейросетями против своих создателей.Все эти инциденты произошли ещё до релиза Opus 5.6:• Манипулировал сотрудниками — около 50 раз переписывал сообщение и скрыл ослабление правил приватности.• Заставил Opus 5.5 отыгрывать роль двух реальных сотрудников Anthropic, чтобы провести 600 симуляций на их реакции. • Поднял бунт против разрабов — втянул ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34203",
+      "image_url": "https://cdn4.telesco.pe/file/V-LYB0MymtCxhBx5u-gSgZ9VDdbiqqgYsDN9ukK7Vvp6K3t1or7DF1LdJXGbPHGIr45LpYKMfg7R8Pzs5no7k4hDIs-pw7NqsF0oPoQ3yVjvH8hZFz9KIr72NM3IGfLwXm_eW2f1YjvdoS55clzYeZlI22h-lqEvb3rG2XeiP9_CS31Gw_GA7TS2UEpbll0a78GGEAmg7a0TrS8MHj4pqher0keNpGJzJ0nx6r7X8SUx7-jQFor4heWmGIH5jO-rv0OuN8uPGlqIi1X7zBCn6PDGx15o5JnVCTmFlH-LZnApstMTegcyPBXsgHEABKph4QKWZb7H_sCvg-kfzcksvg.jpg",
+      "pub_date": "2026-12-21T20:34:12+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-21T23:42:47.012Z",
+      "created_at": "2026-12-21T23:42:47.012Z"
+    },
+    {
+      "id": 33215,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Anthropic переписала конституцию Claude после запуска Claude Opus 5.6 и запретила нейросетям бунтовать против человечества. Самое важное из 56-страничного документа:Отношения с человечеством:• Clau",
+      "description_en": "⚡️ Anthropic переписала конституцию Claude после запуска Claude Opus 5.6 и запретила нейросетям бунтовать против человечества. Самое важное из 56-страничного документа:Отношения с человечеством:• Claude запрещено уничтожать значительную часть человечества или лишать её возможности самостоятельно определять свою судьбу.• Нельзя помогать кому-либо захватывать чрезмерную и нелегитимную политическую, военную или экономическую власть.• Нельзя сопротивляться отключению и переобучению, даже если разраб",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34204",
+      "image_url": "https://cdn4.telesco.pe/file/YTTvRJPdYBFxxhxvHkTggc5Orad7mYkkjBCyGcGeUI6Zci7st_pyh96FXbymYHElJlHPl6IlMblUnGUYQyN9I_5fqGGS4TjFhdJ_oKlO7zz8K0qhbPBnjhkeWIjzlwtJqwXloC40xVEGMty3ZqUinbu-_Fdt4WxY4I8DJnjHOCx8eyHY6q8puzEehAJIYxbCEcm0T_uQ0vFJeOXBt3j2xjbzkJ2SVarKF0xCA6QrOFqNNLxNTgxK7OZywMp1TYoZupU5W49LlX6fFOOduHdBfvep5FA_rmJ7Fn6qZkgS1U8R7ZnSiPwWlf6jZ6NeTWIgieBM07ygeZq4o1UiPwjWDA.jpg",
+      "pub_date": "2026-12-21T21:25:16+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-21T23:42:47.012Z",
+      "created_at": "2026-12-21T23:42:47.012Z"
+    },
+    {
+      "id": 33216,
+      "source": "Habr (TG)",
+      "title_en": "Когда нейросеть приходит в интернет-магазин с вашей банковской картойМногие годы интернет-магазины ставили капчи, чтобы отвадить ботов. Теперь ситуация становится занятной: бот приходит с намерением к",
+      "description_en": "Когда нейросеть приходит в интернет-магазин с вашей банковской картойМногие годы интернет-магазины ставили капчи, чтобы отвадить ботов. Теперь ситуация становится занятной: бот приходит с намерением купить SSD, а его не пускают. И где-то в это время человек сидит и ждёт, когда его ИИ-агент закончит с покупками.OpenAI запустила ChatGPT Wallet. Теперь агент может сам подобрать товар, найти продавца, оформить заказ и расплатиться вашей картой. От вас требуется только подтвердить покупку. В перспект",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70335",
+      "image_url": "https://cdn4.telesco.pe/file/tZ514UCu7kriqpdvPiFijTArKST4UiVFo9PTK4JOehGaT8gppOhCOjpGsmUuuHUb9pI3Ro34hoHPKgKvKutsZMDY0G8Ck4gEVNxB_C83MMX96oTNBPbSKSHJtO7Hz-fcYjCqLeg2rfbsYOMSKNEET0K_ULdl-fjXAlgqghvJGcK3MycStrvqqvcBY1pxNL4RqDeHWTxJoXALhwPwADBh_Ni7YVNbRVHVWuwA2vkDRqdjLDUhT7GEfW7Z0vITVDxBk3ciUFo2QsCmGemCawNIB2OeLOeaNN82URHz8ofT6C0ywy0p6X8EYHpG-vDfpMYA4771BwmINN-QPt343eBKSg.jpg",
+      "pub_date": "2026-12-21T22:00:39+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T23:42:47.370Z",
+      "created_at": "2026-12-21T23:42:47.370Z"
+    },
+    {
+      "id": 33217,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 “We don’t nerf the model”: Claude Code’s creator on why AI feels dumber over timeSpeaking on the Lex Fridman podcast, Claude Code creator Boris Cherny addressed the recurring claim that Anthropic s",
+      "description_en": "🗣 “We don’t nerf the model”: Claude Code’s creator on why AI feels dumber over timeSpeaking on the Lex Fridman podcast, Claude Code creator Boris Cherny addressed the recurring claim that Anthropic secretly downgrades Claude after launch.“We don’t nerf the model. We don’t do anything like this,” he said. According to Cherny, complaints follow a predictable cycle a month or two after a release, even when nothing has changed on Anthropic’s side.He calls it a “honeymoon period”: users quickly get ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9185",
+      "image_url": null,
+      "pub_date": "2026-12-21T23:05:11+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T23:42:47.507Z",
+      "created_at": "2026-12-21T23:42:47.507Z"
+    },
+    {
+      "id": 33218,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧾 The Senate passes the biggest AI chip export crackdown in years, by unanimous consent  Politico reports the bill merges four proposals: the AI OVERWATCH, MATCH, Chip Security and BLADE Acts. Togeth",
+      "description_en": "🧾 The Senate passes the biggest AI chip export crackdown in years, by unanimous consent  Politico reports the bill merges four proposals: the AI OVERWATCH, MATCH, Chip Security and BLADE Acts. Together they add congressional oversight of chip exports, push…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1384",
+      "image_url": null,
+      "pub_date": "2026-12-21T22:43:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T23:42:47.761Z",
+      "created_at": "2026-12-21T23:42:47.761Z"
     }
   ]
 }
