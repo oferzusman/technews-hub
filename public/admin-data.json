@@ -1,9 +1,9 @@
 {
-  "total": 33086,
-  "translated": 33076,
+  "total": 33091,
+  "translated": 33081,
   "untranslated": 10,
-  "today": 4,
-  "week": 804,
+  "today": 9,
+  "week": 809,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -19,15 +19,15 @@
     },
     {
       "name": "CNBC Tech",
-      "total": 2186,
-      "translated": 2186,
+      "total": 2187,
+      "translated": 2187,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
-      "total": 2053,
-      "translated": 2051,
-      "lastDate": "2026-12-20T23:51:01+00:00"
+      "total": 2054,
+      "translated": 2052,
+      "lastDate": "2026-12-21T02:20:13+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -55,8 +55,8 @@
     },
     {
       "name": "New Atlas",
-      "total": 1457,
-      "translated": 1457,
+      "total": 1458,
+      "translated": 1458,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
@@ -73,15 +73,15 @@
     },
     {
       "name": "The Verge AI",
-      "total": 1251,
-      "translated": 1251,
-      "lastDate": "2026-12-20T11:59:15.000Z"
+      "total": 1252,
+      "translated": 1252,
+      "lastDate": "2026-12-21T02:03:04.000Z"
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1216,
-      "translated": 1216,
-      "lastDate": "2026-12-21T01:45:15+00:00"
+      "total": 1217,
+      "translated": 1217,
+      "lastDate": "2026-12-21T02:07:48+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-21T01:53:01.004Z"
+  "generatedAt": "2026-12-21T03:55:20.885Z"
 }
