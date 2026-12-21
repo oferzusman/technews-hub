@@ -721981,6 +721981,506 @@
       "priority": "hot",
       "fetchedAt": "2026-12-21T18:07:26.432Z",
       "created_at": "2026-12-21T18:07:26.432Z"
+    },
+    {
+      "id": 33180,
+      "source": "The Verge AI",
+      "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+      "description_en": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release.\nAnthropic co-founder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "image_url": null,
+      "pub_date": "2026-12-21T19:00:00.000Z",
+      "author": "Hayden Field",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:12.434Z",
+      "created_at": "2026-12-21T20:24:12.434Z"
+    },
+    {
+      "id": 33181,
+      "source": "Ars Technica",
+      "title_en": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "description_en": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg",
+      "pub_date": "Mon, 21 Dec 2026 19:11:18 +0000",
+      "author": "\n                    Eric Berger\n                ",
+      "categories": [
+        "Space",
+        "isaacman",
+        "lunar lander",
+        "mission control",
+        "NASA",
+        "space"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:12.501Z",
+      "created_at": "2026-12-21T20:24:12.501Z"
+    },
+    {
+      "id": 33182,
+      "source": "The Decoder",
+      "title_en": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "description_en": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI.\nThe article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 19:28:37 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:13.340Z",
+      "created_at": "2026-12-21T20:24:13.340Z"
+    },
+    {
+      "id": 33183,
+      "source": "The Decoder",
+      "title_en": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "description_en": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research.\nThe article OpenAI's GPT-Ada solves a research problem that stumped an expert for years appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 18:55:59 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "GPT-Ada",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:13.340Z",
+      "created_at": "2026-12-21T20:24:13.340Z"
+    },
+    {
+      "id": 33184,
+      "source": "Hugging Face Blog",
+      "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-21T20:24:13.586Z",
+      "created_at": "2026-12-21T20:24:13.586Z"
+    },
+    {
+      "id": 33185,
+      "source": "MIT Technology Review",
+      "title_en": "Why biologists sense an AI reckoning ahead",
+      "description_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 19:26:41 +0000",
+      "author": "James O'Donnell",
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "The Algorithm"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:13.629Z",
+      "created_at": "2026-12-21T20:24:13.629Z"
+    },
+    {
+      "id": 33186,
+      "source": "The Guardian AI",
+      "title_en": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+      "description_en": "The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understanding\nIn Greek mythology, the priestess Cassandra was granted the gift of prophecy, but cursed never to be believed. In AI, safety researchers are increasingly being heard. But their warnings have yet to produce corporate restraint on the scale they want. The latest to sound the alarm is Google DeepMind’s Neel Nanda, who resigned last week as the head ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+      "image_url": "https://i.guim.co.uk/img/media/c485304743530b7f08f2dc8481b22b3f8497d043/516_0_2952_2362/master/2952.jpg?width=140&quality=85&auto=format&fit=max&s=596fc024d617dee1e60df3351108aee4",
+      "pub_date": "Mon, 21 Dec 2026 18:25:41 GMT",
+      "author": "Editorial",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Google",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/google"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "DeepMind",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/deepmind"
+          }
+        },
+        {
+          "_": "Mark Zuckerberg",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/mark-zuckerberg"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "Blade Runner",
+          "$": {
+            "domain": "https://www.theguardian.com/film/blade-runner"
+          }
+        },
+        {
+          "_": "Film",
+          "$": {
+            "domain": "https://www.theguardian.com/film/film"
+          }
+        },
+        {
+          "_": "Alphabet",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/alphabet"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:14.011Z",
+      "created_at": "2026-12-21T20:24:14.011Z"
+    },
+    {
+      "id": 33187,
+      "source": "Interesting Engineering",
+      "title_en": "OpenAI shuts down AI agents after they drift from chip design to self-set goals",
+      "description_en": "OpenAI said in a report that it has halted a team of AI agents running...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/openai-eim1-agents-poetry-virtual-wedding",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 19:34:38 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:14.520Z",
+      "created_at": "2026-12-21T20:24:14.520Z"
+    },
+    {
+      "id": 33188,
+      "source": "Interesting Engineering",
+      "title_en": "Tiny laser chip with 5-foot optical loop could boost self-driving cars, satellites",
+      "description_en": "Researchers in Sweden have unveiled a new laser on a chip that uses a nearly...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/innovation/tiny-laser-chip-optical-loop",
+      "image_url": "https://www.youtube.com/embed/C30vjC7zoj4",
+      "pub_date": "Mon, 21 Dec 2026 18:55:01 +0000",
+      "author": "Georgina Jedikovska",
+      "categories": [
+        "Innovation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:14.520Z",
+      "created_at": "2026-12-21T20:24:14.520Z"
+    },
+    {
+      "id": 33189,
+      "source": "Interesting Engineering",
+      "title_en": "MIT finds two electrolytes with nearly 100% Faradaic efficiency in ammonia production",
+      "description_en": "Scientists at the Massachusetts Institute of Technology have identified a range of suitable electrolytes to...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/mit-electrolytes-producing-ammonia-linrr",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 18:43:37 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:14.520Z",
+      "created_at": "2026-12-21T20:24:14.520Z"
+    },
+    {
+      "id": 33190,
+      "source": "Tom's Hardware",
+      "title_en": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development' — AMD and Epic Games among first customers using new GPT-Ada model",
+      "description_en": "OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners, which has applications in chip design, game development, robotics, and more.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/tg3zsRRq9zFK6XjJo5zU6g-1920-80.png",
+      "pub_date": "Mon, 21 Dec 2026 20:00:00 +0000",
+      "author": " Jake Roach ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:14.977Z",
+      "created_at": "2026-12-21T20:24:14.977Z"
+    },
+    {
+      "id": 33191,
+      "source": "CNBC Tech",
+      "title_en": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "description_en": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 20:09:14 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:15.088Z",
+      "created_at": "2026-12-21T20:24:15.088Z"
+    },
+    {
+      "id": 33192,
+      "source": "CNBC Tech",
+      "title_en": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+      "description_en": "The new models come as Anthropic is facing backlash for new safeguards that it announced last week.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 19:31:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:15.088Z",
+      "created_at": "2026-12-21T20:24:15.088Z"
+    },
+    {
+      "id": 33193,
+      "source": "CNBC Tech",
+      "title_en": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "description_en": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 19:56:26 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:15.088Z",
+      "created_at": "2026-12-21T20:24:15.088Z"
+    },
+    {
+      "id": 33194,
+      "source": "CNBC Tech",
+      "title_en": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "description_en": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 18:45:08 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:15.088Z",
+      "created_at": "2026-12-21T20:24:15.088Z"
+    },
+    {
+      "id": 33195,
+      "source": "XOR Journal (TG)",
+      "title_en": "⚡️ Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6 — старшая модель обошла даже GPT-6.3 Astra в кодинге.Особенно сильно прокачали программирование, научные исследования, 3D-моделирование и робототехн",
+      "description_en": "⚡️ Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6 — старшая модель обошла даже GPT-6.3 Astra в кодинге.Особенно сильно прокачали программирование, научные исследования, 3D-моделирование и робототехнику. Обе модели вышли такими мощными, что получили дополнительные ограничения: Anthropic запретила им помогать в разработке других нейросетей.Модели уже выкатывают.@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10806",
+      "image_url": "https://cdn4.telesco.pe/file/i_qM6mXpwuG1BXEJBDXxL0S1-0d9Xby8-aF7bHQzIjiQOgZ3hA9bbV-4KPDK2bWZvCvuRSXNyEEA849jgTiGN993bm0ycRIGHc0IHMhDy83Xw0BbSwQkL7-A5hl9X8yRVnJVYoQUpp_Gn7fSPhEU4Q-7oG5u6VPZfexVDDlLPhwGOHyQKkWxcR8wnCVL9YZd_mpCdGq08w9R8CtUbG5E4V8Avuec_ZU1wezsmoeOoxFuHtI5AU5bv-4H_Kri2jOsOzvHEhiJb_OVa3Hy0Pmi7icYxBOfBT6UWJp0wWCLsLtL_2woFQAOV_BQX4QPG92PkfkYF0c_ZC0EnflW6c6-eg.jpg",
+      "pub_date": "2026-12-21T19:32:10+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:16.024Z",
+      "created_at": "2026-12-21T20:24:16.024Z"
+    },
+    {
+      "id": 33196,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Claude Opus 5.6 и Sonnet 5.6 могут выйти уже сегодня — Anthropic. Уже добавили новые модели в билд Claude Code.Сэм Альтман в тряске.👍 Бэкдор",
+      "description_en": "⚡️ Claude Opus 5.6 и Sonnet 5.6 могут выйти уже сегодня — Anthropic. Уже добавили новые модели в билд Claude Code.Сэм Альтман в тряске.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34198",
+      "image_url": "https://cdn4.telesco.pe/file/WDdKcXcjd7QQiC6UkPyFiZvVkEyQ6mBde-qXmC6Jp91D5PHwYNTNLUouvLmynLq3F1MQvOEgPm-4FDbFkfOIKevXHS1B-EeIEBNzkf1ygIVQXG9jt3J_wKStTCSjuVT2Lc8jDWmmXFleINXhwR01qEl49xd6SOPKFLS8c0xQXJDbP-DvbvxPsMLzaLUwrHKrZk9WEdaQsHN7RWgfY060xcRyp33DkNnqR2Y1hmwOYX9SJnxiRRE2rZx83XviXbpa3h8uz6JjDqdYNebf7uqTxfZIAarrD19cw5EcfWgBeLZUKejg4mklSBYV0Ihlp7KnV8t14ZBFkdTMdvlX-ULYow.jpg",
+      "pub_date": "2026-12-21T18:53:40+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:16.083Z",
+      "created_at": "2026-12-21T20:24:16.083Z"
+    },
+    {
+      "id": 33197,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ ChatGPT уничтожили — официально. Claude Opus 5.6 и Sonnet 5.6 вышли. Еще раз: мощнейший разгон по кодингу, математике, исследованиям и точным наукам. Также модели стали лучше в дизайне, 3D и работе",
+      "description_en": "⚡️ ChatGPT уничтожили — официально. Claude Opus 5.6 и Sonnet 5.6 вышли. Еще раз: мощнейший разгон по кодингу, математике, исследованиям и точным наукам. Также модели стали лучше в дизайне, 3D и работе с графиков.Нейронки оказались настолько имбовыми, что Anthropic специально ввели ограничения, дабы ИИ не дообучал себя сам и не превратился в реальный Скайнет.Бежим тестить монстров — сюда.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34200",
+      "image_url": "https://cdn4.telesco.pe/file/AKno-oo1J66GwAJdjjBFcg6s4K6TFmI5P6b6R1_6S5IYynHU-y5XYxUS9BXazPpmMEiop95ruXW6anoUxud4NxmXYYyH11un0snGO2R0NPVlFMZ1qIpCytRelMbf9IarMjRUU6J33FFCCpoHRR8qUk9oLzXYGvkiOkspEnYRYX0nqZZhUMJa98D2xH4t4rlZYAP_aeLqvCN1thoaFzIV9pomkYv408aP_xyaF0RHQp9IIaVB3tsZ29EAoeUYY9HEnBHIsZsuRi2fcEy4GayLMQsrN2FxAFLGTj-7xCQvzWmMtQIe-63y6onaHt0-IRxqQCsGRbRwLxqKVaonuXVdEg.jpg",
+      "pub_date": "2026-12-21T19:31:44+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:16.083Z",
+      "created_at": "2026-12-21T20:24:16.083Z"
+    },
+    {
+      "id": 33198,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Anthropic дала двойные лимиты до 3️⃣ января и один бесплатный сброс!В честь выхода двух новых нейронок и праздников компания дропнула халяву. Вайбкодеры, с Новым годом.👍 Бэкдор",
+      "description_en": "⚡️ Anthropic дала двойные лимиты до 3️⃣ января и один бесплатный сброс!В честь выхода двух новых нейронок и праздников компания дропнула халяву. Вайбкодеры, с Новым годом.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34201",
+      "image_url": "https://cdn4.telesco.pe/file/IeahFA4KYseOGO1BIura4OF-0V0A960mswhDk2ME6wMBON7jNgHydQWEwb2nTk_lAy9vCF-nMIPGjqHbbu6bkuH4VSMQiHnDJgWegszztpSmE1xyMmgvoUbishUiH1VlrmD8MBTiUUq1Em7YDyytDs2_79cvBxDLhw8fYmNWWgCFQyr5UFlbxp8hwDQZ2K0yxe74CtKlmxIX4etcvkdJdBXu-363KapNsDHCZ9f2FK1CRYSOB5DkQfoejV9fu1rU7e5PUsD8OPU7wyEvt84R0Pz5CAdO7OLSQBQs0BIFtKbBSmiINycqUpsyN2OAgzliRcmgWvW5cczugFOprDVUIQ.jpg",
+      "pub_date": "2026-12-21T19:42:34+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:16.083Z",
+      "created_at": "2026-12-21T20:24:16.083Z"
+    },
+    {
+      "id": 33199,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🙂 Вышли новые Claude Opus 5.6 и Sonnet 5.6Opus 5.6 опережает GPT-6.3 Astra и Gemini 4 Neon почти во всех общих бенчмарках. Новый Sonnet 5.6 чуть слабее, но в 15 из 19 тестов обходит предыдущий флагма",
+      "description_en": "🙂 Вышли новые Claude Opus 5.6 и Sonnet 5.6Opus 5.6 опережает GPT-6.3 Astra и Gemini 4 Neon почти во всех общих бенчмарках. Новый Sonnet 5.6 чуть слабее, но в 15 из 19 тестов обходит предыдущий флагман Opus 5.5.Сильно прокачали визуальное и пространственное мышление — создание симуляций, фронтенда, чтение сложных графиков и документов, 3D. Для создания и редактирования 3D-моделей добавили отдельный инструмент Claude 3D Builds.💡 Много внимания уделили рискам. Opus 5.6 — первая модель, способная ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4008",
+      "image_url": null,
+      "pub_date": "2026-12-21T19:58:47+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:16.477Z",
+      "created_at": "2026-12-21T20:24:16.477Z"
+    },
+    {
+      "id": 33200,
+      "source": "Hi, AI English (TG)",
+      "title_en": "🙂 Claude Opus 5.6 and Sonnet 5.6 Are HereOpus 5.6 outperforms GPT-6.3 Astra and Gemini 4 Neon on nearly every benchmark they have in common. The new Sonnet 5.6 is slightly less powerful but beats the",
+      "description_en": "🙂 Claude Opus 5.6 and Sonnet 5.6 Are HereOpus 5.6 outperforms GPT-6.3 Astra and Gemini 4 Neon on nearly every benchmark they have in common. The new Sonnet 5.6 is slightly less powerful but beats the previous flagship, Opus 5.5, on 15 out of 19 benchmarks.Both models got a major boost in visual and spatial reasoning, from building simulations and front ends to interpreting complex charts and documents and working in 3D. Anthropic also introduced Claude 3D Builds, a dedicated tool for creating a",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3029",
+      "image_url": null,
+      "pub_date": "2026-12-21T20:07:07+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:16.523Z",
+      "created_at": "2026-12-21T20:24:16.523Z"
+    },
+    {
+      "id": 33201,
+      "source": "AI Post (TG)",
+      "title_en": "🧠 Claude Opus 5.6 and Sonnet 5.6 are out — beating GPT-6.3 Astra at the same priceAnthropic launched both models today at 5.5 API rates ($4/$20 per million tokens for Opus, $2/$10 for Sonnet), with S",
+      "description_en": "🧠 Claude Opus 5.6 and Sonnet 5.6 are out — beating GPT-6.3 Astra at the same priceAnthropic launched both models today at 5.5 API rates ($4/$20 per million tokens for Opus, $2/$10 for Sonnet), with Sonnet 5.6 now the Free-plan default.On Anthropic’s benchmark table, Opus 5.6 tops GPT-6.3 Astra on every listed test — including FrontierCode 2.0 (57.6% vs 44.1%), Terminal-Bench 4.1 (73.0% vs 67.3%), and AA Intelligence Index v5.1 (65 vs 61). Gemini 4 Neon still leads on business workflows (71.0% v",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9184",
+      "image_url": "https://cdn4.telesco.pe/file/Iv00qSIHaoZqNN7BJSlhoUgAKXpxsZzWYwcAlSVq0b2KVLh1HG_WLKs1urMm7IkSJSixk0P9HKKzxPetq7dJmVukJMEg3dS2CNyBvGQ8EIMkdBCa1DRYwlt6xHjBwBATfz6QTpiz6JgyG316zoYGy6JFPH5ubu6kY6tmn2hbMwhiE7jE5zi_aQ6TYXdgxGLpMc0njc_ACUNr6tGjYBowxkUTvJOpZQQ6xngPUx_QuAxSBfRMv1SkAgZu8UyUE6Z1dWQxPkeCKD4mLAHzUnOs7Bt4x-X0kf8ZursmTFkQwyyPE7fIMMmcJokZNjE8zdDd1MeTg3MgUQadleh63UhBsA.jpg",
+      "pub_date": "2026-12-21T20:19:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:16.775Z",
+      "created_at": "2026-12-21T20:24:16.775Z"
+    },
+    {
+      "id": 33202,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining researchAnthropic introduced two new models on Monday, pitched as \"smarter models for everyday codin",
+      "description_en": "🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining researchAnthropic introduced two new models on Monday, pitched as \"smarter models for everyday coding and professional work.\" The bigger news landed days earlier in a Friday blog post.• Models: Claude Opus 5.6 and Claude Sonnet 5.6• New restriction: Claude won't help with pretraining research, the earliest stage of building LLMs• Starts with the next model release• Author: co-founder Sam McCandlis",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1380",
+      "image_url": null,
+      "pub_date": "2026-12-21T19:22:37+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:17.098Z",
+      "created_at": "2026-12-21T20:24:17.098Z"
+    },
+    {
+      "id": 33203,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining research  Anthropic introduced two new models on Monday, pitched as \"smarter models for everyday cod",
+      "description_en": "🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining research  Anthropic introduced two new models on Monday, pitched as \"smarter models for everyday coding and professional work.\" The bigger news landed days earlier…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1382",
+      "image_url": null,
+      "pub_date": "2026-12-21T19:42:44+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-21T20:24:17.098Z",
+      "created_at": "2026-12-21T20:24:17.098Z"
     }
   ]
 }
