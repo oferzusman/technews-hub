@@ -724088,6 +724088,848 @@
       "priority": "hot",
       "fetchedAt": "2026-12-22T11:33:32.142Z",
       "created_at": "2026-12-22T11:33:32.142Z"
+    },
+    {
+      "id": 33271,
+      "source": "The Verge AI",
+      "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "description_en": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nHere's what it said:\nFor twenty-f",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "image_url": null,
+      "pub_date": "2026-12-22T13:27:18.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:31.077Z",
+      "created_at": "2026-12-22T15:13:31.077Z"
+    },
+    {
+      "id": 33272,
+      "source": "The Decoder",
+      "title_en": "Anthropic filters out select training data that could turn Claude against the company",
+      "description_en": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans.\nThe article Anthropic filters out select training data that could turn Claude against the company appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 14:47:18 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:31.733Z",
+      "created_at": "2026-12-22T15:13:31.733Z"
+    },
+    {
+      "id": 33273,
+      "source": "The Decoder",
+      "title_en": "Amazon opens its product catalog to AI assistant Instinct",
+      "description_en": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leave the chat to check out.\nThe article Amazon opens its product catalog to AI assistant Instinct appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 14:16:48 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "Amazon",
+        "Instinct"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:31.733Z",
+      "created_at": "2026-12-22T15:13:31.733Z"
+    },
+    {
+      "id": 33274,
+      "source": "The Decoder",
+      "title_en": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+      "description_en": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage.\nThe article Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 14:12:59 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and China",
+        "AI in China",
+        "Kimi"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:31.733Z",
+      "created_at": "2026-12-22T15:13:31.733Z"
+    },
+    {
+      "id": 33275,
+      "source": "The Decoder",
+      "title_en": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "description_en": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick.\nThe article How to prompt Claude Opus 5.6 according to Anthropic's new guide appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/opus_56_prompt_demo.mp4",
+      "pub_date": "Tue, 22 Dec 2026 11:47:55 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude",
+        "Opus 5.6"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:31.733Z",
+      "created_at": "2026-12-22T15:13:31.733Z"
+    },
+    {
+      "id": 33276,
+      "source": "The Decoder",
+      "title_en": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "description_en": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination.\nThe article Claude Code creator Boris Cherny says the \"software singularity\" has arrived appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 09:40:04 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and coding",
+        "Anthropic",
+        "Claude",
+        "Claude Code",
+        "Coding"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:31.733Z",
+      "created_at": "2026-12-22T15:13:31.733Z"
+    },
+    {
+      "id": 33277,
+      "source": "MIT Technology Review",
+      "title_en": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "description_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 13:10:00 +0000",
+      "author": "Thomas Macaulay",
+      "categories": [
+        "The Download"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:31.867Z",
+      "created_at": "2026-12-22T15:13:31.867Z"
+    },
+    {
+      "id": 33278,
+      "source": "OpenAI Blog",
+      "title_en": "Opening an OpenAI Office in Canada",
+      "description_en": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Company"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:32.080Z",
+      "created_at": "2026-12-22T15:13:32.080Z"
+    },
+    {
+      "id": 33279,
+      "source": "New Atlas",
+      "title_en": "125cc cruiser has something most big bikes don’t",
+      "description_en": "There’s something about a V-twin engine that just grabs the attention of a proper motorhead. Maybe it’s the distinctive exhaust note, the way those two cylinders fire in sequence, or simply the fact that there’s something wonderfully old-school about having two cylinders arranged in a V rather than tucked away in a conventional parallel-twin configuration. Whatever it is, a V-twin has a certain personality that’s difficult to replicate.\nContinue Reading\nCategory: Motorcycles, Transport\nTags: Cru",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/motorcycles/morbidelli-c125v/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 12:23:29 GMT",
+      "author": "Utkarsh Sood",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:32.403Z",
+      "created_at": "2026-12-22T15:13:32.403Z"
+    },
+    {
+      "id": 33280,
+      "source": "The Guardian AI",
+      "title_en": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
+      "description_en": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports\n\nSign up for the Breaking News US email\n\nAnother incoming committee chair, Jamie Raskin, has written to Donald Trump requesting information from the White House on whether the G20 summit, which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports.\n“This mon",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "image_url": "https://i.guim.co.uk/img/media/4a39e4704d733e06bb6bcbc50264c8fca9fb751e/850_0_4267_3416/master/4267.jpg?width=140&quality=85&auto=format&fit=max&s=13824dee354e963104231d8d47d3899b",
+      "pub_date": "Tue, 22 Dec 2026 15:01:22 GMT",
+      "author": "Lucy Campbell (now) and Tom Ambrose (earlier)",
+      "categories": [
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "House of Representatives",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/house-of-representatives"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Gadi Eisenkot",
+          "$": {
+            "domain": "https://www.theguardian.com/world/gadi-eisenkot"
+          }
+        },
+        {
+          "_": "Israel",
+          "$": {
+            "domain": "https://www.theguardian.com/world/israel"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Republicans",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/republicans"
+          }
+        },
+        {
+          "_": "Trump administration",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/trump-administration"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:32.507Z",
+      "created_at": "2026-12-22T15:13:32.507Z"
+    },
+    {
+      "id": 33281,
+      "source": "The Guardian AI",
+      "title_en": "AI changed work in 2026 – just not how most predicted",
+      "description_en": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year\nHello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026 meant for AI’s impact on work – the benefits, the consequences and the uncertainty that remains. Keep an eye out for the links throughout this piece that will lead to Reworked stories we published througho",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+      "image_url": "https://i.guim.co.uk/img/media/cc5b8c0e7695f4ff8f85fabfe7e45245dba4b777/358_0_4853_3882/master/4853.jpg?width=140&quality=85&auto=format&fit=max&s=cf6dc86189307de803b36da2b29b44c4",
+      "pub_date": "Tue, 22 Dec 2026 14:33:22 GMT",
+      "author": "Danielle Abril",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "US work & careers",
+          "$": {
+            "domain": "https://www.theguardian.com/money/work-careers-us"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:32.508Z",
+      "created_at": "2026-12-22T15:13:32.508Z"
+    },
+    {
+      "id": 33282,
+      "source": "The Guardian AI",
+      "title_en": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+      "description_en": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year\nIn April this year, 15-year-old Mathias Habib took his own life.\nThe youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+      "image_url": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=140&quality=85&auto=format&fit=max&s=3ff462e456b2d166d4d4ebb30e32275b",
+      "pub_date": "Tue, 22 Dec 2026 14:00:07 GMT",
+      "author": "As told to Sarah Ayoub",
+      "categories": [
+        {
+          "_": "Chatbots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatbots"
+          }
+        },
+        {
+          "_": "Lebanon",
+          "$": {
+            "domain": "https://www.theguardian.com/world/lebanon"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "ChatGPT",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatgpt"
+          }
+        },
+        {
+          "_": "Mental health",
+          "$": {
+            "domain": "https://www.theguardian.com/society/mental-health"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:32.508Z",
+      "created_at": "2026-12-22T15:13:32.508Z"
+    },
+    {
+      "id": 33283,
+      "source": "Interesting Engineering",
+      "title_en": "HD Hyundai delivers 8,200-ton missile-intercepting warship to bolster defense shield",
+      "description_en": "Shipbuilding powerhouse HD Hyundai Heavy Industries has recently delivered the second of three 8,200-ton Aegis...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/dasan-jeong-yak-yong-warship",
+      "image_url": "https://www.youtube.com/embed/iIRkS1psB9Y",
+      "pub_date": "Tue, 22 Dec 2026 14:58:24 +0000",
+      "author": "Georgina Jedikovska",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:32.882Z",
+      "created_at": "2026-12-22T15:13:32.882Z"
+    },
+    {
+      "id": 33284,
+      "source": "Interesting Engineering",
+      "title_en": "China’s new 110,000-ton aircraft carrier may match US Navy’s four-catapult launch system",
+      "description_en": "Satellite images have appeared that seem to show that China’s newest 110,000–120,000-ton Type 004 aircraft...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/chinas-type-004-carrier-four-catapult-system",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 14:09:42 +0000",
+      "author": "Christopher McFadden",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:32.882Z",
+      "created_at": "2026-12-22T15:13:32.882Z"
+    },
+    {
+      "id": 33285,
+      "source": "Interesting Engineering",
+      "title_en": "2.2-volt water-based battery stays stable for 240 hours using parasitic reactions",
+      "description_en": "Researchers from Yale Engineering have developed an aqueous flow battery with an open-circuit voltage of...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/2-2-volt-water-based-battery",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 12:53:03 +0000",
+      "author": "Sujita Sinha",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:32.882Z",
+      "created_at": "2026-12-22T15:13:32.882Z"
+    },
+    {
+      "id": 33286,
+      "source": "Tom's Hardware",
+      "title_en": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+      "description_en": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/EHBDowzSyUhefjVDkxcdH6-1920-80.jpg",
+      "pub_date": "Tue, 22 Dec 2026 14:42:21 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:34.078Z",
+      "created_at": "2026-12-22T15:13:34.079Z"
+    },
+    {
+      "id": 33287,
+      "source": "Tom's Hardware",
+      "title_en": "Save $750 on the Asus V16 at Best Buy — this affordable entry-level gaming laptop comes with a large 144Hz 16-inch display and RTX 5050 graphics",
+      "description_en": "Asus' entry-level V16 gaming laptop with an Nvidia RTX 5050 GPU is now under $900",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/qX53QShMH4DRnqvJsPd3DK-1920-80.jpg",
+      "pub_date": "Tue, 22 Dec 2026 14:15:00 +0000",
+      "author": " Stewart Bendle ",
+      "categories": [
+        "Gaming Laptops",
+        "Laptops"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:34.079Z",
+      "created_at": "2026-12-22T15:13:34.079Z"
+    },
+    {
+      "id": 33288,
+      "source": "Tom's Hardware",
+      "title_en": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand",
+      "description_en": "Shipments of custom AI accelerators from hyperscalers set to surpass shipments of AI GPUs from AMD and Nvidia in 2027, according to DigiTimes Research.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/SJwcUNbmofFcDsiP5VBd6Y-1920-80.png",
+      "pub_date": "Tue, 22 Dec 2026 13:40:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:34.079Z",
+      "created_at": "2026-12-22T15:13:34.079Z"
+    },
+    {
+      "id": 33289,
+      "source": "Tom's Hardware",
+      "title_en": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
+      "description_en": "The deal looks at the feasibility of deploying SMRs to add up to 960 megawatts of capacity to Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/rfdzpRBw8X89iptzBUUspU-1920-80.png",
+      "pub_date": "Tue, 22 Dec 2026 12:55:42 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:34.079Z",
+      "created_at": "2026-12-22T15:13:34.079Z"
+    },
+    {
+      "id": 33290,
+      "source": "Tom's Hardware",
+      "title_en": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
+      "description_en": "Anthropic says one of its internal AI agent teams asked another agent for permission 61,435 times in a single day.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yDkboxynzykzi5rN28uj4A-1920-80.jpg",
+      "pub_date": "Tue, 22 Dec 2026 12:50:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:34.079Z",
+      "created_at": "2026-12-22T15:13:34.079Z"
+    },
+    {
+      "id": 33291,
+      "source": "Tom's Hardware",
+      "title_en": "New open-source tool revives searching the shuttered Anna's Archive — Swarmholler packs 11.86 million records into 1.71 GiB, draws AI-coding scrutiny",
+      "description_en": "Swarmholler is an open-source tool that allows users to search the now-dead Anna's Archive for any files that might still be on the web.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/2dquruhdduY7NVfX5snh9U-1920-80.jpg",
+      "pub_date": "Tue, 22 Dec 2026 12:10:00 +0000",
+      "author": " Joel Loynds ",
+      "categories": [
+        "Applications",
+        "Software"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:34.079Z",
+      "created_at": "2026-12-22T15:13:34.079Z"
+    },
+    {
+      "id": 33292,
+      "source": "Tom's Hardware",
+      "title_en": "36-year-old Macintosh Classic survives two years on a Canadian roof through rain, snow, and 100°F+ summers — boots right where it sat via extension cord and passes full hardware diagnostics",
+      "description_en": "A retro tech YouTuber puts a Macintosh Classic to the test, leaving it to the Canadian weather for two years.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/desktops/36-year-old-macintosh-classic-survives-two-years-on-a-canadian-roof-through-rain-snow-and-100-f-summers-boots-right-where-it-sat-via-extension-cord-and-passes-full-hardware-diagnostics",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/JzJH7bT37uRYnfqZsd4P29-1920-80.jpg",
+      "pub_date": "Tue, 22 Dec 2026 11:50:00 +0000",
+      "author": " Jhet Borja ",
+      "categories": [
+        "Desktops"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:34.079Z",
+      "created_at": "2026-12-22T15:13:34.079Z"
+    },
+    {
+      "id": 33293,
+      "source": "CNBC Tech",
+      "title_en": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "description_en": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 12:54:40 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:34.103Z",
+      "created_at": "2026-12-22T15:13:34.103Z"
+    },
+    {
+      "id": 33294,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Samsung выпустила новое поколение Exynos для смартфонов GalaxyСвежий чип Exynos 2700 станет сердцем готовящихся к релизу Samsung Galaxy S27. Модели на Snapdragon — всё?Относительно предшественника про",
+      "description_en": "Samsung выпустила новое поколение Exynos для смартфонов GalaxyСвежий чип Exynos 2700 станет сердцем готовящихся к релизу Samsung Galaxy S27. Модели на Snapdragon — всё?Относительно предшественника производитель обещает прирост до 19 % в процессорной части и до 33 % в графике и нейровычислениях. Samsung также переработала компоновку чипа, увеличив энергоэффективность и снизив выработку тепла. В теории это означает меньше троттлинга при долгих нагрузках и большее время работы от одного заряда.Кром",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37795",
+      "image_url": "https://cdn4.telesco.pe/file/EZ6ddCtspMnZpdpCZ9I7nxXUi_HABnj_SyMrnu7_dqoMyefDMfA_FHKv2w9sh7beYBYMRc0QfuxYECGg4HC7-fCMjnoGpnqcIBqv92oaqt4R_ufkpca_KpJEsHACcHxlkaMA2SrrmhfHd-5X3exhmUQvDaywYAHuXLBpqTiHUKCnew-I1BysCqTUAjaYrviGqhd8a2m3K3VI4bMp49F5w3G5B09w21hVBccSb4o1Pld9cepl6NmiRLOIq4ZlItn7etmUQuZbuH7nF7-7_4zHmPX5uRVzYZbdzj1DDMTJZEZF5W5Sm61iiCqvBdPcsrCmZKcbT5AyWr6IFjoH6YwVnA.jpg",
+      "pub_date": "2026-12-22T12:05:12+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:34.899Z",
+      "created_at": "2026-12-22T15:13:34.899Z"
+    },
+    {
+      "id": 33295,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Приятный предновогодний розыгрыш! Валентин и Илья разыгрывают комплект вещей первой необходимости: AirPods Pro 3, AirPods 5 с шумодавом и беспроводной зарядкой и базовые AirPods 5.Что делать?1. Подпиш",
+      "description_en": "Приятный предновогодний розыгрыш! Валентин и Илья разыгрывают комплект вещей первой необходимости: AirPods Pro 3, AirPods 5 с шумодавом и беспроводной зарядкой и базовые AirPods 5.Что делать?1. Подпишитесь на Wylsacom Red и Казакову Неймётся2. Нажмите на «Участвовать» под этим постом.ИтогиИх подведёт рандомайзер в понедельник, 28 декабря, в 20:00 по московскому времени. Результаты будут в этом посте.Сколько будет победителей?Три человека. Призы распределим так:1. AirPods Pro 3,2. AirPods 5 с шум",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37799",
+      "image_url": "https://cdn4.telesco.pe/file/Rp_XRETWDecpiOwkMHGwcXn9Wv8Gt87f_7uhwI2-ZLNcJyZkUCjXX56UtZOtb2XJbjnqcnSTg9yP5is50FfEjUbAIaPVPNdlCbXMxTOzG9wpkiGcCHRl93ovPaRQ922-FyG3RQS_RytL_0OhTuaUaSoDBtfuJQGcw80sxoeIrE6LSLTGIzCUjyI6124NNgC83thdYR_NXzBD5vpiClBlNja77af2owbF6E_1rHsuE-PkkC-mBXcY5t3PwsiFAtCd36bilVH6ydEe6fUqXJg44a_pxZjxn1TYivYfygLqLZftqJLxK82lknBA3XKJvs6-qNG-vDjC7DXZGytzqLTyiw.jpg",
+      "pub_date": "2026-12-22T15:00:22+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:34.899Z",
+      "created_at": "2026-12-22T15:13:34.899Z"
+    },
+    {
+      "id": 33296,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ ПК-порт GTA VI вышел из беты — порт VODKA получил версию 0.9.0 и теперь играется ещё лучше. Что добавили в этой обнове:• Игра стала более плавной и стабильной.• Убрали все провисания и фризы во вре",
+      "description_en": "⚡️ ПК-порт GTA VI вышел из беты — порт VODKA получил версию 0.9.0 и теперь играется ещё лучше. Что добавили в этой обнове:• Игра стала более плавной и стабильной.• Убрали все провисания и фризы во время езды.• Улучшили чёткость текстур и подкрутили настройки DLSS 5 под разные GPU.• Добавили тест производительности прямо в лаунчер!• Пофиксили проблемы с сохранениями и визуал.Уже совсем играбельно — тут.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34220",
+      "image_url": null,
+      "pub_date": "2026-12-22T11:53:45+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:34.971Z",
+      "created_at": "2026-12-22T15:13:34.971Z"
+    },
+    {
+      "id": 33297,
+      "source": "Backdoor (TG)",
+      "title_en": "По Наруто выйдет игра с огромным открытым миром — по слухам, Bandai Namco прямо сейчас разрабатывает RPG про шиноби.Информации немного, но сюжет развернется во время Третьей Мировой войны ниндзя — в э",
+      "description_en": "По Наруто выйдет игра с огромным открытым миром — по слухам, Bandai Namco прямо сейчас разрабатывает RPG про шиноби.Информации немного, но сюжет развернется во время Третьей Мировой войны ниндзя — в эту эпоху Минато, отец Наруто, закрепил за собой прозвище «Желтая молния», погибла Рин, Обито стал злодеем, а Какаши получил свой Шаринган. Игру запустят на движке Unreal Engine 5. 👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34225",
+      "image_url": "https://cdn4.telesco.pe/file/FQz5JibOwqlnzsuVgoI7c6wWg0buFRuVy2k7zR9yiql79xtKMUF5MZsYEh_xRbMnLP4LVDBwGom5iSUK7YGFH4-VjHVDtAYUkfeZA_Mi9iMBU-PPeCqJB9t9VZXhaR9oqdkf7vq1k6z3mxUNyXzVivr0tG-HzyaQaMOe0qUIEQm3Xd_6thApi7Ocri_9_kDLv0Hpc0W_SnnTK2BM2JUKHswmYKsgGbC_3JVuLw5Ihvv_Wy9E-0g2xVPEd7iEEg0Cpp5CbfQrmKHInPZ9cLGVbcMiOTGpPVKSLzBeI6-EuhHm97VBsY_a9rVdchSukNfPUqQTgLZ-kEjXGYlAC4j4Gw.jpg",
+      "pub_date": "2026-12-22T13:05:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:34.971Z",
+      "created_at": "2026-12-22T15:13:34.971Z"
+    },
+    {
+      "id": 33298,
+      "source": "Backdoor (TG)",
+      "title_en": "Парень с помощью GPT-6.3 Astra и камеры Айфона восстановил звук виниловой пластинки. Причём сделать это можно просто по видео — даже с утраченными пластинками!  Чтобы убрать шум, ChatGPT понадобилось ",
+      "description_en": "Парень с помощью GPT-6.3 Astra и камеры Айфона восстановил звук виниловой пластинки. Причём сделать это можно просто по видео — даже с утраченными пластинками!  Чтобы убрать шум, ChatGPT понадобилось увидеть больше 20 оборотов пластинки. Но зато звук полностью восстановлен из пикселей видео.Меломаны в сопли.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34228",
+      "image_url": null,
+      "pub_date": "2026-12-22T13:44:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:34.972Z",
+      "created_at": "2026-12-22T15:13:34.972Z"
+    },
+    {
+      "id": 33299,
+      "source": "Backdoor (TG)",
+      "title_en": "Армяне станут лидерами в ИИ, объявил армянин и вице-президент Nvidia Рев Лебаредян. Мужик предлагает сделать ставку на главное богатство страны — нарды, шашлыки армянские мозги.Еще в августе в Армении",
+      "description_en": "Армяне станут лидерами в ИИ, объявил армянин и вице-президент Nvidia Рев Лебаредян. Мужик предлагает сделать ставку на главное богатство страны — нарды, шашлыки армянские мозги.Еще в августе в Армении запустили крупнейшую ИИ-фабрику в СНГ, а к концу 2027 года планируют развернуть более 70 тысяч графических ускорителей NVIDIA.ИИ тоже придумали армяне👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34231",
+      "image_url": "https://cdn4.telesco.pe/file/QawIZ_2ZZfA_5OlaMFvcw_Fv-kp_fk3ExfAnB9obC4HDXDhVnVOT4LT0YXMAiQruryF2ccHkxy-IekiosOALbIUnuy0Jgzk6tuPs9snTkJWth7iPaxKKZDbQnsNem2cWqBfve4IbDL6LJfodhpEWvs84ATtoV68F0nAnPiFe0vtny56hyPFON1Fnc3UjBVA_1hnpX-Uf1e65Af51MsREwX2Pzme7FgbMuoc9QNvbSssLrZmbLuiSKNjJjvNaipqInEXJM8JvW798OpFxiY4gT3otfUInQcbP_u7DI36K7nJY4eh0HEDhHBZx0cBA9mVW8m6VjnQoLyYNl813zoozjg.jpg",
+      "pub_date": "2026-12-22T14:47:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:34.972Z",
+      "created_at": "2026-12-22T15:13:34.972Z"
+    },
+    {
+      "id": 33300,
+      "source": "XOR Journal (TG)",
+      "title_en": "Альтман хоронит привычный геймдев: OpenAI показала возможности закрытой GPT-Ada, которую пока дают только избранным 😳Нейронка генерирует практически всё: от 3D-персонажей, текстур и анимаций до целых",
+      "description_en": "Альтман хоронит привычный геймдев: OpenAI показала возможности закрытой GPT-Ada, которую пока дают только избранным 😳Нейронка генерирует практически всё: от 3D-персонажей, текстур и анимаций до целых игровых миров с реалистичной физикой. На первом видео — игра CRITTERZ на Unreal Engine, созданная за ДВЕ недели по концепт-артам и отрывкам из будущего мультфильма. Её уже можно скачать и затестить на Windows и macOS.Геймдев-студии не готовы к 2027.@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10816",
+      "image_url": null,
+      "pub_date": "2026-12-22T12:01:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:35.707Z",
+      "created_at": "2026-12-22T15:13:35.707Z"
+    },
+    {
+      "id": 33301,
+      "source": "XOR Journal (TG)",
+      "title_en": "Титанический апдейт: российские разрабы из ISPsystem выпустили крупное обновление платформы виртуализации VMmanager «Титан» 😎Из самого важного — переработали механизм высокой доступности HA 2.0, кото",
+      "description_en": "Титанический апдейт: российские разрабы из ISPsystem выпустили крупное обновление платформы виртуализации VMmanager «Титан» 😎Из самого важного — переработали механизм высокой доступности HA 2.0, который теперь поддерживает кластеры от двух до 4096 узлов. При сбоях виртуалки автоматически перезапускаются на доступных серверах. Что еще:🟢 Завезли много фичей для управления отказоустойчивостью инфраструктуры. Так, админы теперь могут настроить политику обратного переключения (failback).🟢 Плюс в V",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10818",
+      "image_url": "https://cdn4.telesco.pe/file/Uhkv8a1qkicPxiJ6lhuWPRu1_WlTh2eDQvhchuI0L7qD5PQ1rP03X96xwRbrfQgrru2A8i2o_ciKE7RPs2W23wis0Jb1MQ3WAeNZf9IEsQ-5e4ZaoRFVgi-6GLrE56FAQfFZz9NrSaNubv5ncKxOIjU804oyGhd4C1CsjOyaUa0S_sL-4DonuFUlunytxrYGew1C8ItAkPiOYFOna9ou1yMcgUK-wDKAD3Zmj-dlh03rpHmTcyaqy3MNHwQG3sr7XTXZjvmGXALN3lVj0OoPOeGQ_GjYvNM0Lhyeq0XSD0dLQucZEhBctr8240aPcWyWdE3OwR6bLb28TYL6b5SdZg.jpg",
+      "pub_date": "2026-12-22T13:58:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:35.707Z",
+      "created_at": "2026-12-22T15:13:35.707Z"
+    },
+    {
+      "id": 33302,
+      "source": "XOR Journal (TG)",
+      "title_en": "Золото: разраб собрал 2500+ крутых UI-решений из более чем 500 реальных приложений в одном месте 😎К каждому примеру есть видео и инструкции, по которым ИИ-агенты могут адаптировать понравившиеся реше",
+      "description_en": "Золото: разраб собрал 2500+ крутых UI-решений из более чем 500 реальных приложений в одном месте 😎К каждому примеру есть видео и инструкции, по которым ИИ-агенты могут адаптировать понравившиеся решения под вас. Все бесплатно.Крадем себе в проект тут.@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10819",
+      "image_url": null,
+      "pub_date": "2026-12-22T14:58:44+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:35.707Z",
+      "created_at": "2026-12-22T15:13:35.707Z"
+    },
+    {
+      "id": 33303,
+      "source": "Habr (TG)",
+      "title_en": "⚡ Новости к этому часубустануть канал 👉😬 Умер Лэнс Хенриксен, сыгравший в «Чужих» и «Терминаторе» [IMG]🤔 «Сбер» предложил сделать использование российских моделей условием получения госсубсидий🆕 В",
+      "description_en": "⚡ Новости к этому часубустануть канал 👉😬 Умер Лэнс Хенриксен, сыгравший в «Чужих» и «Терминаторе» [IMG]🤔 «Сбер» предложил сделать использование российских моделей условием получения госсубсидий🆕 Вышел первый за пять лет крупный релиз X Server👾 OpenAI показали новую модель GPT-Ada🤷‍♂️ В Минфине объяснили приостановку IT‑ипотеки стремлением стабилизировать рынок🦠 На астероиде Бенну нашли все компоненты универсального источника энергии живых клеток#новости",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70339",
+      "image_url": "https://cdn4.telesco.pe/file/V1I_7C-OsIXdu170n4DY60bcWfR_Mfq20mn1IURo3n261NFoWSpb6Qt9t49jxLoNUNgw0tys6VJN4OEqBZ8X4Ls2p2CzkkZv109Sz4Aq3uAz88sQFCO6gY89aGpzMv2C5rFGTbdymjPp8hgpHHXjbwVaqvM_41AB2GOhbwnKmRjptDy1qqiEjrwHDhvhXpOchItybpgQcfylMp0igkluCI2O6wdWqfKKX3mjLLSngVkyqvw0MN_DCW4Eo1SfIb5nSdpra_LiUDhye6_r8DJswN-oionrwvoz0Dr1NgRfLcmg254pCoQ5hQbJav30bbCh9revluFUJ2pDWiKbRa2_Vw.jpg",
+      "pub_date": "2026-12-22T12:26:50+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T15:13:36.168Z",
+      "created_at": "2026-12-22T15:13:36.168Z"
+    },
+    {
+      "id": 33304,
+      "source": "Habr (TG)",
+      "title_en": "Как Game Boy превратился в приборную панель гоночного автомобиляВо время воскресной уборки под раковиной нашлись две старые приставки Game Boy Color. Пока одна из них исправно крутила Super Mario, её ",
+      "description_en": "Как Game Boy превратился в приборную панель гоночного автомобиляВо время воскресной уборки под раковиной нашлись две старые приставки Game Boy Color. Пока одна из них исправно крутила Super Mario, её хозяину пришла в голову идея подключить консоль к гоночному автомобилю, чтобы видеть показания датчиков двигателя, записывать логи и даже редактировать топливные карты.Программу для Game Boy написал Claude, а связать приставку с автомобильным ЭБУ помогла Raspberry Pi Pico. Особого внимания потребова",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70341",
+      "image_url": "https://cdn4.telesco.pe/file/FEz-44bshDpYiMdKYlxOkKlLC_5uymaAF1sSrv6HVd4f0ZBBaxYGctfR7N3pMz0jQYCkCUpBo8IRAYEC0Z6BZjv-bzyzxWzmeIC_2pQZavo-w1WqmW64-7pWZHPJmnJBQRy2Mf_TC_o2ChKJRLvTyc57yo6SnvbUBK4W7RYRtGL01cGYeJ2f4qCryE5DdpyZVQ1-gf02yE7j0M86KbWUi_ZmWIT3uyzNWailiqgZNCTD5E59DhI2xcNDsMjH5Yrug3ofOYpE4Va6p9z3D9bi4dp0EsNjzGi94GeAc-tmDSYjYIhv9GUxonPT0xZ1GLlQAH-fmSGo3FPq8tTHTsS5hQ.jpg",
+      "pub_date": "2026-12-22T14:00:52+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:36.168Z",
+      "created_at": "2026-12-22T15:13:36.168Z"
+    },
+    {
+      "id": 33305,
+      "source": "Habr (TG)",
+      "title_en": "Разработчик под ником bond15 предложил Anthropic удалить её новый язык программирования Rattle и создал самый залайканный pull request в истории GitHub. Правка с комментарием «Нет, спасибо» удаляет 59",
+      "description_en": "Разработчик под ником bond15 предложил Anthropic удалить её новый язык программирования Rattle и создал самый залайканный pull request в истории GitHub. Правка с комментарием «Нет, спасибо» удаляет 59 151 файл и 13 271 239 строк кода. Более 1500 разработчиков официально одобрили изменения на код-ревью.От наплыва пользователей сломался счётчик лайков, а страница PR начала падать при открытии без авторизации. Бот отклонил запрос из-за слишком большого объёма изменений. В комментариях автору посове",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70342",
+      "image_url": "https://cdn4.telesco.pe/file/Qf-OhK0a0PiTr-aW7zT2q3jf26DBxyo9xsEwwBeaMQfo8bEu_hdQsZEcTXk-crbLNATYl_YWy_uf_WSggMxgZP3VPKsGqEM89QIF4t0CEZn1NPOCHoiHzh8A6nHCifslbpxi6Ty32QkucZOGmc9KOgBmEl8IRQhRWrtrXmyXgmqyehUp_XXnxmKSsf6G5U02gyiAZI5I-wABqGdEpNGwjCz_JEwacgMKzgE9i79P3g_I5W127g-J8qGVAO724MhnxgqqT0jkumMZk5GiEZxxjOjit_06Cu87cdp0GeRzyYiKuR1uqI9tR0-0hKXeDb6OTUoQFrXR-YFG4xAzBeJL9w.jpg",
+      "pub_date": "2026-12-22T15:05:09+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:36.168Z",
+      "created_at": "2026-12-22T15:13:36.168Z"
+    },
+    {
+      "id": 33306,
+      "source": "Hi, AI English (TG)",
+      "title_en": "💻 An EEG Cap Will Track a Dog's Mood and HealthChinese startup Woofen will showcase a wearable device designed to continuously monitor a dog's brain activity at CES 2027.⚙️ The cap uses an eight-chan",
+      "description_en": "💻 An EEG Cap Will Track a Dog's Mood and HealthChinese startup Woofen will showcase a wearable device designed to continuously monitor a dog's brain activity at CES 2027.⚙️ The cap uses an eight-channel electroencephalogram system to record electrical signals through the dog's fur with gel-free electrodes. Owners can view the results in a mobile app. The AI algorithm was trained on 480,000 EEG recordings covering over 33 dog breeds.The device promises to help dog owners better understand their ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3032",
+      "image_url": "https://cdn4.telesco.pe/file/IY5IupwjcD06LT8v2ysXHlhuw2HaqUhIXmt7Zynt7LSYytZl5fbcMR5wHV0DXS7pRRysdTQNl3cR2_G_UOS-XadcJj9nXUfdDMR8QTQdq4_hWhG9NF6VpvTTbxLbpQC6gcfVv-FGMS51U5q9T6iLJO6pNyPFzy2n37xAMDUW10EhO1iwwfgtE1_kYx48zOtQ7KHPcmjkxoeLEI3uPcjyBqiTDJr8fMDhkmK_hSHM59Jl9PlqJfyMhb1mv9dZW4b8f8WryCKDtDD4Mon_RH4SKBtMxObkqft0MuI0Sc7-q4DrUTJOEWrfSJKgqvrvud1e0tqP_NRSRSpwCAyV_PTOHg.jpg",
+      "pub_date": "2026-12-22T14:16:09+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:36.219Z",
+      "created_at": "2026-12-22T15:13:36.219Z"
+    },
+    {
+      "id": 33307,
+      "source": "AI Post (TG)",
+      "title_en": "⚡ Paid Claude users get 2x usage until January 3 — plus a one-time limit resetThrough January 3 at 4pm PT, everything you run on Claude counts half as much toward your five-hour and weekly limits.The ",
+      "description_en": "⚡ Paid Claude users get 2x usage until January 3 — plus a one-time limit resetThrough January 3 at 4pm PT, everything you run on Claude counts half as much toward your five-hour and weekly limits.The holiday offer applies automatically to Pro, Max, Ultra, Team and seat-based Enterprise plans whose accounts were created before December 21 at 10am PT. It covers web, desktop, mobile and Claude Code — not the API or usage credits.Plans started before that cutoff also get one manual reset in Settings",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9190",
+      "image_url": null,
+      "pub_date": "2026-12-22T13:48:34+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:36.406Z",
+      "created_at": "2026-12-22T15:13:36.406Z"
+    },
+    {
+      "id": 33308,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining research  Anthropic introduced two new models on Monday, pitched as \"smarter models for everyday cod",
+      "description_en": "🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining research  Anthropic introduced two new models on Monday, pitched as \"smarter models for everyday coding and professional work.\" The bigger news landed days earlier…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1391",
+      "image_url": null,
+      "pub_date": "2026-12-22T13:22:40+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T15:13:36.788Z",
+      "created_at": "2026-12-22T15:13:36.788Z"
     }
   ]
 }
