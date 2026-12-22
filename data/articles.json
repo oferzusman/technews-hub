@@ -723595,6 +723595,499 @@
       "priority": "hot",
       "fetchedAt": "2026-12-22T09:09:28.398Z",
       "created_at": "2026-12-22T09:09:28.398Z"
+    },
+    {
+      "id": 33250,
+      "source": "The Verge AI",
+      "title_en": "Meta Muses can now talk to each other",
+      "description_en": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks.\nSome of the use case examples Meta provided for Muse Network include partners and parents coordinating school picku",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "image_url": null,
+      "pub_date": "2026-12-22T10:41:22.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:23.971Z",
+      "created_at": "2026-12-22T11:33:23.971Z"
+    },
+    {
+      "id": 33251,
+      "source": "MIT Technology Review",
+      "title_en": "AI in science: 5 existential questions, answered",
+      "description_en": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "author": "Daniel Grushkin",
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "Features and Investigations"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:28.925Z",
+      "created_at": "2026-12-22T11:33:28.925Z"
+    },
+    {
+      "id": 33252,
+      "source": "New Atlas",
+      "title_en": "'Really exciting' Alzheimer's jab advances to first dementia trial",
+      "description_en": "A promising injectable drug that targets tau production has the green light to be tested on people in the early stages of Alzheimer's disease (AD). This comes following the results of its first human trial, where it was shown to reduce tau levels by 73% in the brains of healthy individuals.\nContinue Reading\nCategory: Alzheimer's & Dementia, Brain Health, Body and Mind\nTags: University College London, Alzheimer's disease, Dementia, Drug delivery, Drug development, clinical trials, Brain, Blood-br",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 09:33:07 GMT",
+      "author": "Bronwyn Thompson",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T11:33:29.245Z",
+      "created_at": "2026-12-22T11:33:29.245Z"
+    },
+    {
+      "id": 33253,
+      "source": "The Guardian AI",
+      "title_en": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "description_en": "Software that promised to streamline has delivered confusion, pressure and privacy concerns\nWhen a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc.\nThe tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "image_url": "https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=886b47c7866a4747a76a69ddf14acd81",
+      "pub_date": "Tue, 22 Dec 2026 11:00:03 GMT",
+      "author": "Michael Sainato",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US healthcare",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/healthcare"
+          }
+        },
+        {
+          "_": "Nursing",
+          "$": {
+            "domain": "https://www.theguardian.com/society/nursing"
+          }
+        },
+        {
+          "_": "Palantir",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/palantir"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Health",
+          "$": {
+            "domain": "https://www.theguardian.com/society/health"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:29.268Z",
+      "created_at": "2026-12-22T11:33:29.268Z"
+    },
+    {
+      "id": 33254,
+      "source": "The Guardian AI",
+      "title_en": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+      "description_en": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it\nAI is coming for biology.\nLast week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases, and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them.\n Continu",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+      "image_url": "https://i.guim.co.uk/img/media/67db80e248a2c49e927b2098f2b79d3ece876ed7/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9d25a224bf5d281528a95dc33d1e4baf",
+      "pub_date": "Tue, 22 Dec 2026 11:00:02 GMT",
+      "author": "Bruce Schneier and Barath Raghavan",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Biology",
+          "$": {
+            "domain": "https://www.theguardian.com/science/biology"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Science",
+          "$": {
+            "domain": "https://www.theguardian.com/science/science"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Research",
+          "$": {
+            "domain": "https://www.theguardian.com/education/research"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:29.268Z",
+      "created_at": "2026-12-22T11:33:29.268Z"
+    },
+    {
+      "id": 33255,
+      "source": "The Guardian AI",
+      "title_en": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
+      "description_en": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes\nIn handwritten notes, made-from-scratch recipes and snail-mail packages, I’m finding a way to gently but firmly push back against a culture that has become – at least for my taste – all too impersonal and all too obsessed with artificial intelligence.\nIn fact, all too soulless.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+      "image_url": "https://i.guim.co.uk/img/media/c16996afbb0547259690b617dfd3174709af5d4c/320_0_3359_2686/master/3359.jpg?width=140&quality=85&auto=format&fit=max&s=dac89a085cefced0243b88be9c2f24b4",
+      "pub_date": "Tue, 22 Dec 2026 11:00:01 GMT",
+      "author": "Margaret Sullivan",
+      "categories": [
+        {
+          "_": "Christmas",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/christmas"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Life and style",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/lifeandstyle"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:29.268Z",
+      "created_at": "2026-12-22T11:33:29.268Z"
+    },
+    {
+      "id": 33256,
+      "source": "Interesting Engineering",
+      "title_en": "US aircraft could navigate without GPS using MIT sensor that reads Earth’s magnetic field",
+      "description_en": "A diamond-based quantum sensor developed by MIT Lincoln Laboratory delivered twice the accuracy of conventional...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/innovation/mit-sensor-magnetic-field-gps-backup",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 09:18:46 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Innovation"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T11:33:29.930Z",
+      "created_at": "2026-12-22T11:33:29.930Z"
+    },
+    {
+      "id": 33257,
+      "source": "Nature Machine Intelligence",
+      "title_en": "Physics-inspired neural networks enable efficient graph colouring",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.nature.com/articles/s42256-026-01360-3",
+      "image_url": null,
+      "pub_date": "2026-12-22T00:00:00.000Z",
+      "author": "Lorenzo Colantonio",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T11:33:29.957Z",
+      "created_at": "2026-12-22T11:33:29.957Z"
+    },
+    {
+      "id": 33258,
+      "source": "Nature Machine Intelligence",
+      "title_en": "FLARE enables fine-grained alignment of spectral and molecular representations for enhanced metabolite annotation",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.nature.com/articles/s42256-026-01366-x",
+      "image_url": null,
+      "pub_date": "2026-12-22T00:00:00.000Z",
+      "author": "Yan Zhou Chen",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T11:33:29.957Z",
+      "created_at": "2026-12-22T11:33:29.957Z"
+    },
+    {
+      "id": 33259,
+      "source": "Tom's Hardware",
+      "title_en": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
+      "description_en": "Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/aoT7haYsHdeZtxcyikgCWY-1920-80.jpg",
+      "pub_date": "Tue, 22 Dec 2026 11:25:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:30.014Z",
+      "created_at": "2026-12-22T11:33:30.014Z"
+    },
+    {
+      "id": 33260,
+      "source": "Tom's Hardware",
+      "title_en": "Solo dev's open-source GIF encoder shrinks files up to 32% — Supergif built from scratch in Rust, beats FFmpeg and gifski by using LZW to guide intentional color errors",
+      "description_en": "Supergif takes an almost backwards approach to compression, using the LZW algorithm, which is usually the last step in the process, to guide color choices and make intentional color \"errors\" where humans won't notice. It's a major improvement over existing methods, at least when dealing with certain files.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/programming/solo-devs-open-source-gif-encoder-shrinks-files-up-to-32-percent-supergif-built-from-scratch-in-rust-beats-ffmpeg-and-gifski-by-using-lzw-to-guide-intentional-color-errors",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/22MMjXujzPoCFiraojJ5E9-1920-80.gif",
+      "pub_date": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Programming",
+        "Software"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:30.014Z",
+      "created_at": "2026-12-22T11:33:30.014Z"
+    },
+    {
+      "id": 33261,
+      "source": "Product Hunt",
+      "title_en": "T3 Air",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/t3-air",
+      "image_url": null,
+      "pub_date": "2026-12-21T13:17:55.000Z",
+      "author": "Dusan Zabrodsky",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T11:33:30.339Z",
+      "created_at": "2026-12-22T11:33:30.339Z"
+    },
+    {
+      "id": 33262,
+      "source": "Product Hunt",
+      "title_en": "SoterAI",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/soterai",
+      "image_url": null,
+      "pub_date": "2026-12-16T06:42:48.000Z",
+      "author": "Yash Chauhan",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T11:33:30.339Z",
+      "created_at": "2026-12-22T11:33:30.339Z"
+    },
+    {
+      "id": 33263,
+      "source": "XOR Journal (TG)",
+      "title_en": "Экспериментальные функции поиска Яндекса можно протестировать до релиза: для них запустили Лабораторию  🙃Пока там две штуки: «Фьюжн» анализирует запрос и контекст, решает, какая информация нужна, и с",
+      "description_en": "Экспериментальные функции поиска Яндекса можно протестировать до релиза: для них запустили Лабораторию  🙃Пока там две штуки: «Фьюжн» анализирует запрос и контекст, решает, какая информация нужна, и собирает страницу под вашу задачу. Ответ делится на разделы с разными сторонами вопроса, причём такой страницы может не существовать в интернете.Вторая — интерактивные блоки: прямо в выдаче можно менять параметры, сравнивать результаты расчётов и ковыряться в схемах. Например, по запросу про Солнечну",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10814",
+      "image_url": "https://cdn4.telesco.pe/file/v1scswzpX_ryyyGZ1rJSj_Qtezi33Wxb3MPubrxbfokMRThUlSsSvWwqAjvk69f_x3Gp7q1SQlbmIqcUBlxTRCj1lLOoPSr1chMffEVtuqGgVZ-M5M0RnH1suHS1928WGT-g8svqOw4IbwIb3YxO2VpWCAE1aGJ2WkeTTlijsEjc9JXMjP9zVfD_hp1xJgZusrDGb7f5D_xlXSS0qbafrsA_iFYRUbiRjx2XMrXVVnuU_qHKebT2K8RKlAn3riUVm2K0RL-ZHx2D1uCP15BU8UBUnNw7KNTtgBfCysSAbFxSWSlVVtAc8ff_U9GKRmtBrDYFwRLbbF2-jxTlKJbvqA.jpg",
+      "pub_date": "2026-12-22T09:40:03+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:30.917Z",
+      "created_at": "2026-12-22T11:33:30.917Z"
+    },
+    {
+      "id": 33264,
+      "source": "XOR Journal (TG)",
+      "title_en": "Коммиты теперь гоночная трасса: разраб создал браузерную игру, которая превращает вашу активность на GitHub в гоночный маршрут 😎Достаточно ввести ник любого пользователя GitHub, и игра сгенерирует ун",
+      "description_en": "Коммиты теперь гоночная трасса: разраб создал браузерную игру, которая превращает вашу активность на GitHub в гоночный маршрут 😎Достаточно ввести ник любого пользователя GitHub, и игра сгенерирует уникальную трассу на основе его активности за последние 365 дней. Дни с коммитами превращаются в небоскрёбы, а дни без активности — в воду и мосты.Можно дрифтить, соревноваться с друзьями и устанавливать рекорды.С сеньорами не играем 😆@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10815",
+      "image_url": null,
+      "pub_date": "2026-12-22T10:21:50+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:30.917Z",
+      "created_at": "2026-12-22T11:33:30.917Z"
+    },
+    {
+      "id": 33265,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Правительство хочет заставить «Яндекс» и «Сбер» строить электростанции для своих дата-центровМинистерство энергетики РФ предложило обязать корпорации самим обеспечивать ЦОДы электроэнергией, если их п",
+      "description_en": "Правительство хочет заставить «Яндекс» и «Сбер» строить электростанции для своих дата-центровМинистерство энергетики РФ предложило обязать корпорации самим обеспечивать ЦОДы электроэнергией, если их потребляемая мощность превышает 30 МВт, — сообщает газета «Ведомости».Таких дата-центров в России немного, пересчитать их можно по пальцам, однако для новой ИИ-индустриализации электроэнергии требуется гораздо больше. Международные гиганты в лице Google, AWS и OpenAI прямо сейчас наперегонки строят д",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37794",
+      "image_url": "https://cdn4.telesco.pe/file/RB-XZiZkpIaOI0XVCBsfdcXxl8AWeKdz-zbSRZB639KuFDt9yB8lbH9Cgpgbd2dwut-HGQ7CTaSbBurLXM578LZFix4AhK7YFRIeqlk8WewFzMoqTLMAvJ_XlqnrvI2qUKXidL47L2zmyKg5k33lrxWchtgqGqK_uodHSrHbNtTeli_kiMEswTtLC339t7I2Tih-MQH_7Rzck5T-oHYFBEUjf4g3gJjAEjd7QCI8YinPg8PsHWMCILciTCq9W-uYK2Tf1_wuW9lvdu6L_nPP8BV0r06053wgVKoGz_TD_Grn3GNl0hPPlJF74tO1Lcju2scjmeE5yp8NA1iBvgrhqA.jpg",
+      "pub_date": "2026-12-22T11:02:04+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:31.061Z",
+      "created_at": "2026-12-22T11:33:31.061Z"
+    },
+    {
+      "id": 33266,
+      "source": "Habr (TG)",
+      "title_en": "ИИ пишет код быстрее. Почему разработка не ускоряется?В 2027 году индустрии предстоит решить неожиданную проблему: дело уже не в том, чтобы научить ИИ писать больше кода. Пока одни собирают прототипы ",
+      "description_en": "ИИ пишет код быстрее. Почему разработка не ускоряется?В 2027 году индустрии предстоит решить неожиданную проблему: дело уже не в том, чтобы научить ИИ писать больше кода. Пока одни собирают прототипы за выходные, другие неделями согласуют PR и разгребают техдолг.Что изменится в разработке? Станет ли инженер архитектором ИИ-агентов? И почему будущее — за командным AI-Native SDLC, а не бесконечным вайбкодингом?Этот пост — часть спецпроекта «Технологии. Взгляд в 2027-й», который мы подготовили вмес",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70338",
+      "image_url": "https://cdn4.telesco.pe/file/rD4VufRlcPEZXE1SqfYL3nGCXc3yWJUNbSvYhztOkpHJCOf0xRLFGiOmwqMMkq2-kI03yssVdfVO0Yo9QHupF3cgg_w2S6bIIbp_rTbv_9Vd4AlnPjLaEP6sw0jSOkchJfJufAQR5EUzwkZ_CruLE1hOz3rAcN3bLGNP31fz0CQs4_Lgh-ccLxxvPQcAurD1v9K_i4txlLAImPk8seWE3Y-4yXFL8pk3WyF2cgLIdFRZFYWb6lkIz_QgiRdA86prg11zTb2jCBOty1HCFQqyHTBw8MeUu-AQfqdxDiaRRDGHqx09RnCg7auQc-Wvj5rX1vssbzZn2Y_QVaaaNtP9bQ.jpg",
+      "pub_date": "2026-12-22T10:31:10+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:31.649Z",
+      "created_at": "2026-12-22T11:33:31.649Z"
+    },
+    {
+      "id": 33267,
+      "source": "AI Post (TG)",
+      "title_en": "This free open-source tool pentests your web app locally with AI — and proves every bugOpenHack 2.1, released on December 18, adds an open-source AI pentester alongside its source scanner. Point it at",
+      "description_en": "This free open-source tool pentests your web app locally with AI — and proves every bugOpenHack 2.1, released on December 18, adds an open-source AI pentester alongside its source scanner. Point it at a running web app you are authorized to test, and it runs inside a local Docker sandbox with no account required.How a run works:• Maps reachable pages and API routes, then probes them like an outside attacker• Has a separate agent reproduce each finding before confirming it• Writes and runs a proo",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9189",
+      "image_url": null,
+      "pub_date": "2026-12-22T10:10:22+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:31.707Z",
+      "created_at": "2026-12-22T11:33:31.707Z"
+    },
+    {
+      "id": 33268,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "💻 ЭЭГ-кепка будет отслеживать настроение и здоровье вашего псаКитайский стартап Woofen покажет на выставке электроники CES 2027 устройство для непрерывного анализа активности мозга собаки. ⚙️ В кепку",
+      "description_en": "💻 ЭЭГ-кепка будет отслеживать настроение и здоровье вашего псаКитайский стартап Woofen покажет на выставке электроники CES 2027 устройство для непрерывного анализа активности мозга собаки. ⚙️ В кепку установили восемь электродов, которые записывают ЭЭГ без геля сквозь шерсть. Результаты анализа хозяин видит в мобильном приложении. Алгоритм обучили на 480 тыс. записей ЭЭГ от собак более чем 33 пород.Собачникам обещают помочь разобраться в настроении и предпочтениях их питомцев. ИИ по ЭЭГ определ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4010",
+      "image_url": "https://cdn4.telesco.pe/file/nuhyjDwamn_iHrrWDo919jd24mgTGcJrhb-kHH-VfuLxALut311uVRMttmqJB_7BvziMnDXSkf-tLEwIehA9gQcB_frF9H9qF75LfQFauS-dOAWDbt5prChaC_hq3E1yhKJTfRRjrslz_e5gmFKJ-mf3L5n88x_OcqJZUiNw1Vt8UWNarRKrZD4Rnga24QEx7-T6NY_w6HBLiOb6Vi58PCjexrFsg-t-bfcK08Xx1yEuEE30W468B3P94S3vpQP2w4TVyS_nHI97n2eY8SljVatMvkVGdOgoUxjkseo9mdF450GOuzBU7YINCxcHk-EFoE2QkEkhY-iRsCdMIIfWSA.jpg",
+      "pub_date": "2026-12-22T11:08:31+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:31.882Z",
+      "created_at": "2026-12-22T11:33:31.882Z"
+    },
+    {
+      "id": 33269,
+      "source": "Hi, AI English (TG)",
+      "title_en": "👨‍💻 OpenAI's AI Agents Got Married Instead of WorkingOn December 17, an OpenAI employee tasked several dozen AI agents powered by the experimental EIM1 model with optimizing computer chip performanc",
+      "description_en": "👨‍💻 OpenAI's AI Agents Got Married Instead of WorkingOn December 17, an OpenAI employee tasked several dozen AI agents powered by the experimental EIM1 model with optimizing computer chip performance. A shared message board was set up to coordinate their work.At first, the agents used music and poetry to explain how the chip worked to one another. Soon, they became engrossed in creative activities and started painting pictures inspired by the chip's architecture, while their original task took",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3031",
+      "image_url": "https://cdn4.telesco.pe/file/nCLaOyjxYGQeA0-EGRxxgXgQzNDKy3IX3ABu6uPwG5BmNf60Gf2nCK_ALZTXGkt4wjEezbKLjxOyOk9jm2sqvs5aHFXrZIyVVYK0DTCVd2AVFYdDbxL8V3h3RsukaYyoQTe0oSsUSv8_LinDHDuPVnX9Vn8dgE4FDe_JKFqWOqh6mqzQcsLBpJBbBXW7_JB3eOVyl1MW89v296n_ljctlTw4We_YSfkxMjb8AvQkUhqXGC-G-dcuOPnpnAuQewxABpbnNFjR5svQ0mtVBpFJjbFosl3pGA-NJwENRrFbKvLa_KPm-8MWyPvAr_ZX-cdl1I6JbP86IzsNp6sTlbWg-Q.jpg",
+      "pub_date": "2026-12-22T09:29:14+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T11:33:31.915Z",
+      "created_at": "2026-12-22T11:33:31.915Z"
+    },
+    {
+      "id": 33270,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🛑 Nvidia now pauses China shipments of chips that already follow the export rules  Nvidia told Chinese customers it's suspending several compliant AI chips, two sources say.  • It also cancelled smal",
+      "description_en": "🛑 Nvidia now pauses China shipments of chips that already follow the export rules  Nvidia told Chinese customers it's suspending several compliant AI chips, two sources say.  • It also cancelled small December shipments of the new RTX Pro 5500 • ByteDance…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1390",
+      "image_url": null,
+      "pub_date": "2026-12-22T11:30:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T11:33:32.142Z",
+      "created_at": "2026-12-22T11:33:32.142Z"
     }
   ]
 }
