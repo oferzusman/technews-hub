@@ -724930,6 +724930,265 @@
       "priority": "hot",
       "fetchedAt": "2026-12-22T15:13:36.788Z",
       "created_at": "2026-12-22T15:13:36.788Z"
+    },
+    {
+      "id": 33309,
+      "source": "New Atlas",
+      "title_en": "Startup gets a full-size drone-plane off the ground in just 82 days",
+      "description_en": "Creating a full-size aircraft that takes off like a drone and cruises like a plane from scratch sounds like the kind of project you dump years of work and millions of dollars into. Idaho startup Ardent says it built one in 82 days for US$330,000, and, to prove it works, it made its uncrewed cargo prototype hover for the first time last week.\nContinue Reading\nCategory: Aircraft, Transport\nTags: eVTOL, drones, Cargo, Air Taxis, Hybrid, Prototype",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/aircraft/ardent-p1-hybrid-vtol-cargo-drone-first-hover/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 16:33:00 GMT",
+      "author": "Omar Kardoudi",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:41.543Z",
+      "created_at": "2026-12-22T16:42:41.543Z"
+    },
+    {
+      "id": 33310,
+      "source": "The Guardian AI",
+      "title_en": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+      "description_en": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks\nMichael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said.\nAt his college internships, a single task or feature would take him all day. Now, at his first job, he’s constantly working “on mult",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+      "image_url": "https://i.guim.co.uk/img/media/bba2c4f6d8e15ada71c47d1078c83a3c8de2904e/227_0_5445_4358/master/5445.jpg?width=140&quality=85&auto=format&fit=max&s=61c5630e828cf0698c9fcee0bf81e2b5",
+      "pub_date": "Tue, 22 Dec 2026 16:00:07 GMT",
+      "author": "Taylor Telford",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US work & careers",
+          "$": {
+            "domain": "https://www.theguardian.com/money/work-careers-us"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Job hunting",
+          "$": {
+            "domain": "https://www.theguardian.com/money/job-hunting"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:41.866Z",
+      "created_at": "2026-12-22T16:42:41.866Z"
+    },
+    {
+      "id": 33311,
+      "source": "Interesting Engineering",
+      "title_en": "SEG Solar plans AI inspections at $350 Million Texas solar panel factory",
+      "description_en": "SEG Solar plans to use artificial intelligence (AI) to spot faulty solar panels during assembly...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/seg-solar-texas-panel-factory",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 16:14:06 +0000",
+      "author": "Atharva Gosavi",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:42.137Z",
+      "created_at": "2026-12-22T16:42:42.137Z"
+    },
+    {
+      "id": 33312,
+      "source": "Interesting Engineering",
+      "title_en": "US: F-15 could carry 70 APKWS rockets for counter-drone missions with new adapter",
+      "description_en": "A new device may enable F-15 aircraft to carry up to 70 laser-guided Advanced Precision...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/aircraft-apkws-rockets-counter-drone-missions",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 15:29:38 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:42.137Z",
+      "created_at": "2026-12-22T16:42:42.137Z"
+    },
+    {
+      "id": 33313,
+      "source": "Tom's Hardware",
+      "title_en": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
+      "description_en": "Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted workflows are changing Linux development, will be widely available after Linux kernel 7.5's stable release in early 2027.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/wsenVePzWYxwm5o7q2Yeza-1920-80.jpg",
+      "pub_date": "Tue, 22 Dec 2026 15:40:00 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Linux",
+        "Software",
+        "Operating Systems"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:43.295Z",
+      "created_at": "2026-12-22T16:42:43.295Z"
+    },
+    {
+      "id": 33314,
+      "source": "Tom's Hardware",
+      "title_en": "Domino's mocks PlayStation with digital pizza offer for Christmas",
+      "description_en": "Dominoes Pizza continues to roast PlayStation over its controversial decision to go fully digital, this time teasing it will give the gaming brand a digital pizza for Christmas.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/playstation/dominos-teases-playstation-with-digital-pizza-treat-for-christmas-sonys-2028-disc-free-plans-continue-to-invite-ridicule",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Km6ik4zunS3gP2kUVkMHRk-1920-80.jpg",
+      "pub_date": "Tue, 22 Dec 2026 15:20:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "PlayStation",
+        "Video Games",
+        "Console Gaming"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:43.295Z",
+      "created_at": "2026-12-22T16:42:43.295Z"
+    },
+    {
+      "id": 33315,
+      "source": "XOR Journal (TG)",
+      "title_en": "Вайбкодеры, общий сбор — разрабы Telegram призывают всех расчехлить своих ИИ-агентов с Opus 5.6 и помочь перенести клиент для macOS на другие платформы.Почти весь интерфейс мессенджера уже переписали ",
+      "description_en": "Вайбкодеры, общий сбор — разрабы Telegram призывают всех расчехлить своих ИИ-агентов с Opus 5.6 и помочь перенести клиент для macOS на другие платформы.Почти весь интерфейс мессенджера уже переписали на собственном языке Loom, осталось лишь избавиться от привязки к macOS. Причём для каждой операционки можно будет сделать свой нативный интерфейс или сгенерить его под свой вкус.Что делать:— Прочитать CONTRIBUTING.md;— Выбрать задачку и отписаться в комментариях;— Отправить пулреквест в ветку loom;",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10820",
+      "image_url": "https://cdn4.telesco.pe/file/RpmemAfK742_6_8LIuybST7IKHyxB4AmCVsiaFOQrX75oHb7RObrJF98-k6u6F6cCJoO1lT-M9vabVKMeLnBLXM0YBOelw8Worgeks7j9T6tmCB6g10ZHNeHVDod38HpTNAfvV3e1TScNOONnjibsKBE17fULi3pOfGUUyU95f0oqkE79tUOD8wnjp063LwZP1NNi0oY7oQBkQ2JDJ0SQ7eVUJL6Q0tQb9PWXl6qU8f8WzZ4JI6upZ1e1QJ73yAJCfBSP-KKzCSA1SyX5WtgB2Kp6fvuYeFAyqboZIL31yrGGoOi0-FmGdTyJkUNDKMmhecr734GfjFD2YPgITE17g.jpg",
+      "pub_date": "2026-12-22T16:08:38+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:46.275Z",
+      "created_at": "2026-12-22T16:42:46.275Z"
+    },
+    {
+      "id": 33316,
+      "source": "Backdoor (TG)",
+      "title_en": "Российский ИИ вошел в топ-5 лучших компактных открытых моделей по версии американского The AI Journal. Издание назвало GigaChat 4 37B лучшим выбором для длинных документов и задач, где нужно строго сл",
+      "description_en": "Российский ИИ вошел в топ-5 лучших компактных открытых моделей по версии американского The AI Journal. Издание назвало GigaChat 4 37B лучшим выбором для длинных документов и задач, где нужно строго следовать инструкциям. Отдельно отметили качество работы с русским языком и языками СНГ.Что внутри топовой модели:• 37 млрд параметров, из них активны около 4 млрд, поэтому для запуска хватает одной-двух видеокарт.• Контекст примерно на 1 млн токенов.• 75 баллов в IFBench и 70,8 в SWE-bench Verified в",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34233",
+      "image_url": "https://cdn4.telesco.pe/file/Hs33NE--yhMRPoa7NSeL8L7oYBDT5l3U6DtzXn0r2ANTm00mUvs-Mq_eF9afZ708mCRF2gJCrNp-CunHu59Xznbhu3npRiVSOqAoP6PmBo7v3k6ztKJoG9D_-d7g8nZwvuz8huXA9u6VFTdgyEaLHI5LD8RDwClyATKxQqCqkx36CrASfr5eCQNaDnwHPpGjBW03GCUJC1EQvxXMskprvro8fHl48tP5HHfsKkDLDxpmu0QiWB647UWKRhcDBtfU8g3LCc2CqC3brfqflCQXyI2Ik87ov90T-MiGW0jb1MC_QHqdOyeMzPCbFLg-CIwHrv4BCQVp89nS5UBix0Z8cQ.jpg",
+      "pub_date": "2026-12-22T15:31:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:46.315Z",
+      "created_at": "2026-12-22T16:42:46.315Z"
+    },
+    {
+      "id": 33317,
+      "source": "Backdoor (TG)",
+      "title_en": "Студенты ИТМО влетели в тренды — парней с программы AI360 снял блогер прямо по дороге на олимпиаду по ИИ. Ребята получили камеру, а затем — вайбовый ролик из поездки в Сингапур.Пацаны смогли не только",
+      "description_en": "Студенты ИТМО влетели в тренды — парней с программы AI360 снял блогер прямо по дороге на олимпиаду по ИИ. Ребята получили камеру, а затем — вайбовый ролик из поездки в Сингапур.Пацаны смогли не только поучаствовать в олимпиаде, но и затусить на афтерпати, прогуляться по городу и потренить от души.Завидуем.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34236",
+      "image_url": null,
+      "pub_date": "2026-12-22T16:23:33+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:46.315Z",
+      "created_at": "2026-12-22T16:42:46.315Z"
+    },
+    {
+      "id": 33318,
+      "source": "AI Post (TG)",
+      "title_en": "🚨 Over 9,000 fake AI coding skills hijacked skills.sh to steal passwords and cryptoAttackers flooded Vercel's skills.sh directory with about 9,100 malicious skills for AI coding agents, taking over t",
+      "description_en": "🚨 Over 9,000 fake AI coding skills hijacked skills.sh to steal passwords and cryptoAttackers flooded Vercel's skills.sh directory with about 9,100 malicious skills for AI coding agents, taking over the top of Trending and Hot. Even #1 trending, vercel-react-best-practices, was part of the campaign.On install, each skill tells the agent to run a script that drops a Windows infostealer, says JFrog Security Research. It steals browser passwords and cookies, wallet extensions, and Steam and Roblox ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9191",
+      "image_url": "https://cdn4.telesco.pe/file/mYPtdRrO-vSE-jz1WPZeIoA4NGZJjtderxDDHUnZy0Dq5eAG8cPoUDkHJGPpw0zJua5uhf2XpTFE_9sm6LSMpzQSWoq6dCpOQddcKTnIjU6f29eFEe4ouDYr47dBmSJ77SG0F5Fg4rpUiamBm-BjYb6M_z4yOpQwIS_BLfnHkcqZW6WSokV4KUHMq6Qg7RRdxgrfZezN3ouREMWVpfyRI23IoUhYrTSCsZVgPWtPGBna2AVylJBSD2FeQXo8V3wb3J0JwaKUOlmxiLqjenhBXOMfRZCCComZ2dGnG2BzXBT90zASXT8wP1sX0fDOFhB0B2IEC99lzN3VmZpL1Sr5Pw.jpg",
+      "pub_date": "2026-12-22T16:07:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:49.035Z",
+      "created_at": "2026-12-22T16:42:49.035Z"
+    },
+    {
+      "id": 33319,
+      "source": "Prompt AI News (TG)",
+      "title_en": "💳 CoreWeave is carrying a lot of the AI boom on borrowed moneyThe New York Times asks what happens if the GPU landlord can't pay its lenders. Its customers and its supplier overlap with Nvidia, which",
+      "description_en": "💳 CoreWeave is carrying a lot of the AI boom on borrowed moneyThe New York Times asks what happens if the GPU landlord can't pay its lenders. Its customers and its supplier overlap with Nvidia, which has circular deals with it. A default wouldn't stay put. The counterargument is that CoreWeave owns real data centers and chips, so a bankruptcy would more likely mean a sale and some consolidation than a dot-com style wipeout.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1392",
+      "image_url": null,
+      "pub_date": "2026-12-22T16:23:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:51.055Z",
+      "created_at": "2026-12-22T16:42:51.055Z"
+    },
+    {
+      "id": 33320,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 PromptLayer is shutting down after attackers stole customer AI API keysThe LLM observability startup disclosed the breach in a Google Doc. If you ever stored OpenAI, Anthropic or other provider key",
+      "description_en": "🚨 PromptLayer is shutting down after attackers stole customer AI API keysThe LLM observability startup disclosed the breach in a Google Doc. If you ever stored OpenAI, Anthropic or other provider keys there, rotate them now.It's an early name in prompt logging, and the rest of that category (Langfuse, LangSmith) holds the same kind of credentials. The incident report itself lives in a shared doc, not on the company's site.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1393",
+      "image_url": null,
+      "pub_date": "2026-12-22T16:27:39+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T16:42:51.055Z",
+      "created_at": "2026-12-22T16:42:51.055Z"
     }
   ]
 }
