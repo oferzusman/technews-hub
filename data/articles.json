@@ -723023,6 +723023,138 @@
       "priority": "hot",
       "fetchedAt": "2026-12-22T02:17:36.524Z",
       "created_at": "2026-12-22T02:17:36.524Z"
+    },
+    {
+      "id": 33226,
+      "source": "New Atlas",
+      "title_en": "Lovable Honda Next micro-camper pushes solo kei camping to new heights",
+      "description_en": "The last time we saw a camper van based on Honda's N-Van, it was a cold, minimalist affair presented by Honda itself as the most basic of overnighters. Japanese camper and electric transporter company Blaze Co., Ltd. has cooked up something a little warmer and more inviting. Its Next Camper sub-brand has launched an impressive little conversion that includes rustic rounded furnishings, a comfortable solo bed, a trick sink and a full electrical system.\nContinue Reading\nCategory: Campervans, Adven",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/campervans/honda-next-kei-camper/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 02:35:00 GMT",
+      "author": "C.C. Weiss",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T04:13:47.545Z",
+      "created_at": "2026-12-22T04:13:47.545Z"
+    },
+    {
+      "id": 33227,
+      "source": "The Guardian AI",
+      "title_en": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+      "description_en": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe\nThe US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology.\nIt is unclear if President Donald Trump will sign the bill into law, given last year he appeared to favour the easing of chip export restrictions to China. In addition, the leg",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "image_url": "https://i.guim.co.uk/img/media/3626125367e665caeafb883a345898f66439429a/0_0_5433_4347/master/5433.jpg?width=140&quality=85&auto=format&fit=max&s=f59af01ebc52e8b54ae0d294c64c80b7",
+      "pub_date": "Tue, 22 Dec 2026 03:55:45 GMT",
+      "author": "Mark Saunokonoko and agencies",
+      "categories": [
+        {
+          "_": "Trump administration",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/trump-administration"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "China",
+          "$": {
+            "domain": "https://www.theguardian.com/world/china"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "European Union",
+          "$": {
+            "domain": "https://www.theguardian.com/world/eu"
+          }
+        },
+        {
+          "_": "Jensen Huang",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/jensen-huang"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "International trade",
+          "$": {
+            "domain": "https://www.theguardian.com/business/internationaltrade"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T04:13:47.700Z",
+      "created_at": "2026-12-22T04:13:47.700Z"
+    },
+    {
+      "id": 33228,
+      "source": "Interesting Engineering",
+      "title_en": "US House passes bill to curb China’s access to advanced chips, Beijing vows retaliation",
+      "description_en": "US lawmakers have approved a major bill aimed at tightening oversight of AI chip exports,...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/us-house-semiconductor-export-control-bill-china",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 02:42:02 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "AI and Robotics",
+        "Culture"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T04:13:47.907Z",
+      "created_at": "2026-12-22T04:13:47.907Z"
+    },
+    {
+      "id": 33229,
+      "source": "Prompt AI News (TG)",
+      "title_en": "⚡️ Kimi K3.2 Flash is Moonshot's first small, cheap model, with 1M context and image and video inputMoonshot launched it in Kimi Work, Kimi Code and the app. It's tuned for Huawei Ascend 950DT and T-H",
+      "description_en": "⚡️ Kimi K3.2 Flash is Moonshot's first small, cheap model, with 1M context and image and video inputMoonshot launched it in Kimi Work, Kimi Code and the app. It's tuned for Huawei Ascend 950DT and T-Head Zhenwu M890 chips. K3.1 Pro still wins on harder tasks, and Moonshot admits a gap to frontier models remains.API access and open weights are \"coming weeks.\" There's no parameter count yet, so nobody knows what you'd need to self-host it.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1387",
+      "image_url": null,
+      "pub_date": "2026-12-22T02:27:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T04:13:55.505Z",
+      "created_at": "2026-12-22T04:13:55.505Z"
     }
   ]
 }
