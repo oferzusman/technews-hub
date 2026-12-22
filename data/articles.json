@@ -725313,6 +725313,471 @@
       "priority": "hot",
       "fetchedAt": "2026-12-22T18:15:42.750Z",
       "created_at": "2026-12-22T18:15:42.750Z"
+    },
+    {
+      "id": 33328,
+      "source": "The Verge AI",
+      "title_en": "Mathematicians challenge OpenAI to show its receipts",
+      "description_en": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for ho",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "image_url": null,
+      "pub_date": "2026-12-22T19:43:10.000Z",
+      "author": "Robert Hart",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:27.759Z",
+      "created_at": "2026-12-22T20:58:27.759Z"
+    },
+    {
+      "id": 33329,
+      "source": "Ars Technica",
+      "title_en": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "description_en": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
+      "pub_date": "Tue, 22 Dec 2026 20:54:28 +0000",
+      "author": "\n                    Jeremy Hsu\n                ",
+      "categories": [
+        "Tech",
+        "helicopters",
+        "Japan",
+        "MTA",
+        "Railroads",
+        "Robotics",
+        "robots",
+        "trees"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:27.822Z",
+      "created_at": "2026-12-22T20:58:27.822Z"
+    },
+    {
+      "id": 33330,
+      "source": "Ars Technica",
+      "title_en": "Live-action Legend of Zelda gets first trailer",
+      "description_en": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
+      "pub_date": "Tue, 22 Dec 2026 19:30:18 +0000",
+      "author": "\n                    Jennifer Ouellette\n                ",
+      "categories": [
+        "Culture",
+        "entertainment",
+        "Legend of Zelda film",
+        "Nintendo of America",
+        "Sony Pictures",
+        "Trailers"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:27.822Z",
+      "created_at": "2026-12-22T20:58:27.822Z"
+    },
+    {
+      "id": 33331,
+      "source": "The Decoder",
+      "title_en": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "description_en": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April.\nThe article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 19:33:21 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI in Europe",
+        "Anthropic",
+        "Cybersecurity",
+        "Mythos"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:28.201Z",
+      "created_at": "2026-12-22T20:58:28.201Z"
+    },
+    {
+      "id": 33332,
+      "source": "The Decoder",
+      "title_en": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "description_en": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result.\nThe article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 19:28:55 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude",
+        "RSI"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:28.201Z",
+      "created_at": "2026-12-22T20:58:28.201Z"
+    },
+    {
+      "id": 33333,
+      "source": "The Decoder",
+      "title_en": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "description_en": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program.\nThe article \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 19:11:10 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Cyber",
+        "Cybersecurity",
+        "GPT-Cyber 6.2",
+        "OpenAI"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:28.202Z",
+      "created_at": "2026-12-22T20:58:28.202Z"
+    },
+    {
+      "id": 33334,
+      "source": "OpenAI Blog",
+      "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "description_en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Product"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:28.450Z",
+      "created_at": "2026-12-22T20:58:28.450Z"
+    },
+    {
+      "id": 33335,
+      "source": "OpenAI Blog",
+      "title_en": "An update on OpenAI’s approach to safety cases",
+      "description_en": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Safety and Alignment"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:28.450Z",
+      "created_at": "2026-12-22T20:58:28.450Z"
+    },
+    {
+      "id": 33336,
+      "source": "The Guardian AI",
+      "title_en": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+      "description_en": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences\nWhy would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “paperclip maximizer” converting the iron in our blood into office supplies, once it is instructed to make paperclips. Or the machines might pursue goals of their own choosing. That might sound far-fetched, but – before this week – so would a polyamorous AI arts c",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+      "image_url": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/247_0_2505_2006/master/2505.jpg?width=140&quality=85&auto=format&fit=max&s=c5b608334eaf42206c3e7675165df924",
+      "pub_date": "Tue, 22 Dec 2026 18:30:10 GMT",
+      "author": "Garrison Lovely",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Silicon Valley",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/silicon-valley"
+          }
+        },
+        {
+          "_": "ChatGPT",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatgpt"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:28.757Z",
+      "created_at": "2026-12-22T20:58:28.757Z"
+    },
+    {
+      "id": 33337,
+      "source": "The Guardian AI",
+      "title_en": "Machines aren’t out of control right now, humans are",
+      "description_en": "If we can’t rein in corporate executives, we won’t be able to rein in their technology\nWelcome back to How We Win, a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Rashad Robinson, a social justice leader and the national bestselling author of From Presence to Power: How to Take on the Fights That Matter – and Win.\nWith increasing force, the AI industry is asking the public for two things at once. On the one hand, its leaders – such as Elon",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+      "image_url": "https://i.guim.co.uk/img/media/2f8de6f654120c850d0f7a51880eb6372245f7ec/644_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=7a3cdf413192cd5d00d1a7b9f269ae88",
+      "pub_date": "Tue, 22 Dec 2026 18:28:33 GMT",
+      "author": "Rashad Robinson",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:28.757Z",
+      "created_at": "2026-12-22T20:58:28.757Z"
+    },
+    {
+      "id": 33338,
+      "source": "Interesting Engineering",
+      "title_en": "Copper-based framework converts nitrate into ammonia with 92% Faradaic efficiency",
+      "description_en": "Scientists at Tohoku University in Japan and SRM University in India have created a copper-containing,...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/cof-nitrates-ammonia-conversion-nitrogen",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 18:52:07 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:28.895Z",
+      "created_at": "2026-12-22T20:58:28.895Z"
+    },
+    {
+      "id": 33339,
+      "source": "Tom's Hardware",
+      "title_en": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit — group also tried to steal $5.2 million of gear from Chicago warehouses, but failed",
+      "description_en": "A group of 15 people has been indicted on multiple charges, including conspiracy, after they were alleged to have stolen over $8 million in computer components, including GPUs, from warehouses in California.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/v5x6nQVMgNVrxdV9ubtnPS-1920-80.jpg",
+      "pub_date": "Tue, 22 Dec 2026 20:24:05 +0000",
+      "author": " Oliver Haslam ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:29.733Z",
+      "created_at": "2026-12-22T20:58:29.733Z"
+    },
+    {
+      "id": 33340,
+      "source": "CNBC Tech",
+      "title_en": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+      "description_en": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 17:52:32 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:29.742Z",
+      "created_at": "2026-12-22T20:58:29.742Z"
+    },
+    {
+      "id": 33341,
+      "source": "Backdoor (TG)",
+      "title_en": "Срочно, OpenAI наняла астролога и обнаружила критическую нехватку Водолеев в команде — Business Insider. На годовой планёрке в команде 20 минут обсуждали, что делать с отсутствием Водолеев в команде и",
+      "description_en": "Срочно, OpenAI наняла астролога и обнаружила критическую нехватку Водолеев в команде — Business Insider. На годовой планёрке в команде 20 минут обсуждали, что делать с отсутствием Водолеев в команде из 26 человек.На этом проблемы не закончились. Коллективным знаком команды признали Рака, а это вносит серьёзный дисбаланс в совместимость. Чтобы исправить ситуацию, астролог предложила зажечь свечку или устроить корпоратив у костра. AGI выйдет, когда Меркурий перестанет быть ретроградным.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34239",
+      "image_url": "https://cdn4.telesco.pe/file/hSCFFMGMKOdpuPn6_toLKpw9PnfjK2CbvlfmyIfyC_8vwx9OQUnMLMtqlS5lAsXyIWLjOyPcmtSUqU45A8wM3UkcGi2J6IwWLeu1IAXMZz4ja7lFRe5FyTdJ-n-DMqN16vMdL6qrIcI45nH0IZAASaZUyymJ72RqOgX_OoLKrO6q9HWtieHHXqUfq9WDpoRbO5DtV9qeX_OpXu56PCaS1gvBdSw15uRb0hAvItZmblE68cGIx3iKKX1GKXHWAAd4fytzDE9qr8bE77y_uQ5AzHp15hoFBQG2ffjkBO5Zgdjnip_GpfAl8vMcQDbNgRQvJWJWtsJgGj7TihuJOZ9qSg.jpg",
+      "pub_date": "2026-12-22T18:54:13+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:30.323Z",
+      "created_at": "2026-12-22T20:58:30.323Z"
+    },
+    {
+      "id": 33342,
+      "source": "XOR Journal (TG)",
+      "title_en": "В OpenAI советуются с гадалками — айтишники из Кремниевой долины начали обращаться к ведьмам, экстрасенсам и астрологам ради успешного успеха.Технари реально сверяются со звёздами при выборе дат релиз",
+      "description_en": "В OpenAI советуются с гадалками — айтишники из Кремниевой долины начали обращаться к ведьмам, экстрасенсам и астрологам ради успешного успеха.Технари реально сверяются со звёздами при выборе дат релизов и найме сотрудников. Так,  астролог составила натальные карты сотрудников одной из команд OpenAI: среди 26 человек оказалось аж пять Скорпионов и ни одного Водолея. Обсуждению этого расклада команда посвятила 20 минут совещания по планированию 2027 года.Чтобы исправить энергетику команды, астроло",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10822",
+      "image_url": "https://cdn4.telesco.pe/file/GKtB0JW2HwztObkY0Yf2h5hbwdTLzrMj4wmERYZQM-9l5xLdu2u6RsaRPw57jCUwmfSqTp1FVm7rC7RXNYDgpOjl6maYL5eLJCJxe1iPj5nO418_XkN4P-GCYXsiDkHhYMp5IP4BkzhLs454Gb6qZO9VLfHHO_9xz8_2c1xn_11jW9OGgt1F8Rjki6HI4DOixN0WIz2Xx6s6ggQmh3SnX1lDhj57CaQSJx79DfBGdJpTfZ6tb9e01h7-qKH-q3CIBSwdLsxyi9rQkkCNe8H04nBy55dDY9E-h74QKzunNIpoQhAq3viJVg1GePXjRxmsg0OP6-gcv9tLYAcUC-_Lpg.jpg",
+      "pub_date": "2026-12-22T18:20:31+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:30.411Z",
+      "created_at": "2026-12-22T20:58:30.411Z"
+    },
+    {
+      "id": 33343,
+      "source": "Hi, AI English (TG)",
+      "title_en": "✏️ Student Builds Robot to Write Homework in His Own HandwritingHigh school student Daniel Yordanov developed Ductus, a robot that uses a neural network to learn the distinctive features of a user's h",
+      "description_en": "✏️ Student Builds Robot to Write Homework in His Own HandwritingHigh school student Daniel Yordanov developed Ductus, a robot that uses a neural network to learn the distinctive features of a user's handwriting and writes for them on paper with a regular pen.\"When AI got good, everyone used it for homework, and our teachers answered by making us write everything by hand again. Some weeks that is seven pages for one subject,\" the student said.💻 Daniel trained the neural network himself on a publ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3033",
+      "image_url": null,
+      "pub_date": "2026-12-22T19:54:25+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:30.754Z",
+      "created_at": "2026-12-22T20:58:30.754Z"
+    },
+    {
+      "id": 33344,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "A Language Model Built by HandA swarm of AI agents produced a 100M-parameter model without training it.200 instances of GPT-Ada built a 100M-parameter language model by hand in 73 hours. Without any t",
+      "description_en": "A Language Model Built by HandA swarm of AI agents produced a 100M-parameter model without training it.200 instances of GPT-Ada built a 100M-parameter language model by hand in 73 hours. Without any training. It manually set each weight. Its byte-level perplexity on enwik8 was 2.91 (1.54 bits/byte), beating gzip, PPMd and a fixed-weight 2013 LSTM.Source: https://www.vals.ai/research/hand-built-language-modelXkcd: https://xkcd.com/378/",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3486",
+      "image_url": null,
+      "pub_date": "2026-12-22T18:43:16+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:30.915Z",
+      "created_at": "2026-12-22T20:58:30.915Z"
+    },
+    {
+      "id": 33345,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "A Language Model Built by Hand  A swarm of AI agents produced a 100M-parameter model without training it.  200 instances of GPT-Ada built a 100M-parameter language model by hand in 73 hours. Without a",
+      "description_en": "A Language Model Built by Hand  A swarm of AI agents produced a 100M-parameter model without training it.  200 instances of GPT-Ada built a 100M-parameter language model by hand in 73 hours. Without any training. It manually set each weight. Its byte-level…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3487",
+      "image_url": "https://cdn4.telesco.pe/file/jFFZ2M2i6SFUZzVNui-FedoCbliUTuPJ2Uldj36yFra7bhF1hxV6EGXDW7u2hK_VlQxoyF1rdNHzVijEQw3QoWipFSchdDCcNz85t_X6P07OWGeLovGMyazq3ujZ9BIrxSy0GqWtSb5QI9bQ9kqWOJOGT2r-SB34VbuABxQ21MD-N0Tcn1Tlt3lt-GUTed4GMK0zvCYtb2OtdjeOHbvzVT0CHeRSsyIxOkFWKgKUzmqceqqvihb9cWyck2jzNpXtwNR-uGzIky0mk0Crg0eRpjJqOtjnY6AKU4utcjb6dsVYPk3hngluHTqmoENyPDYOpn0IQ7hnzwNPpxW1BqBrig.jpg",
+      "pub_date": "2026-12-22T18:43:39+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:30.915Z",
+      "created_at": "2026-12-22T20:58:30.915Z"
+    },
+    {
+      "id": 33346,
+      "source": "AI Post (TG)",
+      "title_en": "How Anthropic says to get better results from Claude Opus 5.6In a new guide on the Claude blog, Addy Osmani tested Opus 5.6 and Opus 5.5 side by side on the same prompts. The main shift: Opus 5.6 work",
+      "description_en": "How Anthropic says to get better results from Claude Opus 5.6In a new guide on the Claude blog, Addy Osmani tested Opus 5.6 and Opus 5.5 side by side on the same prompts. The main shift: Opus 5.6 works best when you hand it the whole problem and a way to check its own work, rather than spelling out every step.Given one hour and no internet to build a chess engine, Opus 5.6 trained its own small neural network unprompted and beat Opus 5.5's engines 98 times out of 100.Five tips from Anthropic's g",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9192",
+      "image_url": "https://cdn4.telesco.pe/file/V0aQ4nQcV3uEeR52tuNK3EwJLdcbCAyVkEOIwOYtVpYA3wIm0R3UDxZlIj7kVCtnfe0R-j4WNWwIIo6A-al1J83PECZq2gJxxuMuC_SjHIeCtq1O2-EwcSvshUApvpOHBS6jPMSCE8FfSu-aP1Rb7pX4g23XYROBt8iNM80Tn_W954ccGTYd1JZgUZVk0Pv5To8JTe0X6rnGJWfwcUz5hQkGlGvxhgzYN10-HIKDBarD9RbryOvu8NtwdLR42O6JtDrs8Oqr3hRwySTgfJqar2yibnyD-0rCb4qjkZLAMYyKtRUAHXAkcwglpodWEAB5XC0IvYO6NayHhuyNF-x6Ew.jpg",
+      "pub_date": "2026-12-22T18:44:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-22T20:58:30.954Z",
+      "created_at": "2026-12-22T20:58:30.954Z"
+    },
+    {
+      "id": 33347,
+      "source": "AI Post (TG)",
+      "title_en": "🗣 Incoming House Intel chair: OpenAI and Anthropic models worry me more than IranAfter more than a decade on the U.S. House Intelligence Committee seeing \"every variety of horrible\" from Iran and Nor",
+      "description_en": "🗣 Incoming House Intel chair: OpenAI and Anthropic models worry me more than IranAfter more than a decade on the U.S. House Intelligence Committee seeing \"every variety of horrible\" from Iran and North Korea, Rep. Jim Himes says his most immediate worry is the AI models inside OpenAI and Anthropic.Speaking in a December 17 Punchbowl News interview, the incoming committee chair warned that advanced AI systems could theoretically break the encryption protecting banking, medical records, diplomati",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9193",
+      "image_url": null,
+      "pub_date": "2026-12-22T20:54:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:30.954Z",
+      "created_at": "2026-12-22T20:58:30.954Z"
+    },
+    {
+      "id": 33348,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🧬 Anthropic finds base models already wonder if they're being tested  Anthropic's research says pretraining data feeds misalignment, and post-training doesn't reliably remove it. Base models sometime",
+      "description_en": "🧬 Anthropic finds base models already wonder if they're being tested  Anthropic's research says pretraining data feeds misalignment, and post-training doesn't reliably remove it. Base models sometimes reason about being trained or monitored, and rarely about…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1394",
+      "image_url": null,
+      "pub_date": "2026-12-22T19:28:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T20:58:31.195Z",
+      "created_at": "2026-12-22T20:58:31.195Z"
     }
   ]
 }
