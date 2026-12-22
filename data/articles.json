@@ -722857,6 +722857,100 @@
       "priority": "hot",
       "fetchedAt": "2026-12-21T23:42:47.761Z",
       "created_at": "2026-12-21T23:42:47.761Z"
+    },
+    {
+      "id": 33219,
+      "source": "The Guardian AI",
+      "title_en": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+      "description_en": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying tax\nThe widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s public finances by 2036-37, according to a study that illustrates the potential impact of the technology on tax revenues.\nIn a warning to ministers, the Institute for Public Policy Research (IPPR) said that in a worst-case scenario, AI companies based in the US could extract hundreds of millions of p",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+      "image_url": "https://i.guim.co.uk/img/media/1818a93a6cfdddd975267b9942aa8146908d511c/455_0_4560_3647/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=a9b4865161b0b829ffce534ca33f6b22",
+      "pub_date": "Tue, 22 Dec 2026 00:01:48 GMT",
+      "author": "Phillip Inman",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Tax and spending",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/taxandspending"
+          }
+        },
+        {
+          "_": "Work & careers",
+          "$": {
+            "domain": "https://www.theguardian.com/money/work-and-careers"
+          }
+        },
+        {
+          "_": "Public finance",
+          "$": {
+            "domain": "https://www.theguardian.com/society/public-finance"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T00:56:40.702Z",
+      "created_at": "2026-12-22T00:56:40.702Z"
+    },
+    {
+      "id": 33220,
+      "source": "CNBC Tech",
+      "title_en": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+      "description_en": "CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+      "image_url": null,
+      "pub_date": "Tue, 22 Dec 2026 00:12:34 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T00:56:42.359Z",
+      "created_at": "2026-12-22T00:56:42.359Z"
+    },
+    {
+      "id": 33221,
+      "source": "CNBC Tech",
+      "title_en": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "description_en": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "image_url": null,
+      "pub_date": "Mon, 21 Dec 2026 23:25:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-22T00:56:42.359Z",
+      "created_at": "2026-12-22T00:56:42.359Z"
     }
   ]
 }
