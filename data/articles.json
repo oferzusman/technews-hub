@@ -728349,6 +728349,78 @@
       "priority": "hot",
       "fetchedAt": "2026-12-23T21:05:16.629Z",
       "created_at": "2026-12-23T21:05:16.629Z"
+    },
+    {
+      "id": 33468,
+      "source": "Tom's Hardware",
+      "title_en": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
+      "description_en": "Place your pre-order for Keychron's latest gaming mouse. The G6 HE Ultralight mixes hall-effect switches with a 49-gram mouse.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ezxsxJmUpNYAeZVzFMTAD8-1920-80.jpg",
+      "pub_date": "Wed, 23 Dec 2026 21:36:57 +0000",
+      "author": " Stewart Bendle ",
+      "categories": [
+        "Gaming Mice",
+        "Peripherals",
+        "Mice"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T22:10:30.746Z",
+      "created_at": "2026-12-23T22:10:30.746Z"
+    },
+    {
+      "id": 33469,
+      "source": "CNBC Tech",
+      "title_en": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "description_en": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 21:47:50 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T22:10:30.905Z",
+      "created_at": "2026-12-23T22:10:30.905Z"
+    },
+    {
+      "id": 33470,
+      "source": "XOR Journal (TG)",
+      "title_en": "Google выпустила скилл, который превращает исследования в понятные иллюстрации 👌Research Visuals строит графики и схемы с помощью HTML/SVG, а картинки и карты создаёт с помощью Nano Banana 3. По слов",
+      "description_en": "Google выпустила скилл, который превращает исследования в понятные иллюстрации 👌Research Visuals строит графики и схемы с помощью HTML/SVG, а картинки и карты создаёт с помощью Nano Banana 3. По словам команды, в слепом тесте отчёты, созданные с помощью этого скилла, предпочли в 97,5% случаев.Попробовать можно одной командой:npx skills add google-gemini/demolab --skill research-visualsДелаем красивые квартальные отчеты 👍@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10843",
+      "image_url": null,
+      "pub_date": "2026-12-23T21:10:03+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T22:10:32.773Z",
+      "created_at": "2026-12-23T22:10:32.773Z"
+    },
+    {
+      "id": 33471,
+      "source": "AI Post (TG)",
+      "title_en": "💻 7 free open-source AI agent harnesses that run on your own hardwareMost people still use AI one chat at a time. These seven free GitHub projects wrap Claude, GPT, Gemini or local models in persiste",
+      "description_en": "💻 7 free open-source AI agent harnesses that run on your own hardwareMost people still use AI one chat at a time. These seven free GitHub projects wrap Claude, GPT, Gemini or local models in persistent agents with memory, tools and messaging channels:1. Hermes Agent: persistent agent by Nous Research that grows with your workflows.2. OpenClaw: cross-platform personal agent built for everyday messaging apps.3. nanobot: lightweight open-source personal agent from HKUDS.4. CowAgent: multi-agent, m",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9208",
+      "image_url": null,
+      "pub_date": "2026-12-23T21:58:36+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T22:10:33.261Z",
+      "created_at": "2026-12-23T22:10:33.261Z"
     }
   ]
 }
