@@ -1,9 +1,9 @@
 {
-  "total": 33365,
+  "total": 33378,
   "translated": 33354,
-  "untranslated": 11,
-  "today": 11,
-  "week": 754,
+  "untranslated": 24,
+  "today": 24,
+  "week": 767,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -13,21 +13,21 @@
     },
     {
       "name": "Interesting Engineering",
-      "total": 2949,
+      "total": 2950,
       "translated": 2949,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
       "name": "CNBC Tech",
-      "total": 2204,
+      "total": 2206,
       "translated": 2204,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
-      "total": 2073,
+      "total": 2075,
       "translated": 2071,
-      "lastDate": "2026-12-23T01:27:01+00:00"
+      "lastDate": "2026-12-23T07:09:01+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -43,7 +43,7 @@
     },
     {
       "name": "The Guardian AI",
-      "total": 1761,
+      "total": 1763,
       "translated": 1761,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
@@ -67,9 +67,9 @@
     },
     {
       "name": "XOR Journal (TG)",
-      "total": 1374,
+      "total": 1375,
       "translated": 1371,
-      "lastDate": "2026-12-22T21:02:02+00:00"
+      "lastDate": "2026-12-23T06:03:02+00:00"
     },
     {
       "name": "The Verge AI",
@@ -79,9 +79,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1238,
+      "total": 1240,
       "translated": 1238,
-      "lastDate": "2026-12-23T01:30:15+00:00"
+      "lastDate": "2026-12-23T07:32:16+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -103,9 +103,9 @@
     },
     {
       "name": "Hi, AI Russian (TG)",
-      "total": 679,
+      "total": 680,
       "translated": 677,
-      "lastDate": "2026-12-22T17:10:51+00:00"
+      "lastDate": "2026-12-23T06:08:45+00:00"
     },
     {
       "name": "MIT Technology Review",
@@ -121,9 +121,9 @@
     },
     {
       "name": "Hi, AI English (TG)",
-      "total": 472,
+      "total": 473,
       "translated": 472,
-      "lastDate": "2026-12-22T19:54:25+00:00"
+      "lastDate": "2026-12-23T07:26:46+00:00"
     },
     {
       "name": "Wylsacom Red (TG)",
@@ -199,9 +199,9 @@
     },
     {
       "name": "Artificial Intelligence (TG)",
-      "total": 55,
+      "total": 56,
       "translated": 55,
-      "lastDate": "2026-12-13T08:09:42+00:00"
+      "lastDate": "2026-12-23T03:38:18+00:00"
     },
     {
       "name": "Github.com",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-23T03:21:01.977Z"
+  "generatedAt": "2026-12-23T07:41:26.923Z"
 }
