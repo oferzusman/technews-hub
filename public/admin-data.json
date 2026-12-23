@@ -1,33 +1,33 @@
 {
-  "total": 33389,
+  "total": 33436,
   "translated": 33378,
-  "untranslated": 11,
-  "today": 35,
-  "week": 778,
+  "untranslated": 58,
+  "today": 82,
+  "week": 825,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3163,
+      "total": 3171,
       "translated": 3163,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 2951,
+      "total": 2954,
       "translated": 2951,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
       "name": "CNBC Tech",
-      "total": 2207,
+      "total": 2209,
       "translated": 2207,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
-      "total": 2076,
+      "total": 2078,
       "translated": 2074,
-      "lastDate": "2026-12-23T09:53:01+00:00"
+      "lastDate": "2026-12-23T15:18:02+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -37,51 +37,51 @@
     },
     {
       "name": "The Decoder",
-      "total": 1887,
+      "total": 1890,
       "translated": 1887,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
       "name": "The Guardian AI",
-      "total": 1764,
+      "total": 1766,
       "translated": 1764,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
       "name": "Product Hunt",
-      "total": 1631,
+      "total": 1632,
       "translated": 1631,
       "lastDate": "2026-12-21T20:08:49.000Z"
     },
     {
       "name": "New Atlas",
-      "total": 1469,
+      "total": 1471,
       "translated": 1469,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
       "name": "Ars Technica",
-      "total": 1410,
+      "total": 1413,
       "translated": 1410,
       "lastDate": "Wed, 30 Sep 2026 20:44:48 +0000"
     },
     {
       "name": "XOR Journal (TG)",
-      "total": 1376,
+      "total": 1384,
       "translated": 1373,
-      "lastDate": "2026-12-23T08:26:57+00:00"
+      "lastDate": "2026-12-23T15:04:31+00:00"
     },
     {
       "name": "The Verge AI",
-      "total": 1261,
+      "total": 1266,
       "translated": 1261,
-      "lastDate": "2026-12-22T22:54:35.000Z"
+      "lastDate": "2026-12-23T15:13:22.000Z"
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1241,
+      "total": 1242,
       "translated": 1241,
-      "lastDate": "2026-12-23T10:32:55+00:00"
+      "lastDate": "2026-12-23T13:33:55+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -91,9 +91,9 @@
     },
     {
       "name": "Backdoor (TG)",
-      "total": 971,
+      "total": 973,
       "translated": 968,
-      "lastDate": "2026-12-23T10:12:24+00:00"
+      "lastDate": "2026-12-23T14:35:20+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -103,13 +103,13 @@
     },
     {
       "name": "Hi, AI Russian (TG)",
-      "total": 680,
+      "total": 681,
       "translated": 678,
-      "lastDate": "2026-12-23T06:08:45+00:00"
+      "lastDate": "2026-12-23T11:25:57+00:00"
     },
     {
       "name": "MIT Technology Review",
-      "total": 587,
+      "total": 588,
       "translated": 587,
       "lastDate": "Wed, 30 Sep 2026 12:10:00 +0000"
     },
@@ -127,9 +127,9 @@
     },
     {
       "name": "Wylsacom Red (TG)",
-      "total": 393,
+      "total": 394,
       "translated": 393,
-      "lastDate": "2026-12-22T17:41:01+00:00"
+      "lastDate": "2026-12-23T12:25:19+00:00"
     },
     {
       "name": "Hugging Face Blog",
@@ -145,9 +145,9 @@
     },
     {
       "name": "Habr (TG)",
-      "total": 320,
+      "total": 321,
       "translated": 319,
-      "lastDate": "2026-12-22T15:05:09+00:00"
+      "lastDate": "2026-12-23T10:33:48+00:00"
     },
     {
       "name": "Futurism",
@@ -174,16 +174,16 @@
       "lastDate": "Wed, 25 Mar 2026 16:00:00 +0000"
     },
     {
+      "name": "Nature Machine Intelligence",
+      "total": 104,
+      "translated": 103,
+      "lastDate": "2026-12-23T00:00:00.000Z"
+    },
+    {
       "name": "Onefootball.com",
       "total": 104,
       "translated": 104,
       "lastDate": "2026-04-09T07:08:00Z"
-    },
-    {
-      "name": "Nature Machine Intelligence",
-      "total": 103,
-      "translated": 103,
-      "lastDate": "2026-12-22T00:00:00.000Z"
     },
     {
       "name": "The Times of India",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-23T10:37:52.033Z"
+  "generatedAt": "2026-12-23T15:33:46.507Z"
 }
