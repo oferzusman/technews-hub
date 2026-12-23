@@ -726480,6 +726480,250 @@
       "priority": "batch",
       "fetchedAt": "2026-12-23T07:39:47.901Z",
       "created_at": "2026-12-23T07:39:47.901Z"
+    },
+    {
+      "id": 33379,
+      "source": "The Decoder",
+      "title_en": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+      "description_en": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses?\nThe article How a Stanford researcher used the wor",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 08:35:56 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude",
+        "Research"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T10:34:08.480Z",
+      "created_at": "2026-12-23T10:34:08.480Z"
+    },
+    {
+      "id": 33380,
+      "source": "The Guardian AI",
+      "title_en": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "description_en": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions\nChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. .\nChina is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially giving it leverage over semiconductor manufacturers worldwide, includin",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "image_url": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b",
+      "pub_date": "Wed, 23 Dec 2026 10:23:24 GMT",
+      "author": "Reuters",
+      "categories": [
+        {
+          "_": "China",
+          "$": {
+            "domain": "https://www.theguardian.com/world/china"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "US foreign policy",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-foreign-policy"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Asia Pacific",
+          "$": {
+            "domain": "https://www.theguardian.com/world/asia-pacific"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T10:34:08.977Z",
+      "created_at": "2026-12-23T10:34:08.977Z"
+    },
+    {
+      "id": 33381,
+      "source": "Interesting Engineering",
+      "title_en": "Humanoid logs 222,000 robot task runs, teases new wheeled model for early 2027",
+      "description_en": "Humanoid’s wheeled Alpha robots have logged more than 222,000 task runs across three jobs, according...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027",
+      "image_url": "https://www.youtube.com/embed/dbXW5Tx4H9o",
+      "pub_date": "Wed, 23 Dec 2026 09:37:15 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T10:34:09.275Z",
+      "created_at": "2026-12-23T10:34:09.275Z"
+    },
+    {
+      "id": 33382,
+      "source": "CNBC Tech",
+      "title_en": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "description_en": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 10:32:56 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T10:34:09.854Z",
+      "created_at": "2026-12-23T10:34:09.854Z"
+    },
+    {
+      "id": 33383,
+      "source": "Product Hunt",
+      "title_en": "Browser use Permission Layer for agents",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+      "image_url": null,
+      "pub_date": "2026-12-20T23:08:44.000Z",
+      "author": "Latif Alp Adur",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T10:34:14.048Z",
+      "created_at": "2026-12-23T10:34:14.048Z"
+    },
+    {
+      "id": 33384,
+      "source": "Backdoor (TG)",
+      "title_en": "Бесплатный шутер про голубей-шпионов люто хайпит в Steam — в Pigeon Agents нужно среди NPC-голубей вычислить других игроков и застрелить их.Главное — это мультиплеерная игра! Можно залететь с друзьями",
+      "description_en": "Бесплатный шутер про голубей-шпионов люто хайпит в Steam — в Pigeon Agents нужно среди NPC-голубей вычислить других игроков и застрелить их.Главное — это мультиплеерная игра! Можно залететь с друзьями и сыграть против других людей, у игры уже 96% положительных отзывов.Играем по ссылке.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34252",
+      "image_url": "https://cdn4.telesco.pe/file/G6eWua621jxobLVQCv7reDTw2U4Qdx9AFdiQbRdPsZ3nnaCUpr-uub13oMsl-Yf7H2SOORglKdGAWNhzL4nk9RdlR4ZKJRubl2GEQzlnnVsGGeaG2TTyEnE9bhtyxa-X0Qxj4naiRXJ6-Apg_sDcZfLX_T0TsR1pZoey0fACPMclOnkj9nFjrugKxR3Ww4-NWejD94rmTUvHRTolfzs4zsYws5pKyMv422W8XWzHqkAXw4ohtHBlv6iaP-I3zI3ux0lovwJsQkVezhSW6kQKO1gVvCy0cKllItVSbEyjoWaIyQIA2sPZTLZgeDyi6Je1YX8Aa0KouMPuNAA_Jt2qlQ.jpg",
+      "pub_date": "2026-12-23T10:12:24+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T10:34:14.697Z",
+      "created_at": "2026-12-23T10:34:14.697Z"
+    },
+    {
+      "id": 33385,
+      "source": "XOR Journal (TG)",
+      "title_en": "Казахстан введёт «золотые визы» для айтишников и диджитал-специалистов — парламент уже принял соответствующие поправки 😳При выдаче виз будут учитывать квалификацию, опыт работы и наличие уникальных к",
+      "description_en": "Казахстан введёт «золотые визы» для айтишников и диджитал-специалистов — парламент уже принял соответствующие поправки 😳При выдаче виз будут учитывать квалификацию, опыт работы и наличие уникальных компетенций. Из плюшек — работа без дополнительных разрешений и квот, а президентским указом предусмотрено ещё и освобождение от налогов на доходы, имущество и землю.Причём айтишники смогут претендовать на визу уже через месяц пребывания в стране по соответствующей визе, остальные квалифицированные с",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10825",
+      "image_url": "https://cdn4.telesco.pe/file/YUjOGefJsa37HntthpHMpAGEseTIKphsyoixzajKBU7IEkszwVlq7lfEmT9y0E2Xd7OTuU0tGPyw9AjwY5K8MT2QIahM8hdWDQWreYWhs71a31Nt3AiRf6-bJwk4Yx58-P-afe5ZSs6L-bS3tLu3mP3CSywW0_xUW2xMgtGWOeQ6agXLeKLO_tpIxcOLAg4fC3QPCgk9cM25OzMXFxev8vrL6ie_y8BCgwxJnGBaRasRQq-wNVRXbmEB0cuJ9VGztb-tQTM6VKSNYeKTQEJURTFR5Zd8YpLMU9CuNEVgEN0zqsmgJyzUK4i9mHBvcuOVHbT2HlGYtL9En06JZU3SRg.jpg",
+      "pub_date": "2026-12-23T08:26:57+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T10:34:14.775Z",
+      "created_at": "2026-12-23T10:34:14.775Z"
+    },
+    {
+      "id": 33386,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "Пушка, конечно",
+      "description_en": "Пушка, конечно",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3488",
+      "image_url": "https://cdn4.telesco.pe/file/o0EMiGOmNOctGzyxN-ssqGKSsrBLykiVUKSUlODhy7BRMHasGmg0-wNeqzPmhTuhT5H_I67uRfn3gKPPz0x1EwlGlMdrwf3ie3TMOwWx6csBjogniQEWOCceD_DU3YqXQUT2l20ISZjnKOAVxRUjTXJ3u7IEnhRq20OJQnEZtV_LMlfW1PBkDPSUySMYmZZEBCyUMZYbsHNN1GL_2kdlK8jUnIFKfBUiRCx1xOIf13lUnyNKOsctIg9UJqWi7km5blOJ9SwlPOts1bJNdlLtn_pKevq5acNnIlpFnyJU1_yAbtzgsrEDcfmrnoTEjgBdqLT-v0wH4dAzx4yFD_s4Aw.jpg",
+      "pub_date": "2026-12-23T08:27:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T10:34:15.342Z",
+      "created_at": "2026-12-23T10:34:15.342Z"
+    },
+    {
+      "id": 33387,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "METR’s Independent Assessment of Anthropic’s Control and AlignmentOpinionated highlights:* Anthropic is basically ~5,300 employees managing 10s of thousands AI agents.* Those agents have their own int",
+      "description_en": "METR’s Independent Assessment of Anthropic’s Control and AlignmentOpinionated highlights:* Anthropic is basically ~5,300 employees managing 10s of thousands AI agents.* Those agents have their own internal communication system (think Reddit for agents) and their own language (because they need to communicate efficiently).* Some messages are flagged “not to escalate to human”. It is not necessarily hiding information, but flags are there.* Alignment / Control industry is born.* Anthropic approach",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3489",
+      "image_url": "https://cdn4.telesco.pe/file/rhUongdWVvTOy8DxM9OdLjALoXko7kMoLWywCsdGQVGxq7SVIfCNYk_9FtTQ0Et6Z6_5fb13-AT_P2UC3NMHNemESciaxHMXg1JZv1FMj-EKsIaaWSUG-MgouYsNLkL4B_QsEKyQHaKJIU-AluBIil82_5xkIQlvXLOa-zcDBDEwERG4l9FTxdhNfIXs_yuNxOJzb_5xUWPOoHGLeQ5RusFv6Tp84V4weu1TjHuP-hQ794Uqv46n2zOwbE04eJ4WgjZGrLl-A7FAYACqKdAtiwKAORQKRmp-zzJZ7CXOvtxNnXhnmFx2nSDTl4jsnqMufpjpR8xRrZRkaOS991Tmxw.jpg",
+      "pub_date": "2026-12-23T10:16:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T10:34:15.342Z",
+      "created_at": "2026-12-23T10:34:15.342Z"
+    },
+    {
+      "id": 33388,
+      "source": "AI Post (TG)",
+      "title_en": "💻 Frontier-level AI could run on your laptop by mid-2027, Epoch AI saysSmall open-weight models that fit on a laptop have been matching the best frontier AI models about 11 months after release, acco",
+      "description_en": "💻 Frontier-level AI could run on your laptop by mid-2027, Epoch AI saysSmall open-weight models that fit on a laptop have been matching the best frontier AI models about 11 months after release, according to Epoch AI.If that trend holds, Claude Fable 5-level performance could run locally on a laptop by mid-2027.Epoch AI defines small models as those under 40 billion parameters. The current record-holder is Meta's Muse Glimmer 1.5 (30 billion parameters), released December 18, which scores near ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9200",
+      "image_url": "https://cdn4.telesco.pe/file/uuCU0zMS68d8YXeAWNxHRT3fuYCVLVPSdz5zEm7yXUuhoB0zw51uf_Y80wkkMFnU57LeB5V1-qEKGNc_5DGXoi5-n7auWeBgNWpNdbDDv9VkD0bOQcwzI2_EJuwwd7qPNb2sYoRDwrxxO3DaBFHx78PWU1U0qB1GJaeYSLX2OHYQADUdHOMZQ742npUzHmbHBPrNwswP-29EzfLLtH9SGMtTF7CP_FKxeSqoZuqO-38uELoxkgzb5ff39oEvWsVwGbaD9lme-7LUpfm7jdnHoNMgL8jIWIiLC22nDhw-jTcQrfkcaOfAi6v68_S13OoQA-ODjiBzmsgAWQBl96a0CQ.jpg",
+      "pub_date": "2026-12-23T09:53:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T10:34:15.535Z",
+      "created_at": "2026-12-23T10:34:15.535Z"
+    },
+    {
+      "id": 33389,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🌍 India's antitrust watchdog is looking at whether Meta can lock rival AI agents out of WhatsAppThe Competition Commission of India will examine a December 19 filing from the non-profit Together We F",
+      "description_en": "🌍 India's antitrust watchdog is looking at whether Meta can lock rival AI agents out of WhatsAppThe Competition Commission of India will examine a December 19 filing from the non-profit Together We Fight Society, which says the ban gives Meta \"unreviewable discretion\" over which competitors get on the platform. It wants an interim order lifting the block while the review runs. India is WhatsApp's biggest market, and Meta says people have plenty of other ways to reach AI.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1399",
+      "image_url": null,
+      "pub_date": "2026-12-23T10:32:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T10:34:15.758Z",
+      "created_at": "2026-12-23T10:34:15.758Z"
     }
   ]
 }
