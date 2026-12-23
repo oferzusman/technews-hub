@@ -728059,7 +728059,7 @@
       "author": null,
       "categories": [],
       "translated": false,
-      "priority": "hot",
+      "priority": "batch",
       "fetchedAt": "2026-12-23T17:33:31.526Z",
       "created_at": "2026-12-23T17:33:31.526Z"
     },
@@ -728079,6 +728079,251 @@
       "priority": "hot",
       "fetchedAt": "2026-12-23T17:33:33.007Z",
       "created_at": "2026-12-23T17:33:33.007Z"
+    },
+    {
+      "id": 33456,
+      "source": "Ars Technica",
+      "title_en": "One of the most intricate planetary missions ever stung by its own complexity",
+      "description_en": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
+      "pub_date": "Wed, 23 Dec 2026 19:00:10 +0000",
+      "author": "\n                    Stephen Clark\n                ",
+      "categories": [
+        "Science",
+        "Space",
+        "bepicolombo",
+        "european space agency",
+        "Mercury",
+        "planetary science",
+        "solar system"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T20:51:42.402Z",
+      "created_at": "2026-12-23T20:51:42.402Z"
+    },
+    {
+      "id": 33457,
+      "source": "Ars Technica",
+      "title_en": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "description_en": "Without good prompts, AI writes too many words too quickly.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
+      "pub_date": "Wed, 23 Dec 2026 18:30:32 +0000",
+      "author": "\n                    Nate Anderson\n                ",
+      "categories": [
+        "AI",
+        "Policy",
+        "law",
+        "uk"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T20:51:42.403Z",
+      "created_at": "2026-12-23T20:51:42.403Z"
+    },
+    {
+      "id": 33458,
+      "source": "The Decoder",
+      "title_en": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "description_en": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\"\nThe article Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 20:23:10 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Agents",
+        "AI agents",
+        "Anthropic"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T20:51:42.905Z",
+      "created_at": "2026-12-23T20:51:42.905Z"
+    },
+    {
+      "id": 33459,
+      "source": "New Atlas",
+      "title_en": "Foiling ferry floats 42 passengers smoothly above the waves",
+      "description_en": "A 42-passenger electric ferry aims to reinvent the urban waterbus by lifting completely out of the water and flying above the waves.\nContinue Reading\nCategory: Marine, Transport\nTags: Hydrofoil, Electric Boats, urban transport, public transportation",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/marine/vessev-vs12-hydrofoiling-electric-42-passenger-ferry/",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 17:56:04 GMT",
+      "author": "Simon Heptinstall",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T20:51:43.574Z",
+      "created_at": "2026-12-23T20:51:43.574Z"
+    },
+    {
+      "id": 33460,
+      "source": "The Guardian AI",
+      "title_en": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
+      "description_en": "Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+      "image_url": "https://i.guim.co.uk/img/media/212ef2baae286d5503cf34ae8af41497b27a0b6c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=9d656633b5050fe1e8f99495f4bead18",
+      "pub_date": "Wed, 23 Dec 2026 17:56:11 GMT",
+      "author": "Ben Jennings",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "Christmas",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/christmas"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Internet",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/internet"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T20:51:43.685Z",
+      "created_at": "2026-12-23T20:51:43.685Z"
+    },
+    {
+      "id": 33461,
+      "source": "Interesting Engineering",
+      "title_en": "US Ghostwake unmanned boats with 63-mph top speed head toward mass production",
+      "description_en": "A U.S. maritime robotics and defense company has recently teamed up with one of Taiwan’s...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/us-ghostwake-unmanned-boats-63-mph",
+      "image_url": "https://www.youtube.com/embed/2-Fj3WvSFqg",
+      "pub_date": "Wed, 23 Dec 2026 18:41:13 +0000",
+      "author": "Georgina Jedikovska",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T20:51:44.030Z",
+      "created_at": "2026-12-23T20:51:44.030Z"
+    },
+    {
+      "id": 33462,
+      "source": "CNBC Tech",
+      "title_en": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "description_en": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 18:50:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T20:51:44.677Z",
+      "created_at": "2026-12-23T20:51:44.677Z"
+    },
+    {
+      "id": 33463,
+      "source": "CNBC Tech",
+      "title_en": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "description_en": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 20:22:45 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T20:51:44.677Z",
+      "created_at": "2026-12-23T20:51:44.677Z"
+    },
+    {
+      "id": 33464,
+      "source": "Hi, AI English (TG)",
+      "title_en": "💡 Gene Therapy Could Let Muscles Remove Excess Sugar From the BloodKriya Therapeutics has started the first clinical trial of a gene therapy for type 1 diabetes. In mid-December, a woman from Toronto",
+      "description_en": "💡 Gene Therapy Could Let Muscles Remove Excess Sugar From the BloodKriya Therapeutics has started the first clinical trial of a gene therapy for type 1 diabetes. In mid-December, a woman from Toronto received an injection designed to help muscles metabolize more glucose.⚙️ Cells in the pancreas produce insulin, which regulates blood sugar levels. It helps glucose enter cells, where specialized enzymes trap it for further processing. But the muscle's own enzymes have limited capacity: when blood",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3035",
+      "image_url": "https://cdn4.telesco.pe/file/izy2IS7wXTGrIu1DND4AViDgvq4pRJ6LU0jzq87vP_tandm4jiHfn8Nhoc3fr1Z0IEOSxHUblQzFnUQu9F3kRulXY5QFcn3Dxvz_fBt06V5k67NdAgMpjrQd9zTax3DLB6PuimPa6osgzqVmD8Cb8ctp190TsRL8wmZo-hWp03SAv2Y_71nKr5vHdJATrqfHYvfXomA4UNaEkcifGJfX7Zs59yZHin4DY0XaKxnsrmjNU8oswoZ6r6hKm4aCtZ9IPJkYFH7Je88F2x0ctbH5TYJ2tkf7M9M3zC_P4R98jV_GjUvPvu0O-nyhlcv_p7SWDPyF53DlNSgFq68UinzBWQ.jpg",
+      "pub_date": "2026-12-23T18:37:17+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T20:51:50.034Z",
+      "created_at": "2026-12-23T20:51:50.034Z"
+    },
+    {
+      "id": 33465,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 OpenAI’s new AI model just made inference dramatically cheaperOpenAI has launched Voyager, a program giving selected researchers and enterprises early access to its upcoming models. The first is GP",
+      "description_en": "🤖 OpenAI’s new AI model just made inference dramatically cheaperOpenAI has launched Voyager, a program giving selected researchers and enterprises early access to its upcoming models. The first is GPT-Ada, and its early results are raising eyebrows.Across seven different fields, including chip design and forecasting, Ada is already showing impressive performance. But there’s another interesting detail: the charts reveal an even more powerful mysterious “Internal Model.” 👀One of Ada’s biggest a",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9207",
+      "image_url": "https://cdn4.telesco.pe/file/oY_9FfKaIpBMwWpaF9-RE3jUeJueXmjzvfI0wgE0k6VWUUg6nGGVux1KLwjB5TNHzDCywLBltW7nvXLZN3z6BJ1Rzcv5gImwve2pxZjvdK_uEHm8cE3bO4zBf_sFhemcsDnoDu9Vx_mrzjsuZt52-sz76yid5KlTEIJUxOb-qWnSxyjiHfIKdXq7NcnyhrDPrObtQ9_6pmdVYRXmuQ4BXQ3ladG-pSpZ9G5DIaVrZ5H2y6CbI_xo5ex4RM2NpaNE_x_E1S-J9gkchSU1dpqteiaDqO61DVQksfHxzYITPa0jAa-OeW1VMcUMqjkJPn_DbUFKWY0FDbgy9tIjSYSLUg.jpg",
+      "pub_date": "2026-12-23T18:05:30+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T20:51:50.197Z",
+      "created_at": "2026-12-23T20:51:50.197Z"
+    },
+    {
+      "id": 33466,
+      "source": "Prompt AI News (TG)",
+      "title_en": "💻 Laptop-sized open models trail the frontier by about 11 monthsEpoch AI measured open-weight models under 40B parameters that fit a 48GB MacBook Pro. They match frontier capability 11.2 months late ",
+      "description_en": "💻 Laptop-sized open models trail the frontier by about 11 monthsEpoch AI measured open-weight models under 40B parameters that fit a 48GB MacBook Pro. They match frontier capability 11.2 months late on average, but the gap grew from 6.3 months in January 2024 to 16.2 in December 2026.It varies by task. Agentic coding and STEM reasoning lag 5 to 7 months, while offline factual recall lags about 28. Epoch projects Claude Fable 5-level performance on a laptop around mid-2027.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1402",
+      "image_url": null,
+      "pub_date": "2026-12-23T19:38:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T20:51:50.415Z",
+      "created_at": "2026-12-23T20:51:50.415Z"
     }
   ]
 }
