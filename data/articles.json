@@ -727319,7 +727319,7 @@
         "Tech Industry"
       ],
       "translated": false,
-      "priority": "hot",
+      "priority": "batch",
       "fetchedAt": "2026-12-23T15:29:36.480Z",
       "created_at": "2026-12-23T15:29:36.480Z"
     },
@@ -727694,6 +727694,28 @@
       "priority": "hot",
       "fetchedAt": "2026-12-23T15:29:42.507Z",
       "created_at": "2026-12-23T15:29:42.507Z"
+    },
+    {
+      "id": 33436,
+      "source": "Ars Technica",
+      "title_en": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "description_en": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+      "pub_date": "Wed, 23 Dec 2026 15:30:14 +0000",
+      "author": "\n                    Robert Faturechi, Brandon Roberts, Ben Foldy, Lucas Waldron\n                ",
+      "categories": [
+        "Policy",
+        "crypto currency",
+        "Trump",
+        "world liberty financial"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:31:42.783Z",
+      "created_at": "2026-12-23T15:31:42.783Z"
     }
   ]
 }
