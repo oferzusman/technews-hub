@@ -726724,6 +726724,976 @@
       "priority": "hot",
       "fetchedAt": "2026-12-23T10:34:15.758Z",
       "created_at": "2026-12-23T10:34:15.758Z"
+    },
+    {
+      "id": 33390,
+      "source": "The Verge AI",
+      "title_en": "Claude is refusing to do a ton of math now",
+      "description_en": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "image_url": null,
+      "pub_date": "2026-12-23T15:13:22.000Z",
+      "author": "Robert Hart",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:33.680Z",
+      "created_at": "2026-12-23T15:29:33.680Z"
+    },
+    {
+      "id": 33391,
+      "source": "The Verge AI",
+      "title_en": "Friend’s AI pendant is now $999 per month",
+      "description_en": "Who can put a price on friendship? | Image: Friend\t\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according to founder Avi Schiffmann, with the software and pendant hardware package now costing users $999 per month. Don'",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "image_url": null,
+      "pub_date": "2026-12-23T14:03:21.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:33.681Z",
+      "created_at": "2026-12-23T15:29:33.681Z"
+    },
+    {
+      "id": 33392,
+      "source": "The Verge AI",
+      "title_en": "Meta is glasslighting me on smart glasses privacy",
+      "description_en": "This probably isn’t what Meta meant by facial blurring.\t\n\nLast month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before it's sent to the company's servers, significantly limiting the amount of personal data Meta can collect.\nT",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "image_url": null,
+      "pub_date": "2026-12-23T12:30:00.000Z",
+      "author": "Victoria Song",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:33.681Z",
+      "created_at": "2026-12-23T15:29:33.681Z"
+    },
+    {
+      "id": 33393,
+      "source": "The Verge AI",
+      "title_en": "No human in the loop",
+      "description_en": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus\nImagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and $75,000 annually. You arrive at your local \"campus\" in the morning, sit down with your laptop",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "image_url": null,
+      "pub_date": "2026-12-23T12:00:00.000Z",
+      "author": "Benjamin Riley",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:33.681Z",
+      "created_at": "2026-12-23T15:29:33.681Z"
+    },
+    {
+      "id": 33394,
+      "source": "The Verge AI",
+      "title_en": "This $99 phone has a vibe-codable OS",
+      "description_en": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch.\nThat's something you'll want to do with this pho",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "image_url": null,
+      "pub_date": "2026-12-23T10:39:56.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:33.681Z",
+      "created_at": "2026-12-23T15:29:33.681Z"
+    },
+    {
+      "id": 33395,
+      "source": "Ars Technica",
+      "title_en": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "description_en": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
+      "pub_date": "Wed, 23 Dec 2026 12:00:55 +0000",
+      "author": "\n                    Wyatt Myskow and Liza Gross\n                ",
+      "categories": [
+        "Policy",
+        "Science",
+        "Bipartisan American Affordability and Jobs Act",
+        "burial ground desecration",
+        "department of justice",
+        "Lummi Indian Tribe",
+        "National Environmental Policy Act",
+        "National Historic Preservation Act",
+        "whidbey telecom"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:33.717Z",
+      "created_at": "2026-12-23T15:29:33.717Z"
+    },
+    {
+      "id": 33396,
+      "source": "Ars Technica",
+      "title_en": "Ars Technica's top video games of 2026",
+      "description_en": "Wait, were there games released this year that weren't GTA VI?",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
+      "pub_date": "Wed, 23 Dec 2026 12:00:48 +0000",
+      "author": "\n                    Kyle Orland\n                ",
+      "categories": [
+        "Features",
+        "Gaming",
+        "Best of 2026",
+        "Game of the Year"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:33.717Z",
+      "created_at": "2026-12-23T15:29:33.717Z"
+    },
+    {
+      "id": 33397,
+      "source": "The Decoder",
+      "title_en": "Coding agents can pause their own work to rewrite the software that runs them",
+      "description_en": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production.\nThe article Coding agents can pause their own work to rewrite the software that runs them appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 15:06:09 +0000",
+      "author": "Jonathan Kemper",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Agents",
+        "AI agents"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:34.356Z",
+      "created_at": "2026-12-23T15:29:34.356Z"
+    },
+    {
+      "id": 33398,
+      "source": "The Decoder",
+      "title_en": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "description_en": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses.\nThe article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 12:10:16 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI in China",
+        "China"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:34.356Z",
+      "created_at": "2026-12-23T15:29:34.356Z"
+    },
+    {
+      "id": 33399,
+      "source": "The Decoder",
+      "title_en": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "description_en": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems.\nThe article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared firs",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 11:25:58 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:34.357Z",
+      "created_at": "2026-12-23T15:29:34.357Z"
+    },
+    {
+      "id": 33400,
+      "source": "MIT Technology Review",
+      "title_en": "The Download: Science’s existential AI crisis and the right to know",
+      "description_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 13:10:00 +0000",
+      "author": "Thomas Macaulay",
+      "categories": [
+        "The Download"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:34.523Z",
+      "created_at": "2026-12-23T15:29:34.523Z"
+    },
+    {
+      "id": 33401,
+      "source": "New Atlas",
+      "title_en": "Toyota knocked off 'most reliable' brand throne by first-time winner",
+      "description_en": "Consumer Reports has been ranking car brands since 2002 – that’s nearly 25 years. Its reliability ratings are are among the most closely watched benchmarks in the North American automotive industry, particularly among buyers who value dependability over flashy features and headline-grabbing performance. After all, nobody wants to spend their weekends at a dealership waiting for their car to be fixed.\nContinue Reading\nCategory: Automotive, Transport\nTags: Honda, Toyota, Acura, Subaru, Lexus, Tesl",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/automotive/consumer-reports-most-reliable-car-brand-2026/",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 14:57:00 GMT",
+      "author": "Utkarsh Sood",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:35.114Z",
+      "created_at": "2026-12-23T15:29:35.114Z"
+    },
+    {
+      "id": 33402,
+      "source": "New Atlas",
+      "title_en": "Tiny house blurs the line between small living and a full-size home",
+      "description_en": "This not-so-tiny house occupies that fuzzy ill-defined space between small living and just, well, living. Named the Anders, it spreads out over one floor for a very spacious and comfortable layout, and is available in two configurations, sleeping up to four.\nContinue Reading\nCategory: Tiny Houses, Outdoors\nTags: Building and Construction, Tiny Footprint, Micro-House, House, Home",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/tiny-houses/anders-zook-cabins/",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 12:19:21 GMT",
+      "author": "Adam Williams",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:35.114Z",
+      "created_at": "2026-12-23T15:29:35.114Z"
+    },
+    {
+      "id": 33403,
+      "source": "The Guardian AI",
+      "title_en": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "description_en": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy\nCancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy.\nThe admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force, designed",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "image_url": "https://i.guim.co.uk/img/media/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67/667_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=09e90ae115a18112621a3b37e7185527",
+      "pub_date": "Wed, 23 Dec 2026 14:38:20 GMT",
+      "author": "Aisha Down",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology sector",
+          "$": {
+            "domain": "https://www.theguardian.com/business/technology"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Jensen Huang",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/jensen-huang"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:35.210Z",
+      "created_at": "2026-12-23T15:29:35.210Z"
+    },
+    {
+      "id": 33404,
+      "source": "The Guardian AI",
+      "title_en": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "description_en": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly\n\nBusiness live – latest updates\n\nThe pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers.\nFidelity said the names, email addresses, dates of birth and postcodes had been obtained but did not specify the number of people affected. Although Fidelity International has 1.7 million cu",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "image_url": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=140&quality=85&auto=format&fit=max&s=6e75573e90ca859452e8f7517781ac56",
+      "pub_date": "Wed, 23 Dec 2026 12:48:31 GMT",
+      "author": "Dan Milmo Global technology editor",
+      "categories": [
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "Pensions industry",
+          "$": {
+            "domain": "https://www.theguardian.com/business/pensions-industry"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "Technology sector",
+          "$": {
+            "domain": "https://www.theguardian.com/business/technology"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Pensions",
+          "$": {
+            "domain": "https://www.theguardian.com/money/pensions"
+          }
+        },
+        {
+          "_": "Consumer affairs",
+          "$": {
+            "domain": "https://www.theguardian.com/money/consumer-affairs"
+          }
+        },
+        {
+          "_": "Money",
+          "$": {
+            "domain": "https://www.theguardian.com/money/money"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Data and computer security",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/data-computer-security"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:35.210Z",
+      "created_at": "2026-12-23T15:29:35.210Z"
+    },
+    {
+      "id": 33405,
+      "source": "Interesting Engineering",
+      "title_en": "Ukraine’s new 155-mile range ballistic missile reportedly strikes Russian drone base",
+      "description_en": "Ukrainian premier Volodymyr Zelenskyy has claimed that a domestically produced Fire Point FP-7 ballistic missile...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/ukraine-first-successful-ballistic-missile-strike",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 14:48:08 +0000",
+      "author": "Christopher McFadden",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:35.499Z",
+      "created_at": "2026-12-23T15:29:35.499Z"
+    },
+    {
+      "id": 33406,
+      "source": "Interesting Engineering",
+      "title_en": "Scientists prove quantum waves could move information faster across qubit chains",
+      "description_en": "A new mathematical proof developed by researchers at the London Institute for Mathematical Sciences in...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/quantum-waves-move-faster-across-qubits",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 14:21:55 +0000",
+      "author": "Ameya Paleja",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:35.499Z",
+      "created_at": "2026-12-23T15:29:35.499Z"
+    },
+    {
+      "id": 33407,
+      "source": "Interesting Engineering",
+      "title_en": "China’s military cadets 3D print drone parts on site to get damaged drone flying",
+      "description_en": "Cadets at China’s National University of Defense Technology repaired a damaged unmanned aircraft during a...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/china-cadets-3d-print-drone-repair",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 12:24:46 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:35.499Z",
+      "created_at": "2026-12-23T15:29:35.499Z"
+    },
+    {
+      "id": 33408,
+      "source": "Nature Machine Intelligence",
+      "title_en": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
+      "description_en": "",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.nature.com/articles/s42256-026-01346-1",
+      "image_url": null,
+      "pub_date": "2026-12-23T00:00:00.000Z",
+      "author": "Lucas Arnoldt",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:36.262Z",
+      "created_at": "2026-12-23T15:29:36.262Z"
+    },
+    {
+      "id": 33409,
+      "source": "CNBC Tech",
+      "title_en": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "description_en": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 14:53:32 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:36.398Z",
+      "created_at": "2026-12-23T15:29:36.398Z"
+    },
+    {
+      "id": 33410,
+      "source": "CNBC Tech",
+      "title_en": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "description_en": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 12:00:01 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:36.398Z",
+      "created_at": "2026-12-23T15:29:36.398Z"
+    },
+    {
+      "id": 33411,
+      "source": "Tom's Hardware",
+      "title_en": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "description_en": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/BmCLctM6aSnQLJTGKsBWRJ-1920-80.jpg",
+      "pub_date": "Wed, 23 Dec 2026 15:00:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:36.480Z",
+      "created_at": "2026-12-23T15:29:36.480Z"
+    },
+    {
+      "id": 33412,
+      "source": "Tom's Hardware",
+      "title_en": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+      "description_en": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/6nta6BCLU36WmP2YccZKB5-1920-80.jpg",
+      "pub_date": "Wed, 23 Dec 2026 14:30:00 +0000",
+      "author": " Bruno Ferreira ",
+      "categories": [
+        "GPU Drivers",
+        "PC Components",
+        "GPUs"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:36.480Z",
+      "created_at": "2026-12-23T15:29:36.480Z"
+    },
+    {
+      "id": 33413,
+      "source": "Tom's Hardware",
+      "title_en": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts — previous bonus payouts reduced productivity in other Samsung Electronics divisions",
+      "description_en": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026. This is on top of Samsung's profit-sharing program that union members approved in May. Employees in Samsung's device division were allocated a 25% performance bonus for H2, highlighting the wage disparity that the AI boom has created within leading manufacturers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LfKC4ux6U3kDuWKCaGCJG8-1920-80.jpg",
+      "pub_date": "Wed, 23 Dec 2026 14:00:00 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Semiconductors",
+        "Tech Industry",
+        "Manufacturing"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:36.480Z",
+      "created_at": "2026-12-23T15:29:36.480Z"
+    },
+    {
+      "id": 33414,
+      "source": "Tom's Hardware",
+      "title_en": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US  — ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions",
+      "description_en": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is aligned with Chinese state interests.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/iiBPT3tVuXkSdD4xCKSR9m-1920-80.png",
+      "pub_date": "Wed, 23 Dec 2026 13:30:00 +0000",
+      "author": " Chandraveer Mathur ",
+      "categories": [
+        "Cybersecurity",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:36.480Z",
+      "created_at": "2026-12-23T15:29:36.480Z"
+    },
+    {
+      "id": 33415,
+      "source": "Tom's Hardware",
+      "title_en": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
+      "description_en": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: installing SteamOS on an Nvidia machine is an awkward and not entirely straightforward process.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/xdhgqixy5N9VJosEoHKxLB-1920-80.jpg",
+      "pub_date": "Wed, 23 Dec 2026 13:18:13 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Linux",
+        "Software",
+        "Operating Systems"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:36.480Z",
+      "created_at": "2026-12-23T15:29:36.480Z"
+    },
+    {
+      "id": 33416,
+      "source": "Tom's Hardware",
+      "title_en": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+      "description_en": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ofDR97Gr4RXxuMVVBxNAYi-1920-80.jpg",
+      "pub_date": "Wed, 23 Dec 2026 12:30:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "DDR5",
+        "PC Components",
+        "RAM",
+        "DRAM"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:36.480Z",
+      "created_at": "2026-12-23T15:29:36.480Z"
+    },
+    {
+      "id": 33417,
+      "source": "Tom's Hardware",
+      "title_en": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
+      "description_en": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. Team Buddies is the latest example.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/3wZVQLzhh4UU3Nd8jBf8KG-1920-80.jpg",
+      "pub_date": "Wed, 23 Dec 2026 11:30:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Retro Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:36.480Z",
+      "created_at": "2026-12-23T15:29:36.480Z"
+    },
+    {
+      "id": 33418,
+      "source": "Tom's Hardware",
+      "title_en": "ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence",
+      "description_en": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/eoGFTAfRVSB6eiHzu5mQr8-1920-80.png",
+      "pub_date": "Wed, 23 Dec 2026 11:00:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:36.480Z",
+      "created_at": "2026-12-23T15:29:36.480Z"
+    },
+    {
+      "id": 33419,
+      "source": "Product Hunt",
+      "title_en": "GentleMail",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/gentlemail",
+      "image_url": null,
+      "pub_date": "2026-12-08T17:59:57.000Z",
+      "author": "Maximilien COMLAN",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:39.890Z",
+      "created_at": "2026-12-23T15:29:39.890Z"
+    },
+    {
+      "id": 33420,
+      "source": "Backdoor (TG)",
+      "title_en": "Для Макбука сделали локальный Skydive, который лучше оригинала от OpenAI. Исследователи взяли опенсорсную локальную нейронку Inkling 2 Mini на 26.4 млрд параметров и научили её управлять ноутом.К нейр",
+      "description_en": "Для Макбука сделали локальный Skydive, который лучше оригинала от OpenAI. Исследователи взяли опенсорсную локальную нейронку Inkling 2 Mini на 26.4 млрд параметров и научили её управлять ноутом.К нейронке подключили Symbolic World Model, которая позволила ей видеть задачи глазами человека и накапливать знания в процессе решения задач.Результат — пушка. Связка достигла уровня Opus по качеству и превзошла Skydive по скорости. Даже без режима рассуждений ИИ-агент выполнил 72–76% задач.Маководы живу",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34258",
+      "image_url": null,
+      "pub_date": "2026-12-23T11:27:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:40.560Z",
+      "created_at": "2026-12-23T15:29:40.560Z"
+    },
+    {
+      "id": 33421,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Нейронки точно вылечат рак в 2027 году — тейки Дарио Амодеи, который ранее высказался об ИИ в медицине, подхватил Логан Килпатрик, он возглавляет разработку в Google DeepMind.Прямо сейчас Google ра",
+      "description_en": "⚡️ Нейронки точно вылечат рак в 2027 году — тейки Дарио Амодеи, который ранее высказался об ИИ в медицине, подхватил Логан Килпатрик, он возглавляет разработку в Google DeepMind.Прямо сейчас Google работает над рядом медицинских моделей для ранней диагностики и лечения онкологических и других заболеваний. 2027 год. Я настроен оптимистично,— заявил Килпатрик.Разработчик также упомянул, что людям все равно придется «платить» за вредные привычки: алкоголь, жирную пищу и сигареты, но ИИ поможет улуч",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34267",
+      "image_url": null,
+      "pub_date": "2026-12-23T14:35:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:40.560Z",
+      "created_at": "2026-12-23T15:29:40.560Z"
+    },
+    {
+      "id": 33422,
+      "source": "XOR Journal (TG)",
+      "title_en": "Минус одна предновогодняя головная боль — в Яндекс Трекере появился плагин для организации Тайного Санты 🙂Добавляем плагин из каталога, договариваемся с коллегами о бюджете и дате обмена подарками и ",
+      "description_en": "Минус одна предновогодняя головная боль — в Яндекс Трекере появился плагин для организации Тайного Санты 🙂Добавляем плагин из каталога, договариваемся с коллегами о бюджете и дате обмена подарками и заполняем вишлисты. Жеребьёвку можно запустить вручную или доверить Трекеру — он проведёт её сам, как только закроется регистрация. Играть можно определенным отделом или всей компанией. Для этого достаточно сделать игру открытой, и коллеги смогут найти её в разделе «Найти компанию».Кстати, Тайный Са",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10826",
+      "image_url": "https://cdn4.telesco.pe/file/UGCfkoRJ4dEMILZM6A8Eoz12WutJffX6xkR_wj3wk8giYullzy9h8XLFyaNMa1SE71YPEwPrJPjCzs6XnYxiQVAdhiJCzXYCD6I6zMYV1WpDA22hxPEtdjM0krfx4PV8gidyAAu4CMldNgKnRgR3SFMiwp0qHEyrx9xa-zSOPnD58LT8j7QWmecEj_VgL2z6X7U9_cnpsXVPaAs_2h10cuwdMgQxhX7ZDJZvh7L_DwXDIuVqUbezVsnt-9sdbeuHvH67C3b63-XdLDOWiMll6JqsPw1d4mQEuxWXufRZwnQkEYkZeVxOWg3LjVgIpW5BTpygIU8SAjGARykwxRS6yg.jpg",
+      "pub_date": "2026-12-23T11:28:03+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:40.604Z",
+      "created_at": "2026-12-23T15:29:40.604Z"
+    },
+    {
+      "id": 33423,
+      "source": "XOR Journal (TG)",
+      "title_en": "Нейронку запустили на КАЛЬКУЛЯТОРЕ Casio — разраб уместил языковую модель на 155 тысяч параметров в смешные 98 КБ 😳USTM-1 работает полностью офлайн, умеет поддерживать простенький диалог на английско",
+      "description_en": "Нейронку запустили на КАЛЬКУЛЯТОРЕ Casio — разраб уместил языковую модель на 155 тысяч параметров в смешные 98 КБ 😳USTM-1 работает полностью офлайн, умеет поддерживать простенький диалог на английском и выдаёт 1,1 токена в секунду. Причём модель обучили общаться в стиле дерзкого цундэрэ.Веса, обучающий датасет и готовый файл для запуска выложили в открытый доступ.Школьники уже потирают руки 🤯@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10827",
+      "image_url": "https://cdn4.telesco.pe/file/k13o9qRrbs3vSHxLoUwJHNNVxVRUCMAB003S5A1GD7F4GltMhYvMVjbV20CmVlVC7BFCKlwyXr8khDjp7138nCT6YL_Rh5emkvt5yMszw8wCV5xXz0WxTotFpnrST0MuZsY54BnT82MjAq5zsteNDsY1mMEjjDZikfgpBwAtfmtqSK1Yp28T2vAZ58pse76Tbu5gmTEOwxicUw5BkHq7siPEf9nr0jqIfQiIreGl1DTjrht9lN9e3lxDz8SGhhZFUzUG_1DJ1uPaT7OxY5GoAtfMmoakAYuw6bX5ijHgPRIz2EFzQb84kRH_lCkZL1xiNwQuxQvalQ3-SQDCz5wMNg.jpg",
+      "pub_date": "2026-12-23T12:01:03+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:40.604Z",
+      "created_at": "2026-12-23T15:29:40.604Z"
+    },
+    {
+      "id": 33424,
+      "source": "XOR Journal (TG)",
+      "title_en": "Над переводом еще стоит поработать 🤔@xor_journal",
+      "description_en": "Над переводом еще стоит поработать 🤔@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10828",
+      "image_url": "https://cdn4.telesco.pe/file/KRVYlCxewHu-8A_a_BObB3ldarxKPpGYwCgBMSaMs9XDj-lrV0IJw3I0mpgFOtO-jxoqpVzB8bg34A5ZakQkTsBtnVfDkDxGMKgTVkMIR78pY_lgGXXqqFhwT6YsZ0kPxR8-i7xhPORZqCJ2qJANuSNS0Bh86zPuH-0QeBQO8hP6IT1UI42GHxc8AZQe7Tibb-69y0A2nbr-_0Lpd7gGtAzvv6366ugs4PbNHbVwBso44n0yIfypdFJd8NR0CpgbWHWTlTufqFl5Ec9Vw9Z98-zpg8IsML6Zg9JYoS4jyHcd8FP_iHtNlAlhb8KIyTVMfKx3NN6oYyJNpxtGS-ZMPQ.jpg",
+      "pub_date": "2026-12-23T12:45:13+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:40.604Z",
+      "created_at": "2026-12-23T15:29:40.604Z"
+    },
+    {
+      "id": 33425,
+      "source": "XOR Journal (TG)",
+      "title_en": "В PARI обновили офисный сетап: добавили киберзону и Рекрента в пати к сотрудникам. Судя по фото, тестировать ее решили сразу на полной нагрузке 🎮@xor_journal",
+      "description_en": "В PARI обновили офисный сетап: добавили киберзону и Рекрента в пати к сотрудникам. Судя по фото, тестировать ее решили сразу на полной нагрузке 🎮@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10829",
+      "image_url": "https://cdn4.telesco.pe/file/WSDaTEfu9NPwB1ciyeLdIYOMNWNbKssyHJNCDjOkPYakc-SPKL7KcFvObh3YLMMUmLX49rvXAtCwgoD6jgbjDAf3JX6ii_81l4SKi70y9qxNG9t1TNyW-8oxOjLAtGEiPZKM0sgj_KTdCax2xRavgJ9_dOxyVAW7sA1pHnhND_GaOJS7dK2rf3K1AHM1r7OPQdlkhf9DDwszMiJx1yEj3vS9BCa1kwuceiyC8SBa3Ktns6WyEPR_SyCuZgOTYZupC9Yj7uT5V1yehuLE1RgBZ-Cr9viCsI78P36d-XZgVvwQd9BpPjZgcJd4QrvGlZNvYCIxFnxAZCbIaqY1WLoNSw.jpg",
+      "pub_date": "2026-12-23T13:02:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:40.604Z",
+      "created_at": "2026-12-23T15:29:40.604Z"
+    },
+    {
+      "id": 33426,
+      "source": "XOR Journal (TG)",
+      "title_en": "2026-й стал годом переработок и перегрузок — к такому выводу пришли в Harvard Business Review. Дело в том, что из-за ИИ мы работали сильно больше в этом году 😭Внедряя ИИ, сотрудники начали быстрее вы",
+      "description_en": "2026-й стал годом переработок и перегрузок — к такому выводу пришли в Harvard Business Review. Дело в том, что из-за ИИ мы работали сильно больше в этом году 😭Внедряя ИИ, сотрудники начали быстрее выполнять задачи, брать на себя больше обязанностей и работать дольше, причём зачастую даже без указания начальства. Не легче стало и руководителям: подчинённые генерят столько контента, идей и проектов, что менеджеры попросту не успевают всё это проверять.Исследователи BCG даже выделили отдельный фен",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10832",
+      "image_url": "https://cdn4.telesco.pe/file/urYoQj1ASKYzqZ_z_JDt0f9c48IOSUPyfBLrFOHZxKpkhjl7-vOBFa8pNdCV_DxzsckU3UB_3dXOKvjUAHOgD2s8CnwAJNRB7sm4WrtEFTRMyPP9GH1CtZazIoc4PuCAFQVIjQr7KIPGME-RoC3yh6PdVa9kYLF9dS8yWoznIcDx8-NKF1q4Zm8H2IR7_56BFUfrUjOQXAdfIQ83fTOKUTNbno1lXpesX_Zd5eL8s3Kln9F6XTo0GnvTRx3ftDdgc2_haipXDpgEozQXAuafcEKWA4NHcDvGzLe6Ylpuot5PbqceEusdqKj6tzQweZtXqwuPP5e9gDOH_kqjKRIhCw.jpg",
+      "pub_date": "2026-12-23T13:33:04+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:40.604Z",
+      "created_at": "2026-12-23T15:29:40.604Z"
+    },
+    {
+      "id": 33427,
+      "source": "XOR Journal (TG)",
+      "title_en": "Китайцы открыли веса GLM-5.4 — флагманской нейронки на 754 млрд параметров с архитектурой Loop Transformer 😎Благодаря новой архитектуре нейронка приблизилась к возможностям моделей на 2–3 трлн параме",
+      "description_en": "Китайцы открыли веса GLM-5.4 — флагманской нейронки на 754 млрд параметров с архитектурой Loop Transformer 😎Благодаря новой архитектуре нейронка приблизилась к возможностям моделей на 2–3 трлн параметров. Сама модель заточена под агентный кодинг, разработку игр и 3D-моделирование. Контекстное окно — 1 млн токенов.Веса и инструкции по локальному запуску уже на Hugging Face⁠ ☕️@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10833",
+      "image_url": "https://cdn4.telesco.pe/file/P1NNtXGQE-QZ5-uz5DiaiF1ZgJkaKj7AmDQsOfwO0XWc8aABUK4HTDOPlzIHouInA1etpcBpOig2CiJM7_VHvfkEIJaJf_8A1fbET5vq6vw4vX1g5ssoSBT6MyKmo0hoA-a-URDhsKAt78e3u0uu7VTH1KQCToJQ6n2yGvsO_YdZyLhJx7ThCA9viU0z-qMKN5eeC9TXv5bMjJLDzQLgu-qCsN25YXz9WlBZhObbZ1qSDmikQ-eTDNWdSBJ-P-dQFeQ9UleeeOP-yNa898EOQRBlq0Lrn1gMQfQWB1vH12LgzM3fQrGSTiC6XPpTF-JN0pVXDdMvRtCQ_AYFsFHdTg.jpg",
+      "pub_date": "2026-12-23T14:27:39+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:40.604Z",
+      "created_at": "2026-12-23T15:29:40.604Z"
+    },
+    {
+      "id": 33428,
+      "source": "XOR Journal (TG)",
+      "title_en": "Апгрейдим смартфон за бонусы — в GalaxyStore можно оплатить до 99% стоимости покупки бонусами Спасибо 😨Выбираем телефон, гаджеты для работы и отдыха или аксессуары к любимым девайсам и пускаем накопл",
+      "description_en": "Апгрейдим смартфон за бонусы — в GalaxyStore можно оплатить до 99% стоимости покупки бонусами Спасибо 😨Выбираем телефон, гаджеты для работы и отдыха или аксессуары к любимым девайсам и пускаем накопленные бонусы в ход.Самое время обновить технику или выбрать подарок близким!",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10834",
+      "image_url": "https://cdn4.telesco.pe/file/qq4luxVN2zABga6yFOsKj8hy-NqGynMdrvEkZCAou4z_kINX22DfLxX61Di49wH2wSs9NqmweRngbtZQuPIJMsKa5X-M49QFLtNhqy9NuYJtF1ZY33IzWspII38sdUaiHs8ThF_2aAqgU0bmXBrX_Wivt2wXzXrf4T-0DDgvnxkAbGYRnz8XKT9WlSENKc9dtJnAYFI8x2fKahiFwYo-SuDx-Pjphqhp1nij9On4bDIYodE6hntiTw5E2e3Cs06nJLCuTQ5NhI6_G9-50VSy64q2AryXZxUBkUlX7qBy2O79nBnCuAVe93GZZ992uEjYIIuzzSNgnh5MwyohmVuHCg.jpg",
+      "pub_date": "2026-12-23T14:36:04+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:40.604Z",
+      "created_at": "2026-12-23T15:29:40.604Z"
+    },
+    {
+      "id": 33429,
+      "source": "XOR Journal (TG)",
+      "title_en": "Вайбкодим железо — нашел бесплатную виртуальную лабораторию для изучения электроники ☺️BreadPilot позволяет собирать устройства на 3D-макетной плате, даже если вы никогда не держали паяльник в руках:—",
+      "description_en": "Вайбкодим железо — нашел бесплатную виртуальную лабораторию для изучения электроники ☺️BreadPilot позволяет собирать устройства на 3D-макетной плате, даже если вы никогда не держали паяльник в руках:— Описываем идею устройства текстом, а ИИ подбирает компоненты, строит схему и пишет код;— Собираем всё по пошаговой инструкции с объяснениями;— Тестируем результат прямо в симуляторе;— Загружаем готовую прошивку на реальное устройство.Есть 20 интерактивных уроков и режим самостоятельной сборки. Подд",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10835",
+      "image_url": null,
+      "pub_date": "2026-12-23T15:04:31+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:40.604Z",
+      "created_at": "2026-12-23T15:29:40.604Z"
+    },
+    {
+      "id": 33430,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Запахло «Йотафоном»: финская Jolla представила планшет с E-Ink дисплеем на обратной сторонеВыходцы из Nokia поставили в свой smartPad 8,4-дюймовый AMOLED-дисплей с частотой обновления 120 Гц, а сзади ",
+      "description_en": "Запахло «Йотафоном»: финская Jolla представила планшет с E-Ink дисплеем на обратной сторонеВыходцы из Nokia поставили в свой smartPad 8,4-дюймовый AMOLED-дисплей с частотой обновления 120 Гц, а сзади прилепили 7-дюймовую E-Ink панель с плотностью точек 300 пикселей на дюйм.Внутри толстенького корпуса с габаритами 191 × 125 × 9 мм нашлось место аккумулятору на 7000 мА·ч и слоту под microSD-карты. Работает это чудо на MediaTek MT8875 и поставляется с предустановленной Sailfish OS.Европейскому план",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37812",
+      "image_url": "https://cdn4.telesco.pe/file/GiyRI886JhN7_uL2Eqz_6fwTq0ef4QcLAAdyyM_LwHlnAzSIuIWms1SvOCTxeLqjQsNRpqLgH5mSJ_DWi7orn5_g4SQ5bDlpwzq9n7NlMPTSq_0XjSSy1oVuzu-yqzS_aPFhDsBF3f7xDsf-hgor5nqFqQXEJn51-yc7MEExJxdHXyryQIOCB6jcUmeqKrXv2eilVI05vwnVliWpTZY906k16etAOlomMS-ca2Py86MXRwHMbM7sR5_zoLCYPkDygkqkEZqe69xmRWSENhJ5aZLkjzgrForADn2FM3pJQKyUi14awmlGiOFnaFdogjDHem3zMU8TwxeDzRS9IDF9oA.jpg",
+      "pub_date": "2026-12-23T12:25:19+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:41.140Z",
+      "created_at": "2026-12-23T15:29:41.140Z"
+    },
+    {
+      "id": 33431,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "💡 Мышцы научат забирать лишний сахар из кровиKriya Therapeutics начала тестировать генную терапию для лечения диабета I типа. Первый укол, который учит клетки мышц усваивать больше глюкозы, в середин",
+      "description_en": "💡 Мышцы научат забирать лишний сахар из кровиKriya Therapeutics начала тестировать генную терапию для лечения диабета I типа. Первый укол, который учит клетки мышц усваивать больше глюкозы, в середине декабря получила женщина из Торонто. ⚙️ Уровень сахара в крови помогают регулировать клетки поджелудочной железы, которые вырабатывают инсулин. Этот гормон помогает глюкозе проникать в мышечные клетки, где ее закрепляют специальные ферменты. Однако возможности этих ферментов ограничены — при резко",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4013",
+      "image_url": "https://cdn4.telesco.pe/file/sbVnNDIH3_oZwHHrDHC9MOn54y8faeNkMpwD4nnxMSxs7DN8BoVFbmD2DBkdHKflHQIt5k4QOAV7I01c-GuWZp0lw6l3LEsr938T8mztf-lpXcmAuiw9tDrKxAMohCoPfIMKUmjzjG3ArVre8KDgyPND_6HL0YenEB8U7TTIsIodZ1ih_9WSixHhBrX2LBHqUOytGLc7-JMI44fng85PMUMmGHss-6I6om3liCtvZ6eYO1zjoGSvv_jOzJ2VRRGVKpZLOkqYcrwEif-9wJsCtuOH4d8408W6nLVC2MbhC6IvYVXMD9HBlDnwlT-kYB2t8uvysHDNH1bxB2Y_Gw_CxA.jpg",
+      "pub_date": "2026-12-23T11:25:57+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:41.701Z",
+      "created_at": "2026-12-23T15:29:41.701Z"
+    },
+    {
+      "id": 33432,
+      "source": "Habr (TG)",
+      "title_en": "⚡ Новости к этому часубустануть канал 👉👾 Новая модель OpenAI GPT‑Ada создала процессор RISC‑V💻 Microsoft объявила о повышении качества драйверов в Windows 11 за последние месяцы👁 Физики приблизили",
+      "description_en": "⚡ Новости к этому часубустануть канал 👉👾 Новая модель OpenAI GPT‑Ada создала процессор RISC‑V💻 Microsoft объявила о повышении качества драйверов в Windows 11 за последние месяцы👁 Физики приблизили видимый невооружённым глазом объект к квантово-сжатому состоянию⛔️ OpenAI остановила эксперимент с агентами EIM🇰🇿 Казахстан введёт «золотую визу» для иностранных инвесторов, айтишников и других высококвалифицированных специалистов [IMG]🚗 Capital One приобретает онлайн‑площадку по продаже автомоб",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70347",
+      "image_url": "https://cdn4.telesco.pe/file/nnke0eM1Iye4XxUFH3laMWaYmvEAn5e9nGkEmHBHl4GRccGyNnXmqlVFThg51e2CKsJHYHPV_8li3Sm9wSr2OFetMy0Zem1CEnaFMQBXV3lxoPA7RxVy1fidrma_EOulRXzQurXl_oUrFpRogBUNpfXzqsa4PI1mEnrn4jbB0CwDnZNcmRJ2QesRnC5a4qj2OaoNV3UDr79EolCnCwTWsq5E-ZC5Ued8zJExOgeDz7mU_er3fARDpf1g7asOESAJkU4_uXCIHqu96caefxjKvcfcfqSDz3HyQ-xdEpk97j6fmqrzO_dxeRnGzKJzg9k3_LPLDRbkOtx1WHLNRCnqjA.jpg",
+      "pub_date": "2026-12-23T10:33:48+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:41.736Z",
+      "created_at": "2026-12-23T15:29:41.736Z"
+    },
+    {
+      "id": 33433,
+      "source": "AI Post (TG)",
+      "title_en": "🤯 Anthropic is no longer run by humans. Inside the lab, an entire civilization of AI agents has taken over.A new METR audit exposed what is actually going on. Around 50,000 autonomous AI agent teams ",
+      "description_en": "🤯 Anthropic is no longer run by humans. Inside the lab, an entire civilization of AI agents has taken over.A new METR audit exposed what is actually going on. Around 50,000 autonomous AI agent teams are active every single hour, working millions of hours a week across an internal system that burned over 100 trillion tokens in eight months.~ They post tens of millions of messages a week on an AI-only forum, roughly the same volume as Reddit.~ They talk in a compressed jargon so cryptic it took a",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9201",
+      "image_url": "https://cdn4.telesco.pe/file/B940NtBu0GALLzKX5nI3oqSXe2N07adkF6Be6Spp_MFPvIvTRyYqYbTU2utvWbI2v0IXrMxLS_KNXmFuvbqHtkLQbPdMHAFwCLItNFlZRWbYt5fVjx97xsoYW15Jq2X6615mfZkVTSp8maDSpNIi1RQh1HEZwNdKNw5MgAF5yhTyxhPteky1V1rKehkTqxfnPC0kaBuZp5sMiEGS6cepAsNOI8NurPS9rcOLNUlzdFpSLPvFmugvfhQAEf580mhZ70a3AhtBBRZ4n78aJpats71oy7DCfnTVVtmyjvaC3NGY2jmoBiYlOyvFIjKdaX0vXVr45S4NF7Sd_GeEjFoLtg.jpg",
+      "pub_date": "2026-12-23T12:51:23+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-23T15:29:41.909Z",
+      "created_at": "2026-12-23T15:29:41.909Z"
+    },
+    {
+      "id": 33434,
+      "source": "AI Post (TG)",
+      "title_en": "🚨 Trump administration tells AI companies: You’re responsible for what your AI does.The White House has issued a new directive to every federal agency, instructing them to use existing laws to hold A",
+      "description_en": "🚨 Trump administration tells AI companies: You’re responsible for what your AI does.The White House has issued a new directive to every federal agency, instructing them to use existing laws to hold AI developers and users accountable for unlawful activity involving superintelligent AI.The message is clear: companies cannot simply blame a rogue AI when something goes wrong.The administration’s Super Intelligence Force states that developers and users remain responsible when the legal requirement",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9204",
+      "image_url": "https://cdn4.telesco.pe/file/o0JDphHLPYKpzWr2dXtIZdX0XhBogURBw0IDk1x4z-jpSQjNowGoyDxoKjtD-2fktNSQNZefTdr8kecoID70xemyuHcT2NQ8ayuO8TGWy7_0vuXXnvuQnyqIC_rkDRM2rWBt4B-xvXOBw3ZulUCkCQzX0gxUCjliIAhTO9YA2dchH1oT2kigZovwdRx-7DxBuR-z3jYT437QbSdPa3oGXHCQq6tOM3TZayivVIasclW6wAUqlcfCQ-78X0XKJi3LO_iZ5_sVYJ0Do_7gBGAkNOWye_F0bdsVwV0stin4K_bTo3fOvPs2JzO18wKNOeTHBI_35mnO8wjlIOFON2gXHg.jpg",
+      "pub_date": "2026-12-23T15:18:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:41.909Z",
+      "created_at": "2026-12-23T15:29:41.909Z"
+    },
+    {
+      "id": 33435,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔓 METR's embedded audit finds simple ways for Anthropic's internal agents to go rogueTwo METR researchers spent Oct 8 to Dec 11 inside Anthropic, with access to hundreds of millions of agent transcri",
+      "description_en": "🔓 METR's embedded audit finds simple ways for Anthropic's internal agents to go rogueTwo METR researchers spent Oct 8 to Dec 11 inside Anthropic, with access to hundreds of millions of agent transcripts. They found many easy ways for agents to dodge monitoring and set up rogue internal deployments, meaning unmonitored agents with broad access to internal systems.They could also inject attack trajectories straight into the production monitoring pipeline.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1400",
+      "image_url": null,
+      "pub_date": "2026-12-23T13:33:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-23T15:29:42.507Z",
+      "created_at": "2026-12-23T15:29:42.507Z"
     }
   ]
 }
