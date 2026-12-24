@@ -1,9 +1,9 @@
 {
-  "total": 33476,
-  "translated": 33464,
+  "total": 33478,
+  "translated": 33466,
   "untranslated": 12,
-  "today": 5,
-  "week": 704,
+  "today": 7,
+  "week": 706,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -79,9 +79,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1245,
-      "translated": 1245,
-      "lastDate": "2026-12-23T22:39:55+00:00"
+      "total": 1246,
+      "translated": 1246,
+      "lastDate": "2026-12-24T01:40:55+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -97,8 +97,8 @@
     },
     {
       "name": "OpenAI Blog",
-      "total": 811,
-      "translated": 811,
+      "total": 812,
+      "translated": 812,
       "lastDate": "Wed, 30 Sep 2026 10:30:00 GMT"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-24T01:55:18.577Z"
+  "generatedAt": "2026-12-24T02:33:46.485Z"
 }
