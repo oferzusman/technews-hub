@@ -728421,6 +728421,118 @@
       "priority": "hot",
       "fetchedAt": "2026-12-23T22:10:33.261Z",
       "created_at": "2026-12-23T22:10:33.261Z"
+    },
+    {
+      "id": 33472,
+      "source": "The Guardian AI",
+      "title_en": "What is Yotpo and what was accessed? - video",
+      "description_en": "Millions of online shoppers have been caught up in a data breach involving Yotpo, a software platform many had 'never heard of'. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data. Matilda Boseley explains, based on original reporting by Luca Ittimani and Stephanie Convery\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
+      "image_url": "https://i.guim.co.uk/img/media/4383b0f58d27b01db4a7a325a4b2acb1e981ab1c/0_410_1080_864/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=1dea5bdac1efa6f884539f8fa7662fc6",
+      "pub_date": "Wed, 23 Dec 2026 23:40:59 GMT",
+      "author": "Matilda Boseley Susie Dodds",
+      "categories": [
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Retail industry",
+          "$": {
+            "domain": "https://www.theguardian.com/business/retail"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T01:08:33.813Z",
+      "created_at": "2026-12-24T01:08:33.813Z"
+    },
+    {
+      "id": 33473,
+      "source": "Interesting Engineering",
+      "title_en": "Sam Altman proposes federal agency to oversee superintelligence, outlines five-point plan",
+      "description_en": "OpenAI CEO Sam Altman has called upon the US government to lay out clear rules...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/openai-ai-regulation-federal-agency",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 00:47:27 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T01:08:34.285Z",
+      "created_at": "2026-12-24T01:08:34.285Z"
+    },
+    {
+      "id": 33474,
+      "source": "CNBC Tech",
+      "title_en": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "description_en": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 23:58:09 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T01:08:35.024Z",
+      "created_at": "2026-12-24T01:08:35.024Z"
+    },
+    {
+      "id": 33475,
+      "source": "AI Post (TG)",
+      "title_en": "🎬 Kling 4.5 just took #1 in AI video with 45-second clips and built-in stereo audioKling 4.5 Preview now tops Artificial Analysis’s leaderboards for both Text-to-Video and Image-to-Video.It generates",
+      "description_en": "🎬 Kling 4.5 just took #1 in AI video with 45-second clips and built-in stereo audioKling 4.5 Preview now tops Artificial Analysis’s leaderboards for both Text-to-Video and Image-to-Video.It generates up to 45 seconds of video in a single pass, complete with dialogue, music, sound effects, and two-channel stereo. Its biggest margin is in Image-to-Video, where it sits well ahead of PixVerse V7; in Text-to-Video, Muse Video 2 (720p) is right behind.At $14.76 per minute, it costs more than PixVerse",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9209",
+      "image_url": null,
+      "pub_date": "2026-12-24T00:50:09+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T01:08:38.358Z",
+      "created_at": "2026-12-24T01:08:38.358Z"
+    },
+    {
+      "id": 33476,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🎙️ Meta's Muse Realtime Voice keeps talking while your agent works in the backgroundMeta launched a speech-to-speech model that hands heavy tasks to a Muse text model or your own agent, then folds th",
+      "description_en": "🎙️ Meta's Muse Realtime Voice keeps talking while your agent works in the backgroundMeta launched a speech-to-speech model that hands heavy tasks to a Muse text model or your own agent, then folds the results into the next reply so it never talks over you. Developers can tune response timing, persona and which queries get delegated. It's on the Meta Model API, LiveKit and Pipecat, and it covers 70+ languages, with only 11 verified.Meta shares benchmark names but no numbers in the post.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1403",
+      "image_url": null,
+      "pub_date": "2026-12-23T22:39:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T01:08:38.639Z",
+      "created_at": "2026-12-24T01:08:38.639Z"
     }
   ]
 }
