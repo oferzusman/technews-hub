@@ -728569,6 +728569,401 @@
       "priority": "hot",
       "fetchedAt": "2026-12-24T02:32:16.000Z",
       "created_at": "2026-12-24T02:32:16.000Z"
+    },
+    {
+      "id": 33479,
+      "source": "MarkTechPost",
+      "title_en": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "description_en": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose.\nThe post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 06:45:15 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Agents",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T07:22:17.369Z",
+      "created_at": "2026-12-24T07:22:17.369Z"
+    },
+    {
+      "id": 33480,
+      "source": "MarkTechPost",
+      "title_en": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "description_en": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers.\nThe post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 06:13:54 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Guardrail",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "New Releases",
+        "Security",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T07:22:17.370Z",
+      "created_at": "2026-12-24T07:22:17.370Z"
+    },
+    {
+      "id": 33481,
+      "source": "The Guardian AI",
+      "title_en": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+      "description_en": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections\nWhen the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different.\nThe huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site. Instead, it seemed more like an accident: a side-effect of an A",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "image_url": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=140&quality=85&auto=format&fit=max&s=39264ffc3c406d9cf0426baf1247b304",
+      "pub_date": "Thu, 24 Dec 2026 07:00:54 GMT",
+      "author": "George Francis Lee",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Chatbots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatbots"
+          }
+        },
+        {
+          "_": "University of Oxford",
+          "$": {
+            "domain": "https://www.theguardian.com/education/oxforduniversity"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Education",
+          "$": {
+            "domain": "https://www.theguardian.com/education/education"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Higher education",
+          "$": {
+            "domain": "https://www.theguardian.com/education/higher-education"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T07:22:17.648Z",
+      "created_at": "2026-12-24T07:22:17.648Z"
+    },
+    {
+      "id": 33482,
+      "source": "The Guardian AI",
+      "title_en": "How the Guardian reported 2026 – podcast",
+      "description_en": "Editor-in-chief Katharine Viner looks back on the year, from AI to Trump to Burnham, and how the Guardian covered it\n“I absolutely feel more hopeful at the end of the year than I did at the beginning,” says Katharine Viner. “There are some green shoots all over the place that can show us a new path.”\nThe Guardian’s editor-in-chief talks to Nosheen Iqbal about a year of tumultuous news and agenda-setting Guardian investigations, and explains why she is still hopeful about the future.\n Continue re",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+      "image_url": "https://i.guim.co.uk/img/media/8e2c9d846b7073806fee3302ceac4c7054ee33d4/65_0_3502_2800/master/3502.jpg?width=140&quality=85&auto=format&fit=max&s=b01e6bcb56cfce3f29124d944befa08b",
+      "pub_date": "Thu, 24 Dec 2026 03:00:49 GMT",
+      "author": "Presented by Nosheen Iqbal with Katharine Viner; produced by Saskia Collette, Laurence Topham and Ross Burns; executive producers Sami Kent and Homa Khaleeli",
+      "categories": [
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Venezuela",
+          "$": {
+            "domain": "https://www.theguardian.com/world/venezuela"
+          }
+        },
+        {
+          "_": "Iran",
+          "$": {
+            "domain": "https://www.theguardian.com/world/iran"
+          }
+        },
+        {
+          "_": "NAZA",
+          "$": {
+            "domain": "https://www.theguardian.com/film/naza"
+          }
+        },
+        {
+          "_": "David Walliams",
+          "$": {
+            "domain": "https://www.theguardian.com/tv-and-radio/david-walliams"
+          }
+        },
+        {
+          "_": "Nigel Farage",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/nigel-farage"
+          }
+        },
+        {
+          "_": "Climate crisis",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/climate-crisis"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T07:22:17.648Z",
+      "created_at": "2026-12-24T07:22:17.648Z"
+    },
+    {
+      "id": 33483,
+      "source": "New Atlas",
+      "title_en": "Food scraps and fungi could build the homes of Martians",
+      "description_en": "Living in a giant mushroom might sound like something out of a children's fairy tale, but for the first inhabitants of the Moon or Mars, it could be a perfectly sensible housing solution. All they'd need to get started is a handful of spores, a vegetable patch, and some patience.\nContinue Reading\nCategory: Technology\nTags: Fungus, Lunar, Mars, Building, University of Sydney",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/technology/food-scraps-fungi-build-homes-martians/",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 05:18:13 GMT",
+      "author": "Mike McRae",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T07:22:17.705Z",
+      "created_at": "2026-12-24T07:22:17.705Z"
+    },
+    {
+      "id": 33484,
+      "source": "Interesting Engineering",
+      "title_en": "New prototype underwater drone navigates to target and detonates explosive payload",
+      "description_en": "Fresh out of stealth, Strydent Autonomous Technologies already has a milestone to its name. The...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/strydent-autonomous-underwater-drone-test",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 03:47:01 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T07:22:18.165Z",
+      "created_at": "2026-12-24T07:22:18.165Z"
+    },
+    {
+      "id": 33485,
+      "source": "Interesting Engineering",
+      "title_en": "NASA prepares three rocket-powered drones for 2028 MoonFall mission to Moon’s South Pole",
+      "description_en": "NASA is getting closer to building a fleet of autonomous flying drones that will explore...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/space/nasa-moonfall-lunar-drones-moon-south-pole",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 03:08:54 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "Space"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T07:22:18.165Z",
+      "created_at": "2026-12-24T07:22:18.165Z"
+    },
+    {
+      "id": 33486,
+      "source": "CNBC Tech",
+      "title_en": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "description_en": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 06:00:02 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T07:22:19.058Z",
+      "created_at": "2026-12-24T07:22:19.058Z"
+    },
+    {
+      "id": 33487,
+      "source": "CNBC Tech",
+      "title_en": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "description_en": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 06:41:17 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T07:22:19.058Z",
+      "created_at": "2026-12-24T07:22:19.058Z"
+    },
+    {
+      "id": 33488,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ В ChatGPT добавили генерацию звуков! Теперь можно делать звуки и музыку для игр, видео и любых приложений обычными промптами.Рекомендуют юзать с GPT-6.3 Astra. Фича уже сейчас доступна для всех под",
+      "description_en": "⚡️ В ChatGPT добавили генерацию звуков! Теперь можно делать звуки и музыку для игр, видео и любых приложений обычными промптами.Рекомендуют юзать с GPT-6.3 Astra. Фича уже сейчас доступна для всех подписчиков. Что умеет:• Делает любые звуки, хвалят реалистичные эффекты и фоновый шум.• Генерирует музыку, особенно хвалят инструментал.• Генерирует человеческую речь.• Все примеры — на видео, зацените.Подписки на Suno и ElevenLabs внезапно отлетают.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34279",
+      "image_url": null,
+      "pub_date": "2026-12-24T06:49:11+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T07:22:21.611Z",
+      "created_at": "2026-12-24T07:22:21.611Z"
+    },
+    {
+      "id": 33489,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👨 17-летний немец навайбкодил наркошоп с оборотом €600 тыс.В Германии 17-летнего подростка под ником ace подозревают в создании даркнет-площадки для торговли наркотиками Prime Market. По версии следс",
+      "description_en": "👨 17-летний немец навайбкодил наркошоп с оборотом €600 тыс.В Германии 17-летнего подростка под ником ace подозревают в создании даркнет-площадки для торговли наркотиками Prime Market. По версии следствия, он запустил маркетплейс в марте 2025 года, а писал для нее код и защищал от атак с помощью ИИ. Сначала на сайте продавались хакерские услуги и поддельные документы, но со временем остались только наркотики. За полтора года там зарегистрировались больше 11 тыс. покупателей и 500 продавцов, обор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4014",
+      "image_url": "https://cdn4.telesco.pe/file/ZdJB9H3Bm1AVKwav3MTr61d80sFVcCtdgjrAuKjZiPx8-NVW_w2S21lmnbCEhbpmVr_1ch2zm1R2JpfmaTxLqV60DRdermn53X5oAmGq9_w8cdQ3nqBr54VWseOCy9tDZtNjSHegJ4NHlCVwbI5kXsuf3xL4hk4neJqlc5imlfv4CrSqOQE79QLiKUuIseXhrdzmjcxxnZ7fRgEXbb8-7u0jMjAOw2vAUEio4A0853cl91GWKx6ObMuX7d_VJhxEw_rVcho6QZHEnuFF9K5Y2wJMeF_Xfmu1tgUKdp2q3l8gGrPl1JBT9LpYxlnZOEPoVDqlcVxtteVSrsqZEVO2Gg.jpg",
+      "pub_date": "2026-12-24T06:09:59+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T07:22:22.023Z",
+      "created_at": "2026-12-24T07:22:22.023Z"
+    },
+    {
+      "id": 33490,
+      "source": "AI Post (TG)",
+      "title_en": "The new #1 AI for medical questions still hallucinates 40% of the timeClaude Opus 5.6 just took first place on the Artificial Analysis Healthcare & Medical Index with a score of 70, up 14 points from ",
+      "description_en": "The new #1 AI for medical questions still hallucinates 40% of the timeClaude Opus 5.6 just took first place on the Artificial Analysis Healthcare & Medical Index with a score of 70, up 14 points from Opus 5.5.At max effort, it beats Gemini 4 Neon (62) by 8 points and GPT-6.3 Astra (58) by 12, giving Anthropic its widest lead across all six Artificial Analysis capability indexes.Opus 5.6 also cut its hallucination rate on health questions by 25 points compared with Opus 5.5, down to 40%. Even aft",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9210",
+      "image_url": "https://cdn4.telesco.pe/file/cmbKLeu2v0_nJ0lw59m9X-DdjlWtnoIkJtS-djAx0rICFTUbeVAeqKj4ytQ-xHJpR3n6PtCVyEBE_GZAho8J63fV1Pcz21LoaDCAIdOL-V4hKNz7Z0mqCRmh2G2ENp6bUAiOV_HrOuSlY1cylqyve5LVuOTY85F0kB6gwQGWh22rgYKdEgVwpqn-z1S2VD2YYHn2TEcU6UlkTrDSez_FduF7NtVpLhoGfbtEF53uMx1fjdxiVenb2Jb408pW-s6pKXbL9cgjg2vG7msBcdBtoHKzA1cvuuu6o0znI2eNoqfpkcwWXIF41DLSDqx8dgexmjWVi5MuCnbJDtAq37G9zw.jpg",
+      "pub_date": "2026-12-24T03:37:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T07:22:22.225Z",
+      "created_at": "2026-12-24T07:22:22.225Z"
+    },
+    {
+      "id": 33491,
+      "source": "AI Post (TG)",
+      "title_en": "🚀 AI agents built a 2-minute Voyager 1 film from raw C++ with no game enginePerplexity CEO Aravind Srinivas shared a 120-second film recreating Voyager 1's 1977 trip to interstellar space — built by ",
+      "description_en": "🚀 AI agents built a 2-minute Voyager 1 film from raw C++ with no game enginePerplexity CEO Aravind Srinivas shared a 120-second film recreating Voyager 1's 1977 trip to interstellar space — built by Perplexity Computer using raw C++ and Vulkan, without a game engine.A swarm of Astra 6.3 and Opus 5.6 agents wrote a custom hardware-accelerated ray-tracing renderer, built the spacecraft out of more than 9 million triangles, and processed NASA imagery into planetary textures up to 16K resolution.Th",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9211",
+      "image_url": null,
+      "pub_date": "2026-12-24T06:21:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T07:22:22.225Z",
+      "created_at": "2026-12-24T07:22:22.225Z"
+    },
+    {
+      "id": 33492,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔒 Nvidia will rent its chips, not sell them, when it doesn't trust the buyerJensen Huang said on the No Priors podcast that Nvidia will keep ownership of chips in deals it has doubts about, so it can",
+      "description_en": "🔒 Nvidia will rent its chips, not sell them, when it doesn't trust the buyerJensen Huang said on the No Priors podcast that Nvidia will keep ownership of chips in deals it has doubts about, so it can follow the hardware after the handoff. Trusted US and global partners can still buy outright. It comes right after Congress passed export control legislation, and after Huang admitted to a Senate panel that Nvidia-powered servers got smuggled into China.Hard to smuggle something you still own.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1405",
+      "image_url": null,
+      "pub_date": "2026-12-24T04:41:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T07:22:22.594Z",
+      "created_at": "2026-12-24T07:22:22.594Z"
     }
   ]
 }
