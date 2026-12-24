@@ -728533,6 +728533,42 @@
       "priority": "batch",
       "fetchedAt": "2026-12-24T01:08:38.639Z",
       "created_at": "2026-12-24T01:08:38.639Z"
+    },
+    {
+      "id": 33477,
+      "source": "OpenAI Blog",
+      "title_en": "A Sonnet for Another Machine",
+      "description_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "image_url": null,
+      "pub_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "author": null,
+      "categories": [
+        "Safety and Alignment"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T02:32:07.857Z",
+      "created_at": "2026-12-24T02:32:07.857Z"
+    },
+    {
+      "id": 33478,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔁 NVIDIA's 4B looped model says it can stand up to Gemma 4 26B and Qwen 3.6 35BDory2.0 reruns a shared block of layers up to four times per request, so compute scales without adding parameters. Going",
+      "description_en": "🔁 NVIDIA's 4B looped model says it can stand up to Gemma 4 26B and Qwen 3.6 35BDory2.0 reruns a shared block of layers up to four times per request, so compute scales without adding parameters. Going from one loop to four, NVIDIA says AIME25 climbs from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5.GGUF weights are up, with 256K context. The rivals it's compared against are MoE models with about 3-4B active params, and all the numbers are NVIDIA's own.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1404",
+      "image_url": null,
+      "pub_date": "2026-12-24T01:40:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T02:32:16.000Z",
+      "created_at": "2026-12-24T02:32:16.000Z"
     }
   ]
 }
