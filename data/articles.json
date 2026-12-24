@@ -730108,6 +730108,98 @@
       "priority": "hot",
       "fetchedAt": "2026-12-24T15:50:24.445Z",
       "created_at": "2026-12-24T15:50:24.445Z"
+    },
+    {
+      "id": 33545,
+      "source": "Interesting Engineering",
+      "title_en": "Wind-driven solar tracker claims 35% more electricity, up to 50% higher farm revenue",
+      "description_en": "A Swedish firm has developed a new type of solar system which it claims boosts...",
+      "title_he": "מעקב סולארי מונע רוח טוען ל-35% יותר חשמל ו-50% הכנסה גבוהה יותר לחקלאים",
+      "description_he": "חברה שוודית פיתחה מערכת סולארית חדשנית שמסוגלת להסתובב עם הרוח ולתפוס שמש בזוויות אופטימליות - משהו שמוביל ל-35% יותר ייצור חשמל בהשוואה למערכות סטטיות רגילות. התוצאה? חקלאים יכולים להרוויח עד 50% יותר כסף מאותו שטח קרקע, מה שהופך את הטכנולוגיה הזאת לשיחק כלל במשוואה של אנרגיה מתחדשת. זה עוד דוגמה לאיך חדשנות טכנולוגית יכולה לשנות את הכלכלה של ייצור אנרגיה ירוקה. מקור: Interesting Engineering",
+      "link": "https://interestingengineering.com/energy/sweden-vajatrack-solar-technology-sun-wind",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 16:16:18 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Energy"
+      ],
+      "translated": true,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T16:40:28.896Z",
+      "created_at": "2026-12-24T16:40:28.896Z"
+    },
+    {
+      "id": 33546,
+      "source": "Interesting Engineering",
+      "title_en": "F-18 scores Finland’s first air-to-air kill in 82 years, mystery target hits estimated 391 mph",
+      "description_en": "Finland has reportedly shot down a Russian drone, representing the first air-to-air kill for them...",
+      "title_he": "F-18 יורה וקוטל: הניצחון האווירי הראשון של פינלנד ב-82 שנה",
+      "description_he": "פינלנד הצליחה להוריד כלי טיס לא מאויש רוסי באמצעות קרב אוויר - וזה המקרה הראשון שלהם מאז שנות ה-40. המטרה המסתורית נעצרה בעוד שטסה במהירות של כ-391 מייל בשעה, וכנראה שזו הפעם הראשונה שפינלנד משתמשת בקרבות כנגד דרונים במשימה כזו.",
+      "link": "https://interestingengineering.com/military/finland-f18-first-air-to-air-kill-wwii",
+      "image_url": "https://www.youtube.com/embed/45iRFsZK-9k",
+      "pub_date": "Thu, 24 Dec 2026 16:14:21 +0000",
+      "author": "Christopher McFadden",
+      "categories": [
+        "Military"
+      ],
+      "translated": true,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T16:40:28.896Z",
+      "created_at": "2026-12-24T16:40:28.896Z"
+    },
+    {
+      "id": 33547,
+      "source": "Tom's Hardware",
+      "title_en": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks — investors turn to offline paper and Kodak's 500-year microfilm as digital security hedges",
+      "description_en": "Investors are betting that printed paper could protect companies against cyberattack-driven data loss.",
+      "title_he": "מניות של זירוקס בגיל 120 משנות 110% - משקיעים תופסים לנייר מודפס כמגן מפני התקפי סייבר של AI",
+      "description_he": "בתור שחקנים בעולם הטכנולוגיה מודאגים יותר ויותר מ-AI שמתפתח, משקיעים פופצים לשיטות הישנות כדי להגן על הנתונים שלהם - והם ממש רציניים לגבי זה. עלייה מטורפת של 110% במניות של זירוקס מראה שהרבה חברות מתחילות להסתכל בחזרה לנייר מודפס וסרטי מיקרופילם של קודק כחלק מאסטרטגיית הסיבר שלהם, בגלל שמה שלא מחובר לרשת לא יכול להיות מה-hacked.",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/VekNuWopCQRA2xQg6sTZAa-1920-80.png",
+      "pub_date": "Thu, 24 Dec 2026 15:50:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Cybersecurity",
+        "Tech Industry"
+      ],
+      "translated": true,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T16:40:30.077Z",
+      "created_at": "2026-12-24T16:40:30.077Z"
+    },
+    {
+      "id": 33548,
+      "source": "Habr (TG)",
+      "title_en": "Перевод кода Metal API на C++: опыт команды Zenith EngineВыбор Objective-C в качестве интерфейса к Metal разработчик 3D-графики из 2ГИС считает ошибкой Apple, ведь у всех нормальных графических API ин",
+      "description_en": "Перевод кода Metal API на C++: опыт команды Zenith EngineВыбор Objective-C в качестве интерфейса к Metal разработчик 3D-графики из 2ГИС считает ошибкой Apple, ведь у всех нормальных графических API интерфейс на C/C++. Да и сам Metal внутри не такой уж Objective-C. Если пройтись nm по бинарнику драйвера GPU, там найдётся обычный std::vector. В 2022 году Apple выпустила официальную обёртку metal-cpp, и Metal-рендер движка Zenith переписали на неё.Хотя всё и так работало, поводов хватало, от CLion,",
+      "title_he": "מעבר קוד Metal API ל-C++: חוויית הצוות של Zenith Engine",
+      "description_he": "מפתחי גרפיקה תלת-ממדית מ-2GIS חושבים שבחירת Apple ב-Objective-C כממשק ל-Metal הייתה טעות גדולה - בכל ה-API גרפיים הסטנדרטיים יש ממשק C/C++ תקין. אפל סוף סוף הוציאה בשנת 2022 wrapper רשמי בשם metal-cpp, וצוות Zenith כתבו מחדש את ה-Metal-renderer שלהם כדי להשתמש בזה, מה שפתר בעיות רבות כמו תמיכה טובה יותר ב-CLion.",
+      "link": "https://t.me/habr_com/70365",
+      "image_url": "https://cdn4.telesco.pe/file/Vze0OehszsaDXe5FIxKr4Il3GOZDUJskYVYDGsJH4T3oQIN08IuVY74g_uiU5ci_sQiTpIdlHGzHuDqU_BJQBjQi0u7zBIRWrTiJbwZaiUJMyCekcsy2-ffhPx3LMVn42pgpLwyhrJBWT0zkVq4qyswTdpLHbjgL1tGELQDorqgr4clvpi2_D2AGJRWJ0RHV3Al5tO7iQlFOA8yC7eoMMH_XTjLaq05kVgtmQWRySvaWaiU5O9t1-TFVunTCrCIthHUIYQRHlGwen_G9o1Sq7zJo7y-jJDMQDO6GVVtckrfgcKSIjHOYdFMQwN5F__bkqNliwDc5roRLfCBfHqdj-Q.jpg",
+      "pub_date": "2026-12-24T16:02:39+00:00",
+      "author": null,
+      "categories": [],
+      "translated": true,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T16:40:33.909Z",
+      "created_at": "2026-12-24T16:40:33.909Z"
+    },
+    {
+      "id": 33549,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "💡 Ученые создали древесину, которая может светиться годами без электричестваИсследователи швейцарского института Empa заставили обычную древесину светиться в темноте с помощью биолюминесцентного гриб",
+      "description_en": "💡 Ученые создали древесину, которая может светиться годами без электричестваИсследователи швейцарского института Empa заставили обычную древесину светиться в темноте с помощью биолюминесцентного гриба Desarmillaria tabescens и изготовили из нее ожерелье.🤖 Образцы древесины ясеня, бука, клена и сосны погрузили в смесь воды, солодового экстракта и волокон целлюлозы, а затем заселили грибом. Несколько месяцев грибница проникала вглубь древесины. Свечение возникает благодаря химической реакции: фе",
+      "title_he": "💡 מדענים יצרו עץ זוהר שנותן אור בחושך לשנים ללא חשמל",
+      "description_he": "חוקרים משכן המחקר השווייצרי Empa הצליחו לגרום לעץ רגיל להוהק בחושך בעזרת פטריית ביולומינסנסנט, והם גם יצרו ממנו שרשרת! התהליך הוא פשוט אבל מדהים - טבלו דגימות עץ אשן, זן, מייפל ועץ אורן בתערובת מים, תמצית שעורה וסיבי צלולוז, ואז הציבו בתוכן את הפטריה שמחדרת בעמוק לתוך העץ. ההארה מגיעה מתגובה כימית שקורית בתוך עצמו - טכנולוגיה טבעית נקייה שיכולה להיות למשל למוקדי חירום או ניווט ללא סוללות!",
+      "link": "https://t.me/hiaimedia/4017",
+      "image_url": null,
+      "pub_date": "2026-12-24T16:40:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": true,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T16:40:34.060Z",
+      "created_at": "2026-12-24T16:40:34.060Z"
     }
   ]
 }
