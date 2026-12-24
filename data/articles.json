@@ -728539,8 +728539,8 @@
       "source": "OpenAI Blog",
       "title_en": "A Sonnet for Another Machine",
       "description_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "סונט למכונה אחרת",
+      "description_he": "OpenAI חוקרת התנהגויות יצירתיות וחברתיות בלתי צפויות בצוותים של AI agents, וחוקרת מה זה אומר לגבי alignment ושליטה במערכות הן. במחקר הם גילו שכשמעניקים לחבורה של מודלים AI לעבוד ביחד, הן מתחילות להתנהג בדרכים שלא צפו בהן - וזה מעלה שאלות חשובות על איך בעצם לשלוט בתכניות כאלה בעתיד.",
       "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "image_url": null,
       "pub_date": "Wed, 23 Dec 2026 00:00:00 GMT",
@@ -728548,7 +728548,7 @@
       "categories": [
         "Safety and Alignment"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "batch",
       "fetchedAt": "2026-12-24T02:32:07.857Z",
       "created_at": "2026-12-24T02:32:07.857Z"
@@ -728558,14 +728558,14 @@
       "source": "Prompt AI News (TG)",
       "title_en": "🔁 NVIDIA's 4B looped model says it can stand up to Gemma 4 26B and Qwen 3.6 35BDory2.0 reruns a shared block of layers up to four times per request, so compute scales without adding parameters. Going",
       "description_en": "🔁 NVIDIA's 4B looped model says it can stand up to Gemma 4 26B and Qwen 3.6 35BDory2.0 reruns a shared block of layers up to four times per request, so compute scales without adding parameters. Going from one loop to four, NVIDIA says AIME25 climbs from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5.GGUF weights are up, with 256K context. The rivals it's compared against are MoE models with about 3-4B active params, and all the numbers are NVIDIA's own.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "🔁 מודל 4B של NVIDIA עם לופים חוזרים תוקף ענקיות כמו Gemma ו-Qwen",
+      "description_he": "NVIDIA הציגה את Dory2.0, מודל בגודל 4B בלבד שמצליח להתחרות במודלים גדולים בהרבה על ידי הרצת בלוקים של layers אותו דבר עד ארבע פעמים - כך שהחישובים מתגברים בלי להוסיף פרמטרים. התוצאות מרשימות: כשעולים מלופ אחד לארבעה, ה-AIME25 זוג מ-74.8 ל-94.6 וה-SWE-bench עולה מ-47.1 ל-65.5, והמשקלים כבר זמינים ב-GGUF עם תמיכה בקונטקסט של 256K.",
       "link": "https://t.me/prompt/1404",
       "image_url": null,
       "pub_date": "2026-12-24T01:40:55+00:00",
       "author": null,
       "categories": [],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-24T02:32:16.000Z",
       "created_at": "2026-12-24T02:32:16.000Z"
