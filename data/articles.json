@@ -730691,6 +730691,60 @@
       "priority": "hot",
       "fetchedAt": "2026-12-24T21:02:35.049Z",
       "created_at": "2026-12-24T21:02:35.049Z"
+    },
+    {
+      "id": 33569,
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+      "description_en": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+      "title_he": "שפע של שבבי AI של Nvidia עקב הגבלות ממשלתיות חדשות — שוק השרתים המשומשים בהלם",
+      "description_he": "ההגבלות החדשות של ממשלת ארה״ב על ייצוא שבבי AI יצרו הצפת מוצרים פתאומית של צ׳יפים של Nvidia, וזה משפיע לא קל על הסוחרים והברוקרים שעד לפני זה סיפקו שרתים ליצרנים סיניים. התוצאה? חברות שמתמחות במכירת ציוד בחזקה משומשת מוצאות עצמן עם מלאי גדול והביקוש הרבה יותר קטן מאשר בימים יפים שלהן.",
+      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/9s4UsdKsEMr8jgYi7ejnqS-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 21:30:00 +0000",
+      "author": " Chandraveer Mathur ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": true,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T21:30:47.402Z",
+      "created_at": "2026-12-24T21:30:47.402Z"
+    },
+    {
+      "id": 33570,
+      "source": "XOR Journal (TG)",
+      "title_en": "Узнаём, какую самую мощную нейронку потянет ваша видеокарта — забираем бесплатный LLM Memory Calculator 😎Просто указываем объём видеопамяти, а сервис подбирает топ-5 моделей по результатам бенчмарков",
+      "description_en": "Узнаём, какую самую мощную нейронку потянет ваша видеокарта — забираем бесплатный LLM Memory Calculator 😎Просто указываем объём видеопамяти, а сервис подбирает топ-5 моделей по результатам бенчмарков, которые поместятся. Можно сравнивать нейронки, менять размер контекстного окна и степень квантования, рассчитывать потребление памяти и примерную скорость генерации в токенах в секунду.Используем возможности на максимум 😺@xor_journal",
+      "title_he": "מחשבון הזיכרון של LLM - גלו איזה מודל AI חזק ביותר יכולה כרטיס הגרפיקה שלכם להשמיע",
+      "description_he": "כלי חינם חדש שמעזר לכם לגלות איזה LLM הכי חזק שהכרטיס שלכם יכול לעיכל בלי להיפול. פשוט מכניסים את כמות ה-VRAM שיש להם והשירות מחזיר את 5 המודלים הטובים ביותר שיתאימו לתקציב הזיכרון שלכם. אפשר גם להשוות בין נוירונטים, להשנות את גודל ה-context window, להתאים quantization ולראות בדיוק כמה TOKEN לשנייה תקבלו בהרצה 🔥",
+      "link": "https://t.me/xor_journal/10852",
+      "image_url": "https://cdn4.telesco.pe/file/YSTsofdgSkUsiZ5nJ3on_pMtsNvAeIPKCBSL_dIJAM07hnPD3IsQjrwu98Hu06FFZ1OBD3aQGCEzOfeSVNBWWK2FAvK4-rc1XQJFel4bErNFOEEXnmFMCZyki1nc4L4bLCjTzojLK8gU_W-xGqEjTFE_1DSODYRlbXj7_dbgGTUpLNoCw9U_nnKHb8tvEY1BECILR8lm3tySkIC9TxhjGERV6fJCbx4HJCSy5WM85DZi8r7kx0M9C18lZ1tP2jdT4HnFY06cQXouhQT_PbXvMvXN3KNsYhOA76tbq7cXEI0RMVHEHscg0soEL5iGHXrQekToy3bqFgHBMLqN9sJ31g.jpg",
+      "pub_date": "2026-12-24T21:05:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": true,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T21:30:51.447Z",
+      "created_at": "2026-12-24T21:30:51.447Z"
+    },
+    {
+      "id": 33571,
+      "source": "Backdoor (TG)",
+      "title_en": "Узнаем, какую самую мощную нейронку потянет ваш комп и видеокарта — гении релизнули бесплатный LLM Memory Calculator.• Открываем прогу, указываем объем видеопамяти — сервис за минуту подбирает топ-5 м",
+      "description_en": "Узнаем, какую самую мощную нейронку потянет ваш комп и видеокарта — гении релизнули бесплатный LLM Memory Calculator.• Открываем прогу, указываем объем видеопамяти — сервис за минуту подбирает топ-5 моделей, которые без проблем запустятся на вашем ПК. • Анализ происходит по бенчам, нейронки можно сравнивать и подбирать модели под конкретные задачи. • Есть возможность выбрать контекстное окно, степень квантования, потребление памяти и примерную скорость генерации.😶😶😶😶😶😶😶😶😶Максимально про",
+      "title_he": "LLM Memory Calculator - כלי חינמי לגלות איזה מודל AI חזק ביותר המחשב שלכם יכול להריץ",
+      "description_he": "שחקנים בעולם ה-AI הוציאו כלי מדהים שחוסך לנו את כל הצרות - אתם פשוט מכניסים את גודל ה-VRAM של הגרפיקה שלכם והוא מדפיס לכם את 5 המודלים הטובים ביותר שיעבדו בלי בעיות. הטול מעמיק ממש - אפשר להשוות מודלים שונים, להגדיר context window, quantization ואפילו לראות את מהירות הגנרציה המשוער של כל דגם. בעצם, זה כמו לעשות פק לכל מי שרוצה להריץ LLM בביתו בלי להתעלם מיכולות ה-hardware שלו.",
+      "link": "https://t.me/whackdoor/34301",
+      "image_url": "https://cdn4.telesco.pe/file/DabFrz73tRXttZ063xDgdHRp4uDvLGds7f3pw0mzC7Ge9ReeMBoILn_8kNtel7fu4XVvtNwmESPhthGVKiMJhVWPi3k5Sxfl920PmHt7LZfLHdBdpX3K6fG4miITZKtUrgXNMNDMv23DnKhEXA9KQbD2ukMu9L-V5Lzhy4HBBKttmpr_v5uNArPrS4NoQp5p6FcnmA0rLv3teWy7MDNPr-JDQcfxRjtGb2kZJQESjkWQfkgk8EyS3ZUz37FwtNH05-9usXWeqJl0wrWeTlIQKFroU7ouy30vQFjrxkNlIO9-wANgDqdtb-vAfxaLZLodFhTdFa1MKPyGM6slqwQAgA.jpg",
+      "pub_date": "2026-12-24T21:14:12+00:00",
+      "author": null,
+      "categories": [],
+      "translated": true,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T21:30:51.472Z",
+      "created_at": "2026-12-24T21:30:51.472Z"
     }
   ]
 }
