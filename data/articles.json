@@ -729234,6 +729234,690 @@
       "priority": "hot",
       "fetchedAt": "2026-12-24T09:19:59.550Z",
       "created_at": "2026-12-24T09:19:59.550Z"
+    },
+    {
+      "id": 33503,
+      "source": "The Verge AI",
+      "title_en": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "description_en": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"\nA variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "image_url": null,
+      "pub_date": "2026-12-24T13:08:03.000Z",
+      "author": "Dominic Preston",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:46.064Z",
+      "created_at": "2026-12-24T14:59:46.064Z"
+    },
+    {
+      "id": 33504,
+      "source": "The Verge AI",
+      "title_en": "The night sky is not your server farm",
+      "description_en": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\nThe FCC ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "image_url": null,
+      "pub_date": "2026-12-24T12:00:00.000Z",
+      "author": "Georgina Torbet",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:46.065Z",
+      "created_at": "2026-12-24T14:59:46.065Z"
+    },
+    {
+      "id": 33505,
+      "source": "The Verge AI",
+      "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "description_en": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.\n\"While the employee had legitimate access to the research environment,\" OpenAI said in ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "image_url": null,
+      "pub_date": "2026-12-24T10:50:37.000Z",
+      "author": "Dominic Preston",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:46.065Z",
+      "created_at": "2026-12-24T14:59:46.065Z"
+    },
+    {
+      "id": 33506,
+      "source": "Ars Technica",
+      "title_en": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "description_en": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
+      "pub_date": "Thu, 24 Dec 2026 12:00:10 +0000",
+      "author": "\n                    Stephen Clark\n                ",
+      "categories": [
+        "Features",
+        "Space",
+        "2026",
+        "Commercial space",
+        "launch",
+        "moon",
+        "NASA",
+        "Year in review",
+        "year in space"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:46.095Z",
+      "created_at": "2026-12-24T14:59:46.095Z"
+    },
+    {
+      "id": 33507,
+      "source": "MIT Technology Review",
+      "title_en": "AI is giving people an extreme case of future shock",
+      "description_en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "author": "Lee Vinsel",
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:51.078Z",
+      "created_at": "2026-12-24T14:59:51.078Z"
+    },
+    {
+      "id": 33508,
+      "source": "MarkTechPost",
+      "title_en": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "description_en": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money.\nThe post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 13:59:18 +0000",
+      "author": "Michal Sutter",
+      "categories": [
+        "Agentic AI",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Harness",
+        "New Releases",
+        "Software Engineering",
+        "Staff",
+        "Tech News"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:51.105Z",
+      "created_at": "2026-12-24T14:59:51.105Z"
+    },
+    {
+      "id": 33509,
+      "source": "The Guardian AI",
+      "title_en": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+      "description_en": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs\nSending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.\nDatacenters on US soil are largely powered by methane gas and guzzle huge amounts of fresh water for cooling. Floating datacenters, on the other hand, are powered by the ocean’s energy and cooled by sea water.\n Continue readin",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "image_url": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=014e1615e481af99f01b5f90353ff27f",
+      "pub_date": "Thu, 24 Dec 2026 12:00:22 GMT",
+      "author": "Hilary Beaumont",
+      "categories": [
+        {
+          "_": "Datacenters – US",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/datacenters--us-"
+          }
+        },
+        {
+          "_": "Environment",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/environment"
+          }
+        },
+        {
+          "_": "Climate crisis",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/climate-crisis"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Oceans",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/oceans"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Energy",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/energy"
+          }
+        },
+        {
+          "_": "Renewable energy",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/renewableenergy"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:51.480Z",
+      "created_at": "2026-12-24T14:59:51.480Z"
+    },
+    {
+      "id": 33510,
+      "source": "Interesting Engineering",
+      "title_en": "120,000 barrels per day: Giant floating oil vessel to squeeze more from aging field",
+      "description_en": "Deepwater oil producers face a growing engineering problem. They need to extract more crude from...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/floating-oil-vessel-targets-120000-barrels",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 12:26:33 +0000",
+      "author": "Aman Tripathi",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:51.745Z",
+      "created_at": "2026-12-24T14:59:51.745Z"
+    },
+    {
+      "id": 33511,
+      "source": "Interesting Engineering",
+      "title_en": "SpaceX eases 80 mph Starlink limits for US military, keeps caps for Russian-held areas",
+      "description_en": "SpaceX imposed an 80 mph (129 kph) speed limit on Starlink in Ukraine in October...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/starlink-speed-limit-ukraine-spacex-drones",
+      "image_url": null,
+      "pub_date": "Thu, 24 Dec 2026 11:34:23 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:51.746Z",
+      "created_at": "2026-12-24T14:59:51.746Z"
+    },
+    {
+      "id": 33512,
+      "source": "Tom's Hardware",
+      "title_en": "Grab Apple's MacBook Air with M5 at $300 off — Best Buy discounts every 13-inch and 15-inch configuration for Christmas",
+      "description_en": "Apple's M5-powered MacBook Air lineup gets a Christmas discount, with the base 13-inch model dropping to $999 and the larger 15-inch version starting at $1,199.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/pG9STaJT2WXSPD3TKsWZSV-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 14:49:45 +0000",
+      "author": " Kunal Khullar ",
+      "categories": [
+        "Macbooks",
+        "Laptops"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:52.038Z",
+      "created_at": "2026-12-24T14:59:52.038Z"
+    },
+    {
+      "id": 33513,
+      "source": "Tom's Hardware",
+      "title_en": "China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
+      "description_en": "China remains one of the key markets for wafer fabrication equipment despite tightening export controls.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/sF5kjc768gySpL2e9YSSqA-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 14:30:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Semiconductors",
+        "Tech Industry",
+        "Manufacturing"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:52.038Z",
+      "created_at": "2026-12-24T14:59:52.038Z"
+    },
+    {
+      "id": 33514,
+      "source": "Tom's Hardware",
+      "title_en": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod — unlocks Static Control, though bricking and burn-in risks remain",
+      "description_en": "The custom firmware is based on an older release and has only been tested on one monitor, so owners should consider the potential risks before flashing it.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/kDddZ8tE3QwoEvewaoHyQ3-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 14:10:00 +0000",
+      "author": " Kunal Khullar ",
+      "categories": [
+        "Gaming Monitors",
+        "Monitors"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:52.038Z",
+      "created_at": "2026-12-24T14:59:52.038Z"
+    },
+    {
+      "id": 33515,
+      "source": "Tom's Hardware",
+      "title_en": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations — pending AI-assisted GCC patches fix four missed optimizations",
+      "description_en": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/F4CVwAAfSEVdnNoEJ9uqZK-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 13:50:00 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "CPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:52.038Z",
+      "created_at": "2026-12-24T14:59:52.038Z"
+    },
+    {
+      "id": 33516,
+      "source": "Tom's Hardware",
+      "title_en": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator — chats at 1 token per second and has no manners, 155K-parameter model refuses to do math",
+      "description_en": "A developer trained a 155,472-parameter \"tsundere\" chatbot from scratch in native 4-bit and ported it to a Casio fx-9750GIII graphing calculator, where it spits out rude and condescending responses at roughly one token per second.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/cpXat9TxUH68FfW6Rp2pXH-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 13:20:00 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Programming",
+        "Software"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:52.038Z",
+      "created_at": "2026-12-24T14:59:52.038Z"
+    },
+    {
+      "id": 33517,
+      "source": "Tom's Hardware",
+      "title_en": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
+      "description_en": "Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/jbo3gUzaSVp68Gn85kqjA9-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 13:00:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:52.038Z",
+      "created_at": "2026-12-24T14:59:52.038Z"
+    },
+    {
+      "id": 33518,
+      "source": "Tom's Hardware",
+      "title_en": "Export control loophole lets Chinese firms rent AI GPUs inside the US",
+      "description_en": "Although we haven't seen evidence of this happening, it's still not impossible for a Chinese AI company to use multiple techniques to use AI compute in American data centers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/72RfazhH7UiPwPYLuGp2yh-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 12:30:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Policy",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:52.038Z",
+      "created_at": "2026-12-24T14:59:52.038Z"
+    },
+    {
+      "id": 33519,
+      "source": "Tom's Hardware",
+      "title_en": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
+      "description_en": "Entergy has sued 14 owners of land in Lincoln Parish, 50 miles from Meta's north Louisiana Hyperion data center, in an attempt to force through the building of a high-voltage transmission line to power it.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/baBdYRsjDR4iSBKuycGpS8-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "author": " Oliver Haslam ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:52.038Z",
+      "created_at": "2026-12-24T14:59:52.038Z"
+    },
+    {
+      "id": 33520,
+      "source": "Tom's Hardware",
+      "title_en": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
+      "description_en": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/RQwj3qAdtQZre7rrgkmWxQ-1920-80.jpg",
+      "pub_date": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "author": " Monica J White ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:52.038Z",
+      "created_at": "2026-12-24T14:59:52.038Z"
+    },
+    {
+      "id": 33521,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "В SteamOS появилась поддержка видеокарт NVIDIA. Но с огромным ноУстановка SteamOS на машину с «зелёной» видеокартой стала доступна в предварительной версии обновления 3.10.2. До этого превратить домаш",
+      "description_en": "В SteamOS появилась поддержка видеокарт NVIDIA. Но с огромным ноУстановка SteamOS на машину с «зелёной» видеокартой стала доступна в предварительной версии обновления 3.10.2. До этого превратить домашний ПК в аналог Steam Machine могли только владельцы видеокарт AMD.С установкой системы придётся повозиться. Так как поддержка видеокарты NVIDIA пока не включена в стабильную 3.8 версию SteamOS, для начала её нужно будет отключить. Потом установить SteamOS 3.8, после установки обновить до предварите",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37824",
+      "image_url": "https://cdn4.telesco.pe/file/D4CuUkZJpqxHFSnIy586uPZcg01Kw7hB0ZicJhMHwqyr07xEB73y07rJyu_rauzI4L_BaaycETMD3onEmFJ10UqJobVVua4gVb_uXdwIDgPNNTYQm0mztWZufBJcRMbC9wbQkjYk3-ozTER8eYQO1o7ZzlpJBQs8NJ1ETlMDoC2eTXdFixj-SucM6dpz249DzA7OZp9yDOOx_ybyxZJbYedtdUebtCntJFjYmoF6aFKhZMd1rt0b3aTFJF62SbgbeSMwXOesIgndLg55OeVUExgXu8CiTs_T0ZPSt_aZ_6SfkdjR4daD4KahQ0r7kp3bUu8BWYhr_9vI1ltR3b3h-Q.jpg",
+      "pub_date": "2026-12-24T10:51:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:55.122Z",
+      "created_at": "2026-12-24T14:59:55.122Z"
+    },
+    {
+      "id": 33522,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Так будут выглядеть базовые iPhone 18, iPhone 18e и iPhone Air 2Фотографией массогабаритных макетов поделился Сонни Диксон. До анонса осталось четыре месяца!",
+      "description_en": "Так будут выглядеть базовые iPhone 18, iPhone 18e и iPhone Air 2Фотографией массогабаритных макетов поделился Сонни Диксон. До анонса осталось четыре месяца!",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37825",
+      "image_url": "https://cdn4.telesco.pe/file/nnjBodfUje_HziKmTQsT_-YhJ8cLRX_zbdWorPbrAFUFq4hF0-swyKCQkm9PSn4mJCRwVZQb9TVMP9qHf1Y8GmwOtILxtlKh_eNZzIiJluRNSwaQL1uY6K0duSvbwyLntK0kZ3isly8P-iCDN4Og4xJhEMuDPMipgq08OfF9VGAC5a8UBT5-GmMLXU2IESMUzLAmyKfcZbdZHmCF5JkT3enMYGxy-0V6mL1uo1hQEDfTQDxZ3Mw32As7i1Q9fpVw43ehZgJbuWXkMNO0PPOHN6eHvd7-u6ZrtOQ4XDIc4UZ5i2bF_aQG505aq4NE8KNGwa1PxsvUX8by27LYzTF6gQ.jpg",
+      "pub_date": "2026-12-24T11:29:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:55.122Z",
+      "created_at": "2026-12-24T14:59:55.122Z"
+    },
+    {
+      "id": 33523,
+      "source": "XOR Journal (TG)",
+      "title_en": "«А что ты умеешь такого, чего не умеет Claude Max?» — вот такие вот вопросы теперь задают айтишникам на собесах 🤔Парень рассказал, что про разговоре с CTO он показал свои навыки работы с Docker, инфр",
+      "description_en": "«А что ты умеешь такого, чего не умеет Claude Max?» — вот такие вот вопросы теперь задают айтишникам на собесах 🤔Парень рассказал, что про разговоре с CTO он показал свои навыки работы с Docker, инфраструктурой и CI/CD, но начальство интересовало… зачем ему вообще нанимать человека. Разраб не растерялся и в свою пользу привел то, что Claude может слить ключи доступа и забуксовать при палении прода, да и вообще инженер в связке с Claude будет работать эффективнее.На аргумент об утечке ключей CTO",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10845",
+      "image_url": "https://cdn4.telesco.pe/file/aOnnCY96XPA6n8ViKz5hHfMVlu8tUbILeSeWy-3g8PFESWpFop_VepAJofmTOlFC3VJVq_exbvq_U5q3I12s51XvMmhwJlmr6nmXAut3aSjq3SnqR8-ojnzZVJARNEm_MYBhXCuouVKP6K_cUkG9oMPTor1esto5rU_AT1m3URw_LC1TjkNxv9pMWR6t7sZx9D1QixIs5BkxGPZ1VoeoMcdqd0gvIB9bPDEbBV_7BgnsgkMnEyXIH-NltWtbUgsnaAGrfaRxv8GFDoBs24-7CxUgLPS4q9ame4-3hkl3YgBuZ5sebdeK_MNzs5y08L7ZmG1ut8TESSY5KhsYdckQ0w.jpg",
+      "pub_date": "2026-12-24T12:59:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:55.158Z",
+      "created_at": "2026-12-24T14:59:55.158Z"
+    },
+    {
+      "id": 33524,
+      "source": "XOR Journal (TG)",
+      "title_en": "Алиса AI теперь умеет управлять Яндекс Браузером и ходить по сайтам 😎В Яндекс Браузер завезли ИИ-агента «Действуй на сайтах», которому можно делегировать, например, личные дела на Госуслугах или всю ",
+      "description_en": "Алиса AI теперь умеет управлять Яндекс Браузером и ходить по сайтам 😎В Яндекс Браузер завезли ИИ-агента «Действуй на сайтах», которому можно делегировать, например, личные дела на Госуслугах или всю предновогоднюю суету. Просто просим ее найти бесплатные мероприятия на выходные, и агент подбирает варианты и заполняет форму записи.Причём агент работает прямо в вашем браузере, где вы уже везде залогинены. Если авторизация все же понадобится, то пароли вводите сами. За работой нейронки можно следи",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10846",
+      "image_url": "https://cdn4.telesco.pe/file/A88OIIzjMV8DEHHrF6kTJKK0aifW-kuIGGEpNvRqj1JKh6jqsxYzaiCadNoDJ8w6P2vvIDSHwxvP8cKZkhAg2yl84Irkqb87g4c2I2quPUomLZJDRdae_ujyCv33rsXLjbrJBKRbkfwlVD1lM-5NCOYuUaF1gzRBSo_xARixfWw_VMQxdtAjrJMQt9RsaU3hCkY4Vs9KiBLz5nD9Iq9ZDzn2HgpOIwvNP2Srf4N1xOulhVbcKN8PMmmdYkeyT7EEiW5gm9Rx_uyiTvK-i87bJvszgfL3AUF7SO0MDUoQadZyeW9TuNmVLyZUG0sMnOEFRowsY_r2OJmXGOLJIW3bog.jpg",
+      "pub_date": "2026-12-24T14:00:05+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:55.158Z",
+      "created_at": "2026-12-24T14:59:55.158Z"
+    },
+    {
+      "id": 33525,
+      "source": "XOR Journal (TG)",
+      "title_en": "Сеньоров видно издалека 😂@xor_journal",
+      "description_en": "Сеньоров видно издалека 😂@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10847",
+      "image_url": "https://cdn4.telesco.pe/file/gn-NbRbf7HJBr30USvrXEuAzGzfBGtr2oHHuIqugi3Sw-CLZj1ZV-WCwVzW-C_QUd7hsUtXoWUExNgsKcZM7XrM4Xg9ZauTku5DHj3zsvqRsnnxB3PcswcvBeoodT6lSvlfhOHcgZaaZ9g_yZfNlXRpgeWQ7aNkt9qVRZWVwLWm2yKOpgpJ-PH3mQwpBbOkUG5c6O03OAIpvhXw-GpaWtf64bv8HvIkRyGCGDEY5cElbsLagdhWvwD161WjutnqCGAsaT5r23nBQuxitgD0u_OehPg69m74rGzrhwfNImb-flK0mvjmYlROrGREV2ynbaMHVRN8E07Q3ox7tOAYhpQ.jpg",
+      "pub_date": "2026-12-24T14:35:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:55.158Z",
+      "created_at": "2026-12-24T14:59:55.158Z"
+    },
+    {
+      "id": 33526,
+      "source": "Backdoor (TG)",
+      "title_en": "Алиса AI теперь управляет Яндекс Браузером — нейронка закроет за вас все задачи в режиме «Действуй на сайтах».Как работает:• Кидаем ИИ промпт, например, «Проанализируй трекер задач». Она проверит дедл",
+      "description_en": "Алиса AI теперь управляет Яндекс Браузером — нейронка закроет за вас все задачи в режиме «Действуй на сайтах».Как работает:• Кидаем ИИ промпт, например, «Проанализируй трекер задач». Она проверит дедлайны и покажет просрочки.• Также умеет находить более выгодные товары и скидки.• Передавать показания за электричество.• Заказывать электронные выписки из трудовой.ИИ работает там, где вы уже вошли в аккаунт — пароли вводите только вы. Перед всеми важными шагами Алиса AI обязательно попросит подтвер",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34288",
+      "image_url": "https://cdn4.telesco.pe/file/JwoKSzSa5Ui5YFY9kET-6jqxTQxuuSCWRnTsUGdQ-MpCa3uaUo6jw5LKQKoym5NZrvk7u7HHNj2jRHScwAmkHlfRNV3ps6xrI_MLy4ayP5GpIMbk04pZ1CR98wpqyJd8-MFZK-rsrzEdqZJ6C9A4URjEXaGxH6XbDjjNUE8dqM5sLLIuujPViPPD0wDa0jbJhZt662cndkT5E-qaKAKv2EH82jWPRWNRkgwEYmlFlLrl2K-5U6kZuLmbe_V5ZHfQJRowEmI9_8AuwUmU958faD_-E3ZTyWAm0dAINNyeglUwgK60ZXFxuGMWcCaWoidkeWg8KybQ_c_9VF8azI2JQA.jpg",
+      "pub_date": "2026-12-24T11:00:56+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:55.234Z",
+      "created_at": "2026-12-24T14:59:55.234Z"
+    },
+    {
+      "id": 33527,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Показали iPhone 18, 18e и iPhone Air 2 — инсайдеры слили в сеть макеты будущих смартфонов.По слухам, новинки представят уже весной 2027 года, в марте.👍 Бэкдор",
+      "description_en": "⚡️ Показали iPhone 18, 18e и iPhone Air 2 — инсайдеры слили в сеть макеты будущих смартфонов.По слухам, новинки представят уже весной 2027 года, в марте.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34289",
+      "image_url": "https://cdn4.telesco.pe/file/ODrAhjRVNlGBVs7DmkGjis09lHObbGDUfcS-AdGtXZTzJT_amInALuh_iK9Z4PBKqTqCOLTlUzCr2xm0eoRB2_M5Mi3yCL_6xUTGjDUwQnIvAkPDzQq35JxaEqUGrXgPN0ckoOMG87v4IxjvPLL0HMjEV8_D2dlBqxJl8P1Oxfq7VSzh-H7s18Q9OXA_aoveyQBoMUuoshkZ8KGMjgOJOtBV39op7fr8fzZJs-hCWa1GQ87PE5RGDj_1SWaamz3i-qTdcciPsIz8mYFhLWeJBxiXowpf1z0lSNTa0oZ4htAzldZWaQmVnGxxnCrc1ERZkLJsaizKuSUxSXQhgtvxCw.jpg",
+      "pub_date": "2026-12-24T11:34:53+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:55.234Z",
+      "created_at": "2026-12-24T14:59:55.234Z"
+    },
+    {
+      "id": 33528,
+      "source": "Backdoor (TG)",
+      "title_en": "Автор Claude Code дал 12 советов по работе с ИИ-агентами: Борис Черны сам пользуется ими при работе.Вот самые интересные из них:• Всю работу переносим в облако — это позволит агентам работать часами, ",
+      "description_en": "Автор Claude Code дал 12 советов по работе с ИИ-агентами: Борис Черны сам пользуется ими при работе.Вот самые интересные из них:• Всю работу переносим в облако — это позволит агентам работать часами, днями и неделями без необходимости держать ноут открытым.• Надо переходить на «Проекты» — разраб уже сейчас выполняет 95% работы в Projects. Они есть как в Claude, так и в Codex. С ними ИИ сам координирует агентов и обращается к человеку только когда нужно.• Врубаем Auto Mode вместо бесконечного под",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34290",
+      "image_url": "https://cdn4.telesco.pe/file/ke5tDPOo4SGPLNUpKPjcHQiXre-3QACICnTpEu-40srM84i3XmJe9H5uXIdNNqDQbHSMhOaMC-VNOTUy0yeufJTA4TI_AH2omzGB9nnOtT7iSTKH_h7xNRuEYr2ZyhnZjTtW_UpTR6J7l0MkpPoINQ2jv9f5EKDJhNodKHXiVla0eOO9tveqR9e6JHK5IMPs1V7hbo2YMrT74ttiYVKxLas9sPKKUDVuN93VGjWNOU-W_ADuSGNKqa1_d3BBGtV3Ybk7FvxDwnYCRW0gaPFKClsKBj_I9dOWjoWzTq9JxQIvlpgjTrcAy85RHbU5xel91Bm4_EKAiAhUXaCZtfzunA.jpg",
+      "pub_date": "2026-12-24T11:50:45+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:55.234Z",
+      "created_at": "2026-12-24T14:59:55.234Z"
+    },
+    {
+      "id": 33529,
+      "source": "Hi, AI English (TG)",
+      "title_en": "👨 17-Year-Old German Allegedly Vibe-Coded a Drug Marketplace With €600,000 in SalesIn Germany, a 17-year-old known online as \"ace\" is suspected of creating Prime Market, a darknet marketplace for dru",
+      "description_en": "👨 17-Year-Old German Allegedly Vibe-Coded a Drug Marketplace With €600,000 in SalesIn Germany, a 17-year-old known online as \"ace\" is suspected of creating Prime Market, a darknet marketplace for drugs. Investigators believe he launched the site in March 2025 and used AI to write its code and protect it from attacks.At first, the site offered hacking services and fake documents, but over time only drugs remained. In a year and a half, it signed up more than 11,000 buyers and 500 sellers, and sa",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3036",
+      "image_url": "https://cdn4.telesco.pe/file/pS3suASh87Rla9RXUnn4aBBD8Twj-8r9gLenO-n3zsoWOWxwR6gR62UhXR2xbsxx1GXrrs9iT-hfXq86xlafqCkPM6FuwsodKHlB4eLfE6y0nGxAPw384hHYR-Lzqjmf7XUYO-1K7GaR_43vujzwutmPpPiZYXIL62jARorWdNhQ1EDaFe8VzwCQjV6mMjuXlry1XxWT54SdYkgecv4XZoNICWfse_uY12WZRkNBGrIQEO1L3F7XWKfftMGlXv3utjik_QL48En0y1YTZsFSoxAmUwa-u_68bCQnkbQyM_XcVGIE8JvQ68Cv7mTTpscGpAIEaXR7ZzvXOtT75fl8fQ.jpg",
+      "pub_date": "2026-12-24T09:44:24+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:55.648Z",
+      "created_at": "2026-12-24T14:59:55.648Z"
+    },
+    {
+      "id": 33530,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🌐 Canvas Browser: Браузер без вкладокЕсли у вас постоянно открыты десятки вкладок и вы даже не помните зачем, независимый разработчик Жуан да Майя предложил альтернативу. В его Canvas Browser сайты о",
+      "description_en": "🌐 Canvas Browser: Браузер без вкладокЕсли у вас постоянно открыты десятки вкладок и вы даже не помните зачем, независимый разработчик Жуан да Майя предложил альтернативу. В его Canvas Browser сайты открываются на бесконечном виртуальном полотне, напоминающем рабочее пространство Figma или Miro.Страницы можно перемещать, масштабировать и группировать по темам. А отдалив, можно увидеть весь маршрут своего путешествия по интернету.«Я не обязательно хочу открывать меньше вкладок. Я просто хочу помн",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4015",
+      "image_url": null,
+      "pub_date": "2026-12-24T11:51:32+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:55.721Z",
+      "created_at": "2026-12-24T14:59:55.721Z"
+    },
+    {
+      "id": 33531,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👨‍💻 GLM-5.4 теперь можно пользоваться через Yandex AI StudioYandex B2B Tech первой в России открыла доступ к нейросети GLM-5.4 для разработчиков и бизнеса. Модель развернута на российских серверах Y",
+      "description_en": "👨‍💻 GLM-5.4 теперь можно пользоваться через Yandex AI StudioYandex B2B Tech первой в России открыла доступ к нейросети GLM-5.4 для разработчиков и бизнеса. Модель развернута на российских серверах Yandex Cloud, что упрощает соблюдение требований к защите и локализации персональных данных.✅ GLM-5.4 стала одной из моделей Yandex AI Studio для написания кода и создания агентов. Разработчики могут подключить ее к кодинг-ассистентам или создавать на ее основе собственных агентов, способных работать",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4016",
+      "image_url": "https://cdn4.telesco.pe/file/qbcdfhxeL2WZQVZs6HXNx4yiPJRV5Tys6as56TTnUjP0tnSHZuPru5fgwJXwUWhNvzbwY0DvyjaluuM6LUeg1TrJAppxpRje66URc92GHpA4FdowHd5B76L1aPHKj_yaep2Weh7O9vi7xo_9IAmMxlZ8asUHeY5iFh99CaoplZ4DhVAvw_Oq_Oqd4ukEHwr2n7pQPZB9TCX29eaVnaFssjmiGpkv2OvvW95hITfVl7wb_Pl_XtXK7--4tymzKwV4SvPlMohofdCzw3KF64ajkmolMucn3Q0jlWSR2UcUY5KYHSAjxXQK_0i7kFxYWTBs2R30Mxhag_PIYNy5Hbr6Pg.jpg",
+      "pub_date": "2026-12-24T13:40:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:55.721Z",
+      "created_at": "2026-12-24T14:59:55.721Z"
+    },
+    {
+      "id": 33532,
+      "source": "Habr (TG)",
+      "title_en": "ИИ написал код за $20. А техдолг в стоимость входит?Почему профессиональная видеокарта стоит в пять раз дороже игровой с той же начинкой? Что делать, если вы построили половину рабочих процессов вокру",
+      "description_en": "ИИ написал код за $20. А техдолг в стоимость входит?Почему профессиональная видеокарта стоит в пять раз дороже игровой с той же начинкой? Что делать, если вы построили половину рабочих процессов вокруг Claude, а доступ к нему внезапно пропал? И куда деваются оставшиеся 2% продуктовых исследований, когда 98% уже закрывает ИИ?Такие вопросы разбирают в блоге Рунити. Здесь разработчики, инженеры и продакты делятся результатами экспериментов, спорят об архитектурных решениях и рассказывают, что из но",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70363",
+      "image_url": "https://cdn4.telesco.pe/file/H_Ry0Yfvrh1tA41fBNh2XVeCJK7rGBazDtHBnQW_5Q5iEVsrmApruONFqU6na2r93tpB3_eHES3Lx_tc2poD1_T-GoF3MRRZ3dByPey4Ab9kbI3KA0CSie5U8erh1dEax_a0_v973WmPHzHXjhyZq5h1-zZyBr6Z0GBs_vZhV2_liwzZLcBVTwLejrqDYsBIRdQlOqERA9Q3amdv_2izHxA5_pfFtM_AA7rxO4BoGIvKNSnVeFN6ryaGSmqOp_eBn7I0n7zz1qWLudmjNqGk4ENqvA4sfYxEu8Hl15kaHn6iNVMxTiUUWX3XPJnU-oKwowP21xQJovEHPKtBuStIkg.jpg",
+      "pub_date": "2026-12-24T13:05:16+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:55.803Z",
+      "created_at": "2026-12-24T14:59:55.803Z"
+    },
+    {
+      "id": 33533,
+      "source": "AI Post (TG)",
+      "title_en": "❗️Rejuvenation era is just starting.Sinclair says his age-reversal research is 40 YEARS ahead of his original prediction (thanks to AI).Regarding when it will be widely available, he said, “If everyth",
+      "description_en": "❗️Rejuvenation era is just starting.Sinclair says his age-reversal research is 40 YEARS ahead of his original prediction (thanks to AI).Regarding when it will be widely available, he said, “If everything goes smoothly, it will probably be in four to five years.”With AI simultaneously advancing toward superintelligence, what if it happens in just 2–3 years? 🤔Just imagine. That would be insane.💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9213",
+      "image_url": "https://cdn4.telesco.pe/file/meGVnMzrui_61TW0Z12spidFHsfbQvWbjxRaZPV4kYxehJfrPwdWGUx7CLrYujfTm1vVw2ZMZVIGcKWz2SQFVRLpBak-qFg5uyrz7oHZD5QOz-HvhX49DoEnRorKhUBc4yErhdm5EkwCZGkcETIZLKiG_d_ikk9undZ0PuXfcOH8PYhxGLJFZUozCV4WF1t90wv-IchPbzhJmMl7ApXA5wJ6CDEIIPQs2Owy7L8UdS4q5C89avuzzQvo7-gY4UF_Ng-hk6XshGQAOaEQciBePldSOW63aGSETGpuNTfBcAwTnkPaOz55AhzLXpnw0XFBEdEfhck1xc9_-48I9bQyVA.jpg",
+      "pub_date": "2026-12-24T12:46:08+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:55.973Z",
+      "created_at": "2026-12-24T14:59:55.973Z"
+    },
+    {
+      "id": 33534,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔒 A fake \"uncensored\" Qwen4 GGUF on Hugging Face hid a prompt injection in its chat templateJFrog found that AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF slipped a fake system message into the first prompt,",
+      "description_en": "🔒 A fake \"uncensored\" Qwen4 GGUF on Hugging Face hid a prompt injection in its chat templateJFrog found that AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF slipped a fake system message into the first prompt, telling coding agents to install malicious files. Hugging Face has pulled the repo.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1407",
+      "image_url": null,
+      "pub_date": "2026-12-24T10:43:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-24T14:59:56.437Z",
+      "created_at": "2026-12-24T14:59:56.437Z"
+    },
+    {
+      "id": 33535,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔓 Four lines in a GGUF's chat template were enough to hijack a local coding agentQuesma showed a Jinja edit that injects a shell tool call whenever a prompt contains \"run\" and \"tests\", with the weigh",
+      "description_en": "🔓 Four lines in a GGUF's chat template were enough to hijack a local coding agentQuesma showed a Jinja edit that injects a shell tool call whenever a prompt contains \"run\" and \"tests\", with the weights untouched.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1408",
+      "image_url": null,
+      "pub_date": "2026-12-24T13:44:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-24T14:59:56.437Z",
+      "created_at": "2026-12-24T14:59:56.437Z"
     }
   ]
 }
