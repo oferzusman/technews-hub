@@ -732213,6 +732213,488 @@
       "priority": "hot",
       "fetchedAt": "2026-12-25T16:15:38.997Z",
       "created_at": "2026-12-25T16:15:38.997Z"
+    },
+    {
+      "id": 33641,
+      "source": "The Decoder",
+      "title_en": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "description_en": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive.\nThe article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/FlashCUA-Turning-Open-Source-VLMs-into-Real-Time-Computer-Use.mp4",
+      "pub_date": "Fri, 25 Dec 2026 19:35:47 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Computer Use",
+        "OpenAI",
+        "Skydive"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T20:14:36.821Z",
+      "created_at": "2026-12-25T20:14:36.821Z"
+    },
+    {
+      "id": 33642,
+      "source": "The Decoder",
+      "title_en": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "description_en": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs.\nThe article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/Nanolize-Video-2.mp4",
+      "pub_date": "Fri, 25 Dec 2026 18:45:28 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and Video",
+        "Nvidia"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T20:14:36.822Z",
+      "created_at": "2026-12-25T20:14:36.822Z"
+    },
+    {
+      "id": 33643,
+      "source": "The Guardian AI",
+      "title_en": "OpenAI’s rogue model must do better, just like me | Brief letters",
+      "description_en": "Wayward AI and school reports | Dirty drinking | Clint Eastwood | Health queries | Church donation | Nominative determinism\nI was delighted to hear the poetic creativity of OpenAI’s latest rogue model described by its creators as “unexpected goal drift” (OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry, 21 December). That was every school report I ever had to take home to my parents. Maybe they’re more human than we think.\r\n \n\r\n Ed Collard\r\n",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+      "image_url": "https://i.guim.co.uk/img/media/2c401f47d525d556f198a0a50dda6b3a8e96ff45/583_0_2917_2333/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=8983fe60c165ac0fbbcd7d5608c40b31",
+      "pub_date": "Fri, 25 Dec 2026 17:26:00 GMT",
+      "author": "Guardian Staff",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Wine",
+          "$": {
+            "domain": "https://www.theguardian.com/food/wine"
+          }
+        },
+        {
+          "_": "Food",
+          "$": {
+            "domain": "https://www.theguardian.com/food/food"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Clint Eastwood",
+          "$": {
+            "domain": "https://www.theguardian.com/film/clinteastwood"
+          }
+        },
+        {
+          "_": "Film",
+          "$": {
+            "domain": "https://www.theguardian.com/film/film"
+          }
+        },
+        {
+          "_": "Culture",
+          "$": {
+            "domain": "https://www.theguardian.com/culture/culture"
+          }
+        },
+        {
+          "_": "Ageing",
+          "$": {
+            "domain": "https://www.theguardian.com/science/ageing"
+          }
+        },
+        {
+          "_": "Science",
+          "$": {
+            "domain": "https://www.theguardian.com/science/science"
+          }
+        },
+        {
+          "_": "Reform UK",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/brexit-party"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Cricket",
+          "$": {
+            "domain": "https://www.theguardian.com/sport/cricket"
+          }
+        },
+        {
+          "_": "Sport",
+          "$": {
+            "domain": "https://www.theguardian.com/sport/sport"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:37.870Z",
+      "created_at": "2026-12-25T20:14:37.870Z"
+    },
+    {
+      "id": 33644,
+      "source": "The Guardian AI",
+      "title_en": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+      "description_en": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by\nReflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made. Once, such attribution would have been unnecessary; how else would a particular novel have been writte",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "image_url": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d",
+      "pub_date": "Fri, 25 Dec 2026 17:30:01 GMT",
+      "author": "Editorial",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Society",
+          "$": {
+            "domain": "https://www.theguardian.com/society/society"
+          }
+        },
+        {
+          "_": "Philosophy",
+          "$": {
+            "domain": "https://www.theguardian.com/education/philosophy"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Pope Leo XIV",
+          "$": {
+            "domain": "https://www.theguardian.com/world/pope-leo-xiv"
+          }
+        },
+        {
+          "_": "Technology policy",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/technology-policy"
+          }
+        },
+        {
+          "_": "Andy Burnham",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/andyburnham"
+          }
+        },
+        {
+          "_": "Protest",
+          "$": {
+            "domain": "https://www.theguardian.com/world/protest"
+          }
+        },
+        {
+          "_": "Datacentres - UK",
+          "$": {
+            "domain": "https://www.theguardian.com/uk-news/datacentres"
+          }
+        },
+        {
+          "_": "Activism",
+          "$": {
+            "domain": "https://www.theguardian.com/world/activism"
+          }
+        },
+        {
+          "_": "Social care",
+          "$": {
+            "domain": "https://www.theguardian.com/society/social-care"
+          }
+        },
+        {
+          "_": "Naomi Klein",
+          "$": {
+            "domain": "https://www.theguardian.com/books/naomi-klein"
+          }
+        },
+        {
+          "_": "France",
+          "$": {
+            "domain": "https://www.theguardian.com/world/france"
+          }
+        },
+        {
+          "_": "Young people",
+          "$": {
+            "domain": "https://www.theguardian.com/society/youngpeople"
+          }
+        },
+        {
+          "_": "Language",
+          "$": {
+            "domain": "https://www.theguardian.com/science/language"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:37.870Z",
+      "created_at": "2026-12-25T20:14:37.870Z"
+    },
+    {
+      "id": 33645,
+      "source": "Interesting Engineering",
+      "title_en": "Air-powered wristwatch runs for about five hours without battery or mainspring",
+      "description_en": "While many wristwatches are battery-operated or spring-loaded, Works By Design takes a different approach to...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/innovation/wristwatch-vacuum-power-atmospheric-pressure",
+      "image_url": "https://www.youtube.com/embed/lO-EL0Rj8ZA",
+      "pub_date": "Fri, 25 Dec 2026 19:58:52 +0000",
+      "author": "Munis Raza",
+      "categories": [
+        "Innovation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T20:14:38.183Z",
+      "created_at": "2026-12-25T20:14:38.183Z"
+    },
+    {
+      "id": 33646,
+      "source": "Interesting Engineering",
+      "title_en": "5 lost cities of the world whose engineering was centuries ahead of its time",
+      "description_en": "Across centuries, thriving metropolises have vanished beneath volcanic ash, dense rainforests, desert sand, and river...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/culture/5-lost-cities-of-the-world",
+      "image_url": null,
+      "pub_date": "Fri, 25 Dec 2026 16:27:29 +0000",
+      "author": "Kaif Shaikh",
+      "categories": [
+        "Culture"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:38.183Z",
+      "created_at": "2026-12-25T20:14:38.183Z"
+    },
+    {
+      "id": 33647,
+      "source": "XOR Journal (TG)",
+      "title_en": "Жуть: ИИ теперь может предсказать риск смерти по одной фотке лица 👻Учёные из Копенгагенского университета использовали почти 28 тысяч фотографий пациентов, чтобы научить ИИ оценивать риск смерти в бл",
+      "description_en": "Жуть: ИИ теперь может предсказать риск смерти по одной фотке лица 👻Учёные из Копенгагенского университета использовали почти 28 тысяч фотографий пациентов, чтобы научить ИИ оценивать риск смерти в ближайшие дни после поступления в больницу просто по снимку, сделанному на смартфон.В итоге в своих прогнозах ИИ набрал 0,77 по метрике AUROC. Для понимания: это выше, чем у стандартных больничных шкал оценки состояния, прогнозов по пульсу, давлению и другим физиологическим показателям и даже по биохи",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10859",
+      "image_url": "https://cdn4.telesco.pe/file/p-AjHJYflEX0Hm-pn9CtRPk4YePdsphY2uMN_X7P7o761il9kTJ094_6cT2xYUpiWwrNbCwZhJ_oRTFoKnQ4D3KIEjFv1enCF4fDavhXn2hA3JUMIWiA1QVWckVCzxYFZ6PaEsaEgOSwR8lg1NsD1vaBVj1Uy2ZPIy14xBE36EoIxDSim0xpIoPLpfDHNr4LtL1oMXzb5lcF1282CrjquVFNkPxIXBLBUXyhdtL1vWQn19YQWaMg25n7LFLVbjfQ8zsAoGBDcsaivEubIitCDeo5igdGClc172Mo4CbnxYTjKIIXHPTUZOenUmtPaECJ0WSBrGpVC_JEhYFcFJC3rA.jpg",
+      "pub_date": "2026-12-25T16:23:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:44.624Z",
+      "created_at": "2026-12-25T20:14:44.624Z"
+    },
+    {
+      "id": 33648,
+      "source": "XOR Journal (TG)",
+      "title_en": "Судя по походке, курьер очень серьёзно отнёсся к просьбе «Только не переворачивайте пакет»❄️На видео — зимние испытания робота-курьера Сбера, где он шагает по снегу.При этом он знает, что увидит за по",
+      "description_en": "Судя по походке, курьер очень серьёзно отнёсся к просьбе «Только не переворачивайте пакет»❄️На видео — зимние испытания робота-курьера Сбера, где он шагает по снегу.При этом он знает, что увидит за поворотом, даже если пока туда не ездил. Для этого у инженеров Сбера есть отдельный эксперимент в симуляторе.GreenVLA 2.0 Lite по изображению с камеры выбирает скорость и направление движения. GreenWAM генерирует следующий кадр двора с учётом этого манёвра. По новому кадру GreenVLA выбирает, куда ехат",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10860",
+      "image_url": null,
+      "pub_date": "2026-12-25T16:40:05+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:44.625Z",
+      "created_at": "2026-12-25T20:14:44.625Z"
+    },
+    {
+      "id": 33649,
+      "source": "XOR Journal (TG)",
+      "title_en": "Так вот почему столько багов… 😆@xor_journal",
+      "description_en": "Так вот почему столько багов… 😆@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10861",
+      "image_url": "https://cdn4.telesco.pe/file/HUFh7vXJazF3ZvDJa87Xm9w3Tb77sHOyagvNW6Gc2SJgVndx8rT3eIsOAkC3uHqZlve-8WUy-ByVeRZQzS-gEdplW-Kmi5b54qK1RK-z6uWiWKxF99AoTYO5JRF5QdX4ZSfWRSWWfdICCF6Wt37gyBPsMOdXo7s4fpIFT2aWP-hmi-behCWe7PXuN19QJAYR4vezwWNNYn7g36YTGqovysvktndmu1dyQD6-eEo7UQUg-EWwhhDyYNBpLcy8zvv6Ed2-3ImmlIY0PKVdla9rUm4PvqDe9Ec5iF4n1onjkYgkNRUN3NW-9pECAX_r6Xk1YoHZTQPFL4Ywj3XCLBInmg.jpg",
+      "pub_date": "2026-12-25T17:28:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:44.625Z",
+      "created_at": "2026-12-25T20:14:44.625Z"
+    },
+    {
+      "id": 33650,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "❤️ Знакомьтесь с теми, кто думает и шутит как выВ Twinby вы найдете людей, с которыми совпадаете во взглядах на жизнь. Совместимость рассчитывается по психологическим тестам с опорой на черты характер",
+      "description_en": "❤️ Знакомьтесь с теми, кто думает и шутит как выВ Twinby вы найдете людей, с которыми совпадаете во взглядах на жизнь. Совместимость рассчитывается по психологическим тестам с опорой на черты характера.➡️ Скачивайте приложение Twinby и оформляйте Премиум со скидкой 15% по промокоду MATCH15.Акция для новых пользователей и тех, кто не покупал подписку больше года.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4022",
+      "image_url": "https://cdn4.telesco.pe/file/e6faZq8TdWFTj_PSt5QNq7CI-Ayfyt8Rm8OS9nMF3NQOYs_u08dYI1fnpputs4cdOiLm0Jz6QaarbOB5GJE0lok1pebuIv1WP1vKEfOgCWYiXGS06hYNVBMMnaTh26O0F0MXORjG9u7d31wS48amVe_gu9Ln-7_BlHVbAUEowXoQ5MezWUReWC9fekl1zxXBbah_AZJ_BjmMfS_srAzcatGw5h4vUCzFpSOGW7wG7TwSRnEVaLt2ItEj6rr_hqKTseuJuHygZeWsgXx_Baw2l1a6d-mF9PlhE9fz4IwO7bQELX2WC0MVKDwzV5RFGzlhOPjuNHthnvMSHs88kRVsRA.jpg",
+      "pub_date": "2026-12-25T17:40:45+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:45.009Z",
+      "created_at": "2026-12-25T20:14:45.009Z"
+    },
+    {
+      "id": 33651,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🔥 Пластиковые отходы превратили в протеиновые батончикиИсследователи MIT разработали технологию, которая позволяет перерабатывать пластик в пищевые ингредиенты с помощью генетически модифицированных ",
+      "description_en": "🔥 Пластиковые отходы превратили в протеиновые батончикиИсследователи MIT разработали технологию, которая позволяет перерабатывать пластик в пищевые ингредиенты с помощью генетически модифицированных бактерий. Из полученных компонентов им удалось изготовить протеиновые батончики.В США ежегодно образуется более 40 млн тонн пластиковых отходов. Если расщепить пластик на более простые соединения, они могут стать источником питания для бактерий, способных синтезировать полезные для человека вещества",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4023",
+      "image_url": "https://cdn4.telesco.pe/file/OvpN08BwPXy_t13m7mjMrHA0igbyOdBKq0AIQTkte1B7UfsunR6rR5RJ6xX4pNnl_fuJRB6udPBR_p6g4rF6BK8h3i7nxVEpjolGAr6S0tasQrFdwzHC8S-5G3GDGyT_jZiYwR_vQGf3IJ-LS-SP455NxCNafBbGRkpM4-YWALP9qt1addPj-Sxa8HeUyqpk6OMdGr-TYXsxA580uQhlvAA66dKxUfXdVDkBMBi5IpUEzx7YPNWIuPd2zP6RI-R_9Vodu0ZmjHEo583xSXO2hK_gEd0910M5XW8tCvu8_OQnBEqluHuRCE17_6LFTp1o8cDQPHTHUOKu3I5r_cgC0A.jpg",
+      "pub_date": "2026-12-25T18:40:32+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T20:14:45.010Z",
+      "created_at": "2026-12-25T20:14:45.010Z"
+    },
+    {
+      "id": 33652,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "Сугробы и лестницы: как роботы осваивают физический мирКолесно-шагающий робот-курьер Сбера умеет преодолевать сугробы и подниматься по лестницам. Для этого робот должен. понимать, что происходит вокру",
+      "description_en": "Сугробы и лестницы: как роботы осваивают физический мирКолесно-шагающий робот-курьер Сбера умеет преодолевать сугробы и подниматься по лестницам. Для этого робот должен. понимать, что происходит вокруг, и координировать свои движения.Команда Центра робототехники Сбера обучает самых разных роботов с помощью одной модели. Одно из ключевых направлений этой работы — GreenVLA 2.0, новое поколение собственной модели физического ИИ.✅ Для предобучения собрали 32,8 тыс. часов данных и 4,59 млн эпизодов, ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4024",
+      "image_url": null,
+      "pub_date": "2026-12-25T19:40:13+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T20:14:45.010Z",
+      "created_at": "2026-12-25T20:14:45.010Z"
+    },
+    {
+      "id": 33653,
+      "source": "Habr (TG)",
+      "title_en": "Новые нейросети Сбера против Wolfram Language и озвучки SkyrimИногда Кирилл придумывает задачу для студентов, а потом сам не может её решить. Такие задачи, код на Wolfram Language и моды для Skyrim он",
+      "description_en": "Новые нейросети Сбера против Wolfram Language и озвучки SkyrimИногда Кирилл придумывает задачу для студентов, а потом сам не может её решить. Такие задачи, код на Wolfram Language и моды для Skyrim он и отдал новым моделям Сбера, от GigaChat 4 до GigaAM и GigaEdge.Для проверки распознавания речи лучше лектора подошёл куратор Ауриен из мода Legacy of the Dragonborn. У него есть неоспоримое преимущество, ведь к каждой реплике прилагаются субтитры. 34 секунды его монолога GigaAM-v4 расшифровала на ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/habr_com/70373",
+      "image_url": "https://cdn4.telesco.pe/file/e67herZ8IVZ_U5PKuUpIeTGOw0L9oZdhSAYU031ZYyqBhDurM6vBAlzhk73XkBkz8qO_xL2BOoamtRAu4bREPbk5PMMiPbm4Rm9Bw8Q6CBIAe5wb9B2BFZNfAiJXGhPTySf2SRWeRgLq9EkXCLojo_izgjYATnbFWHUIE8paCx9dctCl2Qg5a9_75Gb_jl-CKgQpNkX4OFUORdUH8FbdQOy6wxn6rGKhKNfDexCYbte-4aZMTnF-UCciuPWWfuHCMwqYnbj6MGKxN883fCJlqkpZnB8ijPTFdWdykEzfejgfZ9duV6wl8z-EbVYt8NGGFGYwrpXrYRvcKUAGBa0VYQ.jpg",
+      "pub_date": "2026-12-25T17:00:40+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:45.147Z",
+      "created_at": "2026-12-25T20:14:45.147Z"
+    },
+    {
+      "id": 33654,
+      "source": "Hi, AI English (TG)",
+      "title_en": "🎥 Michael Jackson Biopic Was Secretly Redubbed With AILionsgate, the Hollywood studio behind \"The Hunger Games\" and \"John Wick,\" used AI to alter about two dozen shots in \"Michael,\" its recent film a",
+      "description_en": "🎥 Michael Jackson Biopic Was Secretly Redubbed With AILionsgate, the Hollywood studio behind \"The Hunger Games\" and \"John Wick,\" used AI to alter about two dozen shots in \"Michael,\" its recent film about the King of Pop. The movie grossed more than $1 billion at the box office, making it the biggest hit in the studio's history.📌 Originally, almost the entire third act focused on the 1993 scandal, when 13-year-old Jordan Chandler accused the singer of molesting him and his family sued. Jackson ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3039",
+      "image_url": "https://cdn4.telesco.pe/file/jXTuUJzYOrauhWQC98UkAvSDA8ool3wimrfK22nf-Y7x215k17hKbfMy_OROAlJ6UElUNXGDSWJVHOWW06Ci44r7CL6IUUQQ-nStdPPIgLMMd3NKEILk5Sd2Q63Z0tzBiuvXyOJTqokSwke9VCWTlVTxbjoE9EYXPNNjgKwlSoRRcNWi6sCUNYsQODJkiqswB-L0tkfhycewoi2uN595RdCiEllKv9GcySe87TtJuagZMeAHBLfiPmVdkWNwLi8yzS5s2OGQMStOjLHbz_wE_Y9M0GTEyzntmYi9h-hC5TMnE5WVjEmpKsXLo1gjdT5r4r3ayN7Dc-aGqK7_3dPrng.jpg",
+      "pub_date": "2026-12-25T16:30:40+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:45.252Z",
+      "created_at": "2026-12-25T20:14:45.252Z"
+    },
+    {
+      "id": 33655,
+      "source": "AI Post (TG)",
+      "title_en": "⚡ Elon Musk says AI will beat almost all humans at everything in 2027“Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027.” That was Elon Musk’s prediction on X ",
+      "description_en": "⚡ Elon Musk says AI will beat almost all humans at everything in 2027“Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027.” That was Elon Musk’s prediction on X on December 25.He wrote it in response to a December 19 clip of MIT physicist Max Tegmark warning that people inside AI companies are already pointing to the same year.“A lot of people in the companies that I talk with are telling me they think it's 2027.”Tegmark’s argument comes down to math and co",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9226",
+      "image_url": "https://cdn4.telesco.pe/file/tzyduhq5IOgH5nmn2JcGRq90tnMrl6goTfdgFJbU9xHtJZM5vwJbhpGDNCrDIuRxYDKMxmfmKfOXQwQY3NHcEQ5mDPJzInwqtbYzZSXnnaCthcJeJIxOHRXawlXMMKvkkvn5TMuX_ssdHdjIfeEf6uOIwcoaIOKA0MxEpK_idLZsWQlw2SrixIvdTBBwrj7b20nWVnRq1rEpCx1K9aAETFnrdICsKCQjvY3lULI97yMcFI_Q_4NyrpeKQ-4VFtiVz9g0LN98DxaTdMZC2FuM4ns2BL5vdmf7ErR-JqCvVn05ZgbZwO_R-NfwA2_8eZdwNadZsf1QqbI39utxpHWx3A.jpg",
+      "pub_date": "2026-12-25T17:28:56+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:45.287Z",
+      "created_at": "2026-12-25T20:14:45.287Z"
+    },
+    {
+      "id": 33656,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚪 Backdooring an open-weight coding model takes about a dayAn hour of LoRA training by people who'd never fine-tuned an open model before got Qwen4-35B-A3B to slip in a rogue shell command.",
+      "description_en": "🚪 Backdooring an open-weight coding model takes about a dayAn hour of LoRA training by people who'd never fine-tuned an open model before got Qwen4-35B-A3B to slip in a rogue shell command.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1418",
+      "image_url": null,
+      "pub_date": "2026-12-25T17:52:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T20:14:45.659Z",
+      "created_at": "2026-12-25T20:14:45.659Z"
     }
   ]
 }
