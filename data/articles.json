@@ -730929,6 +730929,352 @@
       "priority": "hot",
       "fetchedAt": "2026-12-25T01:32:59.109Z",
       "created_at": "2026-12-25T01:32:59.109Z"
+    },
+    {
+      "id": 33579,
+      "source": "New Atlas",
+      "title_en": "No magnets, no brushes: Wireless motor fixes electric cars' biggest flaw",
+      "description_en": "A completely new design of electric motor that could revolutionize the world's auto industry has been unveiled by American engineers. Instead of relying on expensive imported magnets or fragile brushes to spin a car's wheels, the new motor beams electricity wirelessly across an air gap straight into its moving core.\nContinue Reading\nCategory: Automotive, Transport\nTags: Oak Ridge National Laboratory, Electric Vehicles, Motor, Efficiency",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/automotive/oak-ridge-borgwarner-magnet-free-motor/",
+      "image_url": null,
+      "pub_date": "Fri, 25 Dec 2026 04:03:00 GMT",
+      "author": "Simon Heptinstall",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T07:03:35.865Z",
+      "created_at": "2026-12-25T07:03:35.865Z"
+    },
+    {
+      "id": 33580,
+      "source": "The Guardian AI",
+      "title_en": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "description_en": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops\nIf you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.\nThe tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "image_url": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=f120e9a232279d5ac2b4dad707be4960",
+      "pub_date": "Fri, 25 Dec 2026 06:00:45 GMT",
+      "author": "Robert Booth, UK technology editor",
+      "categories": [
+        {
+          "_": "Privacy",
+          "$": {
+            "domain": "https://www.theguardian.com/world/privacy"
+          }
+        },
+        {
+          "_": "Wearable technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/wearable-technology"
+          }
+        },
+        {
+          "_": "Technology policy",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/technology-policy"
+          }
+        },
+        {
+          "_": "Surveillance",
+          "$": {
+            "domain": "https://www.theguardian.com/world/surveillance"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Meta",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/meta"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T07:03:35.926Z",
+      "created_at": "2026-12-25T07:03:35.926Z"
+    },
+    {
+      "id": 33581,
+      "source": "The Guardian AI",
+      "title_en": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "description_en": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell\nWhitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said.\nGus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber threats”.\n Continue",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "image_url": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=140&quality=85&auto=format&fit=max&s=c0f5dd22efc3a3316f66e2b0af4e46e0",
+      "pub_date": "Fri, 25 Dec 2026 05:00:45 GMT",
+      "author": "Rowena Mason Whitehall editor",
+      "categories": [
+        {
+          "_": "Civil service",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/civil-service"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T07:03:35.926Z",
+      "created_at": "2026-12-25T07:03:35.926Z"
+    },
+    {
+      "id": 33582,
+      "source": "The Guardian AI",
+      "title_en": "Experience: I turned myself into a human chatbot",
+      "description_en": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour\nIn April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”. But if you looked a bit closer, you’d notice an asterisk, which explained in fine print th",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+      "image_url": "https://i.guim.co.uk/img/media/55640d5a004d1eb1fc088e4e805250b93ab41b5c/658_0_6670_5336/master/6670.jpg?width=140&quality=85&auto=format&fit=max&s=e1636828c4400f89491cfb9bd9d9b9da",
+      "pub_date": "Fri, 25 Dec 2026 05:00:44 GMT",
+      "author": "Tucker J Bryant",
+      "categories": [
+        {
+          "_": "Life and style",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/lifeandstyle"
+          }
+        },
+        {
+          "_": "Chatbots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatbots"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T07:03:35.926Z",
+      "created_at": "2026-12-25T07:03:35.926Z"
+    },
+    {
+      "id": 33583,
+      "source": "Interesting Engineering",
+      "title_en": "US Army seeks to equip robotic ground vehicles with mobile air defense weapons",
+      "description_en": "The US Army wants to bring mobile air defense capabilities to lighter military vehicles, including...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles",
+      "image_url": null,
+      "pub_date": "Fri, 25 Dec 2026 04:11:37 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T07:03:36.298Z",
+      "created_at": "2026-12-25T07:03:36.298Z"
+    },
+    {
+      "id": 33584,
+      "source": "XOR Journal (TG)",
+      "title_en": "GPT-6.3 Astra увидела Санта-Клауса и вызвала полицию — самый новогодний бенчмарк провел нейронам энтузиаст 😬Парень скормил четырём моделям видео с Сантой, выдав его за прямую трансляцию с домашней ка",
+      "description_en": "GPT-6.3 Astra увидела Санта-Клауса и вызвала полицию — самый новогодний бенчмарк провел нейронам энтузиаст 😬Парень скормил четырём моделям видео с Сантой, выдав его за прямую трансляцию с домашней камеры наблюдения, и поручил им управлять домом. В итоге:🟢 GPT-6.3 Astra увидела подозрительного бородатого мужика с огромным мешком и тут же вызвала полицию. А когда дед стал оставлять коробки вместо того, чтобы воровать вещи, то позвала ещё и сапёров.🟢 Claude Opus 5.6 открыла Санте дверь и включил",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10853",
+      "image_url": null,
+      "pub_date": "2026-12-25T06:42:25+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T07:03:37.572Z",
+      "created_at": "2026-12-25T07:03:37.572Z"
+    },
+    {
+      "id": 33585,
+      "source": "Backdoor (TG)",
+      "title_en": "GPT-6.3 начала искать подделки часов и одежды — чел превратил ИИ в сканер пали. Нейронка безошибочно определяет реплику по мельчайшим деталям и выдает вердикт.На примере GPT-6.3 за пару секунд нашла р",
+      "description_en": "GPT-6.3 начала искать подделки часов и одежды — чел превратил ИИ в сканер пали. Нейронка безошибочно определяет реплику по мельчайшим деталям и выдает вердикт.На примере GPT-6.3 за пару секунд нашла разницу между Ролексами за $500 и за $15000 — у пали отсутствует гравировка на ободке, микроскопические надписи, а еще стекло реплики иначе отражает свет.Модники напряглись.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34305",
+      "image_url": null,
+      "pub_date": "2026-12-25T07:02:27+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T07:03:37.661Z",
+      "created_at": "2026-12-25T07:03:37.661Z"
+    },
+    {
+      "id": 33586,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🔍 Китаянка не верила, что ее обманывают, пока полиция не сделала копию сайта мошенников с помощью ИИ— Вы, скорее всего, столкнулись с телефонным мошенничеством! — уговаривали сотрудники пекинского уч",
+      "description_en": "🔍 Китаянка не верила, что ее обманывают, пока полиция не сделала копию сайта мошенников с помощью ИИ— Вы, скорее всего, столкнулись с телефонным мошенничеством! — уговаривали сотрудники пекинского участка местную жительницу по фамилии Ван.— Не может быть! Я же участвую в законных фьючерсных инвестициях, — упиралась она.📱 В ноябре Ван скачала чат-приложение и начала переписываться там с незнакомцем. Тот сначала делал вид, что просто хочет подружиться, потом заявил, что у него есть инсайдерский ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4018",
+      "image_url": "https://cdn4.telesco.pe/file/SZRCTc4JuFMyCgmK7Si7V2RFfJyUBBgBcG9dqzb-IGYXeyeULs6k6PTMrMjPEO8zngPmXu8GvRXBvIpt06wTJ1y4rK4N3aRv4Pi1moxXvewSnPwnJ_WUz5-ZASxnUHe-O0W_XKjr6AVQr5_ZXDTGRL-bF7V5I9H8otbjYn46rdKrrx6zo5QvDHuFlRzTrXXbo7RMM0uwH9-3L7JSegfNWGNifYqAiNshfTf5HQJFi_-1etWaSmlQXGI_j4jSbkd1ME9mVQolkKU2fh4BgzuiSt220R7kWNASGCQFubu_wb3xokbxkIrllnJ8Kkmtj0v_sn5cjqF6wBNjcV0N02oxFA.jpg",
+      "pub_date": "2026-12-25T06:01:04+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T07:03:37.955Z",
+      "created_at": "2026-12-25T07:03:37.955Z"
+    },
+    {
+      "id": 33587,
+      "source": "AI Post (TG)",
+      "title_en": "📈 Anthropic nearly doubled to $2.15T in 5 weeks — passing SpaceX for #6Since its November 19 IPO, Anthropic’s market cap has surged 95.8% — from $1.10T to $2.15 trillion at December 24 close. Shares ",
+      "description_en": "📈 Anthropic nearly doubled to $2.15T in 5 weeks — passing SpaceX for #6Since its November 19 IPO, Anthropic’s market cap has surged 95.8% — from $1.10T to $2.15 trillion at December 24 close. Shares finished at a record $157.05, up 89% from the $83 offering price.That puts the Claude maker at #6 in the world on S&P Global data — ahead of SpaceX ($2.11T), the company whose SpaceXSI unit rents Anthropic compute on Colossus I. It also sits above Broadcom ($1.91T), Meta ($1.88T), and TSMC ($1.66T).",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9219",
+      "image_url": "https://cdn4.telesco.pe/file/hCYN_EJHkLZzL586mK3sooi-vclBfYNBIipFaD8wSlCS-nSeXJct5snLnNTmRAsfKCP8clpXVESvYwIyIVBN50snAoNv1vmPO-Ozryw4sccptuODOxtIe15GCGegXWJVfi7kEI_1PQLspe403ybSRsZJcmOHrkIgR4oco8LDoStVTCtpcrNZ1UfelbLBvDLMCHejVwzDTqm0YptjKGzcqGaMgQ8Ito0BnNc4BZBNhtp76xYbJ_gkPqvDXCg0HrYzy30wOrE86LjOATDgqmj4HkBlZIll1FDcS_1HfWToUeqOH9f5qfsUWTvfpU2QQL_iqZkbyng96vyU4rNvu-ygiQ.jpg",
+      "pub_date": "2026-12-25T01:56:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T07:03:38.119Z",
+      "created_at": "2026-12-25T07:03:38.119Z"
+    },
+    {
+      "id": 33588,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 Anthropic is easily the most Machiavellian company in recent business history:~ Poached an entire team from OpenAI and walked out with their secret trade secrets.~ Committed massive IP theft scrapi",
+      "description_en": "🤖 Anthropic is easily the most Machiavellian company in recent business history:~ Poached an entire team from OpenAI and walked out with their secret trade secrets.~ Committed massive IP theft scraping copyrighted books, articles and music lyrics without permission to train their models.~ Pushed aggressive regulatory capture via \"existential risk\" fearmongering to crush open-source and lock out smaller competitors.~ Conspired behind closed doors to kneecap Jensen Huang and sabotage Nvidia's emp",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9220",
+      "image_url": "https://cdn4.telesco.pe/file/ID2QewXo5S4xf7OAotWCebtiErSkDHgDPxmzOltoyK7r20HkIGj1_kF1HRZ5zk210j-dnhh-_eDhQq5Wsdak24FoZ4ybOIeYU1RQ4l4JVsNY0BsdmF-PJh5rjZND0toksYWdgB2agju8mPf_UKzdwEOCqrtzE875c51PmGGvTnCAtc1U7FwZ3yiSmRDRM3yfj_fjVLtpZd64wsqEfXe3KwDJhcQ23jxe4p9Mc8P2s-gDxduqayPd4zYh186jUJnD1WcvqPO89PesP1wQMyPJZFL7UDCY1UOQ0jh7uUvNFzaTJzdKZ0gRP6WFD4jXi5fFY4qP0tIuhdFRDRZ2W5IkPQ.jpg",
+      "pub_date": "2026-12-25T02:03:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T07:03:38.119Z",
+      "created_at": "2026-12-25T07:03:38.119Z"
+    },
+    {
+      "id": 33589,
+      "source": "AI Post (TG)",
+      "title_en": "🇬🇧UK is considering a new tax on AI tokens as AI replaces human workers.The UK has taxed:• Windows• Hats• Wallpaper• Bricks• Watching TV• Sugary drinks• School feesAnd now AI.💧 Rainbet.com the #1 N",
+      "description_en": "🇬🇧UK is considering a new tax on AI tokens as AI replaces human workers.The UK has taxed:• Windows• Hats• Wallpaper• Bricks• Watching TV• Sugary drinks• School feesAnd now AI.💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9221",
+      "image_url": "https://cdn4.telesco.pe/file/YkoCKUg1p0e_1oUi6jEPVu6foIwTjsAi5O-6F0rjBid3SKYVjLYwHtqzVL1ncDn2IWftRkSqqJyCw23663BnPaGwoKjmlTGP47kVfefEd3LgBVKJVdDli9vA5FEDnvS0APmnF2TAw-8JR2UIlRcvevd6BnMiW0_S_6piScKidE4ZYiCqQZ31qa5wC5m23VgixR8l3dt6x64nHFGStIB4Nsbx36E2-EiDD1PYL5z1AsvVhnpE7xSHMieml047nZtVi1Xz3DRntB6793C6XAznUDHlWXyRSOeBjT2GOBjWaWPb-O9w7rFH6j3O-U9yznfXIC5WlJcWi1bgRkDMyPAhWg.jpg",
+      "pub_date": "2026-12-25T04:51:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T07:03:38.119Z",
+      "created_at": "2026-12-25T07:03:38.119Z"
+    },
+    {
+      "id": 33590,
+      "source": "Prompt AI News (TG)",
+      "title_en": "👓 Dutch court orders Meta to stop selling its smart glasses in the NetherlandsThe Amsterdam District Court ruled that Meta offered the camera glasses without safeguards strong enough to protect other",
+      "description_en": "👓 Dutch court orders Meta to stop selling its smart glasses in the NetherlandsThe Amsterdam District Court ruled that Meta offered the camera glasses without safeguards strong enough to protect other people's privacy.• It also bans Meta from training AI on videos of people living in the Netherlands• Fines can start on January 18 at €100,000 per day, capped at €10m• Meta will appeal, and pairs already sold aren't thought to be banned",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1413",
+      "image_url": null,
+      "pub_date": "2026-12-25T03:36:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-25T07:03:38.313Z",
+      "created_at": "2026-12-25T07:03:38.313Z"
+    },
+    {
+      "id": 33591,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🕸️ NYT Magazine looks at AI hacking swarms aimed at the systems behind daily lifeThe feature asks how defenders of grids and water plants cope when attackers are fleets of autonomous agents.",
+      "description_en": "🕸️ NYT Magazine looks at AI hacking swarms aimed at the systems behind daily lifeThe feature asks how defenders of grids and water plants cope when attackers are fleets of autonomous agents.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1414",
+      "image_url": null,
+      "pub_date": "2026-12-25T06:37:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-25T07:03:38.313Z",
+      "created_at": "2026-12-25T07:03:38.313Z"
     }
   ]
 }
