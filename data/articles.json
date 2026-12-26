@@ -734313,6 +734313,47 @@
       "priority": "hot",
       "fetchedAt": "2026-12-26T18:24:31.520Z",
       "created_at": "2026-12-26T18:24:31.520Z"
+    },
+    {
+      "id": 33719,
+      "source": "The Decoder",
+      "title_en": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "description_en": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered.\nThe article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "image_url": null,
+      "pub_date": "Sat, 26 Dec 2026 19:10:36 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Looped Transformer",
+        "METR",
+        "no-CoT"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-26T19:17:07.576Z",
+      "created_at": "2026-12-26T19:17:07.576Z"
+    },
+    {
+      "id": 33720,
+      "source": "Backdoor (TG)",
+      "title_en": "Лол: Блокнот и Paint на Windows стали платными — Microsoft начала требовать подписку MS 365 за ранее бесплатные ИИ-функции.Под подписку попали все семь инструментов Блокнота, в том числе рерайт и сокр",
+      "description_en": "Лол: Блокнот и Paint на Windows стали платными — Microsoft начала требовать подписку MS 365 за ранее бесплатные ИИ-функции.Под подписку попали все семь инструментов Блокнота, в том числе рерайт и сокращение текстов, а также генерация картинок в Paint. Причем даже за $10 в месяц получите всего 60 кредитов — неиспользованные сгорят в конце месяца. Накопить не выйдет.Ждем плату за включение ПК.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34351",
+      "image_url": "https://cdn4.telesco.pe/file/GWvzbnPPMxE_cWZ2Nx3e4QF15-sBz_4G-r-CNVNt4-iHoEHWdg-XBDXX4yjoaTEZpjvDYe4_bUCQDru5cxc_6blA44Q5qENhUCc_OtNQsKiPyu3ENFw5-zbmcViOdltQIlfgQu-RZFBSGIH_3he4LBAsQG8nOtSK2BWhuy1y-Y-g-zoO6CE1xbWkInFtXFHOZuQf8sCJJ1i8L3JGGhtCZqpxJtgdaukiNJva0NBGX2KUyyQUIsvP4PVZZjiD_m5htOrt8vzsEsEz58pvMzDDUJxboqONaqAotO1F6q63kcMxLA9ORqZvhqRFY3pRLCJW3PDWXZ1DZBsZdeMRj7RRXA.jpg",
+      "pub_date": "2026-12-26T18:34:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-26T19:17:11.378Z",
+      "created_at": "2026-12-26T19:17:11.378Z"
     }
   ]
 }
