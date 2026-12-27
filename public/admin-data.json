@@ -1,20 +1,20 @@
 {
-  "total": 33741,
-  "translated": 33729,
-  "untranslated": 12,
-  "today": 16,
-  "week": 659,
+  "total": 33757,
+  "translated": 33744,
+  "untranslated": 13,
+  "today": 32,
+  "week": 675,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3205,
-      "translated": 3205,
+      "total": 3210,
+      "translated": 3209,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 2988,
-      "translated": 2988,
+      "total": 2990,
+      "translated": 2990,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -25,9 +25,9 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 2110,
-      "translated": 2108,
-      "lastDate": "2026-12-27T09:08:01+00:00"
+      "total": 2111,
+      "translated": 2109,
+      "lastDate": "2026-12-27T11:51:01+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -37,8 +37,8 @@
     },
     {
       "name": "The Decoder",
-      "total": 1914,
-      "translated": 1914,
+      "total": 1917,
+      "translated": 1917,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
@@ -73,9 +73,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1273,
-      "translated": 1273,
-      "lastDate": "2026-12-27T08:54:22+00:00"
+      "total": 1274,
+      "translated": 1274,
+      "lastDate": "2026-12-27T11:55:22+00:00"
     },
     {
       "name": "The Verge AI",
@@ -85,15 +85,15 @@
     },
     {
       "name": "MarkTechPost",
-      "total": 1022,
-      "translated": 1022,
+      "total": 1023,
+      "translated": 1023,
       "lastDate": "Wed, 30 Sep 2026 21:30:08 +0000"
     },
     {
       "name": "Backdoor (TG)",
-      "total": 990,
-      "translated": 987,
-      "lastDate": "2026-12-27T08:31:53+00:00"
+      "total": 992,
+      "translated": 989,
+      "lastDate": "2026-12-27T13:40:48+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -115,9 +115,9 @@
     },
     {
       "name": "Hi, AI English (TG)",
-      "total": 479,
-      "translated": 479,
-      "lastDate": "2026-12-26T07:40:49+00:00"
+      "total": 480,
+      "translated": 480,
+      "lastDate": "2026-12-27T12:28:31+00:00"
     },
     {
       "name": "Pypi.org",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-27T09:16:02.432Z"
+  "generatedAt": "2026-12-27T13:58:26.398Z"
 }
