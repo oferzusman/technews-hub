@@ -734941,7 +734941,7 @@
         "Manufacturing"
       ],
       "translated": false,
-      "priority": "hot",
+      "priority": "batch",
       "fetchedAt": "2026-12-27T13:55:57.045Z",
       "created_at": "2026-12-27T13:55:57.045Z"
     },
@@ -735068,6 +735068,194 @@
       "priority": "batch",
       "fetchedAt": "2026-12-27T13:56:03.230Z",
       "created_at": "2026-12-27T13:56:03.230Z"
+    },
+    {
+      "id": 33758,
+      "source": "The Decoder",
+      "title_en": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "description_en": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it.\nThe article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "image_url": null,
+      "pub_date": "Sun, 27 Dec 2026 14:19:17 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "AI and safety"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-27T14:47:25.491Z",
+      "created_at": "2026-12-27T14:47:25.491Z"
+    },
+    {
+      "id": 33759,
+      "source": "Interesting Engineering",
+      "title_en": "US Navy brings shore-based technicians aboard warships through smart glasses",
+      "description_en": "The US Navy is using augmented reality (AR) smart glasses to assist sailors in the...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/us-navy-ar-smart-glasses",
+      "image_url": "https://www.youtube.com/embed/ZbvM-s87SYE",
+      "pub_date": "Sun, 27 Dec 2026 14:43:42 +0000",
+      "author": "Bojan Stojkovski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-27T14:47:26.410Z",
+      "created_at": "2026-12-27T14:47:26.410Z"
+    },
+    {
+      "id": 33760,
+      "source": "Interesting Engineering",
+      "title_en": "New method tracks how much air pollution people breathe, not just what’s in the air",
+      "description_en": "A new technique integrates air pollution data with information on people’s respiration and movement to...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/innovation/wearable-sensors-track-air-pollution-holtair",
+      "image_url": null,
+      "pub_date": "Sun, 27 Dec 2026 14:30:00 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Innovation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-27T14:47:26.411Z",
+      "created_at": "2026-12-27T14:47:26.411Z"
+    },
+    {
+      "id": 33761,
+      "source": "The Guardian AI",
+      "title_en": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "description_en": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative\nFor years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it.\nThe forward march of technology is unstoppable, we have long understood, as though the cotton gin and silicon chips and Pokémon Go were formed spo",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "image_url": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0601e009b4a0f76b4760928d7a1a5aa4",
+      "pub_date": "Sun, 27 Dec 2026 14:00:53 GMT",
+      "author": "Matthew Cantor",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Society",
+          "$": {
+            "domain": "https://www.theguardian.com/society/society"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Culture",
+          "$": {
+            "domain": "https://www.theguardian.com/culture/culture"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-27T14:47:26.562Z",
+      "created_at": "2026-12-27T14:47:26.562Z"
+    },
+    {
+      "id": 33762,
+      "source": "Tom's Hardware",
+      "title_en": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
+      "description_en": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/QJ7BGnw9aPPtrYmWgRFpK7-1920-80.jpg",
+      "pub_date": "Sun, 27 Dec 2026 14:20:00 +0000",
+      "author": " Kunal Khullar ",
+      "categories": [
+        "PlayStation",
+        "Video Games",
+        "Console Gaming"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-27T14:47:27.438Z",
+      "created_at": "2026-12-27T14:47:27.438Z"
+    },
+    {
+      "id": 33763,
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+      "description_en": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-1920-80.jpg",
+      "pub_date": "Sun, 27 Dec 2026 14:00:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-27T14:47:27.438Z",
+      "created_at": "2026-12-27T14:47:27.438Z"
+    },
+    {
+      "id": 33764,
+      "source": "Data Science ODS.ai (TG)",
+      "title_en": "A 10-second crash course on matrix transformations in linear algebra",
+      "description_en": "A 10-second crash course on matrix transformations in linear algebra",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/opendatascience/3493",
+      "image_url": null,
+      "pub_date": "2026-12-27T13:58:00+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-27T14:47:33.356Z",
+      "created_at": "2026-12-27T14:47:33.356Z"
+    },
+    {
+      "id": 33765,
+      "source": "AI Post (TG)",
+      "title_en": "❗️BREAKING: Peter Thiel backs floating AI data centers at sea.Portland startup Panthalassa raised 140 million dollars this year in a round led by Peter Thiel to build untethered AI data centers that f",
+      "description_en": "❗️BREAKING: Peter Thiel backs floating AI data centers at sea.Portland startup Panthalassa raised 140 million dollars this year in a round led by Peter Thiel to build untethered AI data centers that float in the open ocean. Each node is roughly the size of two school buses and uses ocean waves to spin a turbine while seawater cools the AI chips inside and low Earth orbit satellites send the data back.According to The Guardian on December 24 its pilot node Ocean 3 just finished early trials near ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9243",
+      "image_url": null,
+      "pub_date": "2026-12-27T14:24:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-27T14:47:33.395Z",
+      "created_at": "2026-12-27T14:47:33.395Z"
     }
   ]
 }
