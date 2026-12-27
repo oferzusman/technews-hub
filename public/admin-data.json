@@ -1,9 +1,9 @@
 {
-  "total": 33737,
-  "translated": 33725,
+  "total": 33741,
+  "translated": 33729,
   "untranslated": 12,
-  "today": 12,
-  "week": 655,
+  "today": 16,
+  "week": 659,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -25,9 +25,9 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 2109,
-      "translated": 2107,
-      "lastDate": "2026-12-27T06:26:01+00:00"
+      "total": 2110,
+      "translated": 2108,
+      "lastDate": "2026-12-27T09:08:01+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -49,9 +49,9 @@
     },
     {
       "name": "Product Hunt",
-      "total": 1639,
-      "translated": 1639,
-      "lastDate": "2026-12-25T12:39:59.000Z"
+      "total": 1640,
+      "translated": 1640,
+      "lastDate": "2026-12-26T08:17:42.000Z"
     },
     {
       "name": "New Atlas",
@@ -72,16 +72,16 @@
       "lastDate": "2026-12-27T07:15:24+00:00"
     },
     {
+      "name": "Prompt AI News (TG)",
+      "total": 1273,
+      "translated": 1273,
+      "lastDate": "2026-12-27T08:54:22+00:00"
+    },
+    {
       "name": "The Verge AI",
       "total": 1272,
       "translated": 1272,
       "lastDate": "2026-12-25T12:00:00.000Z"
-    },
-    {
-      "name": "Prompt AI News (TG)",
-      "total": 1272,
-      "translated": 1272,
-      "lastDate": "2026-12-27T05:53:22+00:00"
     },
     {
       "name": "MarkTechPost",
@@ -91,9 +91,9 @@
     },
     {
       "name": "Backdoor (TG)",
-      "total": 989,
-      "translated": 986,
-      "lastDate": "2026-12-26T18:34:00+00:00"
+      "total": 990,
+      "translated": 987,
+      "lastDate": "2026-12-27T08:31:53+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-27T08:07:43.188Z"
+  "generatedAt": "2026-12-27T09:14:59.077Z"
 }
