@@ -1,20 +1,20 @@
 {
-  "total": 33774,
-  "translated": 33762,
+  "total": 33781,
+  "translated": 33769,
   "untranslated": 12,
-  "today": 49,
-  "week": 692,
+  "today": 56,
+  "week": 699,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3216,
-      "translated": 3216,
+      "total": 3218,
+      "translated": 3218,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 2992,
-      "translated": 2992,
+      "total": 2993,
+      "translated": 2993,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -25,9 +25,9 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 2112,
-      "translated": 2110,
-      "lastDate": "2026-12-27T14:24:01+00:00"
+      "total": 2113,
+      "translated": 2111,
+      "lastDate": "2026-12-27T17:07:01+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -37,8 +37,8 @@
     },
     {
       "name": "The Decoder",
-      "total": 1918,
-      "translated": 1918,
+      "total": 1920,
+      "translated": 1920,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
@@ -73,9 +73,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1276,
-      "translated": 1276,
-      "lastDate": "2026-12-27T15:10:15+00:00"
+      "total": 1277,
+      "translated": 1277,
+      "lastDate": "2026-12-27T18:10:22+00:00"
     },
     {
       "name": "The Verge AI",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-27T16:31:52.625Z"
+  "generatedAt": "2026-12-27T18:44:14.796Z"
 }
