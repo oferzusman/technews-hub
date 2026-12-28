@@ -735946,6 +735946,130 @@
       "priority": "hot",
       "fetchedAt": "2026-12-28T00:37:41.166Z",
       "created_at": "2026-12-28T00:37:41.166Z"
+    },
+    {
+      "id": 33795,
+      "source": "The Guardian AI",
+      "title_en": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "description_en": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US\nDonald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become law.\n“I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,” the US president wrote in a lengthy sta",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "image_url": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=140&quality=85&auto=format&fit=max&s=f090b2fe1d0d8cd95ecd49ba1fe5ce09",
+      "pub_date": "Mon, 28 Dec 2026 00:39:46 GMT",
+      "author": "Edward Helmore",
+      "categories": [
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "Trump administration",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/trump-administration"
+          }
+        },
+        {
+          "_": "China",
+          "$": {
+            "domain": "https://www.theguardian.com/world/china"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "Taiwan",
+          "$": {
+            "domain": "https://www.theguardian.com/world/taiwan"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "US Congress",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-congress"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-28T02:25:15.166Z",
+      "created_at": "2026-12-28T02:25:15.166Z"
+    },
+    {
+      "id": 33796,
+      "source": "AI Post (TG)",
+      "title_en": "🇺🇸 Washington’s power players are finding their way into the AI industry.More than 50 former government officials, intelligence chiefs and political figures have reportedly joined OpenAI and Anthrop",
+      "description_en": "🇺🇸 Washington’s power players are finding their way into the AI industry.More than 50 former government officials, intelligence chiefs and political figures have reportedly joined OpenAI and Anthropic.The list includes a former Federal Reserve chair, two former UK prime ministers and the former head of the NSA.Some of the most notable appointments:🤖 Anthropic:• Ben Bernanke — former Federal Reserve Chair, involved in oversight of the company’s trust structure.• Rishi Sunak — former UK Prime M",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9249",
+      "image_url": "https://cdn4.telesco.pe/file/mpQgxAgFxP0hkHrttFpfH06AGbOqgdcpNGMDyMp--r8xTDmdS9UEeJdYzz5hv7udm6EZAbcMu1jfcagbqwYdFqdQpCXJfB2OF6TwRubiLo5pxqLAXfkpnbp_dfGgW_JT5FG2V7PDObCpkAYRkVa8lsjt3jfBQw-r7yidp6qUPZh8DPy57ANxMzJa67jr1AzqkmaaC-RzLBqBKMtykG2iZRW47ITz7Yx_N_pJFZAqjsXI1kr7NjPt_CZp6XQklwsqcFhih61zdzkKCqJflh9EJJtr4_dInzWb_Wre0fzCiIN-eCScEj7aDxky534CzxHSFlhy-HDLtK8iPrtMUKyAHg.jpg",
+      "pub_date": "2026-12-28T02:15:11+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-28T02:25:22.088Z",
+      "created_at": "2026-12-28T02:25:22.088Z"
+    },
+    {
+      "id": 33797,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔑 Used Mistral's Vibe on November 3 or 4? Rotate your keysAn intruder got into a limited number of the coding assistant's temporary cloud sandboxes, which could've held GitHub code, uploaded files an",
+      "description_en": "🔑 Used Mistral's Vibe on November 3 or 4? Rotate your keysAn intruder got into a limited number of the coding assistant's temporary cloud sandboxes, which could've held GitHub code, uploaded files and session history. Mistral can't establish what was copied. Any token used in an affected workspace can outlive the sandbox, so revoke it at the issuer and check the account for weird activity. The customer notice is dated December 24.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1438",
+      "image_url": null,
+      "pub_date": "2026-12-28T01:14:55+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-28T02:25:22.429Z",
+      "created_at": "2026-12-28T02:25:22.429Z"
     }
   ]
 }
