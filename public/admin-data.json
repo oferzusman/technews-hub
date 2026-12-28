@@ -1,32 +1,32 @@
 {
-  "total": 33878,
-  "translated": 33858,
-  "untranslated": 20,
-  "today": 88,
-  "week": 660,
+  "total": 33889,
+  "translated": 33877,
+  "untranslated": 12,
+  "today": 99,
+  "week": 671,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3237,
-      "translated": 3236,
+      "total": 3240,
+      "translated": 3240,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 3000,
-      "translated": 3000,
+      "total": 3004,
+      "translated": 3004,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
       "name": "CNBC Tech",
-      "total": 2221,
-      "translated": 2221,
+      "total": 2222,
+      "translated": 2222,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
       "total": 2124,
-      "translated": 2121,
+      "translated": 2122,
       "lastDate": "2026-12-28T18:27:46+00:00"
     },
     {
@@ -37,8 +37,8 @@
     },
     {
       "name": "The Decoder",
-      "total": 1925,
-      "translated": 1924,
+      "total": 1926,
+      "translated": 1926,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
@@ -68,19 +68,19 @@
     {
       "name": "XOR Journal (TG)",
       "total": 1413,
-      "translated": 1407,
+      "translated": 1409,
       "lastDate": "2026-12-28T12:26:51+00:00"
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1285,
-      "translated": 1285,
-      "lastDate": "2026-12-28T17:34:51+00:00"
+      "total": 1286,
+      "translated": 1286,
+      "lastDate": "2026-12-28T20:35:22+00:00"
     },
     {
       "name": "The Verge AI",
       "total": 1276,
-      "translated": 1275,
+      "translated": 1276,
       "lastDate": "2026-12-28T15:13:10.000Z"
     },
     {
@@ -104,7 +104,7 @@
     {
       "name": "Hi, AI Russian (TG)",
       "total": 699,
-      "translated": 696,
+      "translated": 697,
       "lastDate": "2026-12-28T14:40:29+00:00"
     },
     {
@@ -128,7 +128,7 @@
     {
       "name": "Wylsacom Red (TG)",
       "total": 405,
-      "translated": 404,
+      "translated": 405,
       "lastDate": "2026-12-28T13:25:15+00:00"
     },
     {
@@ -139,9 +139,9 @@
     },
     {
       "name": "Habr (TG)",
-      "total": 327,
-      "translated": 326,
-      "lastDate": "2026-12-28T15:00:55+00:00"
+      "total": 328,
+      "translated": 327,
+      "lastDate": "2026-12-28T20:00:21+00:00"
     },
     {
       "name": "The Register",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-28T18:45:45.628Z"
+  "generatedAt": "2026-12-28T20:48:57.455Z"
 }
