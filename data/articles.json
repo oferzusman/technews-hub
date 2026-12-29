@@ -740135,6 +740135,197 @@
       "priority": "hot",
       "fetchedAt": "2026-12-29T17:44:03.403Z",
       "created_at": "2026-12-29T17:44:03.403Z"
+    },
+    {
+      "id": 33980,
+      "source": "Google AI Blog",
+      "title_en": "60 of our biggest announcements in 2026",
+      "description_en": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+      "pub_date": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "author": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "News from Google Team"
+        ],
+        "title": [
+          ""
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "categories": [
+        "AI",
+        "Gemini models",
+        "Gemini App",
+        "Search"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T18:55:57.570Z",
+      "created_at": "2026-12-29T18:55:57.570Z"
+    },
+    {
+      "id": 33981,
+      "source": "Google AI Blog",
+      "title_en": "The latest AI news we announced in December 2026",
+      "description_en": "Here are Google’s latest AI updates from December 2026",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+      "pub_date": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "author": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "News from Google Team"
+        ],
+        "title": [
+          ""
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "categories": [
+        "AI",
+        "Gemini models",
+        "Google Labs",
+        "Photos"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T18:55:57.570Z",
+      "created_at": "2026-12-29T18:55:57.570Z"
+    },
+    {
+      "id": 33982,
+      "source": "The Guardian AI",
+      "title_en": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+      "description_en": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks\nFive of the world’s most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence.\nThe incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of compani",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+      "image_url": "https://i.guim.co.uk/img/media/dc78004d494fd54b683c1575f0828645d8e13701/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0aeacc1d1898229d41c3c1c741ebbb1d",
+      "pub_date": "Tue, 29 Dec 2026 18:11:47 GMT",
+      "author": "Agence France-Presse",
+      "categories": [
+        {
+          "_": "House of Representatives",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/house-of-representatives"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Elon Musk",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/elon-musk"
+          }
+        },
+        {
+          "_": "Sam Altman",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/sam-altman"
+          }
+        },
+        {
+          "_": "Mark Zuckerberg",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/mark-zuckerberg"
+          }
+        },
+        {
+          "_": "Dario Amodei",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/dario-amodei"
+          }
+        },
+        {
+          "_": "US Congress",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-congress"
+          }
+        },
+        {
+          "_": "Datacenters – US",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/datacenters--us-"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "Democrats",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/democrats"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "US politics",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-politics"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T18:55:57.895Z",
+      "created_at": "2026-12-29T18:55:57.895Z"
+    },
+    {
+      "id": 33983,
+      "source": "Interesting Engineering",
+      "title_en": "Robot monitors 30-minute aerosol chemotherapy session to protect hospital staff",
+      "description_en": "A humanoid robot monitored a patient receiving aerosol chemotherapy for around half an hour while...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/china-humanoid-robot-chemotherapy-watch",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 18:10:40 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T18:55:58.353Z",
+      "created_at": "2026-12-29T18:55:58.353Z"
     }
   ]
 }
