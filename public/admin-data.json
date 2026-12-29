@@ -1,20 +1,20 @@
 {
-  "total": 33983,
-  "translated": 33971,
+  "total": 33997,
+  "translated": 33985,
   "untranslated": 12,
-  "today": 94,
-  "week": 629,
+  "today": 108,
+  "week": 643,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3253,
-      "translated": 3253,
+      "total": 3255,
+      "translated": 3255,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 3014,
-      "translated": 3014,
+      "total": 3017,
+      "translated": 3017,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -25,9 +25,9 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 2134,
-      "translated": 2132,
-      "lastDate": "2026-12-29T17:11:15+00:00"
+      "total": 2136,
+      "translated": 2134,
+      "lastDate": "2026-12-29T22:11:01+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -37,14 +37,14 @@
     },
     {
       "name": "The Decoder",
-      "total": 1932,
-      "translated": 1932,
+      "total": 1933,
+      "translated": 1933,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
       "name": "The Guardian AI",
-      "total": 1809,
-      "translated": 1809,
+      "total": 1811,
+      "translated": 1811,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
@@ -67,26 +67,26 @@
     },
     {
       "name": "XOR Journal (TG)",
-      "total": 1416,
-      "translated": 1412,
-      "lastDate": "2026-12-29T15:37:19+00:00"
+      "total": 1417,
+      "translated": 1413,
+      "lastDate": "2026-12-29T21:10:02+00:00"
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1294,
-      "translated": 1294,
-      "lastDate": "2026-12-29T17:30:18+00:00"
+      "total": 1295,
+      "translated": 1295,
+      "lastDate": "2026-12-29T20:31:17+00:00"
     },
     {
       "name": "The Verge AI",
-      "total": 1280,
-      "translated": 1280,
-      "lastDate": "2026-12-29T13:57:14.000Z"
+      "total": 1281,
+      "translated": 1281,
+      "lastDate": "2026-12-29T22:44:41.000Z"
     },
     {
       "name": "MarkTechPost",
-      "total": 1028,
-      "translated": 1028,
+      "total": 1029,
+      "translated": 1029,
       "lastDate": "Wed, 30 Sep 2026 21:30:08 +0000"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-29T20:22:01.100Z"
+  "generatedAt": "2026-12-29T23:10:45.433Z"
 }
