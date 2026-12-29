@@ -738419,6 +738419,25 @@
       "priority": "hot",
       "fetchedAt": "2026-12-29T03:16:26.823Z",
       "created_at": "2026-12-29T03:16:26.823Z"
+    },
+    {
+      "id": 33905,
+      "source": "Interesting Engineering",
+      "title_en": "Anthropic removes hidden Claude Desktop module after privacy backlash over device checks",
+      "description_en": "Anthropic has disabled a device-inspection test in its Claude Desktop software after a privacy backlash,...",
+      "title_he": "אנתרופיק הסרה מודול סתום מ-Claude Desktop לאחר זעקת פרטיות על בדיקות התקן",
+      "description_he": "אנתרופיק החליטה להשבית תכונת בדיקה של התקנים שהוסתרה ב-Claude Desktop שלה, אחרי שהקהילה התרגזה בגלל חדירה לפרטיות המשתמשים. המחברת העלתה על הדיון חשדות שהאפליקציה בודקת מידע על המכשיר ללא הסכמה ברורה, וזה היה צריך תקבול מיידי מהחברה. זה עוד פעם מראה כמה חשוב לשמור על שקיפות כשמדובר בנתונים אישיים, במיוחד בעולם ה-AI.",
+      "link": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 03:29:51 +0000",
+      "author": "Neetika Walter",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": true,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T03:39:56.795Z",
+      "created_at": "2026-12-29T03:39:56.795Z"
     }
   ]
 }
