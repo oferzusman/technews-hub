@@ -738997,6 +738997,1144 @@
       "priority": "hot",
       "fetchedAt": "2026-12-29T11:17:32.574Z",
       "created_at": "2026-12-29T11:17:32.574Z"
+    },
+    {
+      "id": 33930,
+      "source": "The Verge AI",
+      "title_en": "PlayStation has been training AI on your personal data for months",
+      "description_en": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 202",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "image_url": null,
+      "pub_date": "2026-12-29T13:57:14.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:43:59.008Z",
+      "created_at": "2026-12-29T17:43:59.008Z"
+    },
+    {
+      "id": 33931,
+      "source": "The Verge AI",
+      "title_en": "Claude’s office suite is a logical step toward workplace slopification",
+      "description_en": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "image_url": null,
+      "pub_date": "2026-12-29T13:00:00.000Z",
+      "author": "Allison Johnson",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:43:59.008Z",
+      "created_at": "2026-12-29T17:43:59.008Z"
+    },
+    {
+      "id": 33932,
+      "source": "The Verge AI",
+      "title_en": "A guide to Congress’ big plans for Big Tech",
+      "description_en": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.\nThe election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "image_url": null,
+      "pub_date": "2026-12-29T13:00:00.000Z",
+      "author": "Lauren Feiner",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:43:59.009Z",
+      "created_at": "2026-12-29T17:43:59.009Z"
+    },
+    {
+      "id": 33933,
+      "source": "The Verge AI",
+      "title_en": "Anthropic removes Claude feature that silently scanned your devices",
+      "description_en": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications,",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "image_url": null,
+      "pub_date": "2026-12-29T11:11:29.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:43:59.009Z",
+      "created_at": "2026-12-29T17:43:59.009Z"
+    },
+    {
+      "id": 33934,
+      "source": "The Decoder",
+      "title_en": "Hacker steals code from two of Google's Gemini AI models",
+      "description_en": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks.\nThe article Hacker steals code from two of Google's Gemini AI models appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 17:35:23 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:43:59.707Z",
+      "created_at": "2026-12-29T17:43:59.707Z"
+    },
+    {
+      "id": 33935,
+      "source": "The Decoder",
+      "title_en": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "description_en": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust.\nThe article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 14:02:07 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:43:59.707Z",
+      "created_at": "2026-12-29T17:43:59.707Z"
+    },
+    {
+      "id": 33936,
+      "source": "The Guardian AI",
+      "title_en": "Beyond the UK, 1975 was also a landmark year | Brief letters",
+      "description_en": "Making history | Manual labour | On occasion | With relish | Annual downers\nHelen McCarthy is right to highlight 1975 as a watershed year (The best year, 23 December), but wrong to focus so narrowly on Britain. That year also saw US power humbled in Vietnam while Portugal’s democratic revolt broadened into a revolutionary social struggle. There are many reasons, both national and international, to consider 1975 as the highest tide, so far, of humanity’s social progress.\r\n \n\r\n Julian Wells\r\n \n\r\n ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/in-the-wider-world-beyond-the-uk-1975-was-also-a-landmark-year",
+      "image_url": "https://i.guim.co.uk/img/media/84d41f7fe2b2bdd843164a2792c9636ea82886f4/896_0_6404_5123/master/6404.jpg?width=140&quality=85&auto=format&fit=max&s=008d8e14c651544166da2850d1151fad",
+      "pub_date": "Tue, 29 Dec 2026 17:23:37 GMT",
+      "author": "Guardian Staff",
+      "categories": [
+        {
+          "_": "US foreign policy",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-foreign-policy"
+          }
+        },
+        {
+          "_": "Vietnam",
+          "$": {
+            "domain": "https://www.theguardian.com/world/vietnam"
+          }
+        },
+        {
+          "_": "Portugal",
+          "$": {
+            "domain": "https://www.theguardian.com/world/portugal"
+          }
+        },
+        {
+          "_": "Margaret Thatcher",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/margaretthatcher"
+          }
+        },
+        {
+          "_": "Construction industry",
+          "$": {
+            "domain": "https://www.theguardian.com/business/construction"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "New year",
+          "$": {
+            "domain": "https://www.theguardian.com/lifeandstyle/new-year"
+          }
+        },
+        {
+          "_": "Food",
+          "$": {
+            "domain": "https://www.theguardian.com/food/food"
+          }
+        },
+        {
+          "_": "Transport",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/transport"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:00.688Z",
+      "created_at": "2026-12-29T17:44:00.688Z"
+    },
+    {
+      "id": 33937,
+      "source": "The Guardian AI",
+      "title_en": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "description_en": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’\nScientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack.\nInflammation damages the heart by destabilising blood vessel walls, stiffening cardiac muscle and disrupting normal blood flow. But it currently goes undetected in millions of people worldwide.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "image_url": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7c8d66cb4de3a630aa9da826401efa7f",
+      "pub_date": "Tue, 29 Dec 2026 17:00:03 GMT",
+      "author": "Andrew Gregory Health editor",
+      "categories": [
+        {
+          "_": "Heart attack",
+          "$": {
+            "domain": "https://www.theguardian.com/society/heart-attack"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Society",
+          "$": {
+            "domain": "https://www.theguardian.com/society/society"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Heart disease",
+          "$": {
+            "domain": "https://www.theguardian.com/society/heart-disease"
+          }
+        },
+        {
+          "_": "Medical research",
+          "$": {
+            "domain": "https://www.theguardian.com/science/medical-research"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:00.688Z",
+      "created_at": "2026-12-29T17:44:00.688Z"
+    },
+    {
+      "id": 33938,
+      "source": "The Guardian AI",
+      "title_en": "Big tech backlash, and even more datacenters: predictions for 2027",
+      "description_en": "Expect Congress to try to rein in America’s tech barons, more companies to adopt AI, and OpenAI to go public\n\nThis was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here.\n\nToday in tech, we’re talking about what might happen in 2027.\n***\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
+      "image_url": "https://i.guim.co.uk/img/media/11db79cfa93a229b7abb801fe12ea8aa6f6e2f32/1_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=b18c37ac027a17c29a85d6f83eeaaa5b",
+      "pub_date": "Tue, 29 Dec 2026 16:29:11 GMT",
+      "author": "Blake Montgomery",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:00.688Z",
+      "created_at": "2026-12-29T17:44:00.688Z"
+    },
+    {
+      "id": 33939,
+      "source": "The Guardian AI",
+      "title_en": "Google says hackers stole code linked to Gemini AI models over Christmas",
+      "description_en": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says\nGoogle has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack.\nThe tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas Day. They ⁠stole copies of code from two of its widely available AI ⁠models, Gemini 4 Hydrogen and Gemini 4 ​Carbon.\n Continue read",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "image_url": "https://i.guim.co.uk/img/media/62d2067f3b73d2faa6ae4e2941364d1e5d9fbb89/766_0_5001_4002/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=57ac0498c8276ac8af5f1b40742b6a21",
+      "pub_date": "Tue, 29 Dec 2026 16:12:23 GMT",
+      "author": "Dan Milmo and Edward Helmore",
+      "categories": [
+        {
+          "_": "Google",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/google"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "Alphabet",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/alphabet"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Internet",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/internet"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:00.688Z",
+      "created_at": "2026-12-29T17:44:00.688Z"
+    },
+    {
+      "id": 33940,
+      "source": "The Guardian AI",
+      "title_en": "Black Box: The Chatbots | 14 Days | Episode 2",
+      "description_en": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year, he got a prompt on his phone that his wife, Rachel, believes changed their lives forever. It was from Google, inviting him to try the company’s AI chatbot, Gemini.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
+      "image_url": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+      "pub_date": "Tue, 29 Dec 2026 14:00:53 GMT",
+      "author": "Presented by Michael Safi ; produced by George McDonagh and Alex Atack ; additional production by Nicola Alexandrou and Tom Silverstone ; music by Rudi Zygadlo ; sound design by Brian McNamara ; executive producer Joshua Kelly . Video produced by Nada Smiljanic , graphics by Natalie Gegan",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Chatbots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatbots"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:00.688Z",
+      "created_at": "2026-12-29T17:44:00.688Z"
+    },
+    {
+      "id": 33941,
+      "source": "The Guardian AI",
+      "title_en": "Misinformation quickly circulates online in hours after US attack on Cuba",
+      "description_en": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes\nMisinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags and wearing identical white T-shirts that said “Libertad”.\n“Thank you [Donald Trump] and [Marco Rubi",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "image_url": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=140&quality=85&auto=format&fit=max&s=e39a524d19995414936472219774247c",
+      "pub_date": "Tue, 29 Dec 2026 13:00:54 GMT",
+      "author": "Dara Kerr",
+      "categories": [
+        {
+          "_": "Cuba",
+          "$": {
+            "domain": "https://www.theguardian.com/world/cuba"
+          }
+        },
+        {
+          "_": "Americas",
+          "$": {
+            "domain": "https://www.theguardian.com/world/americas"
+          }
+        },
+        {
+          "_": "Caribbean",
+          "$": {
+            "domain": "https://www.theguardian.com/world/caribbean"
+          }
+        },
+        {
+          "_": "Social media",
+          "$": {
+            "domain": "https://www.theguardian.com/media/social-media"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:00.688Z",
+      "created_at": "2026-12-29T17:44:00.688Z"
+    },
+    {
+      "id": 33942,
+      "source": "Interesting Engineering",
+      "title_en": "US firm brings 1.54-million-ton floating LNG plant back to life after turbine failure",
+      "description_en": "The US has recently restarted its massive 1.54-million-ton (1.4-million-metric-ton) floating liquefied natural gas (LNG) unit...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/us-brings-floating-lng-plant-back-to-life",
+      "image_url": "https://www.youtube.com/embed/ItttbRa5x4Q",
+      "pub_date": "Tue, 29 Dec 2026 16:09:16 +0000",
+      "author": "Georgina Jedikovska",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:01.072Z",
+      "created_at": "2026-12-29T17:44:01.072Z"
+    },
+    {
+      "id": 33943,
+      "source": "Interesting Engineering",
+      "title_en": "Heavy ground robot gains automated launcher for rockets reaching up to 6.2 miles",
+      "description_en": "Ukrainian Armor has equipped its Protector ground robot with an automated launcher that can take...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/protector-ground-robot-sivalka-rocket-launcher",
+      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/oar1.jpg",
+      "pub_date": "Tue, 29 Dec 2026 15:44:19 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:01.073Z",
+      "created_at": "2026-12-29T17:44:01.073Z"
+    },
+    {
+      "id": 33944,
+      "source": "Interesting Engineering",
+      "title_en": "Scientists use new protocol for efficient, cheaper detection of quantum coherence",
+      "description_en": "A new protocol to detect quantum coherence, developed by researchers at the University of Granada...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/efficient-protocol-detect-quantum-coherence",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 14:39:00 +0000",
+      "author": "Ameya Paleja",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.073Z",
+      "created_at": "2026-12-29T17:44:01.073Z"
+    },
+    {
+      "id": 33945,
+      "source": "Interesting Engineering",
+      "title_en": "US Navy expands at-sea 3D printing to cut equipment repair and supply delays",
+      "description_en": "The U.S. Navy is adding new capabilities to support warships and Marines to make specific...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/us-navy-sea-3d-printing-equipment",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 14:24:24 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.073Z",
+      "created_at": "2026-12-29T17:44:01.073Z"
+    },
+    {
+      "id": 33946,
+      "source": "Tom's Hardware",
+      "title_en": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressings that damages discs’ encryption keys",
+      "description_en": "Widespread reports of PS3 error 80010514 may be related to a latent manufacturing flaw in early game pressings. Some games released before 2010 fail to run even when in seemingly perfect condition. Affected discs still work on jailbroken consoles, indicating that damaged encryption key data on discs may be responsible.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/MKJyPDu9es4p7x78umHm6A-1920-80.jpg",
+      "pub_date": "Tue, 29 Dec 2026 16:45:00 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Retro Gaming",
+        "Video Games"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:01.729Z",
+      "created_at": "2026-12-29T17:44:01.729Z"
+    },
+    {
+      "id": 33947,
+      "source": "Tom's Hardware",
+      "title_en": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
+      "description_en": "Thieves in South Korea are increasingly targeting used PC components, and even stealing SSDs, GPUs, and memory from machines on the factory floor.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/dAQ6ieKbFEfyJGBynUphkb-1920-80.jpg",
+      "pub_date": "Tue, 29 Dec 2026 16:06:35 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "RAM",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:01.729Z",
+      "created_at": "2026-12-29T17:44:01.729Z"
+    },
+    {
+      "id": 33948,
+      "source": "Tom's Hardware",
+      "title_en": "Razer Barracuda V2 Pro review: Even more portable",
+      "description_en": "Razer's Barracuda V2 Pro is a wireless headset with simultaneous audio, built-in and detachable mics, ANC, 70 hours of battery life, and a foldable design.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/peripherals/gaming-headsets/razer-barracuda-v2-pro-review",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ozpTgVC8YHGUNUBvhUB5Kh-1920-80.jpg",
+      "pub_date": "Tue, 29 Dec 2026 16:00:00 +0000",
+      "author": " Sarah Jacobsson Purewal ",
+      "categories": [
+        "Gaming Headsets",
+        "Peripherals",
+        "Headphones and Headsets"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:01.729Z",
+      "created_at": "2026-12-29T17:44:01.729Z"
+    },
+    {
+      "id": 33949,
+      "source": "Tom's Hardware",
+      "title_en": "LG teases the world's lightest 3.46-pound 17-inch RTX 5060 laptop",
+      "description_en": "The LG gram Pro 17-inch is light for a laptop with discrete graphics, but a few details remain unknown.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ojBFoEW8D37bjiBSPU9VEd-1920-80.png",
+      "pub_date": "Tue, 29 Dec 2026 15:25:41 +0000",
+      "author": " Monica J White ",
+      "categories": [
+        "Gaming Laptops",
+        "Laptops"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.729Z",
+      "created_at": "2026-12-29T17:44:01.729Z"
+    },
+    {
+      "id": 33950,
+      "source": "Tom's Hardware",
+      "title_en": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
+      "description_en": "A tool-assisted speedrun uncovered a new arbitrary code execution method in 'Super Mario Bros.,' letting players inject 6502 instructions with controller inputs alone. Hobbyists are now using the exploit to run neural networks, miniature language models, 'Pong,' and 'DOOM' in the 1985 classic.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/y6X3ZFtxwtHm3ruUynixFM-1920-80.jpg",
+      "pub_date": "Tue, 29 Dec 2026 14:46:22 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Programming",
+        "Software"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.729Z",
+      "created_at": "2026-12-29T17:44:01.729Z"
+    },
+    {
+      "id": 33951,
+      "source": "Tom's Hardware",
+      "title_en": "Silicon Power’s 4TB PCIe 4.0 SSD is now less than $0.12 cents per GB – at almost $100 off, it’s one of the best deals available for a 4TB PCIe 4.0 M.2 SSD",
+      "description_en": "The Silicon Power 4TB UD90 PCIe 4.0 SSD is only 11.5 cents per GB at Newegg. It's a great option for anyone who doesn't need the fastest (or most expensive) drive.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/silicon-powers-4tb-pcie-4-0-ssd-is-now-less-than-usd0-12-cents-per-gb-at-almost-usd100-off-its-one-of-the-best-deals-available-for-a-4tb-pcie-4-0-m-2-ssd",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yUckiaDdb8dc75yA27NaFF-1920-80.png",
+      "pub_date": "Tue, 29 Dec 2026 14:45:46 +0000",
+      "author": " Joe Shields ",
+      "categories": [
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.729Z",
+      "created_at": "2026-12-29T17:44:01.729Z"
+    },
+    {
+      "id": 33952,
+      "source": "Tom's Hardware",
+      "title_en": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers",
+      "description_en": "Anthropic, OpenAI, and other tech companies are spending hundreds of thousands of dollars on people who will help make their data centers more acceptable to surrounding communities.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/zJ9ZuTa8TZQqPgypFTN5Kf-1920-80.png",
+      "pub_date": "Tue, 29 Dec 2026 14:15:49 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.729Z",
+      "created_at": "2026-12-29T17:44:01.729Z"
+    },
+    {
+      "id": 33953,
+      "source": "Tom's Hardware",
+      "title_en": "China plans to ban Bitcoin mining hardware production, sales, and storage",
+      "description_en": "Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/utQMXssZWExxsFnoYVBQL-1920-80.png",
+      "pub_date": "Tue, 29 Dec 2026 13:21:23 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Cryptomining",
+        "Tech Industry",
+        "Cryptocurrency"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.729Z",
+      "created_at": "2026-12-29T17:44:01.729Z"
+    },
+    {
+      "id": 33954,
+      "source": "Tom's Hardware",
+      "title_en": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
+      "description_en": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/PvpWCpZWGcvPXtMXsvqqR9-1920-80.jpg",
+      "pub_date": "Tue, 29 Dec 2026 13:00:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.730Z",
+      "created_at": "2026-12-29T17:44:01.730Z"
+    },
+    {
+      "id": 33955,
+      "source": "Tom's Hardware",
+      "title_en": "Asus, Acer, and MSI inventories rocket as they seek to protect themselves from price rises",
+      "description_en": "Taiwan’s biggest PC brands have been stockpiling components to ensure they have enough parts to assemble laptops and desktops for the markets they serve. At the same time, the PCs they market are becoming less affordable and are experiencing double-digit sales declines.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/QvuzD2prAwEvyhMWMr7uGk-1920-80.jpg",
+      "pub_date": "Tue, 29 Dec 2026 12:42:51 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.730Z",
+      "created_at": "2026-12-29T17:44:01.730Z"
+    },
+    {
+      "id": 33956,
+      "source": "Tom's Hardware",
+      "title_en": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU",
+      "description_en": "Japanese researchers propose HBM-like memory cubes that offer 84GB capacity and 3.1 TB/s bandwidth.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/aDEAmVi3pcFRmSawYv6EWD-1920-80.jpg",
+      "pub_date": "Tue, 29 Dec 2026 12:30:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "DRAM",
+        "PC Components",
+        "RAM"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.730Z",
+      "created_at": "2026-12-29T17:44:01.730Z"
+    },
+    {
+      "id": 33957,
+      "source": "Tom's Hardware",
+      "title_en": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000",
+      "description_en": "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea could become a major GPU diversion route.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/pGi3sQCwMEmSdVtHhicVDV-1920-80.jpg",
+      "pub_date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "author": " Kunal Khullar ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:01.730Z",
+      "created_at": "2026-12-29T17:44:01.730Z"
+    },
+    {
+      "id": 33958,
+      "source": "CNBC Tech",
+      "title_en": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+      "description_en": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 16:16:00 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:01.738Z",
+      "created_at": "2026-12-29T17:44:01.738Z"
+    },
+    {
+      "id": 33959,
+      "source": "CNBC Tech",
+      "title_en": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "description_en": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 16:12:58 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:01.738Z",
+      "created_at": "2026-12-29T17:44:01.738Z"
+    },
+    {
+      "id": 33960,
+      "source": "CNBC Tech",
+      "title_en": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "description_en": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 16:11:44 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:01.738Z",
+      "created_at": "2026-12-29T17:44:01.738Z"
+    },
+    {
+      "id": 33961,
+      "source": "CNBC Tech",
+      "title_en": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "description_en": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "image_url": null,
+      "pub_date": "Tue, 29 Dec 2026 15:55:32 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:01.738Z",
+      "created_at": "2026-12-29T17:44:01.738Z"
+    },
+    {
+      "id": 33962,
+      "source": "Backdoor (TG)",
+      "title_en": "Claude теперь проверяет наличие VPN у юзеров — в приложении на Android нашли скрытую фичу. Разрабы раскрыли следующее:• Claude чекает VPN и прокси.• Уникальный идентификатор устройства.• Наличие root-",
+      "description_en": "Claude теперь проверяет наличие VPN у юзеров — в приложении на Android нашли скрытую фичу. Разрабы раскрыли следующее:• Claude чекает VPN и прокси.• Уникальный идентификатор устройства.• Наличие root-прав.• Запуск приложения в эмуляторе.Ранее Anthropic уже призналась, что собирала данные юзеров на iPhone и Android. Правда, сами сведения, которые шли на серверы компании, раскрывать не стали.Официальная причина — борьба с перепродажей аккаунтов юзерам из неподдерживаемых стран.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34401",
+      "image_url": "https://cdn4.telesco.pe/file/gLIHS-Yzy-ojDwo5o5xhFuA7jxF8hN7JOBgK_o_xF1GAGLDzNX_IoJAi1yuqw_qAloo9WVvI0xU3Spt5t5gjmBZ8Zjh7cNtDjsyg3bUdbUnlx89NQpzjw5JD0b38bydw5m_Vtx9NRHX2WHgRnh664V4JJMlxlbncJEraExfEJY-i-pdOlQPAd-xjKNdE77mg59bTNRHjuIyKrNdKRTKUFy6n9RTcztc0jhUI41yvn4ga5Rbh9NBWBnyzehqW1Wjnjtm8XnmvgwWE5IxWnpOipDAERh3-jXPpR6SBHqlF57AISb_uIn6kZ16Ml0CGbFAPIShG3c-qxM8iSBBtVBPj7Q.jpg",
+      "pub_date": "2026-12-29T11:57:19+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.513Z",
+      "created_at": "2026-12-29T17:44:02.513Z"
+    },
+    {
+      "id": 33963,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Лимиты Codex снова сбросят завтра — OpenAI готовит очередной ресет в ночь на 30 декабря.Вайбкодеры, празднуем.👍 Бэкдор",
+      "description_en": "⚡️ Лимиты Codex снова сбросят завтра — OpenAI готовит очередной ресет в ночь на 30 декабря.Вайбкодеры, празднуем.👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34405",
+      "image_url": "https://cdn4.telesco.pe/file/Vsj-HQi7tbOuCl60tdvrHM8pqghm9RW3hQiUTaiJ7eqABsicxE53294cmya6RrJr8GpPckASq_magrZrh1ZOdbxyUU8STObsNvMfke_aB4ESni2hJSsVGH28KIUjR5vkyytVO3fw9Km-p68WS-YRzTsoPGen1Fu0LcCD4nq2pFBStEaKgS2C5sq6rZS6d7XIoH5E3HaXkGbRFI0JCFc32PjmxGX10K_k2H8AYuYQg7XtRNVPMbeinfDsMLKpTsCIr7QaZ43dqlYB9bmoAIwbK8Nt1T0xxr1qDuzEuySFTgH6cex-ky62OySHIaHKfaGr4PWKWQK32ldMoVhHtphpCg.jpg",
+      "pub_date": "2026-12-29T13:34:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.513Z",
+      "created_at": "2026-12-29T17:44:02.513Z"
+    },
+    {
+      "id": 33964,
+      "source": "Backdoor (TG)",
+      "title_en": "Нейронка Дурова обогнала DeepSeek, Qwen и GLM — Telegram ворвался на первое место в трендах Hugging Face сразу во всех категориях.TinyASR — крошечная нейросеть для перевода речи в текст, которую Teleg",
+      "description_en": "Нейронка Дурова обогнала DeepSeek, Qwen и GLM — Telegram ворвался на первое место в трендах Hugging Face сразу во всех категориях.TinyASR — крошечная нейросеть для перевода речи в текст, которую Telegram обучил для собственных приложений. И характеристики у неё зверские:• Поддерживает 75 языков. Пакет с русским, английским и украинским весит всего 32 МБ;• По тестам разработчиков, на русском ошибается вдвое реже встроенной диктовки Apple и Google ML Kit;• На Galaxy Z Fold7 способна расшифровать ч",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34407",
+      "image_url": "https://cdn4.telesco.pe/file/FQ_9URKrOHdRX5vFj8iNFtDzZJc1YUQmN4ndQzd9w8YSfuRPbhFG-Bma2XEOp4STnrUnNjIujGzcwe3Nz2YbH98-Wh1djrKG25O4cCfccFLZKR0M3dfJAJC0foFja4JPU3-nn6aU4KCWwptD8jdBXHSGBrT8-YIqrwt0chLfBE5cuySkmX8HxiCyA_kMDCF3acIKiW3Oyu7_BejOfdQ7LJ8zt9J8lr461c5_8ukvjqjDH9wfPuAURWQy3aSAEvvxpW6cVZEGxhSTcc0EmF9kK1eGj3mnqiEh_yWuLNgpQMCHSP-qJC8eAW255ijHbAh_N4ZPSyOjxgU-SvLCMhLpdw.jpg",
+      "pub_date": "2026-12-29T14:26:20+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.513Z",
+      "created_at": "2026-12-29T17:44:02.513Z"
+    },
+    {
+      "id": 33965,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Хакер украл у Google код сразу двух мощнейших нейросетей — Gemini 4 Hydrogen и Carbon. Хакер прямо на Рождество пробрался в облако, где Google тестирует свои нейронки.Самое интересное, что Google п",
+      "description_en": "⚡️ Хакер украл у Google код сразу двух мощнейших нейросетей — Gemini 4 Hydrogen и Carbon. Хакер прямо на Рождество пробрался в облако, где Google тестирует свои нейронки.Самое интересное, что Google подробно расписала, до каких данных хакер не добрался. Среди них даже секретные модели следующего поколения, а вот про утечку весов — ни слова.Если хакер утащил и веса, то на достаточно мощном железе можно будет запустить собственную копию Gemini без подписок, лимитов и оплаты за токены.Обновляем Hug",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34410",
+      "image_url": "https://cdn4.telesco.pe/file/rra2s79dsaURlE-dEKZozHxCojhEo2pQqHalDGJLxxMT6wonOzxu27AKyINpnr3WVIyI9y5DSKyIyZ13IHy6HKZ7BiwSyhlxQH5-8syHSZLvlj_p0vDMBf61glhZHpzp2VmVfJmjPIV2ua3bzxQst-8NKBeWT6iTyfoc4xELzhpVzAWIv1XrR0-U47WFuKVhCZdXnbAIlk0G8PdiSOgBZ0JMENrhT2TKsI5EHUdwyaLb-k_9BcxT_o6xAcbNeztTSPXpdPrsLur__gpplXx-0O_aB5PLaw-9SwIh2aHbChrQLY3K7ynYKwi0Xqt60mFWF4rxVXbvLAOCALURgRaG4Q.jpg",
+      "pub_date": "2026-12-29T15:42:31+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.513Z",
+      "created_at": "2026-12-29T17:44:02.513Z"
+    },
+    {
+      "id": 33966,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "AirPods Pro 3 могут пожирать память вашего iPhoneПользователи актуальных AirPods Pro столкнулись с багом, который заставляет их айфон думать, что новая прошивка для наушников доступна, даже если она у",
+      "description_en": "AirPods Pro 3 могут пожирать память вашего iPhoneПользователи актуальных AirPods Pro столкнулись с багом, который заставляет их айфон думать, что новая прошивка для наушников доступна, даже если она уже была установлена.Система постоянно подгружает обновление размером 18 МБ и пытается прошить AirPods, однако те отклоняют действие. Из-за этого файлы копятся в памяти смартфона, аномально увеличивая раздел «Системных данных». У некоторых он достигал 130 ГБ.Отмечается, что сейчас проблема решается, ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37892",
+      "image_url": "https://cdn4.telesco.pe/file/At6vswpgkUu1Jysj1M-s3mIY64yNddHM3C5ujn3eDTYOvYtgs9_pjUaYpiubvmaz34HhNvx3DBSDetnq_e1afpejyP2SFtB1AfLtSW108sbDjFH-tVNIFppuaAWQ2lrT70Ny03hIKeqwkBxXoOH0RsTEM5MaWcnfdshJ96qdvvIWdxZUCIcCgjR3HnZJlBCjqTyuMOr2MOz22qURgmY8EfHLIBdOC1QKwIVTY-FHFaRLCf60Er9_ZI-fR_RetXnftkCMKlCj9sbKd5PSFHx540IPKJooQcDtyvLowxyqLQn9UDB42FeqwKu5tIw1J-aZzXUAD-4Mdw1Dcd2qZDml9Q.jpg",
+      "pub_date": "2026-12-29T11:31:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.551Z",
+      "created_at": "2026-12-29T17:44:02.551Z"
+    },
+    {
+      "id": 33967,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Anthropic поймали на слежке за пользователями — компания признала вину и пообещала отключить трекерыКитайский разработчик под ником WildVariable01 обнаружил в десктопном клиенте Claude скрытый модуль,",
+      "description_en": "Anthropic поймали на слежке за пользователями — компания признала вину и пообещала отключить трекерыКитайский разработчик под ником WildVariable01 обнаружил в десктопном клиенте Claude скрытый модуль, который автоматом заводился через 30 секунд после запуска приложения и пылесосил данные с его компьютера.Суммарно программист смог отследить 153 системных запроса, за которые Claude успел записать характеристики его железа, серийники материнской платы, видеокарты и процессора. Кроме того, в логах ф",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37893",
+      "image_url": "https://cdn4.telesco.pe/file/BpQ3O1Yo7O82nG478zk3T6vf742L34Glb5_9YTTqpcO9rNeKjmaOeetbCLb2KPQoD0ovezQeQXsSDLyYfrGcIHicvnYD0q-u5GYtiW3GPx5Tlhb70OxD8qQJhOc2hXQ71LjXTFPY4olz58DwSClCMRZXtjoNXvURUm9lNYzztsjSVGWkp_9IbUB5YIPL24PhivmWhH0mId4zUOUlUfl-oWDHGmQVfktxqSkjlU-fBe_S2WnVBcBO2Vy1Hsm24W_oMg0Rale4MGR0U-MmZveow4NV3ae2qswres14oQ4iV9MThYRAhCO5IQ2N9CEnnPu5rIOGrjMVA5t3DgATAJeAYA.jpg",
+      "pub_date": "2026-12-29T12:29:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.552Z",
+      "created_at": "2026-12-29T17:44:02.552Z"
+    },
+    {
+      "id": 33968,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Вайбкодинг — прошлый век, пришло время вайбинжинирингаШэньчжэньский стартап iterX AI представил настольный «принтер» A1 для изготовления печатных плат с помощью ИИ.Предполагается, что глубокие познани",
+      "description_en": "Вайбкодинг — прошлый век, пришло время вайбинжинирингаШэньчжэньский стартап iterX AI представил настольный «принтер» A1 для изготовления печатных плат с помощью ИИ.Предполагается, что глубокие познания в микроэлектронике пользователю не потребуются: фирменная нейронка по вашему текстовому запросу сможет сама накидать проект печатной платы, а уже iterX A1 выдаст готовое изделие.«Принтер», впрочем, никаким принтером не является — это очень компактный ЧПУ-станок размером 25 × 34 × 30 см, который вы",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37894",
+      "image_url": "https://cdn4.telesco.pe/file/Vq-5URegtwPdfXosoFLVodReuuX6o-xJTELecVt_cMBxc_LwBay2hZVyf3zDtr3oQQosOWJkg2JC1vskJSPZNGt64LUKewA_gXU4WsUWxINbCiSKxh8AeEaqmAbn0AJBNPCUkLXfuSiMdNcIgUCr_aRfWEzQaucQ0_Cxol3p7og2EnnaGMpkwWCd2ZBj07vQM6_eJ45pTQRn4Qc4hpvC7jnVB8_MoNhCF1NWuZkh9eI1FAhRcUz3UH5tk-LXlfh_EZrbrFWtZbpBwJHn2wm36057N7n50c90l1FNWZ9wKasEXCkumTfo0GRhT9bghh7EDcZO3gjCUNbqkJjzUWg9HQ.jpg",
+      "pub_date": "2026-12-29T13:29:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.552Z",
+      "created_at": "2026-12-29T17:44:02.552Z"
+    },
+    {
+      "id": 33969,
+      "source": "Wylsacom Red (TG)",
+      "title_en": "Хакер украл у Google код двух моделей Gemini 4  Успешная атака на серваки Google состоялась 24 и 25 декабря, — сообщает компания. Он пробрался в закрытую тестовую среду, где размещались Gemini 4 Hydro",
+      "description_en": "Хакер украл у Google код двух моделей Gemini 4  Успешная атака на серваки Google состоялась 24 и 25 декабря, — сообщает компания. Он пробрался в закрытую тестовую среду, где размещались Gemini 4 Hydrogen и Gemini 4 Carbon. Злоумышленник смог получить копии кода этих моделей.Получилось это у хакера благодаря «уязвимости, связанной с учётными данными сотрудников». Видимо, где-то достал логин с паролем. Ну или там было защищено всё на уровне admin/admin.Что наворотил злоумышленник — неизвестно. Слу",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/Wylsared/37900",
+      "image_url": "https://cdn4.telesco.pe/file/K97f3ImLGf-vbB8iUn3v_3sGr2JcUP_X7GeMgXDslUvnR2gu2MSBBYjWad1i7eeD7vG5EUY-2n5Hv9THSc8Od4Cw_l_GHNxRqIwjhU6Bl91rZX8_Fz196j-EAGbCCepU0l8ak3NB55RiLc6vF1J93auo9VlyvwB3fVn8dsAk70qdR2Za1EPK0D-f7dK6DZDZvNVtXmwExvv_2uNnEhfw1HZTwnjyvhrHPM3b8OWG1tp0jLRhusxcs93ciTxSWgu1t-yGGPslWwiqD2FD1iL5wnp8BlG3daY6nwXWddHWk14YzgdDYPZAXq1WITfx_zCjGdpAVEqxSD1gmlal7R0Mvg.jpg",
+      "pub_date": "2026-12-29T15:59:48+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:02.552Z",
+      "created_at": "2026-12-29T17:44:02.552Z"
+    },
+    {
+      "id": 33970,
+      "source": "XOR Journal (TG)",
+      "title_en": "⚡️ Google взломали — неизвестные хакеры украли код сразу двух нейронок: Gemini 4 Hydrogen и Gemini 4 Carbon.Гринч освоил вайбхакинг и устроил себе подарок на Рождество — 24 и 25 декабря он воспользова",
+      "description_en": "⚡️ Google взломали — неизвестные хакеры украли код сразу двух нейронок: Gemini 4 Hydrogen и Gemini 4 Carbon.Гринч освоил вайбхакинг и устроил себе подарок на Рождество — 24 и 25 декабря он воспользовался уязвимостью, связанной с учёткой сотрудника, и проник в тестовую облачную среду Google. В компании уверяют, что пользовательские данные в безопасности, также не пострадали обучающие датасеты и ещё не вышедшие нейронки.DeepSeek станет ещё лучше, но это не точно.@exploitex",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10875",
+      "image_url": "https://cdn4.telesco.pe/file/oVaW4gYZWvUczO2ep_o8OhxmfqZW_l5FbhG4172DuDe0j3k_mee78PkGSFGzKfhjAKz77oZtiJa7_qvUQpyBOthCoSxKyoExNbGwg_Y_nU3In51nJxzQz0h7cr9v9Ydldasu7RY6BaEphKbIVK7zUIfjWBe_8sjqyMHa89KYWSQzajzGa6uJPZCS9bR_igIS-dTccgCV6fjws9paKf_fWGFTf3pvPU6vmODZJJuTDwhom8GbQRpo3QImofFo8CGIg2_u3dR6FtZvChDkR4dkpIH4NlBPQZ7Y_LLehvull6byLEAdH26dxACYHjM9PyQLSojfjkSMUQeh_PhDsEThYA.jpg",
+      "pub_date": "2026-12-29T15:37:19+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.587Z",
+      "created_at": "2026-12-29T17:44:02.587Z"
+    },
+    {
+      "id": 33971,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "🔥 Сбер выкатил обновленный ИИ для управления роботами — GreenVLA 2.0, который умеет координировать движения гуманоидов, планировать действия, запоминать расположение предметов и учиться на собственны",
+      "description_en": "🔥 Сбер выкатил обновленный ИИ для управления роботами — GreenVLA 2.0, который умеет координировать движения гуманоидов, планировать действия, запоминать расположение предметов и учиться на собственных ошибках.Модель обучили на 60 тысячах часов записей, а в международном бенчмарке она обошла разработки Xiaomi и NVIDIA. ИИ уже умеет управлять антропоморфным роботом и четвероногим роботом-курьером.➡️ Подробности можно прочитать тут и тут.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4043",
+      "image_url": null,
+      "pub_date": "2026-12-29T12:42:14+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.891Z",
+      "created_at": "2026-12-29T17:44:02.891Z"
+    },
+    {
+      "id": 33972,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "👨‍💻 Побочный эффект ИИ-бума: в лабораториях не хватает обезьянПока технологические компании охотятся за видеокартами, фармацевтические столкнулись с дефицитом другого ресурса — подопытных обезьян. В",
+      "description_en": "👨‍💻 Побочный эффект ИИ-бума: в лабораториях не хватает обезьянПока технологические компании охотятся за видеокартами, фармацевтические столкнулись с дефицитом другого ресурса — подопытных обезьян. В Китае стоимость одной длиннохвостой макаки выросла с $13,7 тыс. в мае 2025 года до $28 тыс. В отдельных случаях цены достигают $45 тыс.⏳ Нейросети ускоряют разработку лекарств, однако их безопасность по-прежнему необходимо проверять экспериментально. При этом цикл разведения и выращивания лаборатор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4044",
+      "image_url": "https://cdn4.telesco.pe/file/ujh2dQsWeXXwNYi5_onFprmA7EjJgXml__4YSiDfvdwDFTdJ_DWybF1FB7wtT7jvP4WhD5uSkWSZx2ugOdETVLzhYxsJ2eyWHUIB0vMLTyOltmUkADxnQGW0PkHJ0OkttwkWeKUQACpdtDUpzED5lLRccS567eh_WU-0912d5rS_DZzqk_N2NQN_mfGFBOOJfeP62gA6lu-EoTsbiXw1G8Uzuyp9m-tlu5JG7tg4EhxIzc5Zd1Ey3ZxC3CAuUrwEIan_M3Da6o51l03XCDhJkOwIQ0DxnCbir6L9_tGR-SYeGLWqR3RPmbdW3xCiz-X__U4W3JLnbR_cykBT7Gd8IQ.jpg",
+      "pub_date": "2026-12-29T15:43:03+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:02.891Z",
+      "created_at": "2026-12-29T17:44:02.891Z"
+    },
+    {
+      "id": 33973,
+      "source": "AI Post (TG)",
+      "title_en": "You can now build and test an iPhone app right on your iPhoneOpenAI added live iPhone and iPad app previews to Codex Cloud. You describe an app in ChatGPT on your phone or desktop, test an interactive",
+      "description_en": "You can now build and test an iPhone app right on your iPhoneOpenAI added live iPhone and iPad app previews to Codex Cloud. You describe an app in ChatGPT on your phone or desktop, test an interactive preview next to the chat, and ask for changes as you go.In OpenAI’s demo, a prompt asks Codex to “Add backflips to my iOS game,” and the agent adds a Flip button to a snowboarding game that you can play right alongside the thread.OpenAI president Greg Brockman said he has been programming for almos",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9271",
+      "image_url": null,
+      "pub_date": "2026-12-29T13:21:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:03.151Z",
+      "created_at": "2026-12-29T17:44:03.151Z"
+    },
+    {
+      "id": 33974,
+      "source": "AI Post (TG)",
+      "title_en": "Telegram’s TinyASR is now the #1 model on Hugging Face across all categories.It’s the best on-device speech-to-text model in 75 languages.We trained it for our apps, but anyone can use it for free in ",
+      "description_en": "Telegram’s TinyASR is now the #1 model on Hugging Face across all categories.It’s the best on-device speech-to-text model in 75 languages.We trained it for our apps, but anyone can use it for free in their own projects 🤝",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9272",
+      "image_url": "https://cdn4.telesco.pe/file/inMi1wOm4mhuP1lVCVyxU_GWwuPOAfe29DhvsCqoYnMdWiDrDSp4gbRW2kS1v83uAz66Du-KM0cKMriMufVdwbYEP3NuKs--h4sF_DqanXE6Z1ccWv8zzy8r6_edVvTbcWTlCxLoWLQ99zDEXJsaSw1IgWONT5Tq53db3JRC8t2P50MPB4j8efgmQOQ5slate4lJDqECkiPYCBWs2bIowuRTSa0EZ2EKDIbSbioD6oDvHAUt9NQn6j4vMrHstnLDko2JjpdWZ_2gXMIy4nAsuKLbNzKHemGENYKMJX6HRCLDDkrXrAB81fd0i8bUeeKctIPU_wZS5q-MdsxS2mVk2g.jpg",
+      "pub_date": "2026-12-29T14:56:08+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:03.151Z",
+      "created_at": "2026-12-29T17:44:03.151Z"
+    },
+    {
+      "id": 33975,
+      "source": "AI Post (TG)",
+      "title_en": "🤖 Atlas hit 98% in a Hyundai factory, but needed help every 20 minutesIn a week-long trial this month at Hyundai’s Georgia plant, Boston Dynamics’ Atlas humanoid robot handled car parts end to end: r",
+      "description_en": "🤖 Atlas hit 98% in a Hyundai factory, but needed help every 20 minutesIn a week-long trial this month at Hyundai’s Georgia plant, Boston Dynamics’ Atlas humanoid robot handled car parts end to end: reading factory orders, picking four variants of interior pillar covers, scanning barcodes with a hand camera and loading them onto dollies.When a part dropped, Atlas spotted it on the floor, moved it to a discard shelf and grabbed a replacement on its own. It finished 98% of sequences, The Robot Rep",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9273",
+      "image_url": null,
+      "pub_date": "2026-12-29T16:04:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:03.151Z",
+      "created_at": "2026-12-29T17:44:03.151Z"
+    },
+    {
+      "id": 33976,
+      "source": "AI Post (TG)",
+      "title_en": "⚠️ Someone HACKED GOOGLE on Christmas and stole code from Gemini 4 Hydrogen and Carbon.On Dec 24 and 25, an attacker exploited an employee credential vulnerability to break into a cloud testing enviro",
+      "description_en": "⚠️ Someone HACKED GOOGLE on Christmas and stole code from Gemini 4 Hydrogen and Carbon.On Dec 24 and 25, an attacker exploited an employee credential vulnerability to break into a cloud testing environment hosting Gemini models and walk out with code from both models. Google blocked their access, STILL doesn't know who did it, and brought in law enforcement to identify the attacker.Google also admitted this is part of a broader wave of active attacks trying to steal, distill, and exfiltrate AI m",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9274",
+      "image_url": "https://cdn4.telesco.pe/file/CnAvQnaboAvKms1IGDEfifqkYlQ1zbqm2PVtXUyDqJ1AHJjVFBNb-y27eWJngVJNaS7NBmYpkAvV0vPRPmc5cd1-auw_m5HepWX0qm_b1xLW_1EREITmxKkUDDzR2csJBUzeBW1pJ8YHdTBKDcgjwWr-ddDHWoR6HJGc1e7LU6ZHcIUWuI4HHzdBYqxKS_tQV0QYDAQRq27d9yfqfcOAlWEgAlfpc4hKS1FcJOt_0Ue9Fm1UjrZUxjNFC8xOyRfySbIw35MFBPGPgliYGs_U-PXjMy-x1I7Q99k2D3s29S16HuwT8uvIqM6DdF9chjJBfipeDbwwEk1ucA1eHhEmJA.jpg",
+      "pub_date": "2026-12-29T17:11:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:03.151Z",
+      "created_at": "2026-12-29T17:44:03.151Z"
+    },
+    {
+      "id": 33977,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔍 Claude Desktop shipped with a device inspector called Umber Finch  It surfaced in a user teardown listing 128 data points and checks across Desktop and Claude Code.  • Anthropic staffer Addy Osmani",
+      "description_en": "🔍 Claude Desktop shipped with a device inspector called Umber Finch  It surfaced in a user teardown listing 128 data points and checks across Desktop and Claude Code.  • Anthropic staffer Addy Osmani says it was a test to catch account resellers and is now…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1450",
+      "image_url": null,
+      "pub_date": "2026-12-29T11:50:22+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:03.403Z",
+      "created_at": "2026-12-29T17:44:03.403Z"
+    },
+    {
+      "id": 33978,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🚨 Someone copied Gemini 4 code out of a Google test environmentOn Dec. 24 and 25, an intruder exploited a flaw involving an employee credential, got into a standalone cloud sandbox and took copies of",
+      "description_en": "🚨 Someone copied Gemini 4 code out of a Google test environmentOn Dec. 24 and 25, an intruder exploited a flaw involving an employee credential, got into a standalone cloud sandbox and took copies of code from versions of Gemini 4 Hydrogen and Carbon. Google's disclosure never spells out whether \"code\" includes weights.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1451",
+      "image_url": null,
+      "pub_date": "2026-12-29T14:29:53+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-29T17:44:03.403Z",
+      "created_at": "2026-12-29T17:44:03.403Z"
+    },
+    {
+      "id": 33979,
+      "source": "Prompt AI News (TG)",
+      "title_en": "📚 Meta's alleged book piracy was bigger than torrenting: 82 TB seeded back out  A new lawsuit, as Tom's Hardware reports, claims Meta didn't just download from Anna's Archive. It says about 2,000 AWS",
+      "description_en": "📚 Meta's alleged book piracy was bigger than torrenting: 82 TB seeded back out  A new lawsuit, as Tom's Hardware reports, claims Meta didn't just download from Anna's Archive. It says about 2,000 AWS servers ran torrents for 21 months, distributing the books…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1452",
+      "image_url": null,
+      "pub_date": "2026-12-29T17:30:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-29T17:44:03.403Z",
+      "created_at": "2026-12-29T17:44:03.403Z"
     }
   ]
 }
