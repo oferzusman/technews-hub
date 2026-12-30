@@ -742493,6 +742493,414 @@
       "priority": "hot",
       "fetchedAt": "2026-12-30T14:55:14.577Z",
       "created_at": "2026-12-30T14:55:14.577Z"
+    },
+    {
+      "id": 34069,
+      "source": "The Decoder",
+      "title_en": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "description_en": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make recommendations. Human editors will still make every decision.\nThe article Medical journal NEJM AI makes AI checks a standard part of peer review appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 18:17:47 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and medicine",
+        "AI and science",
+        "Peer review"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:04:54.809Z",
+      "created_at": "2026-12-30T19:04:54.809Z"
+    },
+    {
+      "id": 34070,
+      "source": "The Decoder",
+      "title_en": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "description_en": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people.\nThe article Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 17:35:15 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:04:54.809Z",
+      "created_at": "2026-12-30T19:04:54.809Z"
+    },
+    {
+      "id": 34071,
+      "source": "The Decoder",
+      "title_en": "When AI agents call, South Korea says it's OK to hang up",
+      "description_en": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million.\nThe article When AI agents call, South Korea says it's OK to hang up appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 16:38:56 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Agents",
+        "AI agents"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T19:04:54.809Z",
+      "created_at": "2026-12-30T19:04:54.809Z"
+    },
+    {
+      "id": 34072,
+      "source": "The Guardian AI",
+      "title_en": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+      "description_en": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely\nThe past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more than a century; dramatically changed entire professions; carried out autonomous cyber-attacks that brought digital infrastructure to its knees; and even replicated themselves. AI today would baffle even a time traveler from January.\nAt the sam",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+      "image_url": "https://i.guim.co.uk/img/media/d68d6f7e891bfc8c93e25ed762ab8d5b7c04c0a8/381_0_4563_3651/master/4563.jpg?width=140&quality=85&auto=format&fit=max&s=9a8292fee2c3116520bbf2cbc0d9bea6",
+      "pub_date": "Wed, 30 Dec 2026 16:00:26 GMT",
+      "author": "Blake Montgomery US tech editor",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Sam Altman",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/sam-altman"
+          }
+        },
+        {
+          "_": "Elon Musk",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/elon-musk"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Donald Trump",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/donaldtrump"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T19:04:55.687Z",
+      "created_at": "2026-12-30T19:04:55.687Z"
+    },
+    {
+      "id": 34073,
+      "source": "Interesting Engineering",
+      "title_en": "US Air Force replaces KC-46A refueling boom in 30 hours, saves 90 maintenance hours",
+      "description_en": "U.S. Air Force personnel replaced the air refueling boom on a KC-46A Pegasus aircraft in...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/us-air-force-kc-46a-tanker",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 18:37:50 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:04:56.398Z",
+      "created_at": "2026-12-30T19:04:56.398Z"
+    },
+    {
+      "id": 34074,
+      "source": "Interesting Engineering",
+      "title_en": "China builds massive 25 MW sea wind turbine that can withstand Category 17 typhoons",
+      "description_en": "A 25 MW-class offshore turbine and its nacelle are complete at Shanghai Electric Wind Power’s...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/china-builds-massive-25-mw-sea-wind-turbine",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 17:13:41 +0000",
+      "author": "Aman Tripathi",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:04:56.398Z",
+      "created_at": "2026-12-30T19:04:56.398Z"
+    },
+    {
+      "id": 34075,
+      "source": "Interesting Engineering",
+      "title_en": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing",
+      "description_en": "Chinese researchers have increased the particle flux of a fusion materials testing device by 10...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/chinas-plasma-device-boosts-particle-flux",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 15:54:30 +0000",
+      "author": "Muskan Bhatia",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T19:04:56.398Z",
+      "created_at": "2026-12-30T19:04:56.398Z"
+    },
+    {
+      "id": 34076,
+      "source": "Interesting Engineering",
+      "title_en": "Top 7 must-read robotics stories of 2026 – Interesting Engineering",
+      "description_en": "2026 was undoubtedly a wild year for robotics. Humanoid robots did household chores, played in...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/top-seven-robotics-stories-2026",
+      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Realbotix-companion-humanoid-robot.webp",
+      "pub_date": "Wed, 30 Dec 2026 15:29:06 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T19:04:56.398Z",
+      "created_at": "2026-12-30T19:04:56.398Z"
+    },
+    {
+      "id": 34077,
+      "source": "Tom's Hardware",
+      "title_en": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
+      "description_en": "UK's biggest recruitment firm Reed says that the number of graduate jobs advertised on its website dropped drastically.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/bon9RGyjAknqiA7YFZPLSn-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 18:59:33 +0000",
+      "author": " Monica J White ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:04:56.877Z",
+      "created_at": "2026-12-30T19:04:56.877Z"
+    },
+    {
+      "id": 34078,
+      "source": "Tom's Hardware",
+      "title_en": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
+      "description_en": "Moore Threads' brand-new S180 GPU trades blows with the RTX 5080 on paper, but an early performance result from the ray-traced 3DMark Speed Way benchmark puts its RT performance closer to that of the entry-level RTX 5060.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/kSbQpykndLrFG8jzCna5Ff-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 18:15:00 +0000",
+      "author": " Jeffrey Kampman ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:04:56.877Z",
+      "created_at": "2026-12-30T19:04:56.877Z"
+    },
+    {
+      "id": 34079,
+      "source": "Tom's Hardware",
+      "title_en": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+      "description_en": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 17:45:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Policy",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:04:56.877Z",
+      "created_at": "2026-12-30T19:04:56.877Z"
+    },
+    {
+      "id": 34080,
+      "source": "Tom's Hardware",
+      "title_en": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design",
+      "description_en": "3D printer maker Bambu Lab is crowing about its successful Let’s Make It Fund drone race. Aerospace engineer Ben Biggs won the event with his Blackbird drone achieving a top speed of 727.4 km/h (451 mph) in a two-way average race.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/EbmrpN292g8u4LR5iuGbbP-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 17:09:48 +0000",
+      "author": " Mark Tyson ",
+      "categories": [
+        "Drones",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:04:56.877Z",
+      "created_at": "2026-12-30T19:04:56.877Z"
+    },
+    {
+      "id": 34081,
+      "source": "Tom's Hardware",
+      "title_en": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
+      "description_en": "An enthusiast wanted more FPS without cranking up the power on their ROG Xbox Ally X, so they let the underutilized NPU handle frame generation.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/F2eBRdr2oBGZeuWJZ9qPYQ-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 15:45:11 +0000",
+      "author": " Jhet Borja ",
+      "categories": [
+        "Handheld Gaming",
+        "Video Games",
+        "Console Gaming"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T19:04:56.877Z",
+      "created_at": "2026-12-30T19:04:56.877Z"
+    },
+    {
+      "id": 34082,
+      "source": "Tom's Hardware",
+      "title_en": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+      "description_en": "LastKV cuts a test model’s KV cache from 36 GiB to 3.75 GiB at 128K tokens by having its layers share one copy.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/TF4DPpDVX5bns4iujj6mtS-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 15:08:53 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "Artificial Intelligence",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T19:04:56.877Z",
+      "created_at": "2026-12-30T19:04:56.877Z"
+    },
+    {
+      "id": 34083,
+      "source": "CNBC Tech",
+      "title_en": "Google says the Gemini hack was material. It hasn’t said why",
+      "description_en": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:04:57.040Z",
+      "created_at": "2026-12-30T19:04:57.040Z"
+    },
+    {
+      "id": 34084,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Anthropic забанил Маска в Claude: в бан отлетели сразу все аккаунты инженеров SpaceX и Tesla. Причина — Grok тайно обучали на ответах Claude.Claude только для работников Anthropic, ждите в 2027👍 Б",
+      "description_en": "⚡️ Anthropic забанил Маска в Claude: в бан отлетели сразу все аккаунты инженеров SpaceX и Tesla. Причина — Grok тайно обучали на ответах Claude.Claude только для работников Anthropic, ждите в 2027👍 Бэкдор",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34439",
+      "image_url": "https://cdn4.telesco.pe/file/eDddJ1-sr2BvQWjPjoYRigYSUJ7JELV-1TO7KJjmjmNyBbqFDOlfSWvDykbh7_hW1u9Q75_t7E_YATlepg05grivdnlqD6jD0KHS8NrXOpme3inuvk-S2YtOXXGkFD2H8HOmmgeL-C95HiJPG4cZWJqyE3GazkQtYN6IRmkgyj6zlhjJWvBma0JI4EKRCwcLwLX4SW43pfkMnKLty5_blPlqvZQQpV2gN_0vi7aQslFJDyGjWjEvhwu87CFXHpuH2Odz_WqMdMkRvJeCOdVHloGHWroB0f9DiktAiR3yBOCPpIJNfEQe0zieZlCgU_mu39FXicvNjJG3F6gQPKFW0g.jpg",
+      "pub_date": "2026-12-30T15:58:42+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T19:05:02.284Z",
+      "created_at": "2026-12-30T19:05:02.284Z"
+    },
+    {
+      "id": 34085,
+      "source": "AI Post (TG)",
+      "title_en": "😎 Three steps turn Grok Bot into a team that handles work on its ownMatt Palmer of SpaceXSI laid out three stages for setting up Grok Bot in a video on December 23, starting with your own calendar an",
+      "description_en": "😎 Three steps turn Grok Bot into a team that handles work on its ownMatt Palmer of SpaceXSI laid out three stages for setting up Grok Bot in a video on December 23, starting with your own calendar and ending with bots that hand work to each other.1. Assistant: connect your calendar, email and Slack, then ask it to find a meeting time or rearrange your plans.2. One bot, one job: Palmer's example starts when a receipt arrives in Gmail. The bot adds details from Notion and Slack and sends everythi",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9283",
+      "image_url": null,
+      "pub_date": "2026-12-30T15:30:53+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T19:05:02.954Z",
+      "created_at": "2026-12-30T19:05:02.954Z"
+    },
+    {
+      "id": 34086,
+      "source": "AI Post (TG)",
+      "title_en": "🧐 SpaceX secretly trained Grok with Claude for over a year, report saysEngineers at SpaceX and Tesla were told in November that their access to Anthropic's AI would be \"disabled effective immediately",
+      "description_en": "🧐 SpaceX secretly trained Grok with Claude for over a year, report saysEngineers at SpaceX and Tesla were told in November that their access to Anthropic's AI would be \"disabled effective immediately.\" Both companies had relied heavily on Claude for everyday work and coding.SpaceX engineers had also been secretly using Anthropic's models to train Grok, The New York Times reported on December 30, citing unnamed sources. Anthropic's terms ban training competing AI with its models without approval",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9284",
+      "image_url": "https://cdn4.telesco.pe/file/e2UFLFKqek3RzquGy7LLBCAl6cgrOlDI02qL9su4kdmZWvybNmHa2XgKfTZ7lAQnMGGhpb694jTqzx0kn_9elx0GiufbwXVfeJBqEkMFjz0kjHXFl3Rg_wSyFqo6k-oNDCMczcUvMqLawhfqkd2HhMe3bqsgFLReBMyc78450OKcYxRUhi3t3QYoNMYy7UqDpK8rk9UeQKdytJFIMLduoY00k2lt9OtUXoeAUXjr5l6ibzcp5Ijq9bbQpSKIJJ0ipQF2On7Swwyho5lJ_hl_v4d4jGwwalD81lZvs5yTSQSWE0a_9z71yQ4pXlKr-iLu7E8ZJrARE4X2uMJmUUh0jw.jpg",
+      "pub_date": "2026-12-30T18:51:15+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T19:05:02.955Z",
+      "created_at": "2026-12-30T19:05:02.955Z"
+    },
+    {
+      "id": 34087,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔌 SpaceX trains Grok on Claude, and Tesla gets unplugged tooMusk's rocket engineers kept distilling Anthropic's models for over a year, finding new workarounds after each block, per the NYT.Last mont",
+      "description_en": "🔌 SpaceX trains Grok on Claude, and Tesla gets unplugged tooMusk's rocket engineers kept distilling Anthropic's models for over a year, finding new workarounds after each block, per the NYT.Last month Anthropic complained and SpaceX pulled the plug on its own staff. Tesla's coders lost Claude for a few days.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1460",
+      "image_url": null,
+      "pub_date": "2026-12-30T16:46:48+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T19:05:03.347Z",
+      "created_at": "2026-12-30T19:05:03.347Z"
     }
   ]
 }
