@@ -1,9 +1,9 @@
 {
-  "total": 33997,
-  "translated": 33985,
+  "total": 33998,
+  "translated": 33986,
   "untranslated": 12,
-  "today": 108,
-  "week": 643,
+  "today": 1,
+  "week": 527,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -73,9 +73,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1295,
-      "translated": 1295,
-      "lastDate": "2026-12-29T20:31:17+00:00"
+      "total": 1296,
+      "translated": 1296,
+      "lastDate": "2026-12-29T23:32:19+00:00"
     },
     {
       "name": "The Verge AI",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-29T23:12:36.699Z"
+  "generatedAt": "2026-12-30T00:06:54.109Z"
 }
