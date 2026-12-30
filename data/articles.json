@@ -741170,6 +741170,620 @@
       "priority": "hot",
       "fetchedAt": "2026-12-30T07:00:44.832Z",
       "created_at": "2026-12-30T07:00:44.832Z"
+    },
+    {
+      "id": 34018,
+      "source": "The Decoder",
+      "title_en": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "description_en": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.\nThe article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 11:21:33 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:53.682Z",
+      "created_at": "2026-12-30T11:34:53.682Z"
+    },
+    {
+      "id": 34019,
+      "source": "The Decoder",
+      "title_en": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "description_en": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks.\nThe article Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stol",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 10:08:23 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:53.682Z",
+      "created_at": "2026-12-30T11:34:53.682Z"
+    },
+    {
+      "id": 34020,
+      "source": "The Decoder",
+      "title_en": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+      "description_en": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios.\nThe article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared first",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 09:41:34 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI and society",
+        "Artificial Intelligence",
+        "Meta"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:53.682Z",
+      "created_at": "2026-12-30T11:34:53.682Z"
+    },
+    {
+      "id": 34021,
+      "source": "MIT Technology Review",
+      "title_en": "Job titles of the future: Neural implant trainer",
+      "description_en": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "author": "Christina Szalinski",
+      "categories": [
+        "Biotechnology and health",
+        "App"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:53.741Z",
+      "created_at": "2026-12-30T11:34:53.741Z"
+    },
+    {
+      "id": 34022,
+      "source": "MIT Technology Review",
+      "title_en": "Here are the climate highs and lows of 2026",
+      "description_en": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "author": "Casey Crownhart, James Temple",
+      "categories": [
+        "Climate change and energy",
+        "App",
+        "energy",
+        "Summary"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:53.742Z",
+      "created_at": "2026-12-30T11:34:53.742Z"
+    },
+    {
+      "id": 34023,
+      "source": "MarkTechPost",
+      "title_en": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+      "description_en": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.\nThe post What Is an Agent Harness? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+      "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-an-agent-harness-01-meaning.png",
+      "pub_date": "Wed, 30 Dec 2026 10:56:04 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Agents",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "Staff",
+        "Tech News",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:53.794Z",
+      "created_at": "2026-12-30T11:34:53.794Z"
+    },
+    {
+      "id": 34024,
+      "source": "MarkTechPost",
+      "title_en": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+      "description_en": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available.\nThe post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "image_url": "https://www.youtube.com/embed/qyXYZVHlVHY",
+      "pub_date": "Wed, 30 Dec 2026 10:43:15 +0000",
+      "author": "Michal Sutter",
+      "categories": [
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "For Devs",
+        "Generative AI",
+        "Harness",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "Staff",
+        "Tech News",
+        "Technology",
+        "Vision Language Model"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:53.794Z",
+      "created_at": "2026-12-30T11:34:53.794Z"
+    },
+    {
+      "id": 34025,
+      "source": "New Atlas",
+      "title_en": "The anti-aging breakthroughs that made headlines this year",
+      "description_en": "We're yet to tap into that fountain of youth, but in 2026 scientists advanced our understanding of biological aging. This field of geroscience is still in its relative infancy, but the year showed how quickly research – and new insights – are breaking through.\nContinue Reading\nCategory: Aging Well, Wellness and Healthy Living, Body and Mind\nTags: Aging, Age-Related, Health, Longevity, Life extension, molecular biology, Biological age, best-of-2026",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/aging/anti-aging-breakthroughs-2026/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 08:33:00 GMT",
+      "author": "Bronwyn Thompson",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T11:34:54.136Z",
+      "created_at": "2026-12-30T11:34:54.136Z"
+    },
+    {
+      "id": 34026,
+      "source": "The Guardian AI",
+      "title_en": "AI agents could be tasked with running disinformation drives, experts warn",
+      "description_en": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible\n\nHow ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories\n\nNetworks of bots could be tasked with running tailored disinformation drives, according to the UK’s leading AI research institute, amid evidence automation is already being deployed in deception campaigns.\nAnthropic, the company behind the chatbot Claude, has revealed in recent month",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+      "image_url": "https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=140&quality=85&auto=format&fit=max&s=502a87b75450786ceb3184dc37364edc",
+      "pub_date": "Wed, 30 Dec 2026 08:00:16 GMT",
+      "author": "Dan Milmo Global technology editor",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Chatbots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatbots"
+          }
+        },
+        {
+          "_": "Data and computer security",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/data-computer-security"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T11:34:54.313Z",
+      "created_at": "2026-12-30T11:34:54.313Z"
+    },
+    {
+      "id": 34027,
+      "source": "The Guardian AI",
+      "title_en": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+      "description_en": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nation\n\nAI agents could be tasked with running disinformation drives, experts warn\n\nAt first glance, Yesterday UK looks like a mundane Facebook account dedicated to posting AI videos of mid-century Britain. There’s a video of a “1960s British cafe” evoking a rainy morning, a “blast of warmth”, the “crackle of bacon” and the “hiss of steam”. Another video, narrated in",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+      "image_url": "https://i.guim.co.uk/img/media/4543fc83eaf9cfcb2507aa1bd861ddf7edad6656/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=ced4719ec99144b3b435dd42c406c61f",
+      "pub_date": "Wed, 30 Dec 2026 08:00:16 GMT",
+      "author": "Aisha Down",
+      "categories": [
+        {
+          "_": "Social media",
+          "$": {
+            "domain": "https://www.theguardian.com/media/social-media"
+          }
+        },
+        {
+          "_": "Cyberwar",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cyberwar"
+          }
+        },
+        {
+          "_": "Internet",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/internet"
+          }
+        },
+        {
+          "_": "Digital media",
+          "$": {
+            "domain": "https://www.theguardian.com/media/digital-media"
+          }
+        },
+        {
+          "_": "Media",
+          "$": {
+            "domain": "https://www.theguardian.com/media/media"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Deepfake",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/deepfake"
+          }
+        },
+        {
+          "_": "Facebook",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/facebook"
+          }
+        },
+        {
+          "_": "X",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/twitter"
+          }
+        },
+        {
+          "_": "Far right",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/far-right"
+          }
+        },
+        {
+          "_": "Social networking",
+          "$": {
+            "domain": "https://www.theguardian.com/media/socialnetworking"
+          }
+        },
+        {
+          "_": "Politics",
+          "$": {
+            "domain": "https://www.theguardian.com/politics/politics"
+          }
+        },
+        {
+          "_": "Meta",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/meta"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T11:34:54.313Z",
+      "created_at": "2026-12-30T11:34:54.313Z"
+    },
+    {
+      "id": 34028,
+      "source": "The Guardian AI",
+      "title_en": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+      "description_en": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real\n\nAnalysis: Five charts that underpin the UK economy in 2027\n\nRecession alarm bells started to clang when the US and Israel attacked Iran at the end of February. Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worried.\nThe closure of t",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+      "image_url": "https://i.guim.co.uk/img/media/fb21addab73f0e4c6bd1708eee233f59537b2d8a/393_0_3589_2871/master/3589.jpg?width=140&quality=85&auto=format&fit=max&s=d0b43180bfea5402954197587ed87e12",
+      "pub_date": "Wed, 30 Dec 2026 08:00:15 GMT",
+      "author": "Larry Elliott",
+      "categories": [
+        {
+          "_": "Economics",
+          "$": {
+            "domain": "https://www.theguardian.com/business/economics"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "Recession",
+          "$": {
+            "domain": "https://www.theguardian.com/business/recession"
+          }
+        },
+        {
+          "_": "Inflation",
+          "$": {
+            "domain": "https://www.theguardian.com/business/inflation"
+          }
+        },
+        {
+          "_": "Climate crisis",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/climate-crisis"
+          }
+        },
+        {
+          "_": "Environment",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/environment"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T11:34:54.313Z",
+      "created_at": "2026-12-30T11:34:54.313Z"
+    },
+    {
+      "id": 34029,
+      "source": "Interesting Engineering",
+      "title_en": "US Air Force extends production of BQM-167A 20-foot drones with Mach 0.92 top speed",
+      "description_en": "The U.S. Air Force has increased its contract with Kratos Unmanned Aerial Systems for BQM-167A...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/us-air-force-bqm-167a-kratos",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 11:03:47 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:54.637Z",
+      "created_at": "2026-12-30T11:34:54.637Z"
+    },
+    {
+      "id": 34030,
+      "source": "Interesting Engineering",
+      "title_en": "US startup claims desktop metal 3D printer achieves 96% density without lasers",
+      "description_en": "A Massachusetts-based startup, Studio 3e8, is crowdfunding a desktop 3D printer that produces copper and...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/innovation/desktop-metal-3d-printer-lasers-us",
+      "image_url": "https://www.youtube.com/embed/SRKj_QPDHXw",
+      "pub_date": "Wed, 30 Dec 2026 09:30:00 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Innovation"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T11:34:54.637Z",
+      "created_at": "2026-12-30T11:34:54.637Z"
+    },
+    {
+      "id": 34031,
+      "source": "Tom's Hardware",
+      "title_en": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
+      "description_en": "A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for permission to run eight gas turbines, telling them of the plan after the board granted approval.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ewdxL7HuXQCWr28oA6FeQS-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 11:30:00 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:55.172Z",
+      "created_at": "2026-12-30T11:34:55.172Z"
+    },
+    {
+      "id": 34032,
+      "source": "Tom's Hardware",
+      "title_en": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
+      "description_en": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/D5SCWBXrqqLEfXw83KGGS5-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "author": " Chandraveer Mathur ",
+      "categories": [
+        "Cybersecurity",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:34:55.172Z",
+      "created_at": "2026-12-30T11:34:55.172Z"
+    },
+    {
+      "id": 34033,
+      "source": "Product Hunt",
+      "title_en": "Magic Middle Click",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/magic-middle-click",
+      "image_url": null,
+      "pub_date": "2026-12-27T16:19:08.000Z",
+      "author": "Gonzalo Roman",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T11:35:00.058Z",
+      "created_at": "2026-12-30T11:35:00.058Z"
+    },
+    {
+      "id": 34034,
+      "source": "Product Hunt",
+      "title_en": "AI USB Hub",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/ai-usb-hub",
+      "image_url": null,
+      "pub_date": "2026-12-30T05:44:16.000Z",
+      "author": "Gennadi",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T11:35:00.058Z",
+      "created_at": "2026-12-30T11:35:00.058Z"
+    },
+    {
+      "id": 34035,
+      "source": "Hi, AI English (TG)",
+      "title_en": "👨‍💻 A Side Effect of the AI Boom: Labs Are Running Out of MonkeysWhile tech companies scramble for GPUs, pharmaceutical companies are facing a shortage of another resource—lab monkeys. In China, the",
+      "description_en": "👨‍💻 A Side Effect of the AI Boom: Labs Are Running Out of MonkeysWhile tech companies scramble for GPUs, pharmaceutical companies are facing a shortage of another resource—lab monkeys. In China, the price of a single long-tailed macaque has risen from $13,700 in May 2025 to $28,000. In some cases, prices reach $45,000.⏳ AI is accelerating drug development, but the safety of new drugs still needs to be tested experimentally. Meanwhile, breeding and raising laboratory monkeys can take up to seve",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3052",
+      "image_url": "https://cdn4.telesco.pe/file/sWbEOfxK42dwaSqPMZT_R06gBOMtfj3ob8F_gxasy0pqVfQ1qg0irxRcl4EnaDFWwQ0mkxbdKh6ty5bQm_C9OpcvPXun_A2R9dftEHfpdnQADJdRUwbWlr0H3A0YaMFBMK1zajn6Dq-c0HLUu-JeusQO5_fLqztGYErg29uHKkEjVyS27akae0URh8D5m0jC69r_u2L7AsCZdX7ZX6XLJSdQFUcWW98YBHYarQ8IjYwFDlGbVbkhLI6vizmna8BrN2cB0QS2fFxa-DnqlvW4Ks-_FmeCh_d0NGnZ3JdoWzJ5qQL0i93K5KISFDtmTYXpVZj6mv-2gkrbCVAZnL_cvQ.jpg",
+      "pub_date": "2026-12-30T10:07:39+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:35:00.869Z",
+      "created_at": "2026-12-30T11:35:00.869Z"
+    },
+    {
+      "id": 34036,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "💼 Как ИИ помогает автоматизировать бизнес?В середине декабря Сбер запустил бизнес-эксперимент: позвал блогеров и предпринимателей протестировать систему управления бизнесом на базе ИИ-агентов GigaCow",
+      "description_en": "💼 Как ИИ помогает автоматизировать бизнес?В середине декабря Сбер запустил бизнес-эксперимент: позвал блогеров и предпринимателей протестировать систему управления бизнесом на базе ИИ-агентов GigaCowork на собственных задачах.Спустя две недели владелец рекламного агентства Роман Зарипов поделился первыми выводами. По его словам, главное преимущество ИИ-агентов в том, что они позволяют объединить бизнес-процессы разных команд в единую систему.«Но больше всего мне понравилась возможность тиражиро",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4046",
+      "image_url": null,
+      "pub_date": "2026-12-30T10:10:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T11:35:00.888Z",
+      "created_at": "2026-12-30T11:35:00.888Z"
+    },
+    {
+      "id": 34037,
+      "source": "AI Post (TG)",
+      "title_en": "🎬 6 free GitHub repos turn one drawing into a live VTuber avatarYou don’t need Live2D or paid studio software to animate a character. Loaded into Claude Code or run locally, six open-source tools tak",
+      "description_en": "🎬 6 free GitHub repos turn one drawing into a live VTuber avatarYou don’t need Live2D or paid studio software to animate a character. Loaded into Claude Code or run locally, six open-source tools take a single illustration to a live stream:• See-through — a SIGGRAPH 2026 tool that splits one anime drawing into separate layers• iki — an open-source Live2D alternative with AI auto-rigging and lip sync for the web• MCP for Blender — a community plugin that lets any AI model build and edit inside B",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9281",
+      "image_url": null,
+      "pub_date": "2026-12-30T09:33:23+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T11:35:01.230Z",
+      "created_at": "2026-12-30T11:35:01.230Z"
+    },
+    {
+      "id": 34038,
+      "source": "Prompt AI News (TG)",
+      "title_en": "📚 Meta planned to buy millions of books, scan them, and shred the originals  Unsealed court documents show Meta's \"Project Vellum\" pivoted from torrented books to a Texas \"supersite\" meant to scan at",
+      "description_en": "📚 Meta planned to buy millions of books, scan them, and shred the originals  Unsealed court documents show Meta's \"Project Vellum\" pivoted from torrented books to a Texas \"supersite\" meant to scan at least 3 million of them, per 404 Media. Meta told executives…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1457",
+      "image_url": null,
+      "pub_date": "2026-12-30T08:35:17+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T11:35:01.452Z",
+      "created_at": "2026-12-30T11:35:01.452Z"
     }
   ]
 }
