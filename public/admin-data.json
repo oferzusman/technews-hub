@@ -1,33 +1,33 @@
 {
-  "total": 34068,
+  "total": 34087,
   "translated": 34056,
-  "untranslated": 12,
-  "today": 71,
-  "week": 597,
+  "untranslated": 31,
+  "today": 90,
+  "week": 616,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3261,
+      "total": 3267,
       "translated": 3261,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 3028,
+      "total": 3032,
       "translated": 3028,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
       "name": "CNBC Tech",
-      "total": 2230,
+      "total": 2231,
       "translated": 2230,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
-      "total": 2141,
+      "total": 2143,
       "translated": 2139,
-      "lastDate": "2026-12-30T12:24:28+00:00"
+      "lastDate": "2026-12-30T18:51:15+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -37,13 +37,13 @@
     },
     {
       "name": "The Decoder",
-      "total": 1938,
+      "total": 1941,
       "translated": 1938,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
       "name": "The Guardian AI",
-      "total": 1820,
+      "total": 1821,
       "translated": 1820,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
@@ -73,9 +73,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1301,
+      "total": 1302,
       "translated": 1301,
-      "lastDate": "2026-12-30T14:36:18+00:00"
+      "lastDate": "2026-12-30T16:46:48+00:00"
     },
     {
       "name": "The Verge AI",
@@ -91,9 +91,9 @@
     },
     {
       "name": "Backdoor (TG)",
-      "total": 1005,
+      "total": 1006,
       "translated": 1002,
-      "lastDate": "2026-12-30T12:15:58+00:00"
+      "lastDate": "2026-12-30T15:58:42+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-30T16:22:44.469Z"
+  "generatedAt": "2026-12-30T19:06:57.838Z"
 }
