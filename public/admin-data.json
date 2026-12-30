@@ -1,7 +1,7 @@
 {
   "total": 34017,
-  "translated": 34001,
-  "untranslated": 16,
+  "translated": 34005,
+  "untranslated": 12,
   "today": 20,
   "week": 546,
   "sources": [
@@ -20,13 +20,13 @@
     {
       "name": "CNBC Tech",
       "total": 2230,
-      "translated": 2229,
+      "translated": 2230,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
       "total": 2139,
-      "translated": 2136,
+      "translated": 2137,
       "lastDate": "2026-12-30T06:45:24+00:00"
     },
     {
@@ -68,7 +68,7 @@
     {
       "name": "XOR Journal (TG)",
       "total": 1418,
-      "translated": 1413,
+      "translated": 1414,
       "lastDate": "2026-12-30T06:25:08+00:00"
     },
     {
@@ -104,7 +104,7 @@
     {
       "name": "Hi, AI Russian (TG)",
       "total": 703,
-      "translated": 700,
+      "translated": 701,
       "lastDate": "2026-12-30T06:58:43+00:00"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-30T07:01:47.498Z"
+  "generatedAt": "2026-12-30T07:02:42.468Z"
 }
