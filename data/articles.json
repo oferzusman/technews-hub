@@ -741784,6 +741784,603 @@
       "priority": "batch",
       "fetchedAt": "2026-12-30T11:35:01.452Z",
       "created_at": "2026-12-30T11:35:01.452Z"
+    },
+    {
+      "id": 34039,
+      "source": "The Verge AI",
+      "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "description_en": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.\nThe industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry: Nvidia, an inv",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "image_url": null,
+      "pub_date": "2026-12-30T13:00:00.000Z",
+      "author": "Elizabeth Lopatto",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:08.655Z",
+      "created_at": "2026-12-30T14:07:08.655Z"
+    },
+    {
+      "id": 34040,
+      "source": "The Verge AI",
+      "title_en": "The year AI hacked it all",
+      "description_en": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.\nStarting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web browser,\" only to see it fall into",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "image_url": null,
+      "pub_date": "2026-12-30T12:00:00.000Z",
+      "author": "Hayden Field",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T14:07:08.656Z",
+      "created_at": "2026-12-30T14:07:08.656Z"
+    },
+    {
+      "id": 34041,
+      "source": "The Verge AI",
+      "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "description_en": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027.\nIt's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year, which recommended online content and compiled information around ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "image_url": null,
+      "pub_date": "2026-12-30T11:00:48.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T14:07:08.656Z",
+      "created_at": "2026-12-30T14:07:08.656Z"
+    },
+    {
+      "id": 34042,
+      "source": "Ars Technica",
+      "title_en": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "description_en": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+      "pub_date": "Wed, 30 Dec 2026 13:00:27 +0000",
+      "author": "\n                    Scharon Harding\n                ",
+      "categories": [
+        "Tech",
+        "2026",
+        "consumer advocacy",
+        "smart home",
+        "software"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:08.773Z",
+      "created_at": "2026-12-30T14:07:08.773Z"
+    },
+    {
+      "id": 34043,
+      "source": "Ars Technica",
+      "title_en": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "description_en": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
+      "pub_date": "Wed, 30 Dec 2026 12:00:04 +0000",
+      "author": "\n                    Jon Brodkin\n                ",
+      "categories": [
+        "Features",
+        "Policy",
+        "cftc",
+        "event contracts",
+        "Kalshi",
+        "polymarket",
+        "prediction markets",
+        "trump administration"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T14:07:08.773Z",
+      "created_at": "2026-12-30T14:07:08.773Z"
+    },
+    {
+      "id": 34044,
+      "source": "The Decoder",
+      "title_en": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "description_en": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box.\nThe article Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/qwen35_trailer.mp4",
+      "pub_date": "Wed, 30 Dec 2026 13:26:54 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Alibaba",
+        "Image AI",
+        "Qwen"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:09.437Z",
+      "created_at": "2026-12-30T14:07:09.437Z"
+    },
+    {
+      "id": 34045,
+      "source": "New Atlas",
+      "title_en": "Commodore Callback 8020 review: Stylish dumbphone nails the essentials",
+      "description_en": "Whether or not you have fond memories of whiling away weekends on a Commodore game console in the 80s, the brand's recent devices are sure to delight fans of retro hardware design.\nContinue Reading\nCategory: Mobile Technology, Consumer Tech, Technology\nTags: Smartphones, dumb-phone, Commodore, Reviews",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/mobile-technology/commodore-callback-8020-review/",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 12:58:34 GMT",
+      "author": "Abhimanyu Ghoshal",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:10.127Z",
+      "created_at": "2026-12-30T14:07:10.127Z"
+    },
+    {
+      "id": 34046,
+      "source": "The Guardian AI",
+      "title_en": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+      "description_en": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops\nNext year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said.\nMustafa Suleyman, the chief executive of Microsoft AI and the co-founder of Deepmind, who has worked in AI for 17 years, said he was fee",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+      "image_url": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=140&quality=85&auto=format&fit=max&s=a0bc5c7c531c09a4ca5427a94b101416",
+      "pub_date": "Wed, 30 Dec 2026 11:46:55 GMT",
+      "author": "Robert Booth UK technology editor",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "DeepMind",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/deepmind"
+          }
+        },
+        {
+          "_": "Microsoft",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/microsoft"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Biology",
+          "$": {
+            "domain": "https://www.theguardian.com/science/biology"
+          }
+        },
+        {
+          "_": "Cybercrime",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cybercrime"
+          }
+        },
+        {
+          "_": "Internet safety",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/internet-safety"
+          }
+        },
+        {
+          "_": "Hacking",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/hacking"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T14:07:10.321Z",
+      "created_at": "2026-12-30T14:07:10.321Z"
+    },
+    {
+      "id": 34047,
+      "source": "The Guardian AI",
+      "title_en": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+      "description_en": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’\n\nGet our breaking news email, free app or daily news podcast\n\nAustralia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year.\nAddressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s appro",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+      "image_url": "https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=140&quality=85&auto=format&fit=max&s=c6ffffd90ea8ba9566ec56f14c4d5c96",
+      "pub_date": "Wed, 30 Dec 2026 14:00:25 GMT",
+      "author": "Tess Ikonomou",
+      "categories": [
+        {
+          "_": "Australian politics",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australian-politics"
+          }
+        },
+        {
+          "_": "Australia news",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/australia-news"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Labor party",
+          "$": {
+            "domain": "https://www.theguardian.com/australia-news/labor-party"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:10.321Z",
+      "created_at": "2026-12-30T14:07:10.321Z"
+    },
+    {
+      "id": 34048,
+      "source": "The Guardian AI",
+      "title_en": "Black Box: The Chatbots | Happy Accident | Episode 3",
+      "description_en": "Why are AI chatbots pulling so many people down a rabbit hole? Our answer starts with the world’s first-ever chatbot, the strange effect it had on people and the ‘time bomb’ that exploded when ChatGPT was released four years ago. The result is a strange experiment we are all living through – whether we know it or not.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3",
+      "image_url": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+      "pub_date": "Wed, 30 Dec 2026 14:00:23 GMT",
+      "author": "Presented by Michael Safi ; produced by George McDonagh and Alex Atack ; additional production by Nicola Alexandrou and Tom Silverstone ; music by Rudi Zygadlo ; sound design by Brian McNamara ; executive producer Joshua Kelly . Video produced by Nada Smiljanic , with graphics by Natalie Gegan",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Chatbots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatbots"
+          }
+        },
+        {
+          "_": "ChatGPT",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatgpt"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Google",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/google"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:10.321Z",
+      "created_at": "2026-12-30T14:07:10.321Z"
+    },
+    {
+      "id": 34049,
+      "source": "The Guardian AI",
+      "title_en": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+      "description_en": "The AI boom has completely changed life in San Francisco, especially for job seekers\nRecently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another listing to walk a robot dog because I didn’t feel like commuting.\nThis is what the job hunt in San Fran",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "image_url": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=140&quality=85&auto=format&fit=max&s=2f6c02d2c546fc96117b01fda16cadf4",
+      "pub_date": "Wed, 30 Dec 2026 12:00:20 GMT",
+      "author": "Kari Paul",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Robots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/robots"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T14:07:10.322Z",
+      "created_at": "2026-12-30T14:07:10.322Z"
+    },
+    {
+      "id": 34050,
+      "source": "Interesting Engineering",
+      "title_en": "Chinese startup switches on compact nuclear fusion prototype built in 18 months",
+      "description_en": "A Shanghai startup has switched on its first fusion prototype. The milestone brings the company...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/nova-1-achieves-first-plasma",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 14:05:54 +0000",
+      "author": "Aman Tripathi",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:10.475Z",
+      "created_at": "2026-12-30T14:07:10.475Z"
+    },
+    {
+      "id": 34051,
+      "source": "Interesting Engineering",
+      "title_en": "US-developed silicon material beats graphite by 50%, completes over 640 charge cycles",
+      "description_en": "Australian energy storage company 1414 Degrees has hired Rochester Institute of Technology (RIT) to build...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/energy/silicon-anode-battery-prototype-cells",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 14:00:28 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Energy"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:10.475Z",
+      "created_at": "2026-12-30T14:07:10.475Z"
+    },
+    {
+      "id": 34052,
+      "source": "Interesting Engineering",
+      "title_en": "China’s domestically built Y-12E aircraft covers 19,884 miles in its Antarctic mission",
+      "description_en": "China’s domestically built utility aircraft Y-12E completed its first journey to Antarctica last week, flying...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/transportation/china-aircraft-covers-19884-mile-antarctic",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 12:32:59 +0000",
+      "author": "Muskan Bhatia",
+      "categories": [
+        "Transportation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:10.475Z",
+      "created_at": "2026-12-30T14:07:10.475Z"
+    },
+    {
+      "id": 34053,
+      "source": "Tom's Hardware",
+      "title_en": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "description_en": "Innosilicon put DRAM on top of a logic processor, claims 32 TB/s of memory bandwidth, but does not disclose client or application.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LLrbtJ3HRqtj2TP9eHXs3o-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 13:20:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "DRAM",
+        "PC Components",
+        "RAM"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:11.349Z",
+      "created_at": "2026-12-30T14:07:11.349Z"
+    },
+    {
+      "id": 34054,
+      "source": "Tom's Hardware",
+      "title_en": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "description_en": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/zm66r2J6cQ7AFz72kNXjwA-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "author": " Zhiye Liu ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:11.349Z",
+      "created_at": "2026-12-30T14:07:11.349Z"
+    },
+    {
+      "id": 34055,
+      "source": "Tom's Hardware",
+      "title_en": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
+      "description_en": "Frore Systems develops custom LiquidJet coldplate for Broadcom's upcoming 3,000W XPU.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/m9raAhaFmnWrVLQd52pQLa-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 12:40:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Liquid Cooling",
+        "PC Components",
+        "Cooling"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:11.349Z",
+      "created_at": "2026-12-30T14:07:11.349Z"
+    },
+    {
+      "id": 34056,
+      "source": "Tom's Hardware",
+      "title_en": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards",
+      "description_en": "Modder uses two RTX 5090 cards in \"SLI\" to nearly top the 3D Mark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/QbyMF95bfKaGuqCh73ZDsg-1920-80.jpg",
+      "pub_date": "Wed, 30 Dec 2026 12:00:00 +0000",
+      "author": " Bruno Ferreira ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T14:07:11.349Z",
+      "created_at": "2026-12-30T14:07:11.349Z"
+    },
+    {
+      "id": 34057,
+      "source": "XOR Journal (TG)",
+      "title_en": "Российские предприниматели узнали, что будет, если делегировать работу ИИ-агентам 😨Сбер провел эксперимент и предложил бизнес-блогерам проверить GigaCowork на реальных задачах. Через две недели Дмитр",
+      "description_en": "Российские предприниматели узнали, что будет, если делегировать работу ИИ-агентам 😨Сбер провел эксперимент и предложил бизнес-блогерам проверить GigaCowork на реальных задачах. Через две недели Дмитрий Бескромный, CEO bQ Group, одним из первых поделился результатом. Он собрал команду агентов, которые читают многостраничные отчёты, сами вылавливают тренды и объясняют, какие из них стоит учесть в стратегии компании.«Отдельное удовольствие — всю методику можно сохранить как навык агента. Со всеми ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10879",
+      "image_url": null,
+      "pub_date": "2026-12-30T13:30:02+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:16.939Z",
+      "created_at": "2026-12-30T14:07:16.939Z"
+    },
+    {
+      "id": 34058,
+      "source": "Backdoor (TG)",
+      "title_en": "Делаем общую память для всех нейронок — вышел бесплатный опенсорсный проект, который создаёт общий слой памяти для ChatGPT, Cursor, Claude Code, Codex и любых MCP-клиентов.Называется чудо Second Brain",
+      "description_en": "Делаем общую память для всех нейронок — вышел бесплатный опенсорсный проект, который создаёт общий слой памяти для ChatGPT, Cursor, Claude Code, Codex и любых MCP-клиентов.Называется чудо Second Brain for AI 4.2 и работает так: шерится между всеми ИИ-агентами, работает только у вас self-hosted через Cloudflare (вполне влезает в бесплатный тариф) и полностью локально.Приложение ставится без терминала за пару кликов, а подключается просто по ссылке. В ChatGPT не забываем врубить Developer mode.Имб",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34434",
+      "image_url": null,
+      "pub_date": "2026-12-30T12:15:58+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:16.976Z",
+      "created_at": "2026-12-30T14:07:16.976Z"
+    },
+    {
+      "id": 34059,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "💡 Новый Qwen Image 3.5 — лучше Nano Banana 3?Alibaba выпустила новый «ИИ-фотошоп» Qwen Image 3.5. Для китайских ИИ-редакторов картинок — это один из самых громких релизов за долгое время. Особенно хо",
+      "description_en": "💡 Новый Qwen Image 3.5 — лучше Nano Banana 3?Alibaba выпустила новый «ИИ-фотошоп» Qwen Image 3.5. Для китайских ИИ-редакторов картинок — это один из самых громких релизов за долгое время. Особенно хорошо модели дается аниме и мультипликация.В рейтинге Arena AI новый Qwen Image 3.5 обходит Nano Banana 3 и лишь немного уступает лидеру рейтинга GPT Image 2.5. При этом новинка в 4,4 раза дешевле GPT Image 2.5 (High) и в 2,8 раза дешевле Nano Banana 3. ⚙️ Разработчики Qwen реализовали в новой модели",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4047",
+      "image_url": null,
+      "pub_date": "2026-12-30T13:11:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:17.367Z",
+      "created_at": "2026-12-30T14:07:17.367Z"
+    },
+    {
+      "id": 34060,
+      "source": "Hi, AI English (TG)",
+      "title_en": "💡 Is the New Qwen Image 3.5 Better Than Nano Banana 3?Alibaba has released its new \"AI Photoshop,\" Qwen Image 3.5. It's one of the biggest releases in China's AI image editing space in recent years. ",
+      "description_en": "💡 Is the New Qwen Image 3.5 Better Than Nano Banana 3?Alibaba has released its new \"AI Photoshop,\" Qwen Image 3.5. It's one of the biggest releases in China's AI image editing space in recent years. The model particularly excels at anime and cartoons.On the Arena AI leaderboard, Qwen Image 3.5 outperforms Nano Banana 3 and trails the top-ranked GPT Image 2.5 by a narrow margin. Meanwhile, generating a 1K image costs 4.4 times less than with GPT Image 2.5 (High) and 2.8 times less than with Nano",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3053",
+      "image_url": null,
+      "pub_date": "2026-12-30T13:46:12+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:17.439Z",
+      "created_at": "2026-12-30T14:07:17.439Z"
+    },
+    {
+      "id": 34061,
+      "source": "AI Post (TG)",
+      "title_en": "📰 Ohio State is building AI into every college major, 5 classes eachNearly 53,000 undergraduates at Ohio State University are entering an AI-first curriculum that puts AI training into at least five ",
+      "description_en": "📰 Ohio State is building AI into every college major, 5 classes eachNearly 53,000 undergraduates at Ohio State University are entering an AI-first curriculum that puts AI training into at least five core classes for every major, The Wall Street Journal reports.It goes far beyond computer science. Business students use chatbots to build supply chains, literature students analyze language patterns in historical texts, and philosophy students debate AI tutors imitating ancient thinkers.Under its A",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9282",
+      "image_url": "https://cdn4.telesco.pe/file/ol10dKmTnyzAJ6gLkNyPch2ObYXUAn314umL9HmLjgoStb-8G-F9tlYINLemNXfgHuVSIdizEB0_vZTuKz9ktH2cYsS6xC7iAzSdWWjBExvSarqv1x_MPfhdNMmYIk7_OAjt1ZlYRipb0zrVhcRW3xAkp4y5vYp4UAdJ8dv8GUAw7VKea2N8jUWKHTaNpWXu01t_9fAZOKavrlJtILWFw5MIJEXqK394W-1AQ3P3ph1jy9wcyf8Ih1dJFAyoi6yVxrqLAL0QfgThty8GXVOFTjcZ3uc6ottgwF-RwBboiQMXoMM3sx33atMaAgTijxX3OUW4J6VuZLbDlGZJWQ8grQ.jpg",
+      "pub_date": "2026-12-30T12:24:28+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:07:17.811Z",
+      "created_at": "2026-12-30T14:07:17.811Z"
+    },
+    {
+      "id": 34062,
+      "source": "Prompt AI News (TG)",
+      "title_en": "💸 Broadcom is reportedly lending Oracle the cash to buy Broadcom-built chipsThe loan runs up to $15.7B for OpenAI's Jalapeño inference chips, The Information reports, and Oracle would own them and le",
+      "description_en": "💸 Broadcom is reportedly lending Oracle the cash to buy Broadcom-built chipsThe loan runs up to $15.7B for OpenAI's Jalapeño inference chips, The Information reports, and Oracle would own them and lease them to OpenAI. Oracle had already disclosed a loan that size this month, lender unnamed.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1458",
+      "image_url": null,
+      "pub_date": "2026-12-30T11:36:17+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-30T14:07:18.106Z",
+      "created_at": "2026-12-30T14:07:18.106Z"
     }
   ]
 }
