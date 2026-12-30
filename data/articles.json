@@ -742381,6 +742381,118 @@
       "priority": "batch",
       "fetchedAt": "2026-12-30T14:07:18.106Z",
       "created_at": "2026-12-30T14:07:18.106Z"
+    },
+    {
+      "id": 34063,
+      "source": "The Verge AI",
+      "title_en": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "description_en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.\nIn the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack co",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "image_url": null,
+      "pub_date": "2026-12-30T14:28:47.000Z",
+      "author": "Jess Weatherbed",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:55:07.988Z",
+      "created_at": "2026-12-30T14:55:07.988Z"
+    },
+    {
+      "id": 34064,
+      "source": "The Decoder",
+      "title_en": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "description_en": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only.\nThe article Bytedance launches SeedWorld, a \"programmable",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "image_url": "http://the-decoder.com/wp-content/uploads/2026/12/seedworld_trailer.mp4",
+      "pub_date": "Wed, 30 Dec 2026 14:46:24 +0000",
+      "author": "Matthias Bastian",
+      "categories": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "ByteDance",
+        "Seedworld",
+        "World models"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:55:08.692Z",
+      "created_at": "2026-12-30T14:55:08.692Z"
+    },
+    {
+      "id": 34065,
+      "source": "Interesting Engineering",
+      "title_en": "Top 7 discoveries of 2026, from mineral finds to fossils – Interesting Engineering",
+      "description_en": "Much of 2026 was spent by scientists uncovering what had remained hidden beneath our feet....",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/science/top-7-discoveries-of-2026",
+      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/8_fc4e54.jpg",
+      "pub_date": "Wed, 30 Dec 2026 14:26:07 +0000",
+      "author": "Muskan Bhatia",
+      "categories": [
+        "Science"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:55:09.808Z",
+      "created_at": "2026-12-30T14:55:09.808Z"
+    },
+    {
+      "id": 34066,
+      "source": "Interesting Engineering",
+      "title_en": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds",
+      "description_en": "AGIBOT unveiled NORA, a 5.7-foot (1.74-meter) humanoid robot designed for live entertainment and brand promotions,...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/ai-robotics/nora-agibot-unveils-humanoid-robot",
+      "image_url": null,
+      "pub_date": "Wed, 30 Dec 2026 14:09:51 +0000",
+      "author": "Sujita Sinha",
+      "categories": [
+        "AI and Robotics"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:55:09.808Z",
+      "created_at": "2026-12-30T14:55:09.808Z"
+    },
+    {
+      "id": 34067,
+      "source": "XOR Journal (TG)",
+      "title_en": "Alibaba выпустила Qwen-Image-3.5 — модель, которая сохраняет детали изображения даже после 100 правок подряд 😎Нейронка может точечно раз за разом менять только то, на что ты указал, не галлюцинируя и",
+      "description_en": "Alibaba выпустила Qwen-Image-3.5 — модель, которая сохраняет детали изображения даже после 100 правок подряд 😎Нейронка может точечно раз за разом менять только то, на что ты указал, не галлюцинируя и не разрушая при этом всё остальное. А ещё ей можно скормить до 10 референсов и собрать из них одну сцену. Также завезли нативную генерацию RGBA с прозрачным фоном. Стоимость за одно ИИ-изображение в 1К — $0,012. Кажется, так китайцы поздравляют нас с наступающим. Тестим 😺@xor_journal",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10880",
+      "image_url": null,
+      "pub_date": "2026-12-30T14:30:19+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:55:13.771Z",
+      "created_at": "2026-12-30T14:55:13.771Z"
+    },
+    {
+      "id": 34068,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔒 Anthropic's 30-day prompt retention now covers every platform that serves a covered model  The policy took effect June 9 and applies to Mythos-class models and Opus 5.6. It hits legacy ZDR workspac",
+      "description_en": "🔒 Anthropic's 30-day prompt retention now covers every platform that serves a covered model  The policy took effect June 9 and applies to Mythos-class models and Opus 5.6. It hits legacy ZDR workspaces in Claude Console, Claude Code on Enterprise, and Bedrock…",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1459",
+      "image_url": null,
+      "pub_date": "2026-12-30T14:36:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-30T14:55:14.577Z",
+      "created_at": "2026-12-30T14:55:14.577Z"
     }
   ]
 }
