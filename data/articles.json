@@ -743858,6 +743858,842 @@
       "priority": "hot",
       "fetchedAt": "2026-12-31T08:16:42.867Z",
       "created_at": "2026-12-31T08:16:42.867Z"
+    },
+    {
+      "id": 34127,
+      "source": "The Verge AI",
+      "title_en": "2026’s biggest power play",
+      "description_en": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for gen",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "image_url": null,
+      "pub_date": "2026-12-31T12:00:00.000Z",
+      "author": "Justine Calma",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:31.826Z",
+      "created_at": "2026-12-31T16:00:31.826Z"
+    },
+    {
+      "id": 34128,
+      "source": "MarkTechPost",
+      "title_en": "AI in 2027: What to Expect, and How We Got Here From 2020",
+      "description_en": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.\nThe post AI in 2027: What to Expect, and How We Got Here From 2020 appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+      "image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-in-2027-v2-01-timeline.png",
+      "pub_date": "Thu, 31 Dec 2026 10:33:17 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Agents",
+        "AI Shorts",
+        "Artificial Intelligence",
+        "Editors Pick",
+        "Enterprise AI",
+        "Language Model",
+        "Large Language Model",
+        "Machine Learning",
+        "Staff",
+        "Technology"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:36.927Z",
+      "created_at": "2026-12-31T16:00:36.927Z"
+    },
+    {
+      "id": 34129,
+      "source": "MarkTechPost",
+      "title_en": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+      "description_en": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control.\nThe post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on MarkTechPost.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+      "image_url": "https://www.youtube.com/embed/dldqwevCLcc",
+      "pub_date": "Thu, 31 Dec 2026 08:32:43 +0000",
+      "author": "Asif Razzaq",
+      "categories": [
+        "Agentic AI",
+        "AI Agents",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence",
+        "Audio Language Model",
+        "Editors Pick",
+        "Enterprise AI",
+        "For Devs",
+        "Generative AI",
+        "Language Model",
+        "Large Language Model",
+        "New Releases",
+        "Software Engineering",
+        "Staff",
+        "Tech News",
+        "Technology",
+        "Voice AI"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:36.927Z",
+      "created_at": "2026-12-31T16:00:36.927Z"
+    },
+    {
+      "id": 34130,
+      "source": "The Guardian AI",
+      "title_en": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+      "description_en": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row\n\nBusiness live – latest updates\n\nThe FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets.\nBritain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+      "image_url": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f",
+      "pub_date": "Thu, 31 Dec 2026 15:45:21 GMT",
+      "author": "Graeme Wearden",
+      "categories": [
+        {
+          "_": "FTSE",
+          "$": {
+            "domain": "https://www.theguardian.com/business/ftse"
+          }
+        },
+        {
+          "_": "Shares",
+          "$": {
+            "domain": "https://www.theguardian.com/money/shares"
+          }
+        },
+        {
+          "_": "UK news",
+          "$": {
+            "domain": "https://www.theguardian.com/uk/uk"
+          }
+        },
+        {
+          "_": "Business",
+          "$": {
+            "domain": "https://www.theguardian.com/business/business"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Interest rates",
+          "$": {
+            "domain": "https://www.theguardian.com/business/interest-rates"
+          }
+        },
+        {
+          "_": "Sterling",
+          "$": {
+            "domain": "https://www.theguardian.com/business/sterling"
+          }
+        },
+        {
+          "_": "Gold",
+          "$": {
+            "domain": "https://www.theguardian.com/business/gold"
+          }
+        },
+        {
+          "_": "Nvidia",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/nvidia"
+          }
+        },
+        {
+          "_": "Bitcoin",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/bitcoin"
+          }
+        },
+        {
+          "_": "Commodities",
+          "$": {
+            "domain": "https://www.theguardian.com/business/commodities"
+          }
+        },
+        {
+          "_": "Cryptocurrencies",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/cryptocurrencies"
+          }
+        },
+        {
+          "_": "Currencies",
+          "$": {
+            "domain": "https://www.theguardian.com/business/currencies"
+          }
+        },
+        {
+          "_": "Money",
+          "$": {
+            "domain": "https://www.theguardian.com/money/money"
+          }
+        },
+        {
+          "_": "Stock markets",
+          "$": {
+            "domain": "https://www.theguardian.com/business/stock-markets"
+          }
+        },
+        {
+          "_": "Investments",
+          "$": {
+            "domain": "https://www.theguardian.com/money/moneyinvestments"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:37.123Z",
+      "created_at": "2026-12-31T16:00:37.123Z"
+    },
+    {
+      "id": 34131,
+      "source": "The Guardian AI",
+      "title_en": "Black Box: The Chatbots | Life Raft | Episode 4",
+      "description_en": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Across two powerful stories – a woman who was struggling to leave a relationship, and a man who was desperate to quit drinking – the Guardian journalist Michael Safi explores what this new way of living looks like.\n Continue reading...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+      "image_url": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+      "pub_date": "Thu, 31 Dec 2026 14:00:53 GMT",
+      "author": "Presented by Michael Safi ; produced by George McDonagh and Alex Atack ; music and sound design by Rudi Zygadlo ; executive producer Joshua Kelly . Video produced by Nada Smiljanic , graphics by Natalie Gegan",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Chatbots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatbots"
+          }
+        },
+        {
+          "_": "OpenAI",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/openai"
+          }
+        },
+        {
+          "_": "Anthropic",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/anthropic"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:37.123Z",
+      "created_at": "2026-12-31T16:00:37.123Z"
+    },
+    {
+      "id": 34132,
+      "source": "The Guardian AI",
+      "title_en": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "description_en": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape\nThe snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. “How many times did we think it was our last breath?” says Rodrigo Noriega, the gaucho pilot with a beret and probably a broken foot. An hour ago, he limped to the tarmac, winc",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+      "image_url": "https://i.guim.co.uk/img/media/f6dec4787947d4385daa6a4091624d5bcbd86e6c/14_188_1606_1285/master/1606.jpg?width=140&quality=85&auto=format&fit=max&s=aff86f60db889796211083ff6500f58c",
+      "pub_date": "Thu, 31 Dec 2026 12:00:50 GMT",
+      "author": "Adam Popescu in Patagonia, Chile",
+      "categories": [
+        {
+          "_": "Rewilding",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/rewilding"
+          }
+        },
+        {
+          "_": "Argentina",
+          "$": {
+            "domain": "https://www.theguardian.com/world/argentina"
+          }
+        },
+        {
+          "_": "Chile",
+          "$": {
+            "domain": "https://www.theguardian.com/world/chile"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Conservation",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/conservation"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Global development",
+          "$": {
+            "domain": "https://www.theguardian.com/global-development/global-development"
+          }
+        },
+        {
+          "_": "Datacenters – US",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/datacenters--us-"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Americas",
+          "$": {
+            "domain": "https://www.theguardian.com/world/americas"
+          }
+        },
+        {
+          "_": "US news",
+          "$": {
+            "domain": "https://www.theguardian.com/us-news/us-news"
+          }
+        },
+        {
+          "_": "World news",
+          "$": {
+            "domain": "https://www.theguardian.com/world/world"
+          }
+        },
+        {
+          "_": "National parks",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/national-parks"
+          }
+        },
+        {
+          "_": "Peter Thiel",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/peter-thiel"
+          }
+        },
+        {
+          "_": "Environment",
+          "$": {
+            "domain": "https://www.theguardian.com/environment/environment"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.123Z",
+      "created_at": "2026-12-31T16:00:37.123Z"
+    },
+    {
+      "id": 34133,
+      "source": "The Guardian AI",
+      "title_en": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "description_en": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent\nAt the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s education apps.\nTo juice Gemini’s growth, Google decided it was time to “go big” on AI for kids “t",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "image_url": "https://i.guim.co.uk/img/media/00a401016525643fcd4b8f9aa5a2454e59d835a9/291_0_2906_2325/master/2906.jpg?width=140&quality=85&auto=format&fit=max&s=caea834b3f10edb78a3316ad2aeeb44f",
+      "pub_date": "Thu, 31 Dec 2026 12:00:49 GMT",
+      "author": "Johana Bhuiyan",
+      "categories": [
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Google",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/google"
+          }
+        },
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Alphabet",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/alphabet"
+          }
+        },
+        {
+          "_": "Children's tech",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/children-s-tech"
+          }
+        },
+        {
+          "_": "Chatbots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/chatbots"
+          }
+        },
+        {
+          "_": "US education",
+          "$": {
+            "domain": "https://www.theguardian.com/education/education-us"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.123Z",
+      "created_at": "2026-12-31T16:00:37.123Z"
+    },
+    {
+      "id": 34134,
+      "source": "New Atlas",
+      "title_en": "Britain scores first submarine reactor dismantling",
+      "description_en": "The Royal Navy has scored a world first as the decommissioned HMS Swiftsure was scrapped and became the first operational submarine to have its nuclear reactor compartment broken up for recycling instead of removed and buried whole.\nContinue Reading\nCategory: Military, Engineering\nTags: Royal Navy, Nuclear, Submarine",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/military/first-submarine-reactor-dismantling/",
+      "image_url": null,
+      "pub_date": "Thu, 31 Dec 2026 13:57:17 GMT",
+      "author": "David Szondy",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.142Z",
+      "created_at": "2026-12-31T16:00:37.142Z"
+    },
+    {
+      "id": 34135,
+      "source": "New Atlas",
+      "title_en": "A year in AI: Hold on tight, 2026 was just the warm-up",
+      "description_en": "So much happened this year, I could start in December and still have enough to fill an entire article. How on earth am I supposed to fit in the other eleven months? Hold on tight. It’s been an extraordinary year, I'll try to go easy on the exclamation marks. And spoiler alert, I think this was just the warm-up.\nContinue Reading\nCategory: AI and Humanoids, Technology\nTags: Artificial Intelligence, best-of-2026",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/ai-humanoids/year-in-ai-2026/",
+      "image_url": null,
+      "pub_date": "Thu, 31 Dec 2026 10:03:00 GMT",
+      "author": "Howard Armitage",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.142Z",
+      "created_at": "2026-12-31T16:00:37.142Z"
+    },
+    {
+      "id": 34136,
+      "source": "New Atlas",
+      "title_en": "The biggest discoveries in diet and nutrition in 2026",
+      "description_en": "From superfoods to the ongoing debate over fasting, it's been another interesting 12 months in diet and nutrition research. But the year has been less about fad diets, as the focus increasingly shifts to gut health and fighting inflammation.\nContinue Reading\nCategory: Diet & Nutrition, Wellness and Healthy Living, Body and Mind\nTags: Health, best-of-2026",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/diet-nutrition/diet-nutrition-2026/",
+      "image_url": null,
+      "pub_date": "Thu, 31 Dec 2026 02:40:01 GMT",
+      "author": "Bronwyn Thompson",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.142Z",
+      "created_at": "2026-12-31T16:00:37.142Z"
+    },
+    {
+      "id": 34137,
+      "source": "Interesting Engineering",
+      "title_en": "451-mph Blackbird sparks Guinness record claim after beating rival’s 378-mph run",
+      "description_en": "Australian aerospace engineer Ben Biggs has flown his battery-powered remotely controlled quadcopter at an average...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/innovation/3d-printed-quadcopter-guiness-world-record",
+      "image_url": "https://www.youtube.com/embed/I11q4LcS9T4",
+      "pub_date": "Thu, 31 Dec 2026 15:30:44 +0000",
+      "author": "Kaushal Kishore",
+      "categories": [
+        "Innovation"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:37.429Z",
+      "created_at": "2026-12-31T16:00:37.429Z"
+    },
+    {
+      "id": 34138,
+      "source": "Interesting Engineering",
+      "title_en": "100,000-ton, nuclear-powered USS John F. Kennedy comes closer to join US Navy fleet",
+      "description_en": "USS John F. Kennedy (CVN-79), the second nuclear-powered aircraft carrier in the Gerald R. Ford-class,...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/us-navy-uss-john-f-kennedy-aircraft-carrier",
+      "image_url": null,
+      "pub_date": "Thu, 31 Dec 2026 15:07:10 +0000",
+      "author": "Abhishek Bhardwaj",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:37.429Z",
+      "created_at": "2026-12-31T16:00:37.429Z"
+    },
+    {
+      "id": 34139,
+      "source": "Interesting Engineering",
+      "title_en": "China’s 110,000-ton Type 004 carrier nears upper deck completion in new satellite images",
+      "description_en": "China could launch its largest-ever aircraft carrier as early as late 2027. A burst of...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/chinas-110000-ton-carrier-nears-completion",
+      "image_url": null,
+      "pub_date": "Thu, 31 Dec 2026 14:47:44 +0000",
+      "author": "Aman Tripathi",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:37.429Z",
+      "created_at": "2026-12-31T16:00:37.429Z"
+    },
+    {
+      "id": 34140,
+      "source": "Interesting Engineering",
+      "title_en": "US Air Force’s 351-jet T-7A program pairs aircraft with 46 training simulators",
+      "description_en": "Air Education and Training Command is fielding a common software system across the U.S. Air...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/us-air-force-jet-simulator-software",
+      "image_url": null,
+      "pub_date": "Thu, 31 Dec 2026 14:46:22 +0000",
+      "author": "Daniel Kamberski",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:37.429Z",
+      "created_at": "2026-12-31T16:00:37.429Z"
+    },
+    {
+      "id": 34141,
+      "source": "Interesting Engineering",
+      "title_en": "US-made Atlas drone motor cuts system losses by 14% against Chinese rival in tests",
+      "description_en": "Atlas Motion Systems has launched its third-generation 3115 drone motor. The company claims that it...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/atlas-drone-motor-outperforms-chinese-rival",
+      "image_url": null,
+      "pub_date": "Thu, 31 Dec 2026 13:58:33 +0000",
+      "author": "Aamir Khollam",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.429Z",
+      "created_at": "2026-12-31T16:00:37.429Z"
+    },
+    {
+      "id": 34142,
+      "source": "Interesting Engineering",
+      "title_en": "US Air Force’s T-7A jet brings realistic flight simulations to military pilot training",
+      "description_en": "The U.S. Air Force is testing a new approach to pilot training on its T-7A...",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://interestingengineering.com/military/t-7a-jet-uses-shared-software",
+      "image_url": null,
+      "pub_date": "Thu, 31 Dec 2026 13:53:03 +0000",
+      "author": "Sujita Sinha",
+      "categories": [
+        "Military"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.429Z",
+      "created_at": "2026-12-31T16:00:37.429Z"
+    },
+    {
+      "id": 34143,
+      "source": "Tom's Hardware",
+      "title_en": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+      "description_en": "A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, but the cloaked tracker has contributed to scrutiny over Anthropic's hidden telemetry and approach to user privacy.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/zyXAyc2V5GoqBmRjfWRAxk-1920-80.jpg",
+      "pub_date": "Thu, 31 Dec 2026 13:57:20 +0000",
+      "author": " Andrew Heinzman ",
+      "categories": [
+        "Cybersecurity",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.519Z",
+      "created_at": "2026-12-31T16:00:37.519Z"
+    },
+    {
+      "id": 34144,
+      "source": "Tom's Hardware",
+      "title_en": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
+      "description_en": "Nouveau Linux graphics driver bumps performance to 60% of Nvidia's 620.73 binaries — year-on-year 10% speed bump is welcome news for open-source gamers.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/PvpWCpZWGcvPXtMXsvqqR9-1920-80.jpg",
+      "pub_date": "Thu, 31 Dec 2026 13:20:00 +0000",
+      "author": " Bruno Ferreira ",
+      "categories": [
+        "Linux",
+        "Software",
+        "Operating Systems"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.519Z",
+      "created_at": "2026-12-31T16:00:37.519Z"
+    },
+    {
+      "id": 34145,
+      "source": "Tom's Hardware",
+      "title_en": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+      "description_en": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LFAr7WHXf2XkXoGHBbZ5a8-1920-80.jpg",
+      "pub_date": "Thu, 31 Dec 2026 13:00:00 +0000",
+      "author": " Zhiye Liu ",
+      "categories": [
+        "GPUs",
+        "PC Components"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.519Z",
+      "created_at": "2026-12-31T16:00:37.519Z"
+    },
+    {
+      "id": 34146,
+      "source": "Tom's Hardware",
+      "title_en": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
+      "description_en": "How far would smugglers go now that the U.S. Congress passed a much tighter export control law?",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/43Xi7qvTtckyhfSNzehkxC-1920-80.png",
+      "pub_date": "Thu, 31 Dec 2026 12:44:28 +0000",
+      "author": " Jowi Morales ",
+      "categories": [
+        "Data Centers",
+        "Tech Industry"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.519Z",
+      "created_at": "2026-12-31T16:00:37.519Z"
+    },
+    {
+      "id": 34147,
+      "source": "Tom's Hardware",
+      "title_en": "Silver smuggling seizures surge 7X in Hong Kong",
+      "description_en": "Hong Kong customers seize more smuggled silver than ever, but final customers for this metail are unclear.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ZyoDYLTXgUvki46WUsfZAS-1920-80.jpg",
+      "pub_date": "Thu, 31 Dec 2026 12:40:00 +0000",
+      "author": " Anton Shilov ",
+      "categories": [
+        "Semiconductors",
+        "Tech Industry",
+        "Manufacturing"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.519Z",
+      "created_at": "2026-12-31T16:00:37.519Z"
+    },
+    {
+      "id": 34148,
+      "source": "Tom's Hardware",
+      "title_en": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
+      "description_en": "A software engineer used AI tools to patch a Baseus USB-C hub’s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/eRHTdCRyVj5SHkWC2Vr5MT-1920-80.jpg",
+      "pub_date": "Thu, 31 Dec 2026 12:20:00 +0000",
+      "author": " Shane Downing ",
+      "categories": [
+        "Nintendo",
+        "Video Games",
+        "Console Gaming"
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:37.519Z",
+      "created_at": "2026-12-31T16:00:37.519Z"
+    },
+    {
+      "id": 34149,
+      "source": "Backdoor (TG)",
+      "title_en": "⚡️ Что: GTX 1650 можно разогнать до уровня RTX 2070 — оказалось, что Nvidia выпустила часть видеокарт на более мощных чипах, но просто... заблокировала часть мощностей.• Часть GTX 1650 выпускались на ",
+      "description_en": "⚡️ Что: GTX 1650 можно разогнать до уровня RTX 2070 — оказалось, что Nvidia выпустила часть видеокарт на более мощных чипах, но просто... заблокировала часть мощностей.• Часть GTX 1650 выпускались на чипе TU106 из RTX 2070, но Nvidia программно отключила больше половины вычислительных блоков чипа.• Инфа об этом вскрылась благодаря анлокеру nv-uefi-unlocker, который сделали умельцы в сети. Он возвращает мощности.• После разблока в тестах Cyberpunk 2077 производительность выросла почти на 40%, с 4",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34446",
+      "image_url": "https://cdn4.telesco.pe/file/ht7hfn5LCL9N0Alq_MYweGjyictYRKeVqEucOwCB3C8U4SR-w4-Lzc_VoRqxuWlPIFCgmGhn2nudqJmNX3qvXwmO8-gMe8NC7QNmiqwKyfHqO8O-rfcAsy_wspg73nriAmWCcGrS7R3GM_atg1xa5Q_OBBpHV9QGW9xWF9YgMOn4fi3IWYhTkPloafSvzOKvS3P5vIb5FIaym7nGWck4dGt82eP6gL6zDRmX_MRSfk5iJEPgVoH2q1GW6f0WJpkK1-BWk8tiVjj-C1YtK8j1FHGL6jScS7v4853GcafmjQOmj4uA8Yn_soR8Ssh8p0yYZgml19zo4on2j4xrqIGjWg.jpg",
+      "pub_date": "2026-12-31T10:16:03+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:42.914Z",
+      "created_at": "2026-12-31T16:00:42.914Z"
+    },
+    {
+      "id": 34150,
+      "source": "Backdoor (TG)",
+      "title_en": "GPT-6.3 Astra убила геймдев — разраб OpenAI Джастин Анкром с помощью модельки собрал игру с продвинутой симуляцией физики. В ней время течет только там, куда герой светит своим фонариком.• По словам р",
+      "description_en": "GPT-6.3 Astra убила геймдев — разраб OpenAI Джастин Анкром с помощью модельки собрал игру с продвинутой симуляцией физики. В ней время течет только там, куда герой светит своим фонариком.• По словам разработчика, нейронка с нуля написала на С++ собственный игровой и физический движки.• Добавила симуляцию движения воды с 10 млн частиц.• Объемный огонь с миллионом ячеек.• Физику листвы, твердых тел и деформацию песка.• Аппаратный рейтрейсинг, HDR, отражение и преломление света.Это просто вау: у ка",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/whackdoor/34448",
+      "image_url": null,
+      "pub_date": "2026-12-31T14:40:54+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:42.914Z",
+      "created_at": "2026-12-31T16:00:42.914Z"
+    },
+    {
+      "id": 34151,
+      "source": "Hi, AI English (TG)",
+      "title_en": "💡 Is Technology Making the World a Better Place? 2026 AI RecapWe've rounded up five of the year's most memorable stories about how technology is changing people's lives — often in unexpected ways.1️⃣",
+      "description_en": "💡 Is Technology Making the World a Better Place? 2026 AI RecapWe've rounded up five of the year's most memorable stories about how technology is changing people's lives — often in unexpected ways.1️⃣ Claude Helped Recover Access to a Bitcoin Wallet Worth $400,000 — the owner had tried 7 trillion passwords over 11 years. It took the AI agent just a few days to regain access using files from his old PC.2️⃣ Pig Liver Keeps Patient Alive Until Human Transplant — for the first time, doctors in China",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimediaen/3055",
+      "image_url": "https://cdn4.telesco.pe/file/oBb_KRTcAayeNJpJHv_dcb0Rw2Cr52e0DKYFYidn91ZXrglnwyWHwfjfMG8x6bXc3BIkT8Bu9bnIUThwzB6dogBXcmvQ71GELsYk3Lcsmk-0gP7u3L-nlHA7kI-fFyN-R5vrTTELzfnh5flvDY0ZGmIJO_K7Zb2Dw4KlCAvbJwibUEc2uzW78dBQ1E8U7qKo6awebft7_9SjCU6msoO21W71inQtI6ljaVXm0fDFqD14cylzCxgNkhKqdzn6MPtssDN1DxKrFVCiU6Vhp7F2KxSRdhNRsLwYXyJIm3QFhEeNWibTm1dJpgv_E0hX45SDMa2095WYX_1sTUfJ8eSLqw.jpg",
+      "pub_date": "2026-12-31T15:31:29+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:43.174Z",
+      "created_at": "2026-12-31T16:00:43.174Z"
+    },
+    {
+      "id": 34152,
+      "source": "Hi, AI Russian (TG)",
+      "title_en": "💡 Технологии делают мир лучше? ИИ-итоги 2026Собрали пять самых ярких историй уходящего года о том, как технологии меняют жизнь людей — часто неожиданно.1️⃣ Claude восстановил пароль от биткоин-кошель",
+      "description_en": "💡 Технологии делают мир лучше? ИИ-итоги 2026Собрали пять самых ярких историй уходящего года о том, как технологии меняют жизнь людей — часто неожиданно.1️⃣ Claude восстановил пароль от биткоин-кошелька с $400 тыс. — за 11 лет владелец перебрал 7 трлн паролей. Агент за несколько дней восстановил пароль по файлам со старого ПК.2️⃣ Свиная печень помогла мужчине дожить до трансплантации — в Китае впервые подключили генетически модифицированную печень свиньи к кровеносной системе живого человека, и ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/hiaimedia/4050",
+      "image_url": "https://cdn4.telesco.pe/file/fVlXfPGK6XT3XNBZ9t2uQwwr7vp1KY2vDITbaPP7XXrvrryHF5FqufuO717r9uzpkiud2YzkXECZWYFel96s5VenZDAE7B-gBoi25wDXq9G9H0Dw13hQIGJfZ5I1fDe_BCTCikuDYFegWdASpTO9yrVX-_CjYEAWABar7JcOem8NAHjk1_PI70DuqYGJ7Tf1Dzt1jlj_6KROnrTF2Xdw-dd6OGjoZdVtVGNGvjcn9R9Wyp4UY2JlOBvTTPh0wpOIxhnteZWtPItGeF5SfA0OV4JGzVdfJsmpk0MS1rWG2MoxlFW-siSIWkZuXkHyEytUsmmGzAhSFh4UardvvJhqqg.jpg",
+      "pub_date": "2026-12-31T15:31:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:43.235Z",
+      "created_at": "2026-12-31T16:00:43.235Z"
+    },
+    {
+      "id": 34153,
+      "source": "AI Post (TG)",
+      "title_en": "😎 Alibaba's AI gave Mona Lisa 500 new outfits and kept her smileAlibaba released Qwen-Image-3.5 on December 30. In one demo, the image editor changed the Mona Lisa's clothes 500 times while preservin",
+      "description_en": "😎 Alibaba's AI gave Mona Lisa 500 new outfits and kept her smileAlibaba released Qwen-Image-3.5 on December 30. In one demo, the image editor changed the Mona Lisa's clothes 500 times while preserving her smile and folded hands.Previously, three to five edits could change a face or blur lettering, Alibaba writes in its launch post. It says the new model changes only the requested area, even after more than 100 rounds of edits.The model combines up to 10 reference images and can cut a subject ou",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9290",
+      "image_url": null,
+      "pub_date": "2026-12-31T11:24:27+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:43.384Z",
+      "created_at": "2026-12-31T16:00:43.384Z"
+    },
+    {
+      "id": 34154,
+      "source": "AI Post (TG)",
+      "title_en": "🔐 Over 25,000 people saved this AI prompt for securing their home Wi-FiYour router sits in front of your phone, laptop, banking apps, cameras and smart TV. A cybersecurity consultant suggests startin",
+      "description_en": "🔐 Over 25,000 people saved this AI prompt for securing their home Wi-FiYour router sits in front of your phone, laptop, banking apps, cameras and smart TV. A cybersecurity consultant suggests starting by pasting this into ChatGPT, Claude or Gemini:Act as my home network security consultant. Ask me 10 questions about my router, Wi-Fi setup, smart home devices, and how I use my network. Point out my biggest risks and build a step-by-step checklist to lock it down with free tools. Do not ask me fo",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9291",
+      "image_url": "https://cdn4.telesco.pe/file/qMb0WJXFZ9oNbaTdXYLndPxWX-rxawrJq-qzj7iSOCClOD89tFWoDVbdpgI6WOaWM7cpBSna-NL93UwF69tJAb5Gv3UJzDpc-6P95baWsoV9tQSEVVF9kPnxYRBzQVPp-SCMUhnffNy9C6dOkH1fXDwIpysIo6ldQ1s5nZTL3YXm0a3JVv7LzNihtCQd3knCL5GJMvPXvuwQjATzsl-Jn0-5ZiQS0LoYx0nIcA_HIIMBGiAAK-4T-HzqGfUshDIF5U5ZniSVF2-1C97W-L9ED1i0T3X3zAlKbODaYk1U84HjTKcgocye-bB8ZdRAxfVyoG3GgdWfePbO64BlFbqTnQ.jpg",
+      "pub_date": "2026-12-31T14:15:25+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2026-12-31T16:00:43.384Z",
+      "created_at": "2026-12-31T16:00:43.384Z"
+    },
+    {
+      "id": 34155,
+      "source": "Prompt AI News (TG)",
+      "title_en": "💾 China's Moore Threads puts 96GB of VRAM on a consumer GPUThe new S180 targets the RTX 5080 on paper, with six times the memory. Independent benchmarks still have to show what it really does.",
+      "description_en": "💾 China's Moore Threads puts 96GB of VRAM on a consumer GPUThe new S180 targets the RTX 5080 on paper, with six times the memory. Independent benchmarks still have to show what it really does.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1466",
+      "image_url": null,
+      "pub_date": "2026-12-31T10:52:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:43.577Z",
+      "created_at": "2026-12-31T16:00:43.577Z"
+    },
+    {
+      "id": 34156,
+      "source": "Prompt AI News (TG)",
+      "title_en": "📦 Kimi K3.2 Flash is a 335B-parameter \"small\" modelFireworks' model page briefly exposed the size before the line got pulled. That's roughly 1/8 of the 2.8T K3.1 Pro, and Flash costs $0.30 in and $1.",
+      "description_en": "📦 Kimi K3.2 Flash is a 335B-parameter \"small\" modelFireworks' model page briefly exposed the size before the line got pulled. That's roughly 1/8 of the 2.8T K3.1 Pro, and Flash costs $0.30 in and $1.20 out per million tokens. Moonshot launched it Dec. 22 with open weights still to come, so your GPUs have some time to brace.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1467",
+      "image_url": null,
+      "pub_date": "2026-12-31T13:27:01+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2026-12-31T16:00:43.577Z",
+      "created_at": "2026-12-31T16:00:43.577Z"
     }
   ]
 }
