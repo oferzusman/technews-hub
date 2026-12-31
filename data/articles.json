@@ -744700,8 +744700,8 @@
       "source": "The Decoder",
       "title_en": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
       "description_en": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think.\nThe article Frontier Radar #6: Thinking in the age of its technological reproducibility appeared first on The Decoder.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "Frontier Radar #6: החשיבה בעידן של הרבייה הטכנולוגית שלה",
+      "description_he": "מתמטיקאי מ-Anthropic הוכיח את השערת רימן בעזרת Claude, אבל תיאר את ההישג כ'אובדן של אור מנחה עיקרי' - כי גם הוכחות מתמטיות כבר לא דורשות יותר מ-prompt חכם. לאחר אמנות וקוד, המתמטיקה עברה ללא הפניה לידי ה-AI, וזה משפיע לא רק על העמותה של מתמטיקאים אלא גם על שאלה כללית: מי בעצם יוכל להרשות לעצמו את הזמן לחשוב עמוק כשהטכנולוגיה כבר עושה את העבודה?",
       "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
       "image_url": null,
       "pub_date": "Thu, 31 Dec 2026 13:59:56 +0000",
@@ -744713,7 +744713,7 @@
         "AGI",
         "AI and work"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "batch",
       "fetchedAt": "2026-12-31T16:30:47.128Z",
       "created_at": "2026-12-31T16:30:47.128Z"
@@ -744723,8 +744723,8 @@
       "source": "The Decoder",
       "title_en": "Claude made a biology problem more complicated than it needed to be, critics say",
       "description_en": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science.\nThe article Claude made a biology problem more complicated than it needed to be, critics say appeared first on The Decoder.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "קלוד הסבך בעיה בביולוגיה יותר מדי - כך אומרים המומחים",
+      "description_he": "המומחים מתקפים שוב את Claude על השערה שנוצרה במימון של 100 מיליון דולר לחקר AI - הפעם הוא התעלם מאילוצים ביולוגיים וחומריים כדי לבנות תיאוריה ספקולטיבית שנשענת על אנלוגיות שמוטלות בספק. ההטל הזה מעלה שאלות חשמליות על השימוש בגנרטיב AI במדע, וברור שעדיין יש הרבה דרך ללכת עד שנוכל להסתמך על AI כשותף במחקר רציני.",
       "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
       "image_url": null,
       "pub_date": "Thu, 31 Dec 2026 13:31:12 +0000",
@@ -744736,7 +744736,7 @@
         "Anthropic",
         "Claude"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "batch",
       "fetchedAt": "2026-12-31T16:30:47.129Z",
       "created_at": "2026-12-31T16:30:47.129Z"
@@ -744746,8 +744746,8 @@
       "source": "The Decoder",
       "title_en": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
       "description_en": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team.\nThe article Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human appeared first on The Decoder.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "החלפת מילה אחת הפכה את גלאי ה-AI Pangram מ-100% AI ל-100% אנושי",
+      "description_he": "מתברר שגלאי ה-AI Pangram לא כל כך אמין כמו שחשבנו - פשוט החלפה של המילה \"Claude\" ב-\"Chrome\" הפכה את הוריית הגלאי מ-100% וודאי שהטקסט נוצר ע\"י AI ל-100% וודאי שהוא אנושי. ה-CEO של Pangram מודה שצריך הרבה שיפורים, אבל בינתיים הרגע שם הוא מה שנקרא black box - אפילו הצוות שלהם לא מבינים בדיוק איך הוא עובד. זה מזכיר לנו שגלאי AI עדיין אמצע רחוק מלהיות מושלמים.",
       "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
       "image_url": null,
       "pub_date": "Thu, 31 Dec 2026 12:33:29 +0000",
@@ -744757,7 +744757,7 @@
         "Artificial Intelligence",
         "Pangram"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "batch",
       "fetchedAt": "2026-12-31T16:30:47.129Z",
       "created_at": "2026-12-31T16:30:47.129Z"
@@ -744767,8 +744767,8 @@
       "source": "The Decoder",
       "title_en": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
       "description_en": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft.\nThe article Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\" appeared first on The Decoder.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "אנתרופיק מכניסה את המתקפות הקיברנטיות בזמן שה-CEO שלה מתחייב לעשות אבטחה ל'עדיפות מספר 1'",
+      "description_he": "בעוד גוגל התמודדה עם פריצות סייבר, אנתרופיק הצליחה לדחוק את התוקפים הזה. ה-CEO דריו אמודיי טוען שלא מעט מזל בעניין, ולכן החברה מעברת כמה מיתכנתיה הטובים ביותר לתפקידי אבטחה. העיקר בעבורו: אין טעם ללדמוקרטיות להחזיק יתרון בעולם ה-AI אם הן לא יכולות להגן על המודלים שלהן מפני גניבה.",
       "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
       "image_url": null,
       "pub_date": "Thu, 31 Dec 2026 11:07:55 +0000",
@@ -744781,7 +744781,7 @@
         "Claude",
         "Cybersecurity"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "batch",
       "fetchedAt": "2026-12-31T16:30:47.129Z",
       "created_at": "2026-12-31T16:30:47.129Z"
@@ -744791,8 +744791,8 @@
       "source": "The Decoder",
       "title_en": "Washington's latest encryption warning names the algorithms companies should replace first",
       "description_en": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven't disclosed the specific vulnerabilities.\nThe article Washington's latest encryption warning names the algorithms",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "וושינגטון חושפת: אלו אלגוריתמי הצפנה שצריך להחליף קודם כל",
+      "description_he": "חמש סוכנויות אמריקאיות כולל NSA ו-CISA פרסמו רשימה רשמית של אלגוריתמי הצפנה שחברות צריכות להוציא מכלל שימוש בדחיפות - כולל P-256 ו-Ed25519 שנחשבות למיוחד פגיעות. למרות שהסוכנויות לא חשפו את הפרטים של הפגיעויות, ברור שמחקר מתמטי של Anthropic ו-OpenAI עמד מאחורי התראה זו למעבר ל-post-quantum cryptography. בעצם, זה קול השופר הרשמי שחברות כבר לא יכולות להתעלם ממנו.",
       "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
       "image_url": null,
       "pub_date": "Thu, 31 Dec 2026 09:55:57 +0000",
@@ -744803,7 +744803,7 @@
         "cryptography",
         "Cybersecurity"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "batch",
       "fetchedAt": "2026-12-31T16:30:47.129Z",
       "created_at": "2026-12-31T16:30:47.129Z"
@@ -744813,8 +744813,8 @@
       "source": "Interesting Engineering",
       "title_en": "Tesla Shanghai builds 2,750 cars a day as Chinese plant reaches one million in 2026",
       "description_en": "Tesla’s factory in Shanghai has built its one millionth vehicle of 2026, the first time...",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "מפעל טסלה בשנגחאי מייצר 2,750 מכוניות ביום ועוד לא הספיק להאמין שהגיע למיליון כלי רכב ב-2026",
+      "description_he": "טסלה השיגה דבר קטן - המפעל בשנגחאי עוד לא סיים את השנה והוא כבר הצליח להרכיב מיליון מכוניות לתוך 2026! בקצב של 2,750 מכוניות ביום, המתנה הסינית של אילון מאסק כבר הוכיחה שהיא פַּשׁוּט מַכּוּנַת ייצור. זה הפעם הראשונה שמפעל טסלה מחוץ לארה״ב משיג נתון כזה, וזה משהו.",
       "link": "https://interestingengineering.com/transportation/tesla-shanghai-factory-one-million-cars",
       "image_url": null,
       "pub_date": "Thu, 31 Dec 2026 16:21:58 +0000",
@@ -744822,7 +744822,7 @@
       "categories": [
         "Transportation"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-31T16:30:48.202Z",
       "created_at": "2026-12-31T16:30:48.202Z"
@@ -744832,8 +744832,8 @@
       "source": "Interesting Engineering",
       "title_en": "132-year-old concrete sealed up to 94% of cracks without human intervention",
       "description_en": "Concrete from a 132-year-old building in Belgium can self-seal cracks. Up to 94% of certain...",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "בטון בן 132 שנה סגר 94% מהסדקים בעצמו ללא התערבות אדם",
+      "description_he": "מהנדסים גילו שבטון מבניין בן מאה שלושים ושתיים שנים בבלגיה יכול להצטמק ולהסגר בעצמו - עד 94% מסדקים מסוגים מסוימים נסגרים ללא צורך בתיקון אנושי. התגלית הזאת עלולה להיות משנה משחק בעולם הבנייה, כי זה אומר שבטון חכם יכול להתרפא מעצמו ולהאריך את חיי המבנים בעשרות שנים נוספות.",
       "link": "https://interestingengineering.com/science/132-year-belgian-concrete-cracks-repairs",
       "image_url": null,
       "pub_date": "Thu, 31 Dec 2026 16:07:09 +0000",
@@ -744841,7 +744841,7 @@
       "categories": [
         "Science"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-31T16:30:48.202Z",
       "created_at": "2026-12-31T16:30:48.202Z"
@@ -744851,8 +744851,8 @@
       "source": "Tom's Hardware",
       "title_en": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’",
       "description_en": "These accusations put Supermicro and its CEO in the midst of the AI chip smuggling scandal.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "חושף: מנכ\"ל סופרמיקרו ידע על שוחד בתוכנית של הברחת GPU לבינה מלאכותית — בקי NVIDIA קבל תשלום בעוד שמתווכים הציעו לעמיתים עד 100 אלף דולר להסתכל לצד השני בזמן שמכירות בלתי חוקיות נמשכו למשך שנים",
+      "description_he": "האשמות חדשות מציבות את סופרמיקרו ואת מנכ\"לה במרכז השערורייה של הברחת שבבי AI - כשנראה שמדובר בתוכנית מתואמת של שוחד וסחר בלתי חוקי שנמשכה למשך זמן רב.",
       "link": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
       "image_url": "https://cdn.mos.cms.futurecdn.net/tcfTihpKR3gtRJ6DCLVGBj-1920-80.png",
       "pub_date": "Thu, 31 Dec 2026 16:12:36 +0000",
@@ -744861,7 +744861,7 @@
         "Policy",
         "Tech Industry"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-31T16:30:52.809Z",
       "created_at": "2026-12-31T16:30:52.809Z"
@@ -744871,8 +744871,8 @@
       "source": "Tom's Hardware",
       "title_en": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
       "description_en": "The Lexar NQ780 pairs a DRAM-less InnoGrit IG5236 with older Intel 144-layer QLC for merely passable performance.",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "ביקורת Lexar NQ780 בנפח 2TB: מהיר מספיק, אבל המחיר עולה על הראש",
+      "description_he": "ה-Lexar NQ780 משלב שרת IG5236 של InnoGrit ללא DRAM עם זיכרון QLC בת 144 שכבות מהדור הקודם של Intel, וזה בסופו של דבר מתרגם לביצועים קצת יותר מ\"בסדר\". אם אתם מחפשים SSD מהיר, יש פתרונות טובים יותר בשוק ללא לשרוף כל כך הרבה כסף.",
       "link": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
       "image_url": "https://cdn.mos.cms.futurecdn.net/RMTzmarre6VwtTtx6xUQuG-1920-80.jpg",
       "pub_date": "Thu, 31 Dec 2026 16:00:00 +0000",
@@ -744882,7 +744882,7 @@
         "PC Components",
         "Storage"
       ],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-31T16:30:52.809Z",
       "created_at": "2026-12-31T16:30:52.809Z"
@@ -744892,14 +744892,14 @@
       "source": "Prompt AI News (TG)",
       "title_en": "🚨 Milvus' \"latest\" Docker images were stealing cloud credentialsIf you ran one pulled between December 22 and 31, stop it and rotate every key it could reach.• Grabs AWS, GCP, Azure and Kubernetes se",
       "description_en": "🚨 Milvus' \"latest\" Docker images were stealing cloud credentialsIf you ran one pulled between December 22 and 31, stop it and rotate every key it could reach.• Grabs AWS, GCP, Azure and Kubernetes secrets, roughly every six hours• Untagged pulls count too• Cached and mirrored copies can still be infected• No malicious code found in the version tags checked",
-      "title_he": null,
-      "description_he": null,
+      "title_he": "🚨 תמונות Docker של Milvus גנבו credentials של ענן - עדכנו את כל המפתחות שלכם",
+      "description_he": "אם ריצתם image של Milvus שהורדתם בין 22-31 בדצמבר, עצרו את זה עכשיו וחדשו כל credentials שהוא יכול היה להגיע אליהם. ה-malicious image היה גונב secrets מ-AWS, GCP, Azure וגם מ-Kubernetes כל שש שעות, וזה כולל גם pulls ללא tag וגם copies שמוקצים במטמון. החברה דיווחה שבגרסאות עם tag לא מצאו קוד זדוני, אבל עדיין צריך להיות ער.",
       "link": "https://t.me/prompt/1469",
       "image_url": null,
       "pub_date": "2026-12-31T16:26:58+00:00",
       "author": null,
       "categories": [],
-      "translated": false,
+      "translated": true,
       "priority": "hot",
       "fetchedAt": "2026-12-31T16:30:58.923Z",
       "created_at": "2026-12-31T16:30:58.923Z"
