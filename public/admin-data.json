@@ -1,7 +1,7 @@
 {
   "total": 34122,
-  "translated": 34090,
-  "untranslated": 32,
+  "translated": 34109,
+  "untranslated": 13,
   "today": 29,
   "week": 551,
   "sources": [
@@ -14,7 +14,7 @@
     {
       "name": "Interesting Engineering",
       "total": 3042,
-      "translated": 3036,
+      "translated": 3041,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -26,7 +26,7 @@
     {
       "name": "AI Post (TG)",
       "total": 2147,
-      "translated": 2143,
+      "translated": 2145,
       "lastDate": "2026-12-31T05:37:01+00:00"
     },
     {
@@ -44,7 +44,7 @@
     {
       "name": "The Guardian AI",
       "total": 1826,
-      "translated": 1822,
+      "translated": 1826,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
@@ -56,7 +56,7 @@
     {
       "name": "New Atlas",
       "total": 1494,
-      "translated": 1492,
+      "translated": 1494,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
@@ -68,13 +68,13 @@
     {
       "name": "XOR Journal (TG)",
       "total": 1422,
-      "translated": 1417,
+      "translated": 1418,
       "lastDate": "2026-12-31T07:15:51+00:00"
     },
     {
       "name": "Prompt AI News (TG)",
       "total": 1306,
-      "translated": 1304,
+      "translated": 1306,
       "lastDate": "2026-12-31T04:50:18+00:00"
     },
     {
@@ -92,7 +92,7 @@
     {
       "name": "Backdoor (TG)",
       "total": 1008,
-      "translated": 1004,
+      "translated": 1005,
       "lastDate": "2026-12-31T06:37:37+00:00"
     },
     {
@@ -104,7 +104,7 @@
     {
       "name": "Hi, AI Russian (TG)",
       "total": 707,
-      "translated": 703,
+      "translated": 705,
       "lastDate": "2026-12-31T06:32:01+00:00"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-31T07:44:57.068Z"
+  "generatedAt": "2026-12-31T07:45:34.716Z"
 }
