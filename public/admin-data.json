@@ -1,33 +1,33 @@
 {
-  "total": 34166,
-  "translated": 34154,
+  "total": 34181,
+  "translated": 34169,
   "untranslated": 12,
-  "today": 73,
-  "week": 595,
+  "today": 88,
+  "week": 610,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3275,
-      "translated": 3275,
+      "total": 3279,
+      "translated": 3279,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 3050,
-      "translated": 3050,
+      "total": 3052,
+      "translated": 3052,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
       "name": "CNBC Tech",
-      "total": 2232,
-      "translated": 2232,
+      "total": 2234,
+      "translated": 2234,
       "lastDate": "Wed, 30 Sep 2026 23:50:01 GMT"
     },
     {
       "name": "AI Post (TG)",
-      "total": 2150,
-      "translated": 2148,
-      "lastDate": "2026-12-31T14:15:25+00:00"
+      "total": 2152,
+      "translated": 2150,
+      "lastDate": "2026-12-31T20:30:46+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -73,9 +73,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1310,
-      "translated": 1310,
-      "lastDate": "2026-12-31T16:26:58+00:00"
+      "total": 1312,
+      "translated": 1312,
+      "lastDate": "2026-12-31T21:02:16+00:00"
     },
     {
       "name": "The Verge AI",
@@ -85,15 +85,15 @@
     },
     {
       "name": "MarkTechPost",
-      "total": 1035,
-      "translated": 1035,
+      "total": 1036,
+      "translated": 1036,
       "lastDate": "Wed, 30 Sep 2026 21:30:08 +0000"
     },
     {
       "name": "Backdoor (TG)",
-      "total": 1010,
-      "translated": 1007,
-      "lastDate": "2026-12-31T14:40:54+00:00"
+      "total": 1011,
+      "translated": 1008,
+      "lastDate": "2026-12-31T18:56:06+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -133,8 +133,8 @@
     },
     {
       "name": "Hugging Face Blog",
-      "total": 383,
-      "translated": 383,
+      "total": 384,
+      "translated": 384,
       "lastDate": "Wed, 30 Sep 2026 00:00:00 GMT"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-31T17:53:12.713Z"
+  "generatedAt": "2026-12-31T21:51:16.825Z"
 }
