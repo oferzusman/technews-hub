@@ -1,20 +1,20 @@
 {
   "total": 34156,
-  "translated": 34114,
-  "untranslated": 42,
+  "translated": 34143,
+  "untranslated": 13,
   "today": 63,
   "week": 585,
   "sources": [
     {
       "name": "Tom's Hardware",
       "total": 3273,
-      "translated": 3267,
+      "translated": 3273,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
       "total": 3048,
-      "translated": 3042,
+      "translated": 3048,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -26,7 +26,7 @@
     {
       "name": "AI Post (TG)",
       "total": 2150,
-      "translated": 2146,
+      "translated": 2147,
       "lastDate": "2026-12-31T14:15:25+00:00"
     },
     {
@@ -44,7 +44,7 @@
     {
       "name": "The Guardian AI",
       "total": 1830,
-      "translated": 1826,
+      "translated": 1830,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
@@ -56,7 +56,7 @@
     {
       "name": "New Atlas",
       "total": 1498,
-      "translated": 1495,
+      "translated": 1498,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
@@ -74,25 +74,25 @@
     {
       "name": "Prompt AI News (TG)",
       "total": 1309,
-      "translated": 1307,
+      "translated": 1309,
       "lastDate": "2026-12-31T13:27:01+00:00"
     },
     {
       "name": "The Verge AI",
       "total": 1286,
-      "translated": 1285,
+      "translated": 1286,
       "lastDate": "2026-12-31T12:00:00.000Z"
     },
     {
       "name": "MarkTechPost",
       "total": 1035,
-      "translated": 1033,
+      "translated": 1035,
       "lastDate": "Wed, 30 Sep 2026 21:30:08 +0000"
     },
     {
       "name": "Backdoor (TG)",
       "total": 1010,
-      "translated": 1005,
+      "translated": 1007,
       "lastDate": "2026-12-31T14:40:54+00:00"
     },
     {
@@ -104,7 +104,7 @@
     {
       "name": "Hi, AI Russian (TG)",
       "total": 708,
-      "translated": 705,
+      "translated": 706,
       "lastDate": "2026-12-31T15:31:01+00:00"
     },
     {
@@ -116,7 +116,7 @@
     {
       "name": "Hi, AI English (TG)",
       "total": 486,
-      "translated": 485,
+      "translated": 486,
       "lastDate": "2026-12-31T15:31:29+00:00"
     },
     {
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-31T16:02:38.150Z"
+  "generatedAt": "2026-12-31T16:03:54.475Z"
 }
