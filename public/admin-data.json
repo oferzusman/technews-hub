@@ -1,9 +1,9 @@
 {
-  "total": 34182,
-  "translated": 34170,
+  "total": 34184,
+  "translated": 34172,
   "untranslated": 12,
-  "today": 89,
-  "week": 611,
+  "today": 2,
+  "week": 525,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -25,9 +25,9 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 2152,
-      "translated": 2150,
-      "lastDate": "2026-12-31T20:30:46+00:00"
+      "total": 2153,
+      "translated": 2151,
+      "lastDate": "2027-01-01T02:09:01+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -73,9 +73,9 @@
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1312,
-      "translated": 1312,
-      "lastDate": "2026-12-31T21:02:16+00:00"
+      "total": 1313,
+      "translated": 1313,
+      "lastDate": "2027-01-01T00:02:18+00:00"
     },
     {
       "name": "The Verge AI",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2026-12-31T23:07:04.019Z"
+  "generatedAt": "2027-01-01T02:29:29.518Z"
 }
