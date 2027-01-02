@@ -1,9 +1,9 @@
 {
-  "total": 34277,
-  "translated": 34265,
+  "total": 34286,
+  "translated": 34274,
   "untranslated": 12,
-  "today": 14,
-  "week": 552,
+  "today": 23,
+  "week": 561,
   "sources": [
     {
       "name": "Tom's Hardware",
@@ -25,9 +25,9 @@
     },
     {
       "name": "AI Post (TG)",
-      "total": 2162,
-      "translated": 2160,
-      "lastDate": "2027-01-02T04:19:01+00:00"
+      "total": 2163,
+      "translated": 2161,
+      "lastDate": "2027-01-02T10:46:18+00:00"
     },
     {
       "name": "TechCrunch AI",
@@ -37,26 +37,26 @@
     },
     {
       "name": "The Decoder",
-      "total": 1951,
-      "translated": 1951,
+      "total": 1952,
+      "translated": 1952,
       "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
       "name": "The Guardian AI",
-      "total": 1844,
-      "translated": 1844,
+      "total": 1845,
+      "translated": 1845,
       "lastDate": "Wed, 30 Sep 2026 19:12:28 GMT"
     },
     {
       "name": "Product Hunt",
-      "total": 1646,
-      "translated": 1646,
-      "lastDate": "2026-12-31T20:38:58.000Z"
+      "total": 1648,
+      "translated": 1648,
+      "lastDate": "2027-01-02T03:11:47.000Z"
     },
     {
       "name": "New Atlas",
-      "total": 1504,
-      "translated": 1504,
+      "total": 1505,
+      "translated": 1505,
       "lastDate": "Wed, 30 Sep 2026 22:56:52 GMT"
     },
     {
@@ -67,15 +67,15 @@
     },
     {
       "name": "XOR Journal (TG)",
-      "total": 1424,
-      "translated": 1420,
-      "lastDate": "2027-01-01T21:02:01+00:00"
+      "total": 1425,
+      "translated": 1421,
+      "lastDate": "2027-01-02T07:30:06+00:00"
     },
     {
       "name": "Prompt AI News (TG)",
-      "total": 1323,
-      "translated": 1323,
-      "lastDate": "2027-01-02T04:46:18+00:00"
+      "total": 1325,
+      "translated": 1325,
+      "lastDate": "2027-01-02T10:48:18+00:00"
     },
     {
       "name": "The Verge AI",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2027-01-02T07:43:31.600Z"
+  "generatedAt": "2027-01-02T10:51:10.697Z"
 }
