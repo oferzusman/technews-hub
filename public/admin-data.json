@@ -1,20 +1,20 @@
 {
-  "total": 34286,
-  "translated": 34274,
+  "total": 34292,
+  "translated": 34280,
   "untranslated": 12,
-  "today": 23,
-  "week": 561,
+  "today": 29,
+  "week": 567,
   "sources": [
     {
       "name": "Tom's Hardware",
-      "total": 3293,
-      "translated": 3293,
+      "total": 3295,
+      "translated": 3295,
       "lastDate": "Wed, 30 Sep 2026 18:00:39 +0000"
     },
     {
       "name": "Interesting Engineering",
-      "total": 3068,
-      "translated": 3068,
+      "total": 3070,
+      "translated": 3070,
       "lastDate": "Wed, 30 Sep 2026 23:56:36 +0000"
     },
     {
@@ -30,16 +30,16 @@
       "lastDate": "2027-01-02T10:46:18+00:00"
     },
     {
+      "name": "The Decoder",
+      "total": 1953,
+      "translated": 1953,
+      "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
+    },
+    {
       "name": "TechCrunch AI",
       "total": 1953,
       "translated": 1953,
       "lastDate": "Wed, 30 Sep 2026 23:43:07 +0000"
-    },
-    {
-      "name": "The Decoder",
-      "total": 1952,
-      "translated": 1952,
-      "lastDate": "Wed, 30 Sep 2026 22:06:30 +0000"
     },
     {
       "name": "The Guardian AI",
@@ -91,9 +91,9 @@
     },
     {
       "name": "Backdoor (TG)",
-      "total": 1013,
-      "translated": 1010,
-      "lastDate": "2027-01-01T21:11:45+00:00"
+      "total": 1014,
+      "translated": 1011,
+      "lastDate": "2027-01-02T11:27:55+00:00"
     },
     {
       "name": "OpenAI Blog",
@@ -2718,5 +2718,5 @@
       "lastDate": "2026-04-09T05:47:01Z"
     }
   ],
-  "generatedAt": "2027-01-02T10:52:28.208Z"
+  "generatedAt": "2027-01-02T11:49:45.224Z"
 }
