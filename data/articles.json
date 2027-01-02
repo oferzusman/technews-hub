@@ -747683,6 +747683,190 @@
       "priority": "hot",
       "fetchedAt": "2027-01-02T05:37:34.843Z",
       "created_at": "2027-01-02T05:37:34.843Z"
+    },
+    {
+      "id": 34278,
+      "source": "The Decoder",
+      "title_en": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "description_en": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor what systems do.\nThe article Why AI isn't out to take over the world, according to a Google Deepmind researcher appeared first on The Decoder.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "image_url": null,
+      "pub_date": "Sat, 02 Jan 2027 09:46:41 +0000",
+      "author": "Manuel Uth",
+      "categories": [
+        "AI research",
+        "Artificial Intelligence",
+        "ASI",
+        "Google Deepmind",
+        "Research"
+      ],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2027-01-02T10:49:21.380Z",
+      "created_at": "2027-01-02T10:49:21.380Z"
+    },
+    {
+      "id": 34279,
+      "source": "New Atlas",
+      "title_en": "This screenless camera prints your photos without ink",
+      "description_en": "Just when I thought I'd seen enough tiny cameras to last me a lifetime, I stumbled upon this positively curious one that I certainly don't need but badly want. The palm-sized DA1 Camera takes photos and prints them without a drop of ink in the mix.\nContinue Reading\nCategory: Photography, Consumer Tech, Technology\nTags: Camera, Print",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://newatlas.com/photography/twogather-da1-screenless-camera-thermal-printer/",
+      "image_url": null,
+      "pub_date": "Sat, 02 Jan 2027 09:03:00 GMT",
+      "author": "Abhimanyu Ghoshal",
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2027-01-02T10:49:24.043Z",
+      "created_at": "2027-01-02T10:49:24.043Z"
+    },
+    {
+      "id": 34280,
+      "source": "The Guardian AI",
+      "title_en": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+      "description_en": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI\nThe rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holiday; the first kill by a humanoid robot; and a US president impervious to the global clamour for guardrails. These are just some of the forecasts for how AI could jolt the world off its axis and reshape lives in 2027.\nFiv",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+      "image_url": "https://i.guim.co.uk/img/media/f4912ff32cad9a6f9622b352439fc51ef1ea2103/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e4381b3b36cfe2e27d57db682f3b0f5e",
+      "pub_date": "Sat, 02 Jan 2027 06:00:43 GMT",
+      "author": "Robert Booth UK technology editor",
+      "categories": [
+        {
+          "_": "AI (artificial intelligence)",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/artificialintelligenceai"
+          }
+        },
+        {
+          "_": "Computing",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/computing"
+          }
+        },
+        {
+          "_": "Technology",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/technology"
+          }
+        },
+        {
+          "_": "Robots",
+          "$": {
+            "domain": "https://www.theguardian.com/technology/robots"
+          }
+        }
+      ],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2027-01-02T10:49:24.255Z",
+      "created_at": "2027-01-02T10:49:24.255Z"
+    },
+    {
+      "id": 34281,
+      "source": "Product Hunt",
+      "title_en": "Agent Doctor",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/agent-doctor",
+      "image_url": null,
+      "pub_date": "2026-12-25T08:09:47.000Z",
+      "author": "Abhinav Prakash",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2027-01-02T10:49:33.993Z",
+      "created_at": "2027-01-02T10:49:33.993Z"
+    },
+    {
+      "id": 34282,
+      "source": "Product Hunt",
+      "title_en": "iClare Mail",
+      "description_en": "Discussion\n            |\n            Link",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://www.producthunt.com/products/iclare-mail",
+      "image_url": null,
+      "pub_date": "2027-01-02T03:11:47.000Z",
+      "author": "David Munoz",
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2027-01-02T10:49:33.993Z",
+      "created_at": "2027-01-02T10:49:33.993Z"
+    },
+    {
+      "id": 34283,
+      "source": "XOR Journal (TG)",
+      "title_en": "Alibaba выпустила быстрый аналог Skydive от OpenAI — SkyCUA 😮В демке агент управляет компьютером с такой скоростью, что смог зачистить пять волн в аркаде за 1,25 секунды. Если что — у Skydive на это ",
+      "description_en": "Alibaba выпустила быстрый аналог Skydive от OpenAI — SkyCUA 😮В демке агент управляет компьютером с такой скоростью, что смог зачистить пять волн в аркаде за 1,25 секунды. Если что — у Skydive на это ушло аж 11.HF уже тут 🥂",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/xor_journal/10887",
+      "image_url": null,
+      "pub_date": "2027-01-02T07:30:06+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2027-01-02T10:49:34.609Z",
+      "created_at": "2027-01-02T10:49:34.609Z"
+    },
+    {
+      "id": 34284,
+      "source": "AI Post (TG)",
+      "title_en": "🤯 The last 72 hours in AI make zero sense…If you blinked over New Year's, here are the 8 craziest things that actually happened:~ SpaceX dropped Grok 5 Beta (a 1.8T looped model trained in 11 days on",
+      "description_en": "🤯 The last 72 hours in AI make zero sense…If you blinked over New Year's, here are the 8 craziest things that actually happened:~ SpaceX dropped Grok 5 Beta (a 1.8T looped model trained in 11 days on 220,000 GB300s), jumping from 34 to 60 on Artificial Analysis at $1/$3 beta pricing with a 6% hallucination rate.~ On New Year's Eve, an Anthropic mathematician released 1.4 TB of Navier-Stokes blowup proof data, and 32 minutes later OpenAI countered with 55 papers and 22 million lines of Lean targ",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/aipost/9311",
+      "image_url": null,
+      "pub_date": "2027-01-02T10:46:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2027-01-02T10:49:35.175Z",
+      "created_at": "2027-01-02T10:49:35.175Z"
+    },
+    {
+      "id": 34285,
+      "source": "Prompt AI News (TG)",
+      "title_en": "⏸️ The next House speaker wants frontier AI on pauseHakeem Jeffries told the FT that advanced model development should stop until safety comes first. He didn't say which models count or how you'd enfo",
+      "description_en": "⏸️ The next House speaker wants frontier AI on pauseHakeem Jeffries told the FT that advanced model development should stop until safety comes first. He didn't say which models count or how you'd enforce it. Altman, Amodei, Musk, Pichai and Zuckerberg are due before House Energy and Commerce next month.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1485",
+      "image_url": null,
+      "pub_date": "2027-01-02T07:47:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "batch",
+      "fetchedAt": "2027-01-02T10:49:35.428Z",
+      "created_at": "2027-01-02T10:49:35.428Z"
+    },
+    {
+      "id": 34286,
+      "source": "Prompt AI News (TG)",
+      "title_en": "🔑 ProjectDiscovery's own AI red team ships signed probes in a public Nuclei releaseIf you ran templates v10.5.6 or main with -code on Jan 1, 04:14 to 06:54 UTC, follow the cleanup steps.",
+      "description_en": "🔑 ProjectDiscovery's own AI red team ships signed probes in a public Nuclei releaseIf you ran templates v10.5.6 or main with -code on Jan 1, 04:14 to 06:54 UTC, follow the cleanup steps.",
+      "title_he": null,
+      "description_he": null,
+      "link": "https://t.me/prompt/1486",
+      "image_url": null,
+      "pub_date": "2027-01-02T10:48:18+00:00",
+      "author": null,
+      "categories": [],
+      "translated": false,
+      "priority": "hot",
+      "fetchedAt": "2027-01-02T10:49:35.428Z",
+      "created_at": "2027-01-02T10:49:35.428Z"
     }
   ]
 }
